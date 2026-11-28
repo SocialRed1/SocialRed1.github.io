@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:25:05.599379Z",
+  "generated_at": "2026-11-28T20:15:35.089462Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-p8rms2",
+      "title": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-11-28T20:00:23Z",
+      "author": "Alberto de la Torre",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Hace poco más de una semana, varias personas (incluida la tripulación) acabaron heridas en un vuelo entre Puerto Rico y Florida. En octubre, otro avión tuvo que aterrizar antes de tiempo en Miami con ocho heridos. En agosto, 20 vuelos tuvieron que ser suspendidos en Colorado. En mayo, otras diez personas tuvieron que ser atendidas . Esta vez el vuelo salía de Brisbane (Australia). Podríamos seguir con el repaso pero estos son los casos más llamativos de los últimos seis meses . Todos ellos han acabado con algún tipo de intervención a los pasajeros. Y todos ellos tienen algo en común: turbulencias. Porque, efectivamente, no te estás volviendo loco. Las turbulencias en los aviones son cada vez más frecuentes. Y aunque los expertos piden tranquilidad y aseguran que no son un problema real para los vuelos, no deja de ser desagradable sentir cómo un avión se zarandea a miles de metros sobre e",
+      "lead": "Hace poco más de una semana, varias personas (incluida la tripulación) acabaron heridas en un vuelo entre Puerto Rico y Florida. En octubre, otro avión tuvo que aterrizar antes de tiempo en Miami con ocho heridos. En agosto, 20 vuelos tuvieron que ser suspendidos en Colorado. En mayo, otras diez personas tuvieron que ser atendidas . Esta vez el vuelo salía de Brisbane (Australia). Podríamos seguir con el repaso pero estos son los casos más llamativos de los últimos seis meses . Todos ellos han acabado con algún tipo de intervención a los pasajeros. Y todos ellos tienen algo en común: turbulencias. Porque, efectivamente, no te estás volviendo loco. Las turbulencias en los aviones son cada vez más frecuentes. Y aunque los expertos piden tranquilidad y aseguran que no son un problema real para los vuelos, no deja de ser desagradable sentir cómo un avión se zarandea a miles de metros sobre e",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/3142cc/claudio-schwarz-h9atja18vjw-unsplash/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1edyu10",
       "title": "El misterio de los ríos de mercurio de la tumba del primer emperador de China empieza a tener mina",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/6e950a/cartel/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1j91sk3",
-      "title": "La norma Euro 7 entra en vigor el 29 de noviembre: qué cambia en los coches nuevos y qué pasa con tu vehículo actual",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-11-28T11:07:34Z",
-      "author": "Eva R. de Luis",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/movilidad/norma-euro-7-entra-vigor-29-noviembre-que-cambia-coches-nuevos-que-pasa-tu-vehiculo-actual",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Desde mañana empieza a aplicarse la Euro 7 , la nueva referencia europea de emisiones que tiene como base el Reglamento de la UE 2024/1257 del Parlamento Europeo y del Consejo y tenemos malas y buenas noticias. La mala es que las visitas al taller van a ser más exigentes, frecuentes y seguramente más caras. La buena es que no es una normativa retroactiva. La norma . La nueva Euro 7 estipula las nuevas reglas de homologación de vehículos en cuanto a emisiones y durabilidad de baterías, porque también atañe a los eléctricos. Para coches y furgonetas los límites de escape se mantienen los de Euro 6, pero el límite de número de partículas pasa a incluir aquellas superiores a 10 nanómetros. La principal novedad es que añade límites a las emisiones que no son de escape, como las partículas de los frenos y la abrasión de los neumáticos para todas las categorías de vehículos de motor. Desde cuán",
-      "lead": "Desde mañana empieza a aplicarse la Euro 7 , la nueva referencia europea de emisiones que tiene como base el Reglamento de la UE 2024/1257 del Parlamento Europeo y del Consejo y tenemos malas y buenas noticias. La mala es que las visitas al taller van a ser más exigentes, frecuentes y seguramente más caras. La buena es que no es una normativa retroactiva. La norma . La nueva Euro 7 estipula las nuevas reglas de homologación de vehículos en cuanto a emisiones y durabilidad de baterías, porque también atañe a los eléctricos. Para coches y furgonetas los límites de escape se mantienen los de Euro 6, pero el límite de número de partículas pasa a incluir aquellas superiores a 10 nanómetros. La principal novedad es que añade límites a las emisiones que no son de escape, como las partículas de los frenos y la abrasión de los neumáticos para todas las categorías de vehículos de motor. Desde cuán",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/dc1ee8/hiki-liu-xya28ovkxiu-unsplash/1024_2000.jpeg",
       "video": "",
       "external": true
     },
