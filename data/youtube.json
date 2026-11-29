@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:07:24.207367Z",
+  "generated_at": "2026-11-29T01:45:44.331188Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,20 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "IYgh5LO6LtM",
+      "title": "El error del año 2000: el bug que pudo parar el mundo 🌍",
+      "date": "2026-11-29T01:02:06Z",
+      "url": "https://www.youtube.com/shorts/IYgh5LO6LtM",
+      "thumbnail": "https://i2.ytimg.com/vi/IYgh5LO6LtM/hqdefault.jpg"
+    },
+    {
+      "id": "rMAMYeoCCBc",
+      "title": "🌐 ¿Qué es BIG DATA? El poder de los datos explicado fácilmente",
+      "date": "2026-11-29T00:27:33Z",
+      "url": "https://www.youtube.com/watch?v=rMAMYeoCCBc",
+      "thumbnail": "https://i3.ytimg.com/vi/rMAMYeoCCBc/hqdefault.jpg"
+    },
     {
       "id": "A1PgECJENoU",
       "title": "¿Sabías que el primer \"bug\" informático fue una polilla de verdad? 🐛",
@@ -368,8 +382,8 @@
   "stats": {
     "subscribers": 529,
     "views": 97354,
-    "videos": 112,
-    "fetched_at": "2026-11-29T00:07:24.702963Z",
+    "videos": 114,
+    "fetched_at": "2026-11-29T01:45:44.873286Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
