@@ -193,6 +193,18 @@ SR.ITEMS = {
   // ($124.99 en pricehistory.app vs $97.00 el 22 nov). Sin
   // mantenimiento: ningún precio publicado tiene más de 7 días
   // (los más antiguos son del 18 nov, 5 días).
+  // 29 nov 2026: +2 productos (Control inalámbrico Xbox + cable USB-C negro $42.99,
+  // ASIN B0F1J1JTKP, verificado HOY con pricehistory.app: página leída 29 nov
+  // 14:12-14:16 UTC, precio $42.99, caída del 23 nov de $51.57; corroborado por
+  // pickoryx con lectura de hoy 29 nov 07:46 UTC a $42.99 y por Gizmodo/Kotaku
+  // 26 nov; rating 4.6. Webcam Logitech C920 HD Pro $59.95, ASIN B006JH8T3S,
+  // verificada HOY con SpecPicks: lectura 29 nov 13:12 UTC, $59.95; rating 4.6;
+  // disponibilidad limitada según JSON-LD. Quedaron FUERA hoy: Echo Dot 5a gen
+  // (precios en conflicto $39.99/$40/$44.99), Samsung T7 1TB (rastreadores con
+  // precios inflados $244-$355, sin oferta clara) y WD_BLACK SN850X 1TB
+  // (precios en conflicto $89.99-$279.99 según fuente y variante).
+  // Mantenimiento: DualSense PS5 blanco sigue a $54.00 hoy (Gizmodo 29 nov,
+  // DealNews, FullCleared) — sin cambio. Sin más actualizaciones.
   // Estructura de cada producto (ver también js/views/compras.js):
   // { id, name, tagline, desc, price (número), currency ('MXN' |
   //   'USD'), category, store: 'amazon' | 'mercadolibre',
@@ -298,7 +310,9 @@ SR.ITEMS = {
   // 4, JBL Flip 6 nuevo negro y Viper V3 Pro negro, así que se
   // mantienen sus precios publicados.
     { id: 'logitech-mx-keys-s-gris-palido', name: 'Teclado Logitech MX Keys S (gris pálido)', tagline: 'El teclado pro para trabajar cómodo', desc: 'Teclado inalámbrico retroiluminado con teclas cóncavas y silenciosas, carga USB-C y conexión a 3 dispositivos a la vez.', price: 99.74, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BKVZK4TH?tag=socialred01-20', image: 'assets/compras/logitech-mx-keys-s-gris-palido.jpg', hue: 230, icon: 'bolt', tags: ['logitech', 'teclado', 'productividad', 'bluetooth'] },
-    { id: 'google-pixel-buds-pro-2-porcelana', name: 'Audífonos Google Pixel Buds Pro 2 (porcelana)', tagline: 'Cancelación de ruido con IA de Google', desc: 'Audífonos inalámbricos de Google con chip Tensor A1, cancelación activa de ruido, 30 horas de batería y Gemini integrado.', price: 169.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0D79QF9RC?tag=socialred01-20', image: 'assets/compras/google-pixel-buds-pro-2-porcelana.jpg', hue: 45, icon: 'play', tags: ['google', 'audifonos', 'cancelacion-de-ruido', 'pixel'] }
+    { id: 'google-pixel-buds-pro-2-porcelana', name: 'Audífonos Google Pixel Buds Pro 2 (porcelana)', tagline: 'Cancelación de ruido con IA de Google', desc: 'Audífonos inalámbricos de Google con chip Tensor A1, cancelación activa de ruido, 30 horas de batería y Gemini integrado.', price: 169.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0D79QF9RC?tag=socialred01-20', image: 'assets/compras/google-pixel-buds-pro-2-porcelana.jpg', hue: 45, icon: 'play', tags: ['google', 'audifonos', 'cancelacion-de-ruido', 'pixel'] },
+    { id: 'xbox-wireless-controller-usb-c-negro', name: 'Control inalámbrico Xbox + cable USB-C (negro)', tagline: 'El control de Xbox a precio mínimo', desc: 'Control oficial de Xbox con cable USB-C incluido, para consola, PC y juego en la nube por Bluetooth.', price: 42.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F1J1JTKP?tag=socialred01-20', image: 'assets/compras/xbox-wireless-controller-usb-c-negro.jpg', hue: 140, icon: 'game', tags: ['xbox', 'control', 'gaming'], rating: 4.6 },
+    { id: 'logitech-c920-hd-pro', name: 'Webcam Logitech C920 HD Pro', tagline: 'Video Full HD para tus clases y streams', desc: 'Webcam Full HD 1080p con micrófonos integrados, ideal para clases en línea, videollamadas y streams.', price: 59.95, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B006JH8T3S?tag=socialred01-20', image: 'assets/compras/logitech-c920-hd-pro.jpg', hue: 200, icon: 'tv', tags: ['logitech', 'webcam', 'streaming'], rating: 4.6 }
   ]
 };
 
