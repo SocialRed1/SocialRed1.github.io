@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:32:03.665757Z",
+  "generated_at": "2026-11-29T16:34:11.980340Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "Hgd3SXX53qQ",
+      "title": "¿Por qué el teclado tiene las letras revueltas? ⌨️",
+      "date": "2026-11-29T16:03:38Z",
+      "url": "https://www.youtube.com/shorts/Hgd3SXX53qQ",
+      "thumbnail": "https://i1.ytimg.com/vi/Hgd3SXX53qQ/hqdefault.jpg"
+    },
     {
       "id": "IYgh5LO6LtM",
       "title": "El error del año 2000: el bug que pudo parar el mundo 🌍",
@@ -382,8 +389,8 @@
   "stats": {
     "subscribers": 530,
     "views": 97688,
-    "videos": 114,
-    "fetched_at": "2026-11-29T15:32:04.178399Z",
+    "videos": 115,
+    "fetched_at": "2026-11-29T16:34:12.449099Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
