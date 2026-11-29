@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:43:06.849324Z",
+  "generated_at": "2026-11-29T20:38:32.650707Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-izvjvx",
+      "title": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-11-29T20:00:29Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "El fondo del mar alberga algunas de las infraestructuras que hacen posible nuestro día a día. Por él discurren cables que permiten intercambiar electricidad entre territorios y tuberías que transportan gas natural de un país a otro. Son soluciones de ingeniería que conocemos desde hace décadas, pero los planes para incorporar el hidrógeno renovable al sistema energético europeo están planteando nuevas necesidades. Una de ellas pasa por desarrollar gasoductos concebidos específicamente para transportar este gas a grandes distancias, incluso bajo el Mediterráneo. Es precisamente ahí donde entra BarMar, un proyecto del que ya hablamos en Xataka y que acaba de dar un nuevo paso. El 25 de noviembre, la firma de ingeniería Wood anunció que había obtenido un contrato para desarrollar el diseño de la futura conexión entre Barcelona y Fos-sur-Mer, en las proximidades de Marsella. Detrás de esta i",
+      "lead": "El fondo del mar alberga algunas de las infraestructuras que hacen posible nuestro día a día. Por él discurren cables que permiten intercambiar electricidad entre territorios y tuberías que transportan gas natural de un país a otro. Son soluciones de ingeniería que conocemos desde hace décadas, pero los planes para incorporar el hidrógeno renovable al sistema energético europeo están planteando nuevas necesidades. Una de ellas pasa por desarrollar gasoductos concebidos específicamente para transportar este gas a grandes distancias, incluso bajo el Mediterráneo. Es precisamente ahí donde entra BarMar, un proyecto del que ya hablamos en Xataka y que acaba de dar un nuevo paso. El 25 de noviembre, la firma de ingeniería Wood anunció que había obtenido un contrato para desarrollar el diseño de la futura conexión entre Barcelona y Fos-sur-Mer, en las proximidades de Marsella. Detrás de esta i",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/e4d3be/audacia-06/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-zryzdr",
       "title": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/66f1f6/movistar-plus-dispositivos/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-u6sym9",
-      "title": "Llevo años usando KeePassXC como gestor de contraseñas. El hackeo de 1Password me recuerda las ventajas (y los riesgos) de hacerlo",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-11-29T11:02:22Z",
-      "author": "Javier Pastor",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/aplicaciones/llevo-anos-usando-keepassxc-como-gestor-contrasenas-hackeo-1password-me-recuerda-ventajas-riesgos-hacerlo",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Hace unas horas nos enterábamos de que 1Password, uno de los gestores de contraseñas más populares del mundo, había sido hackeado . El alcance del problema parece que no ha sido trágico, pero aun así nos recuerda una vez más que la seguridad perfecta no existe. Es una buena ocasión de que existen alternativas que evitan esos riesgos, pero también de recordar que todas ellas tienen sus pegas. En mi caso esa alternativa se llama KeePassXC . Todas mis contraseñas en un fichero . KeePassXC es una aplicación gratuita y de código abierto disponible para Windows, macOS y Linux que permite disponer de un gestor de contraseñas de lo más útil. No necesita que uno se registre en ningún lado, no tiene suscripciones asociadas y tampoco necesita conectarse a un servidor para funcionar (más sobre esto a continuación). Todas mis contraseñas están almacenadas en un fichero con extensión .kdbx que es en e",
-      "lead": "Hace unas horas nos enterábamos de que 1Password, uno de los gestores de contraseñas más populares del mundo, había sido hackeado . El alcance del problema parece que no ha sido trágico, pero aun así nos recuerda una vez más que la seguridad perfecta no existe. Es una buena ocasión de que existen alternativas que evitan esos riesgos, pero también de recordar que todas ellas tienen sus pegas. En mi caso esa alternativa se llama KeePassXC . Todas mis contraseñas en un fichero . KeePassXC es una aplicación gratuita y de código abierto disponible para Windows, macOS y Linux que permite disponer de un gestor de contraseñas de lo más útil. No necesita que uno se registre en ningún lado, no tiene suscripciones asociadas y tampoco necesita conectarse a un servidor para funcionar (más sobre esto a continuación). Todas mis contraseñas están almacenadas en un fichero con extensión .kdbx que es en e",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/01ab23/keepass/1024_2000.jpeg",
       "video": "",
       "external": true
     },
