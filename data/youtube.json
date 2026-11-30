@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:41:10.561179Z",
+  "generated_at": "2026-11-30T02:12:24.078730Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "0JGGv0emYCM",
+      "title": "La estrella de Hollywood que inventó el Wi-Fi 🎬",
+      "date": "2026-11-30T01:04:06Z",
+      "url": "https://www.youtube.com/shorts/0JGGv0emYCM",
+      "thumbnail": "https://i1.ytimg.com/vi/0JGGv0emYCM/hqdefault.jpg"
+    },
     {
       "id": "Hgd3SXX53qQ",
       "title": "¿Por qué el teclado tiene las letras revueltas? ⌨️",
@@ -389,8 +396,8 @@
   "stats": {
     "subscribers": 532,
     "views": 98138,
-    "videos": 115,
-    "fetched_at": "2026-11-30T00:41:11.170690Z",
+    "videos": 116,
+    "fetched_at": "2026-11-30T02:12:24.570324Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
