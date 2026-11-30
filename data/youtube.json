@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:50:15.477058Z",
+  "generated_at": "2026-11-30T17:53:43.887001Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "KqxplNIeScw",
+      "title": "¿Qué es Data Mining? Descubre Cómo Funciona la Minería de Datos",
+      "date": "2026-11-30T17:27:29Z",
+      "url": "https://www.youtube.com/watch?v=KqxplNIeScw",
+      "thumbnail": "https://i4.ytimg.com/vi/KqxplNIeScw/hqdefault.jpg"
+    },
     {
       "id": "HkeGk6pAM_E",
       "title": "¿Sabías que el primer mouse era de MADERA? 🖱️",
@@ -402,9 +409,9 @@
   ],
   "stats": {
     "subscribers": 532,
-    "views": 98469,
-    "videos": 117,
-    "fetched_at": "2026-11-30T16:50:16.110867Z",
+    "views": 98773,
+    "videos": 118,
+    "fetched_at": "2026-11-30T17:53:44.352225Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
