@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:34:12.208033Z",
+  "generated_at": "2026-11-30T16:50:15.477058Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "HkeGk6pAM_E",
+      "title": "¿Sabías que el primer mouse era de MADERA? 🖱️",
+      "date": "2026-11-30T16:02:54Z",
+      "url": "https://www.youtube.com/shorts/HkeGk6pAM_E",
+      "thumbnail": "https://i1.ytimg.com/vi/HkeGk6pAM_E/hqdefault.jpg"
+    },
     {
       "id": "0JGGv0emYCM",
       "title": "La estrella de Hollywood que inventó el Wi-Fi 🎬",
@@ -396,8 +403,8 @@
   "stats": {
     "subscribers": 532,
     "views": 98469,
-    "videos": 116,
-    "fetched_at": "2026-11-30T15:34:12.690922Z",
+    "videos": 117,
+    "fetched_at": "2026-11-30T16:50:16.110867Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
