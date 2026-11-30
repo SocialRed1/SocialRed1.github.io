@@ -214,8 +214,8 @@ SR.ITEMS = {
   compras: [
     { id: 'nintendo-switch-2', name: 'Nintendo Switch 2', tagline: 'La consola que todos quieren', desc: 'La nueva consola de Nintendo: pantalla de 7.9 pulgadas, 4K en el dock, 256 GB y los Joy-Con 2.', price: 499.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3GWXLTS?tag=socialred01-20', image: 'assets/compras/switch2.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'consola', 'gaming'] },
     { id: 'dualsense-ps5-blanco', name: 'Control DualSense PS5 (blanco)', tagline: 'El control de PS5 en oferta', desc: 'Control oficial de PS5 con gatillos adaptativos y vibración háptica, ideal para estrenar GTA VI.', price: 54.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CQKLS4RP?tag=socialred01-20', image: 'assets/compras/dualsense.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control'], rating: 4.6 },
-    { id: 'apple-airpods-4', name: 'Apple AirPods 4', tagline: 'Sonido Apple sin cables', desc: 'Audífonos inalámbricos de Apple con audio espacial y estuche USB-C, perfectos para el día a día.', price: 84.55, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DGHMNQ5Z?tag=socialred01-20', image: 'assets/compras/airpods4.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'bluetooth'] },
-    { id: 'jbl-flip-6', name: 'Bocina JBL Flip 6 (negra)', tagline: 'Bocina potente para llevar', desc: 'Bocina Bluetooth resistente al agua con 12 horas de batería y graves que se sienten.', price: 99.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B09GJVTRNZ?tag=socialred01-20', image: 'assets/compras/jbl-flip6.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
+    { id: 'apple-airpods-4', name: 'Apple AirPods 4', tagline: 'Sonido Apple sin cables', desc: 'Audífonos inalámbricos de Apple con audio espacial y estuche USB-C, perfectos para el día a día.', price: 89.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DGHMNQ5Z?tag=socialred01-20', image: 'assets/compras/airpods4.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'bluetooth'] },
+    { id: 'jbl-flip-6', name: 'Bocina JBL Flip 6 (negra)', tagline: 'Bocina potente para llevar', desc: 'Bocina Bluetooth resistente al agua con 12 horas de batería y graves que se sienten.', price: 89.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B09GJVTRNZ?tag=socialred01-20', image: 'assets/compras/jbl-flip6.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
     { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 19.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
     { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 22.77, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
     { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
@@ -312,7 +312,41 @@ SR.ITEMS = {
     { id: 'logitech-mx-keys-s-gris-palido', name: 'Teclado Logitech MX Keys S (gris pálido)', tagline: 'El teclado pro para trabajar cómodo', desc: 'Teclado inalámbrico retroiluminado con teclas cóncavas y silenciosas, carga USB-C y conexión a 3 dispositivos a la vez.', price: 99.74, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BKVZK4TH?tag=socialred01-20', image: 'assets/compras/logitech-mx-keys-s-gris-palido.jpg', hue: 230, icon: 'bolt', tags: ['logitech', 'teclado', 'productividad', 'bluetooth'] },
     { id: 'google-pixel-buds-pro-2-porcelana', name: 'Audífonos Google Pixel Buds Pro 2 (porcelana)', tagline: 'Cancelación de ruido con IA de Google', desc: 'Audífonos inalámbricos de Google con chip Tensor A1, cancelación activa de ruido, 30 horas de batería y Gemini integrado.', price: 169.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0D79QF9RC?tag=socialred01-20', image: 'assets/compras/google-pixel-buds-pro-2-porcelana.jpg', hue: 45, icon: 'play', tags: ['google', 'audifonos', 'cancelacion-de-ruido', 'pixel'] },
     { id: 'xbox-wireless-controller-usb-c-negro', name: 'Control inalámbrico Xbox + cable USB-C (negro)', tagline: 'El control de Xbox a precio mínimo', desc: 'Control oficial de Xbox con cable USB-C incluido, para consola, PC y juego en la nube por Bluetooth.', price: 42.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F1J1JTKP?tag=socialred01-20', image: 'assets/compras/xbox-wireless-controller-usb-c-negro.jpg', hue: 140, icon: 'game', tags: ['xbox', 'control', 'gaming'], rating: 4.6 },
-    { id: 'logitech-c920-hd-pro', name: 'Webcam Logitech C920 HD Pro', tagline: 'Video Full HD para tus clases y streams', desc: 'Webcam Full HD 1080p con micrófonos integrados, ideal para clases en línea, videollamadas y streams.', price: 59.95, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B006JH8T3S?tag=socialred01-20', image: 'assets/compras/logitech-c920-hd-pro.jpg', hue: 200, icon: 'tv', tags: ['logitech', 'webcam', 'streaming'], rating: 4.6 }
+    { id: 'logitech-c920-hd-pro', name: 'Webcam Logitech C920 HD Pro', tagline: 'Video Full HD para tus clases y streams', desc: 'Webcam Full HD 1080p con micrófonos integrados, ideal para clases en línea, videollamadas y streams.', price: 59.95, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B006JH8T3S?tag=socialred01-20', image: 'assets/compras/logitech-c920-hd-pro.jpg', hue: 200, icon: 'tv', tags: ['logitech', 'webcam', 'streaming'], rating: 4.6 },
+  // 30 nov 2026 (Cyber Monday): +2 productos (Amazon Echo Dot 5.ª gen
+  // negro $39.99, ASIN B09B8V1LZ3, verificado HOY: Popular Science,
+  // gearreveal (precios revisados 28-30 nov) y smarthomecompared
+  // (actualizado 30 nov) coinciden en $39.99 en Amazon.com; ShopSavvy
+  // registra $39.99 en Amazon el 23 nov. Rating 4.7 real (202.8K
+  // reseñas, según la ficha de smarthomecompared). Amazon Echo Spot
+  // 2024 negro $44.99, ASIN B0BFC7WQ6R, verificado HOY con
+  // smarthomecompared (lista Cyber Monday 30 nov: Echo Spot $44.99);
+  // corroborado por rrtechpulse: $44.99 nuevo, vendido por
+  // Amazon.com, en stock, el 26 nov 13:20 ET. La lectura de $49.99
+  // de embroidhub (28 nov) es otra variante de color, ASIN
+  // B0C2RXLM89, no la negra. Sin rating: no hay cifra de estrellas
+  // verificada para el Spot. Imágenes locales: la del Dot es la foto
+  // oficial de Amazon (m.media-amazon.com); la del Spot, de
+  // MediaMarkt. MANTENIMIENTO: JBL Flip 6 negro $99.95 → $89.95
+  // (beastcompare: $89.95 en Amazon.com, vendedor Amazon.com,
+  // revisado 29 nov; buyadvanced $89.95, actualizado 29 nov) y
+  // AirPods 4 $84.55 → $89.00 (svrdeals Cyber Monday hoy y yayanews:
+  // $89 nuevo en Amazon; pickoryx, ASIN exacto B0DGHMNQ5Z, última
+  // oferta observada $89.00 el 29 nov 23:46 PST, aunque marcó
+  // "no disponible" en su última revisión: queda anotado). Sin
+  // cambio: DualSense $54.00 (Gizmodo, Tom's Guide, getfindsy hoy),
+  // Anker 735 $22.77 (saneprice 30 nov 00:28 PST), G502 HERO $29.99
+  // (specpicks 30 nov 08:13 UTC y smartvaluelab hoy) y G305 $26.99
+  // (gearreveal Cyber Monday). Quedaron FUERA hoy: Samsung T7 1TB
+  // ($189.99 storagediskprices vs $229.99 datacenterdisk, vendido
+  // por Amazon.com) y WD_BLACK SN850X 1TB ($219.99 storagediskprices
+  // Prime vs $258.95 datacenterdisk/memradar/smartvaluelab, vendedor
+  // tercero STOCKYFY): el conflicto entre fuentes persiste. Nota:
+  // pricehistory.app ya no usa /p/<ASIN> (404): sus páginas son
+  // /p/<slug>-<id>; la verificación de hoy se hizo con otros
+  // rastreadores.
+    { id: 'echo-dot-5gen-negro', name: 'Amazon Echo Dot (5.ª gen, negro)', tagline: 'Alexa en oferta por Cyber Monday', desc: 'Bocina inteligente con Alexa, sonido vibrante y control por voz para toda tu casa.', price: 39.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B09B8V1LZ3?tag=socialred01-20', image: 'assets/compras/echo-dot-5gen-negro.jpg', hue: 210, icon: 'play', tags: ['amazon', 'alexa', 'bocina', 'hogar-inteligente'], rating: 4.7 },
+    { id: 'echo-spot-2024-negro', name: 'Amazon Echo Spot (2024, negro)', tagline: 'Despertador inteligente con Alexa', desc: 'Reloj inteligente con pantalla, Alexa y sonido vibrante para tu buró o tu escritorio.', price: 44.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0BFC7WQ6R?tag=socialred01-20', image: 'assets/compras/echo-spot-2024-negro.jpg', hue: 280, icon: 'clock', tags: ['amazon', 'alexa', 'despertador', 'hogar-inteligente'] }
   ]
 };
 
