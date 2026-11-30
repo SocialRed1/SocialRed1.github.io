@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:43:30.663040Z",
+  "generated_at": "2026-11-30T22:56:40.294171Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1t708wv",
+      "title": "La china GAC ha presentado una batería capaz de sobrevivir a la explosión de una granada de mano. Hay vídeo",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-11-30T22:00:24Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/movilidad/china-gac-ha-presentado-bateria-capaz-sobrevivir-a-explosion-granada-mano-hay-video",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Hay pruebas de seguridad de los coches eléctricos que estamos acostumbrados a ver y otras que difícilmente imaginaríamos fuera de un campo de ensayos. Los fabricantes someten sus baterías a golpes, temperaturas extremas y d istintos tipos de daños físicos para comprobar cómo responden cuando algo sale mal. Lo interesante es que, además de cumplir con las exigencias de los reguladores, algunas compañías están desarrollando sistemas de protección que buscan ir mucho más allá de esos requisitos. La última demostración que nos llega desde China es un buen ejemplo de ello. El protagonista de esta historia es GAC, un fabricante de automóviles que el pasado 27 de noviembre presentó en el Salón del Automóvil de Guangzhou su Magazine Battery 3.0, la tercera generación de esta tecnología. Entre las pruebas que ha divulgado la compañía hay una que destaca por encima del resto: la detonación de una ",
+      "lead": "Hay pruebas de seguridad de los coches eléctricos que estamos acostumbrados a ver y otras que difícilmente imaginaríamos fuera de un campo de ensayos. Los fabricantes someten sus baterías a golpes, temperaturas extremas y d istintos tipos de daños físicos para comprobar cómo responden cuando algo sale mal. Lo interesante es que, además de cumplir con las exigencias de los reguladores, algunas compañías están desarrollando sistemas de protección que buscan ir mucho más allá de esos requisitos. La última demostración que nos llega desde China es un buen ejemplo de ello. El protagonista de esta historia es GAC, un fabricante de automóviles que el pasado 27 de noviembre presentó en el Salón del Automóvil de Guangzhou su Magazine Battery 3.0, la tercera generación de esta tecnología. Entre las pruebas que ha divulgado la compañía hay una que destaca por encima del resto: la detonación de una ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/098386/gac--1/1024_2000.png",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-jhmblp",
       "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/94396e/captura-de-pantalla-2026-11-30-a-las-12.31.18/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-17smbbn",
-      "title": "El Cyber Monday es una buena ocasión para comprar este Google Pixel por menos de 400 euros",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-11-30T14:46:21Z",
-      "author": "Alberto García",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/cyber-monday-buena-ocasion-para-comprar-este-google-pixel-400-euros",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. Google Pixel 10a (128 GB) Hoy en Amazon — 395,87 € MediaMarkt — 399,00 € Reacondicionados Back Market — 422,00 € El precio podría variar. Obtenemos comisión por estos enlaces Pequeño, pero con buena pantalla y siete años de actualizaciones El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas . En Xataka Los móviles con mejor cámara 2026: fotografía de otro nivel en tu bolsillo Su panel pOLED ofrece una resolución Full HD+ , adem",
-      "lead": "El Black Friday termina con un Cyber Monday en el que podemos encontrar muchas ofertas en dispositivos tecnológicos. En lo relacionado con móviles, si queremos un modelo económico, ahora mismo tenemos en Amazon el Google Pixel 10a por 395,87 euros , su precio mínimo histórico. Google Pixel 10a (128 GB) Hoy en Amazon — 395,87 € MediaMarkt — 399,00 € Reacondicionados Back Market — 422,00 € El precio podría variar. Obtenemos comisión por estos enlaces Pequeño, pero con buena pantalla y siete años de actualizaciones El Google Pixel 10a es un móvil de gama media que destaca principalmente por su apartado fotográfico, sobre todo en lo relacionado con su software. Pero también lo hace por ser un smartphone compacto al contar con una pantalla de 6,3 pulgadas . En Xataka Los móviles con mejor cámara 2026: fotografía de otro nivel en tu bolsillo Su panel pOLED ofrece una resolución Full HD+ , adem",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/c4a40c/google-pixel-10a/1024_2000.jpeg",
       "video": "",
       "external": true
     },
