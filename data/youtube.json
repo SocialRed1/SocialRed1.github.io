@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:05:05.351818Z",
+  "generated_at": "2026-12-01T15:37:41.157348Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "BKeYdfbvjdY",
+      "title": "🚀 ¡Adiós a Office! 👋 Descubre AWS Quick con IA 🤖",
+      "date": "2026-12-01T15:00:24Z",
+      "url": "https://www.youtube.com/watch?v=BKeYdfbvjdY",
+      "thumbnail": "https://i3.ytimg.com/vi/BKeYdfbvjdY/hqdefault.jpg"
+    },
     {
       "id": "RE0FBElwSv0",
       "title": "El GPS era un arma militar… y nos ubicaba con 100 metros de error 🛰️",
@@ -417,8 +424,8 @@
   "stats": {
     "subscribers": 535,
     "views": 99119,
-    "videos": 119,
-    "fetched_at": "2026-12-01T13:05:06.039105Z",
+    "videos": 120,
+    "fetched_at": "2026-12-01T15:37:41.720833Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
