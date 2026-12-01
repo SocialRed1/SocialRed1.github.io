@@ -346,7 +346,37 @@ SR.ITEMS = {
   // /p/<slug>-<id>; la verificación de hoy se hizo con otros
   // rastreadores.
     { id: 'echo-dot-5gen-negro', name: 'Amazon Echo Dot (5.ª gen, negro)', tagline: 'Alexa en oferta por Cyber Monday', desc: 'Bocina inteligente con Alexa, sonido vibrante y control por voz para toda tu casa.', price: 39.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B09B8V1LZ3?tag=socialred01-20', image: 'assets/compras/echo-dot-5gen-negro.jpg', hue: 210, icon: 'play', tags: ['amazon', 'alexa', 'bocina', 'hogar-inteligente'], rating: 4.7 },
-    { id: 'echo-spot-2024-negro', name: 'Amazon Echo Spot (2024, negro)', tagline: 'Despertador inteligente con Alexa', desc: 'Reloj inteligente con pantalla, Alexa y sonido vibrante para tu buró o tu escritorio.', price: 44.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0BFC7WQ6R?tag=socialred01-20', image: 'assets/compras/echo-spot-2024-negro.jpg', hue: 280, icon: 'clock', tags: ['amazon', 'alexa', 'despertador', 'hogar-inteligente'] }
+    { id: 'echo-spot-2024-negro', name: 'Amazon Echo Spot (2024, negro)', tagline: 'Despertador inteligente con Alexa', desc: 'Reloj inteligente con pantalla, Alexa y sonido vibrante para tu buró o tu escritorio.', price: 44.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0BFC7WQ6R?tag=socialred01-20', image: 'assets/compras/echo-spot-2024-negro.jpg', hue: 280, icon: 'clock', tags: ['amazon', 'alexa', 'despertador', 'hogar-inteligente'] },
+  // 1 dic 2026: +2 productos (Mouse Logitech Lift Vertical grafito
+  // $52.24, ASIN B09J1TB35S, verificado HOY: CNN (actualizado hace
+  // <1 h, "From $52 at Amazon"), basketprice ($52.24 verificado 1 dic
+  // 8:18 AM UTC) y argusic (lectura 1 dic 04:24 PST, $52.24 vendido
+  // por Amazon.com, en stock); -35% sobre $79.99. Sin rating: no hay
+  // cifra de estrellas de Amazon verificada. Control Nintendo Switch 2
+  // Pro $89.00, ASIN B0F3VTFD6J, verificado HOY: techaiev (rastreo
+  // hace <1 h, "$89 at Amazon"), nrgnews (hace 3 h) y thepricepickr
+  // ("Amazon: $89 as of Dec 1, 4:45 AM ET"); el MSRP es $89.99
+  // (Nintendo Store y Best Buy). Rating 4.8 real (listado de Amazon).
+  // Imágenes locales: la del Lift es foto oficial de tienda (Noel
+  // Leeming); la del Pro Controller, de Müller. MANTENIMIENTO:
+  // sin cambios — DualSense blanco $54.00 (ipromocodes, embroidhub y
+  // getfindsy hoy), Fire TV Stick 4K $19.99 (CNN y embroidhub hoy),
+  // G502 HERO $29.99 (specpicks 1 dic 05:13 UTC, smartvaluelab 8:02 AM
+  // UTC y rrtechpulse 3:24 AM ET) y Switch 2 $499.00 (thepricepickr,
+  // "Amazon: $499 as of Dec 1, 4:16 AM ET"). Quedaron FUERA hoy:
+  // JBL Charge 5 negro (precios en conflicto HOY: $109.20 blanco en
+  // koupon.ai 30 nov, $114.95 en pricehistory.app con lectura del
+  // 26 nov y $119.95 en bestsounds actualizado 1 dic), Galaxy Buds 2
+  // Pro (sin lectura de rastreador de HOY: $129.99 de Notebookcheck
+  // es del 5 oct), WD_BLACK SN850X 1TB (sigue en conflicto HOY:
+  // $219.99 storagediskprices Prime vs $255.00 smartvaluelab/memradar
+  // vs $258.95 datacenterdisk de vendedor tercero STOCKYFY),
+  // Samsung T7 Shield 1TB (sin oferta nueva en Amazon.com hoy: el
+  // ASIN B09VLK9W3S está agotado según datacenterdisk) y Elgato Key
+  // Light Mini (descontinuado; precio de calle $80-$90 sin lectura
+  // de hoy en Amazon).
+    { id: 'logitech-lift-vertical-grafito', name: 'Mouse Logitech Lift Vertical (grafito)', tagline: 'Muñeca cómoda, trabajo sin dolor', desc: 'Mouse vertical ergonómico con ángulo de 57°, clics silenciosos y hasta 24 meses de batería con una pila AA.', price: 52.24, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09J1TB35S?tag=socialred01-20', image: 'assets/compras/logitech-lift-vertical-grafito.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'mouse', 'ergonomico', 'productividad'] },
+    { id: 'nintendo-switch-2-pro-controller', name: 'Control Nintendo Switch 2 Pro', tagline: 'El control pro oficial de Switch 2', desc: 'Control oficial de Nintendo para Switch 2 con vibración HD Rumble 2, botones traseros GL/GR, botón C para GameChat y entrada de audífonos.', price: 89.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3VTFD6J?tag=socialred01-20', image: 'assets/compras/nintendo-switch-2-pro-controller.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'switch-2', 'control', 'gaming'], rating: 4.8 }
   ]
 };
 
