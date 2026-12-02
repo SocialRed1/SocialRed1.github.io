@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:20:26.217789Z",
+  "generated_at": "2026-12-02T21:24:32.604508Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,41 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "uHkBYyHYAcc",
+      "title": "🔁 Aprende JAVA desde CERO | Cap. 5: Bucles - Domina los Ciclos FOR, WHILE y DO WHILE",
+      "date": "2026-12-02T20:48:47Z",
+      "url": "https://www.youtube.com/watch?v=uHkBYyHYAcc",
+      "thumbnail": "https://i2.ytimg.com/vi/uHkBYyHYAcc/hqdefault.jpg"
+    },
+    {
+      "id": "Zl2DG6Pn9a4",
+      "title": "🧠 Aprende JAVA desde CERO | Cap. 4: Aprende a Tomar Decisiones con IF, ELSE y ELSE IF",
+      "date": "2026-12-02T20:41:06Z",
+      "url": "https://www.youtube.com/watch?v=Zl2DG6Pn9a4",
+      "thumbnail": "https://i3.ytimg.com/vi/Zl2DG6Pn9a4/hqdefault.jpg"
+    },
+    {
+      "id": "f9cxC8JEWuM",
+      "title": "⌨️ Aprende JAVA desde CERO | Cap. 3: Capturar Datos en JAVA con Scanner ¡Paso a Paso!",
+      "date": "2026-12-02T20:29:28Z",
+      "url": "https://www.youtube.com/watch?v=f9cxC8JEWuM",
+      "thumbnail": "https://i3.ytimg.com/vi/f9cxC8JEWuM/hqdefault.jpg"
+    },
+    {
+      "id": "txpJm3S4WvI",
+      "title": "🔥Aprende JAVA desde CERO | Cap. 2: Variables y Tipos de Datos Explicados Fácil",
+      "date": "2026-12-02T20:23:30Z",
+      "url": "https://www.youtube.com/watch?v=txpJm3S4WvI",
+      "thumbnail": "https://i1.ytimg.com/vi/txpJm3S4WvI/hqdefault.jpg"
+    },
+    {
+      "id": "uFWirvZbfoI",
+      "title": "☕ Aprende JAVA desde CERO | Cap. 1: Instala IntelliJ IDEA y Crea tu Primer Programa",
+      "date": "2026-12-02T20:13:44Z",
+      "url": "https://www.youtube.com/watch?v=uFWirvZbfoI",
+      "thumbnail": "https://i2.ytimg.com/vi/uFWirvZbfoI/hqdefault.jpg"
+    },
     {
       "id": "ZhYwPJiirV0",
       "title": "CSS en 1 minuto: centrar con Flexbox",
@@ -437,9 +472,9 @@
   ],
   "stats": {
     "subscribers": 537,
-    "views": 99915,
-    "videos": 121,
-    "fetched_at": "2026-12-02T19:20:27.478410Z",
+    "views": 100177,
+    "videos": 127,
+    "fetched_at": "2026-12-02T21:24:33.241960Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
