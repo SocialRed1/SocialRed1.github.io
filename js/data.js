@@ -219,10 +219,10 @@ SR.ITEMS = {
     { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 19.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
     { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 22.77, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
     { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
-    { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 122.55, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
+    { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
     { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 44.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
     { id: 'steelseries-arctis-nova-5', name: 'Audífonos SteelSeries Arctis Nova 5', tagline: 'Inalámbrico para PC, PS5 y Switch', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth a la vez, 60 horas de batería y más de 100 presets de audio por juego.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D2YBQQ1P?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-5.jpg', hue: 210, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming'], rating: 4.2 },
-    { id: 'sony-wh-1000xm5-rosa', name: 'Audífonos Sony WH-1000XM5 (rosa ahumado)', tagline: 'Cancelación de ruido de otro nivel', desc: 'Audífonos premium de Sony con cancelación de ruido líder, 30 horas de batería y audio de alta resolución.', price: 186.22, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DDV3FRHR?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm5-rosa.jpg', hue: 330, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
+    { id: 'sony-wh-1000xm5-rosa', name: 'Audífonos Sony WH-1000XM5 (rosa ahumado)', tagline: 'Cancelación de ruido de otro nivel', desc: 'Audífonos premium de Sony con cancelación de ruido líder, 30 horas de batería y audio de alta resolución.', price: 188.10, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DDV3FRHR?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm5-rosa.jpg', hue: 330, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
     { id: 'elgato-stream-deck-mini', name: 'Elgato Stream Deck Mini', tagline: '6 teclas para controlar tu stream', desc: 'Controlador con 6 teclas LCD personalizables para cambiar escenas en OBS, silenciar el micrófono, lanzar apps y atajos con un solo toque.', price: 49.93, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07DYRS1WH?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-mini.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.7 },
     { id: 'logitech-g305-lightspeed', name: 'Mouse Logitech G305 LIGHTSPEED', tagline: 'Inalámbrico gamer por menos de $30', desc: 'Mouse gamer inalámbrico con sensor HERO 12K, 250 horas de batería con una sola pila AA y 6 botones programables.', price: 26.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07CMS5Q6P?tag=socialred01-20', image: 'assets/compras/logitech-g305-lightspeed.jpg', hue: 160, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-blackshark-v2-pro-blanco', name: 'Audífonos Razer BlackShark V2 Pro (blancos)', tagline: 'Sonido pro con 70 horas de batería', desc: 'Audífonos gamer inalámbricos con micrófono HyperClear, drivers de 50 mm y hasta 70 horas de batería.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0BY1HQBSX?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-pro-blanco.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
@@ -376,7 +376,41 @@ SR.ITEMS = {
   // Light Mini (descontinuado; precio de calle $80-$90 sin lectura
   // de hoy en Amazon).
     { id: 'logitech-lift-vertical-grafito', name: 'Mouse Logitech Lift Vertical (grafito)', tagline: 'Muñeca cómoda, trabajo sin dolor', desc: 'Mouse vertical ergonómico con ángulo de 57°, clics silenciosos y hasta 24 meses de batería con una pila AA.', price: 52.24, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09J1TB35S?tag=socialred01-20', image: 'assets/compras/logitech-lift-vertical-grafito.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'mouse', 'ergonomico', 'productividad'] },
-    { id: 'nintendo-switch-2-pro-controller', name: 'Control Nintendo Switch 2 Pro', tagline: 'El control pro oficial de Switch 2', desc: 'Control oficial de Nintendo para Switch 2 con vibración HD Rumble 2, botones traseros GL/GR, botón C para GameChat y entrada de audífonos.', price: 89.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3VTFD6J?tag=socialred01-20', image: 'assets/compras/nintendo-switch-2-pro-controller.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'switch-2', 'control', 'gaming'], rating: 4.8 }
+    { id: 'nintendo-switch-2-pro-controller', name: 'Control Nintendo Switch 2 Pro', tagline: 'El control pro oficial de Switch 2', desc: 'Control oficial de Nintendo para Switch 2 con vibración HD Rumble 2, botones traseros GL/GR, botón C para GameChat y entrada de audífonos.', price: 89.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3VTFD6J?tag=socialred01-20', image: 'assets/compras/nintendo-switch-2-pro-controller.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'switch-2', 'control', 'gaming'], rating: 4.8 },
+  // 2 dic 2026: +2 productos (Bocina JBL Flip 7 blanca $99.95, ASIN
+  // B0DMYS2K1C, verificada HOY: saneprice $99.95 el 2 dic 3:26 AM PST
+  // y radarofproducts $100 hoy; corroborada por SpecPicks $99.95 el
+  // 1 dic 17:15 UTC y beastcompare $89.95/$99.95 el 29 nov. Sin rating:
+  // SpecPicks no publica estrellas de Amazon para este listado.
+  // Audífonos HyperX Cloud Alpha Wireless rojos $108.99, ASIN
+  // B09TRW57WB, verificados HOY: findthedeal $108.99 (lectura de hoy)
+  // y PC Gamer $109; corroborados por pricehistory.app $108.99 y
+  // gamingperiphreviews $108.49; en stock. Rating 4.2 real de Amazon
+  // (gamingperiphreviews). Quedaron FUERA hoy: WD_BLACK SN850X 1TB
+  // (rastreadores de hoy coinciden en $254.99-$255.00, pero es ~2.5x su
+  // precio habitual ~$113: no es una buena recomendación), JBL Charge 5
+  // (precios en conflicto HOY: $99.99/$109/$139.95), Elgato Wave:3
+  // ($97.00 vs $169.99 según la fuente), Sony WH-CH520 (precios en
+  // conflicto HOY: $28.00/$38.00/$44.99/$50.00), Samsung T7 Shield 1TB
+  // (sin oferta nueva en Amazon.com: agotado según datacenterdisk),
+  // Soundcore Life Q30 ($53.19 vs $64.99 hoy), Razer DeathAdder V3 Pro
+  // ($59.99 lectura del 1 dic, no de hoy; $65-$90 según la fuente),
+  // Logitech K380 (agotado en Amazon según buildmypc hoy), Crucial P3
+  // Plus 1TB (sin lectura de rastreador de HOY en USD) y Anker 737
+  // 120W (sin lectura de HOY: $64.99-$94.99 según la fuente).
+  // MANTENIMIENTO: Razer Viper V3 Pro negro $122.55 → $119.99
+  // (saneprice $119.99 el 1 dic y radarofproducts $120 hoy; ojo: hay
+  // una oferta de Cyber Monday a $99.01 en fpshub/shopsavvy que
+  // parece expirada y no se pudo confirmar hoy, queda anotado).
+  // Sony WH-1000XM5 rosa ahumado $186.22 → $188.10 (findthedeal hoy,
+  // variante rosa). Sin cambio: Switch 2 $499.00 (radarofproducts hoy
+  // y Gizmodo), DualSense blanco $54.00 (ipromocodes y gagadget hoy),
+  // AirPods 4 $89.00 (findthedeal hoy; pickoryx lo marcó "no
+  // disponible" en su última revisión del 1 dic, queda anotado),
+  // JBL Flip 6 negro $89.95 (beastcompare 29 nov) y Fire TV Stick 4K
+  // $19.99 (CNN y getfindsy hoy).
+    { id: 'jbl-flip-7-blanco', name: 'Bocina JBL Flip 7 (blanca)', tagline: 'La bocina portátil nueva de JBL', desc: 'Bocina Bluetooth resistente al agua y a las caídas (IP68) con sonido JBL Pro, AI Sound Boost, 16 horas de batería y mosquetón intercambiable.', price: 99.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DMYS2K1C?tag=socialred01-20', image: 'assets/compras/jbl-flip-7-blanco.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
+    { id: 'hyperx-cloud-alpha-wireless-rojo', name: 'Audífonos HyperX Cloud Alpha Wireless (rojos)', tagline: '300 horas de batería para jugar', desc: 'Audífonos gamer inalámbricos con hasta 300 horas de batería, audio espacial DTS, drivers de doble cámara y micrófono desmontable con cancelación de ruido.', price: 108.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09TRW57WB?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-alpha-wireless-rojo.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.2 }
   ]
 };
 
