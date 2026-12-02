@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:07:42.737166Z",
+  "generated_at": "2026-12-02T17:24:02.329711Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "ZhYwPJiirV0",
+      "title": "CSS en 1 minuto: centrar con Flexbox",
+      "date": "2026-12-02T16:00:37Z",
+      "url": "https://www.youtube.com/shorts/ZhYwPJiirV0",
+      "thumbnail": "https://i3.ytimg.com/vi/ZhYwPJiirV0/hqdefault.jpg"
+    },
     {
       "id": "OMo6wwmtV70",
       "title": "La web nació en una oficina… y su jefe la llamó \"vaga pero emocionante\" 🌐",
@@ -431,8 +438,8 @@
   "stats": {
     "subscribers": 537,
     "views": 99915,
-    "videos": 121,
-    "fetched_at": "2026-12-02T15:07:43.267481Z",
+    "videos": 122,
+    "fetched_at": "2026-12-02T17:24:03.107855Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
