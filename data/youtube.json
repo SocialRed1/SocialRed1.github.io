@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:24:32.604508Z",
+  "generated_at": "2026-12-02T23:15:28.542050Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,34 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "13QgzOedkJI",
+      "title": "🧬Aprende JAVA desde CERO | Cap. 9: HERENCIA - Reutiliza Código y Comprende la POO",
+      "date": "2026-12-02T21:54:57Z",
+      "url": "https://www.youtube.com/watch?v=13QgzOedkJI",
+      "thumbnail": "https://i2.ytimg.com/vi/13QgzOedkJI/hqdefault.jpg"
+    },
+    {
+      "id": "9LW8pS3HyhQ",
+      "title": "🏗️ Aprende JAVA desde CERO | Cap. 8 CLASES y OBJETOS - Domina la Programación Orientada a Objetos",
+      "date": "2026-12-02T21:51:27Z",
+      "url": "https://www.youtube.com/watch?v=9LW8pS3HyhQ",
+      "thumbnail": "https://i2.ytimg.com/vi/9LW8pS3HyhQ/hqdefault.jpg"
+    },
+    {
+      "id": "AYpnOpZa9VI",
+      "title": "⚙️ Aprende JAVA desde CERO | Cap. 7: MÉTODOS - Organiza tu Código y Programa como un Profesional",
+      "date": "2026-12-02T21:47:44Z",
+      "url": "https://www.youtube.com/watch?v=AYpnOpZa9VI",
+      "thumbnail": "https://i2.ytimg.com/vi/AYpnOpZa9VI/hqdefault.jpg"
+    },
+    {
+      "id": "MP3rwph_wjk",
+      "title": "📦Aprende JAVA desde CERO | Cap. 6: Aprende a Guardar y Organizar Múltiples Datos",
+      "date": "2026-12-02T21:43:07Z",
+      "url": "https://www.youtube.com/watch?v=MP3rwph_wjk",
+      "thumbnail": "https://i2.ytimg.com/vi/MP3rwph_wjk/hqdefault.jpg"
+    },
     {
       "id": "uHkBYyHYAcc",
       "title": "🔁 Aprende JAVA desde CERO | Cap. 5: Bucles - Domina los Ciclos FOR, WHILE y DO WHILE",
@@ -16,7 +44,7 @@
     },
     {
       "id": "Zl2DG6Pn9a4",
-      "title": "🧠 Aprende JAVA desde CERO | Cap. 4: Aprende a Tomar Decisiones con IF, ELSE y ELSE IF",
+      "title": "🧠 Aprende JAVA desde CERO | Cap. 4: Condicionales - Aprende a Tomar Decisiones IF, ELSE y ELSE IF",
       "date": "2026-12-02T20:41:06Z",
       "url": "https://www.youtube.com/watch?v=Zl2DG6Pn9a4",
       "thumbnail": "https://i3.ytimg.com/vi/Zl2DG6Pn9a4/hqdefault.jpg"
@@ -471,10 +499,10 @@
     }
   ],
   "stats": {
-    "subscribers": 537,
+    "subscribers": 538,
     "views": 100177,
-    "videos": 127,
-    "fetched_at": "2026-12-02T21:24:33.241960Z",
+    "videos": 131,
+    "fetched_at": "2026-12-02T23:15:29.153290Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
