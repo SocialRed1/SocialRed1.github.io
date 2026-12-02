@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:30:32.527710Z",
+  "generated_at": "2026-12-02T01:29:50.272018Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "OMo6wwmtV70",
+      "title": "La web nació en una oficina… y su jefe la llamó \"vaga pero emocionante\" 🌐",
+      "date": "2026-12-02T01:05:01Z",
+      "url": "https://www.youtube.com/shorts/OMo6wwmtV70",
+      "thumbnail": "https://i4.ytimg.com/vi/OMo6wwmtV70/hqdefault.jpg"
+    },
     {
       "id": "BKeYdfbvjdY",
       "title": "🚀 ¡Adiós a Office! 👋 Descubre AWS Quick con IA 🤖",
@@ -424,8 +431,8 @@
   "stats": {
     "subscribers": 535,
     "views": 99511,
-    "videos": 120,
-    "fetched_at": "2026-12-01T23:30:33.100841Z",
+    "videos": 121,
+    "fetched_at": "2026-12-02T01:29:50.983534Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
