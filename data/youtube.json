@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:15:28.542050Z",
+  "generated_at": "2026-12-03T01:21:51.092576Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,20 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "-mIOp6CI_yw",
+      "title": "Spacewar! 1962: el primer videojuego nació en el MIT 🚀",
+      "date": "2026-12-03T01:03:11Z",
+      "url": "https://www.youtube.com/shorts/-mIOp6CI_yw",
+      "thumbnail": "https://i2.ytimg.com/vi/-mIOp6CI_yw/hqdefault.jpg"
+    },
+    {
+      "id": "X2n4H9aq9nc",
+      "title": "🚀Aprende JAVA desde CERO | Cap. 10 - PROYECTO FINAL: Pon a Prueba Todo lo que Aprendiste",
+      "date": "2026-12-02T23:45:29Z",
+      "url": "https://www.youtube.com/watch?v=X2n4H9aq9nc",
+      "thumbnail": "https://i1.ytimg.com/vi/X2n4H9aq9nc/hqdefault.jpg"
+    },
     {
       "id": "13QgzOedkJI",
       "title": "🧬Aprende JAVA desde CERO | Cap. 9: HERENCIA - Reutiliza Código y Comprende la POO",
@@ -501,8 +515,8 @@
   "stats": {
     "subscribers": 538,
     "views": 100177,
-    "videos": 131,
-    "fetched_at": "2026-12-02T23:15:29.153290Z",
+    "videos": 133,
+    "fetched_at": "2026-12-03T01:21:51.731732Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
