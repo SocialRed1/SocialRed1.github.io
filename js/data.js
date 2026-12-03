@@ -410,7 +410,39 @@ SR.ITEMS = {
   // JBL Flip 6 negro $89.95 (beastcompare 29 nov) y Fire TV Stick 4K
   // $19.99 (CNN y getfindsy hoy).
     { id: 'jbl-flip-7-blanco', name: 'Bocina JBL Flip 7 (blanca)', tagline: 'La bocina portátil nueva de JBL', desc: 'Bocina Bluetooth resistente al agua y a las caídas (IP68) con sonido JBL Pro, AI Sound Boost, 16 horas de batería y mosquetón intercambiable.', price: 99.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DMYS2K1C?tag=socialred01-20', image: 'assets/compras/jbl-flip-7-blanco.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
-    { id: 'hyperx-cloud-alpha-wireless-rojo', name: 'Audífonos HyperX Cloud Alpha Wireless (rojos)', tagline: '300 horas de batería para jugar', desc: 'Audífonos gamer inalámbricos con hasta 300 horas de batería, audio espacial DTS, drivers de doble cámara y micrófono desmontable con cancelación de ruido.', price: 108.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09TRW57WB?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-alpha-wireless-rojo.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.2 }
+    { id: 'hyperx-cloud-alpha-wireless-rojo', name: 'Audífonos HyperX Cloud Alpha Wireless (rojos)', tagline: '300 horas de batería para jugar', desc: 'Audífonos gamer inalámbricos con hasta 300 horas de batería, audio espacial DTS, drivers de doble cámara y micrófono desmontable con cancelación de ruido.', price: 108.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09TRW57WB?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-alpha-wireless-rojo.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.2 },
+  // 3 dic 2026: +2 productos (Audífonos Sony WH-CH520 negro $44.99,
+  // ASIN B0BS1PRC4L, verificado HOY con smartvaluelab: lectura 3 dic
+  // 7:02 AM UTC, InStock; rating 4.4 real, 37,068 reseñas. La imagen
+  // del rastreador es la variante negra; el ASIN se confirmó en
+  // varias fichas de Amazon. Ojo: otras fuentes citan $57.99 (precio
+  // habitual) y $28 (oferta relámpago de Black Friday ya expirada);
+  // el $44.99 es la lectura de hoy del rastreador. Audífonos
+  // Logitech G733 LIGHTSPEED negro $79.96, ASIN B081415GCS, verificado
+  // HOY con smartvaluelab: lectura 3 dic 12:02 PM UTC, InStock,
+  // mínimo en 90 días; corroborado por Slickdeals y DealNews
+  // ($79.96/$80). Rating 4.4 real, 19,950 reseñas. Quedaron FUERA
+  // hoy: Razer DeathAdder V3 Pro (sin lectura de HOY: $59.99 del 1 dic
+  // en smartvaluelab; $64.99/$80 según otras fuentes), JBL Charge 5
+  // (precios en conflicto HOY: $99.99/$109/$109.20/$119.95/$139.95),
+  // Elgato Wave:3 (confusión original vs MK.2: $144.99/$169.99),
+  // Anker 737 120W (sin lectura de HOY: $64.99-$94.99 según la fuente),
+  // Samsung T7 Shield 1TB (sin oferta nueva en Amazon.com: agotado
+  // según datacenterdisk 3 dic; solo usado/refurb $260), Soundcore
+  // Life Q30 ($79.99 hoy en smartvaluelab, precio de lista, 50% sobre
+  // su mínimo reciente $53.19 del 1 dic: no es buena recomendación
+  // ahora) y JBL Tune 770NC (precios en conflicto HOY por color:
+  // $69.98/$83.99/$89.95/$99.95). Amazon bloqueó la verificación
+  // directa (403 "Access restricted" también en el navegador en vivo).
+  // MANTENIMIENTO: DualSense blanco sigue a $54.00 (technobezz,
+  // precios verificados 3 dic 7:07 AM ET) y AirPods 4 siguen a $89.00
+  // (FindTheDeal); pickoryx marcó los AirPods 4 "no disponible" en
+  // su última revisión del 2 dic, queda anotado. Switch 2: sin
+  // lectura de HOY del listado base (las fuentes de hoy citan el
+  // bundle con Mario Kart a $499); se mantiene $499.00. Sin lectura
+  // de HOY para el resto de precios con más de 7 días, se mantienen.
+    { id: 'sony-wh-ch520-negro', name: 'Audífonos Sony WH-CH520 (negro)', tagline: '50 horas de batería por menos de $45', desc: 'Audífonos inalámbricos de Sony con hasta 50 horas de batería, carga rápida, conexión a dos dispositivos a la vez y micrófono para llamadas.', price: 44.99, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BS1PRC4L?tag=socialred01-20', image: 'assets/compras/sony-wh-ch520-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'bluetooth'], rating: 4.4 },
+    { id: 'logitech-g733-negro', name: 'Audífonos Logitech G733 LIGHTSPEED (negro)', tagline: 'Inalámbrico gamer con RGB y 29 horas', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, diadema de suspensión, RGB LIGHTSYNC, micrófono Blue VO!CE y hasta 29 horas de batería.', price: 79.96, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B081415GCS?tag=socialred01-20', image: 'assets/compras/logitech-g733-negro.jpg', hue: 250, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'rgb'], rating: 4.4 }
   ]
 };
 
