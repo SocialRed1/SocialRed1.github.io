@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:30:49.400735Z",
+  "generated_at": "2026-12-03T22:30:21.024190Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1vojqjn",
+      "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-03T21:00:26Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-hablando-su-dependencia-tecnologica-airbus-asml-bmw-quieren-empezar-a-resolverla-juntos",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Si algo nos ha enseñado la evolución de la industria automovilística en los últimos años es que décadas de liderazgo no garantizan otras tantas de éxito. Europa, Japón y Estados Unidos han sido durante mucho tiempo referentes del sector, pero la irrupción de los fabricantes chinos, especialmente en el mercado del coche eléctrico , ha alterado el panorama. Y la automoción es solo uno de los escenarios en los que estamos viendo estos cambios. China también está ampliando sus capacidades en la industria espacial y los semiconductores , dos ámbitos en los que Europa conserva importantes fortalezas industriales. Europa cuenta con BMW, uno de los grandes fabricantes mundiales de automóviles, con Airbus, cuyas instalaciones en España hemos tenido la oportunidad de visitar tanto en Getafe como en Albacete , y con ASML, la compañía neerlandesa cuyos equipos permiten fabricar algunos de los chips ",
+      "lead": "Si algo nos ha enseñado la evolución de la industria automovilística en los últimos años es que décadas de liderazgo no garantizan otras tantas de éxito. Europa, Japón y Estados Unidos han sido durante mucho tiempo referentes del sector, pero la irrupción de los fabricantes chinos, especialmente en el mercado del coche eléctrico , ha alterado el panorama. Y la automoción es solo uno de los escenarios en los que estamos viendo estos cambios. China también está ampliando sus capacidades en la industria espacial y los semiconductores , dos ámbitos en los que Europa conserva importantes fortalezas industriales. Europa cuenta con BMW, uno de los grandes fabricantes mundiales de automóviles, con Airbus, cuyas instalaciones en España hemos tenido la oportunidad de visitar tanto en Getafe como en Albacete , y con ASML, la compañía neerlandesa cuyos equipos permiten fabricar algunos de los chips ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/234207/bmw/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-46pwkh",
       "title": "Los romanos levantaron un anfiteatro en Cartagena. Dos mil años después hemos descubierto qué había escondido debajo",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/7a01be/orange-mwc-2026/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-7vnk3b",
-      "title": "El próximo 11 de diciembre Lidl llevará a sus tiendas deshumidificador que es ideal el baño o habitaciones con mucha humedad",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-03T13:30:25Z",
-      "author": "Alberto García",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/proximo-11-diciembre-lidl-llevara-a-sus-tiendas-deshumidificador-que-ideal-bano-habitaciones-mucha-humedad",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Lidl renueva su catálogo de la sección Bazar con mucha frecuencia, por lo que en muchas ocasiones podemos encontrar dispositivos que pueden venirnos muy bien para la casa. Uno de ellos es el deshumidificador Tronic que estará disponible en los establecimientos físicos por un precio de 99,99 euros , aunque ya se encuentra disponible en la tienda online. Como alternativa, Amazon tiene de oferta el deshumidificador de la marca Pro Breeze por un precio de 119,99 euros . Cuenta con depósito de 12 litros, viene con temporizador de hasta 24 horas, incluye un sensor de humedad y también cuenta con ruedas. Pro Breeze Hoy en Amazon — 119,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un dispositivo ideal para utilizar en habitaciones con mucha humedad El deshumidificador Tronic llegará el próximo 11 de diciembre (viernes) y es bastante útil para ciudades con climas húmedos. Lo ",
-      "lead": "Lidl renueva su catálogo de la sección Bazar con mucha frecuencia, por lo que en muchas ocasiones podemos encontrar dispositivos que pueden venirnos muy bien para la casa. Uno de ellos es el deshumidificador Tronic que estará disponible en los establecimientos físicos por un precio de 99,99 euros , aunque ya se encuentra disponible en la tienda online. Como alternativa, Amazon tiene de oferta el deshumidificador de la marca Pro Breeze por un precio de 119,99 euros . Cuenta con depósito de 12 litros, viene con temporizador de hasta 24 horas, incluye un sensor de humedad y también cuenta con ruedas. Pro Breeze Hoy en Amazon — 119,99 € El precio podría variar. Obtenemos comisión por estos enlaces Un dispositivo ideal para utilizar en habitaciones con mucha humedad El deshumidificador Tronic llegará el próximo 11 de diciembre (viernes) y es bastante útil para ciudades con climas húmedos. Lo ",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/3e1960/lidl/1024_2000.jpeg",
       "video": "",
       "external": true
     }
