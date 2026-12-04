@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:30:21.024190Z",
+  "generated_at": "2026-12-04T00:40:18.761137Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1psv9ic",
+      "title": "Conseguir un vuelo con Falcon 9 se ha vuelto más difícil. Planet ha sumado una alternativa con un cohete japonés",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-03T22:28:32Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/espacio/conseguir-vuelo-falcon-9-se-ha-vuelto-dificil-planet-ha-sumado-alternativa-cohete-japones",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Nos hemos acostumbrado tanto a ver despegar un Falcon 9 cargado de satélites Starlink que lo verdaderamente llamativo empieza a ser que esto no ocurra. Como nos explicaba ayer nuestra compañera Azucena Martín , SpaceX ha cerrado noviembre sin realizar un solo lanzamiento de Starlink con este cohete, algo inédito desde 2022. Y no porque el Falcon 9 haya dejado de volar: durante ese periodo ha realizado misiones para el Gobierno estadounidense y la NASA. Lo interesante es que SpaceX está redefiniendo el papel de sus cohetes en un momento en el que buena parte de la industria espacial depende de ellos. Una de esas empresas es Planet, especializada en la observación de la Tierra mediante satélites. La firma estadounidense ha anunciado un acuerdo para múltiples lanzamientos con Exolaunch , una compañía alemana que gestiona misiones e integra satélites en cohetes de distintos proveedores. La c",
+      "lead": "Nos hemos acostumbrado tanto a ver despegar un Falcon 9 cargado de satélites Starlink que lo verdaderamente llamativo empieza a ser que esto no ocurra. Como nos explicaba ayer nuestra compañera Azucena Martín , SpaceX ha cerrado noviembre sin realizar un solo lanzamiento de Starlink con este cohete, algo inédito desde 2022. Y no porque el Falcon 9 haya dejado de volar: durante ese periodo ha realizado misiones para el Gobierno estadounidense y la NASA. Lo interesante es que SpaceX está redefiniendo el papel de sus cohetes en un momento en el que buena parte de la industria espacial depende de ellos. Una de esas empresas es Planet, especializada en la observación de la Tierra mediante satélites. La firma estadounidense ha anunciado un acuerdo para múltiples lanzamientos con Exolaunch , una compañía alemana que gestiona misiones e integra satélites en cohetes de distintos proveedores. La c",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/1d9c1d/jaxa/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1vojqjn",
       "title": "Europa lleva años hablando de su dependencia tecnológica: Airbus, ASML y BMW quieren empezar a resolverla juntos",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/e256f4/lidl-13-/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1qko83a",
-      "title": "Se confirma lo esperado: Orange también sube precios en 2027",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-03T13:46:20Z",
-      "author": "Laura Sacristán",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/telecomunicaciones/se-confirma-esperado-orange-tambien-sube-precios-2027",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "\"Ya estamos todos\", como diría aquel. Movistar fue la primera en avisar a sus clientes, después llegó el turno de Vodafone y ya se ha subido al carro la tercera en discordia, Orange. Un año más, los tres principales operadores del país subirán precios a partir de enero. En el caso de Orange, la revisión de sus tarifas al alza le supondrá a sus clientes pagar, de media, un 3% más al mes. Esa cifra, como ocurre en las respectivas subidas de Movistar y Vodafone, se queda por debajo de la subida del año pasado . Y de nuevo, como en el caso de sus competidores, la justificación de este incremento en las cuotas responde al aumento de costes del sector y la necesidad de seguir invirtiendo en redes y servicios. Imagen: Orange Apunta la fecha: 11 de enero. Según nos ha confirmado Orange, esa será la fecha a partir de la cual empezarán a entrar en vigor los nuevos precios. El motivo de esta subida",
-      "lead": "\"Ya estamos todos\", como diría aquel. Movistar fue la primera en avisar a sus clientes, después llegó el turno de Vodafone y ya se ha subido al carro la tercera en discordia, Orange. Un año más, los tres principales operadores del país subirán precios a partir de enero. En el caso de Orange, la revisión de sus tarifas al alza le supondrá a sus clientes pagar, de media, un 3% más al mes. Esa cifra, como ocurre en las respectivas subidas de Movistar y Vodafone, se queda por debajo de la subida del año pasado . Y de nuevo, como en el caso de sus competidores, la justificación de este incremento en las cuotas responde al aumento de costes del sector y la necesidad de seguir invirtiendo en redes y servicios. Imagen: Orange Apunta la fecha: 11 de enero. Según nos ha confirmado Orange, esa será la fecha a partir de la cual empezarán a entrar en vigor los nuevos precios. El motivo de esta subida",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/7a01be/orange-mwc-2026/1024_2000.jpeg",
       "video": "",
       "external": true
     }
