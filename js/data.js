@@ -442,7 +442,34 @@ SR.ITEMS = {
   // bundle con Mario Kart a $499); se mantiene $499.00. Sin lectura
   // de HOY para el resto de precios con más de 7 días, se mantienen.
     { id: 'sony-wh-ch520-negro', name: 'Audífonos Sony WH-CH520 (negro)', tagline: '50 horas de batería por menos de $45', desc: 'Audífonos inalámbricos de Sony con hasta 50 horas de batería, carga rápida, conexión a dos dispositivos a la vez y micrófono para llamadas.', price: 44.99, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BS1PRC4L?tag=socialred01-20', image: 'assets/compras/sony-wh-ch520-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'bluetooth'], rating: 4.4 },
-    { id: 'logitech-g733-negro', name: 'Audífonos Logitech G733 LIGHTSPEED (negro)', tagline: 'Inalámbrico gamer con RGB y 29 horas', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, diadema de suspensión, RGB LIGHTSYNC, micrófono Blue VO!CE y hasta 29 horas de batería.', price: 79.96, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B081415GCS?tag=socialred01-20', image: 'assets/compras/logitech-g733-negro.jpg', hue: 250, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'rgb'], rating: 4.4 }
+    { id: 'logitech-g733-negro', name: 'Audífonos Logitech G733 LIGHTSPEED (negro)', tagline: 'Inalámbrico gamer con RGB y 29 horas', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, diadema de suspensión, RGB LIGHTSYNC, micrófono Blue VO!CE y hasta 29 horas de batería.', price: 79.96, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B081415GCS?tag=socialred01-20', image: 'assets/compras/logitech-g733-negro.jpg', hue: 250, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'rgb'], rating: 4.4 },
+  // 4 dic 2026: +2 productos (Audífonos Soundcore Life Q30 negro $67.99,
+  // ASIN B08HMWZBXC, verificado HOY con smartvaluelab: lectura 4 dic
+  // 6:02 AM UTC, InStock; rating 4.4 real, 98,718 reseñas. Ojo: otras
+  // fuentes citan $64.99 (lecturas del 2-3 dic: saneprice, productbible,
+  // heyupnow); el $67.99 es la lectura de hoy del rastreador, corroborada
+  // por FindTheDeal $67.99 y shopabunda $67.98. Micrófono Logitech Blue
+  // Yeti Blackout $69.99, ASIN B00N1YPXW2, verificado HOY con SpecPicks:
+  // lectura 4 dic 11:59 UTC, InStock; corroborado por FindTheDeal y Best
+  // Buy $69.99. Rating 4.6 real, 57,276 reseñas. La imagen oficial de
+  // Amazon del Yeti venía en 177x448; se usó la variante _AC_SY1000_ de
+  // 500x500. Quedaron FUERA hoy: Razer DeathAdder V3 Pro negro
+  // (basketprice $89.99 hoy 8:50 AM UTC pero de vendedor tercero COWINS
+  // LLC; el precio de Amazon no es claro: $59.99-$84.99 según la fuente),
+  // JBL Charge 5 (precios en conflicto HOY: $109.20/$114.95/$119.95/
+  // $139.95), Elgato Wave:3 original ($159.00 thetechshowdown hoy vs
+  // $169.99 FindTheDeal), Anker 737 120W (sin lectura de rastreador de
+  // HOY: $79.99 the-gadgeteer 30 nov; $94.99 lista) y Galaxy Buds 2 Pro
+  // (sin lectura de HOY en USD: $129.99 Notebookcheck del 5 oct;
+  // renovados $90-$107). MANTENIMIENTO: sin cambios — DualSense blanco
+  // sigue a $54.00 (technobezz, precios verificados 3 dic 4:37 PM ET;
+  // thepcenthusiast y Kotaku $54.00) y AirPods 4 siguen a $89.00
+  // (pickoryx $89.00, revisado 3 dic 11:46 PM PST; FindTheDeal $89.00;
+  // pickoryx lo marca "no disponible" en su última revisión, queda
+  // anotado). Sin lectura de HOY para el resto de precios con más de
+  // 7 días, se mantienen.
+    { id: 'soundcore-life-q30-negro', name: 'Audífonos Soundcore Life Q30 (negro)', tagline: 'Cancelación de ruido por menos de $68', desc: 'Audífonos inalámbricos de Anker con cancelación híbrida de ruido, sonido Hi-Res, ecualizador en la app y hasta 50 horas de batería.', price: 67.99, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B08HMWZBXC?tag=socialred01-20', image: 'assets/compras/soundcore-life-q30-negro.jpg', hue: 220, icon: 'play', tags: ['soundcore', 'audifonos', 'cancelacion-de-ruido'], rating: 4.4 },
+    { id: 'logitech-blue-yeti-blackout', name: 'Micrófono Logitech Blue Yeti (Blackout)', tagline: 'El micrófono clásico para stream y podcast', desc: 'Micrófono USB con 4 patrones de captación, controles en el cuerpo y monitoreo sin latencia, ideal para streams, podcast y clases en línea.', price: 69.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B00N1YPXW2?tag=socialred01-20', image: 'assets/compras/logitech-blue-yeti-blackout.jpg', hue: 220, icon: 'play', tags: ['logitech', 'microfono', 'streaming', 'podcast'], rating: 4.6 }
   ]
 };
 
