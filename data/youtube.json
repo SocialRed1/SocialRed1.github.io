@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:31:40.310698Z",
+  "generated_at": "2026-12-04T16:48:36.327230Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "8J7ooxgpfOY",
+      "title": "JavaScript en 1 minuto: const y let",
+      "date": "2026-12-04T16:09:26Z",
+      "url": "https://www.youtube.com/shorts/8J7ooxgpfOY",
+      "thumbnail": "https://i1.ytimg.com/vi/8J7ooxgpfOY/hqdefault.jpg"
+    },
     {
       "id": "401eZOSjwnA",
       "title": "🚀 Aprende PYTHON desde CERO | Cap. 10: PROYECTO FINAL ¡Pon a Prueba lo Aprendido!",
@@ -599,8 +606,8 @@
   "stats": {
     "subscribers": 541,
     "views": 100830,
-    "videos": 145,
-    "fetched_at": "2026-12-04T15:31:41.649744Z",
+    "videos": 146,
+    "fetched_at": "2026-12-04T16:48:36.976730Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
