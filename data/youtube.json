@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:40:20.240198Z",
+  "generated_at": "2026-12-04T02:57:18.843971Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "BO6NZpJ0QmU",
+      "title": "Tetris: el juego que nació en un laboratorio soviético 🧱",
+      "date": "2026-12-04T01:35:57Z",
+      "url": "https://www.youtube.com/shorts/BO6NZpJ0QmU",
+      "thumbnail": "https://i3.ytimg.com/vi/BO6NZpJ0QmU/hqdefault.jpg"
+    },
     {
       "id": "BqD7aoVZNh8",
       "title": "Python en 1 minuto: las listas",
@@ -522,8 +529,8 @@
   "stats": {
     "subscribers": 541,
     "views": 100679,
-    "videos": 134,
-    "fetched_at": "2026-12-04T00:40:20.758999Z",
+    "videos": 135,
+    "fetched_at": "2026-12-04T02:57:19.439234Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
