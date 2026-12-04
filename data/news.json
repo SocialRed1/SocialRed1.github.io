@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:25:07.492937Z",
+  "generated_at": "2026-12-04T09:41:26.110917Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1w1nvkr",
+      "title": "Un escarabajo protegido por Europa se está comiendo las encinas de Mallorca. Y el problema no es el escarabajo",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-04T09:00:23Z",
+      "author": "Isra Fdez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/escarabajo-protegido-europa-se-esta-comiendo-encinas-mallorca-problema-no-escarabajo",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Vaya nombre: Cerambyx cerdo . Este tipo que siempre parece tener hambre mide hasta 5,5 centímetros y lleva unas antenas descomunales. Lo más llamativo de su vida, sin embargo, ocurre en las larvas , de hasta 7 centímetros. ¿Por qué? Porque pasan dos o tres años excavando galerías dentro de la madera de una encina. El adulto, el de la imagen de la portada, es solo el final del proceso. Ese ciclo ha llevado al Govern a tomar la decisión drástica: quitarles el alimento talando árboles alrededor de ses Païsses . Ni exótico ni invasor. Cuando una especie arrasa un ecosistema, solemos pensar en algo que llegó de fuera, sin depredadores ni competidores que lo frenen. El xilófago asiático hallado en Elche encaja en ese esquema. El banyarriquer es lo contrario: lleva milenios en el monte mediterráneo, está protegido y, aun así, se comporta como una plaga. ¿Entonces? Entonces ha cambiado el entorn",
+      "lead": "Vaya nombre: Cerambyx cerdo . Este tipo que siempre parece tener hambre mide hasta 5,5 centímetros y lleva unas antenas descomunales. Lo más llamativo de su vida, sin embargo, ocurre en las larvas , de hasta 7 centímetros. ¿Por qué? Porque pasan dos o tres años excavando galerías dentro de la madera de una encina. El adulto, el de la imagen de la portada, es solo el final del proceso. Ese ciclo ha llevado al Govern a tomar la decisión drástica: quitarles el alimento talando árboles alrededor de ses Païsses . Ni exótico ni invasor. Cuando una especie arrasa un ecosistema, solemos pensar en algo que llegó de fuera, sin depredadores ni competidores que lo frenen. El xilófago asiático hallado en Elche encaja en ese esquema. El banyarriquer es lo contrario: lleva milenios en el monte mediterráneo, está protegido y, aun así, se comporta como una plaga. ¿Entonces? Entonces ha cambiado el entorn",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/51ab2c/caib/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-17q9w7y",
       "title": "Las gangas del día hoy (viernes 4 de diciembre) con algunos descuentos top de PcComponentes, Lidl y más",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/b20e64/poco-f9-ultra/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-jfu7a1",
-      "title": "Una nube con 5 TB de almacenamiento y 90 % de descuento para hacer una copia de seguridad de tus fotos: termina la Cyber Week de Internxt",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-03T16:15:00Z",
-      "author": "Juan Lorente",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/internxt-alternativa-europea-a-google-drive-ideal-para-hacer-copia-seguridad-tu-galeria-su-90-descuento",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Muchos usuarios tienen en sus teléfonos móviles años enteros de recuerdos en forma de fotos y vídeos. Esto, además de ocupar la gran parte de su almacenamiento, puede provocar que lo perdamos todo en caso de que el móvil se rompa. Por eso mismo, tener una copia de seguridad es siempre una buena idea y, para ello, el almacenamiento en la nube es una de las alternativas que tenemos. Nuestros compañeros de TikTok nos proponen una buena alternativa para ello: se trata de Internxt, nube europea que tiene ahora mismo un 85 % de descuento en todos sus planes . El más completo de ellos, llamado Ultimate, parte de los 4,49 euros al mes. Internxt Drive Ultimate (al mes) PVP en Internxt (desde) — 4,49 € El precio podría variar. Obtenemos comisión por estos enlaces Una alternativa europea a Google Drive para tus fotos Ya os hemos hablado de Internxt en otras ocasiones. Se trata de una de las mejores",
-      "lead": "Muchos usuarios tienen en sus teléfonos móviles años enteros de recuerdos en forma de fotos y vídeos. Esto, además de ocupar la gran parte de su almacenamiento, puede provocar que lo perdamos todo en caso de que el móvil se rompa. Por eso mismo, tener una copia de seguridad es siempre una buena idea y, para ello, el almacenamiento en la nube es una de las alternativas que tenemos. Nuestros compañeros de TikTok nos proponen una buena alternativa para ello: se trata de Internxt, nube europea que tiene ahora mismo un 85 % de descuento en todos sus planes . El más completo de ellos, llamado Ultimate, parte de los 4,49 euros al mes. Internxt Drive Ultimate (al mes) PVP en Internxt (desde) — 4,49 € El precio podría variar. Obtenemos comisión por estos enlaces Una alternativa europea a Google Drive para tus fotos Ya os hemos hablado de Internxt en otras ocasiones. Se trata de una de las mejores",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/364145/internxt-4-/1024_2000.jpeg",
       "video": "",
       "external": true
     }
