@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:12:42.684608Z",
+  "generated_at": "2026-12-04T15:31:40.310698Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,76 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "401eZOSjwnA",
+      "title": "🚀 Aprende PYTHON desde CERO | Cap. 10: PROYECTO FINAL ¡Pon a Prueba lo Aprendido!",
+      "date": "2026-12-04T14:50:16Z",
+      "url": "https://www.youtube.com/watch?v=401eZOSjwnA",
+      "thumbnail": "https://i1.ytimg.com/vi/401eZOSjwnA/hqdefault.jpg"
+    },
+    {
+      "id": "wUm3eJX4jI8",
+      "title": "🧬 Aprende PYTHON desde CERO | Cap. 9: HERENCIA en Python Explicada Fácil (POO)",
+      "date": "2026-12-04T14:48:09Z",
+      "url": "https://www.youtube.com/watch?v=wUm3eJX4jI8",
+      "thumbnail": "https://i4.ytimg.com/vi/wUm3eJX4jI8/hqdefault.jpg"
+    },
+    {
+      "id": "8HE48XABJ_E",
+      "title": "🏗️ Aprende PYTHON desde CERO | Cap. 8: CLASES y OBJETOS Explicados Fácil (POO)",
+      "date": "2026-12-04T14:45:51Z",
+      "url": "https://www.youtube.com/watch?v=8HE48XABJ_E",
+      "thumbnail": "https://i1.ytimg.com/vi/8HE48XABJ_E/hqdefault.jpg"
+    },
+    {
+      "id": "bRPRkA-nQ6w",
+      "title": "⚙️ Aprende PYTHON desde CERO | Cap. 7: FUNCIONES en Python Explicadas Fácil",
+      "date": "2026-12-04T14:43:17Z",
+      "url": "https://www.youtube.com/watch?v=bRPRkA-nQ6w",
+      "thumbnail": "https://i3.ytimg.com/vi/bRPRkA-nQ6w/hqdefault.jpg"
+    },
+    {
+      "id": "T1iNyyis2Es",
+      "title": "📦 Aprende PYTHON desde CERO | Cap. 6: LISTAS y DICCIONARIOS Explicados Fácil",
+      "date": "2026-12-04T14:41:06Z",
+      "url": "https://www.youtube.com/watch?v=T1iNyyis2Es",
+      "thumbnail": "https://i1.ytimg.com/vi/T1iNyyis2Es/hqdefault.jpg"
+    },
+    {
+      "id": "yyOFhcw5hdY",
+      "title": "🔁 Aprende PYTHON desde CERO | Cap. 5: BUCLES FOR y WHILE Explicados Fácil",
+      "date": "2026-12-04T14:37:36Z",
+      "url": "https://www.youtube.com/watch?v=yyOFhcw5hdY",
+      "thumbnail": "https://i2.ytimg.com/vi/yyOFhcw5hdY/hqdefault.jpg"
+    },
+    {
+      "id": "wm4V9JpuZR4",
+      "title": "🧠 Aprende PYTHON desde CERO | Cap. 4: CONDICIONALES IF, ELIF y ELSE Paso a Paso",
+      "date": "2026-12-04T14:35:13Z",
+      "url": "https://www.youtube.com/watch?v=wm4V9JpuZR4",
+      "thumbnail": "https://i4.ytimg.com/vi/wm4V9JpuZR4/hqdefault.jpg"
+    },
+    {
+      "id": "p8RLPEkl5fE",
+      "title": "⌨️ Aprende PYTHON desde CERO | Cap. 3: Cómo Usar INPUT() para Capturar Datos",
+      "date": "2026-12-04T14:30:52Z",
+      "url": "https://www.youtube.com/watch?v=p8RLPEkl5fE",
+      "thumbnail": "https://i1.ytimg.com/vi/p8RLPEkl5fE/hqdefault.jpg"
+    },
+    {
+      "id": "AWWuatpSRu8",
+      "title": "🐍 Aprende PYTHON desde CERO | Cap. 2: VARIABLES y TIPOS DE DATOS Explicados Fácil",
+      "date": "2026-12-04T14:26:54Z",
+      "url": "https://www.youtube.com/watch?v=AWWuatpSRu8",
+      "thumbnail": "https://i2.ytimg.com/vi/AWWuatpSRu8/hqdefault.jpg"
+    },
+    {
+      "id": "lIpw6f6SrVc",
+      "title": "🐍 Aprende PYTHON desde CERO | Cap. 1: Instalar Python + PyCharm + primer Hola Mundo",
+      "date": "2026-12-04T14:17:27Z",
+      "url": "https://www.youtube.com/watch?v=lIpw6f6SrVc",
+      "thumbnail": "https://i1.ytimg.com/vi/lIpw6f6SrVc/hqdefault.jpg"
+    },
     {
       "id": "BO6NZpJ0QmU",
       "title": "Tetris: el juego que nació en un laboratorio soviético 🧱",
@@ -30,7 +100,7 @@
     },
     {
       "id": "X2n4H9aq9nc",
-      "title": "🚀Aprende JAVA desde CERO | Cap. 10 - PROYECTO FINAL: Pon a Prueba Todo lo que Aprendiste",
+      "title": "🚀Aprende JAVA desde CERO | Cap. 10: PROYECTO FINAL: Pon a Prueba Todo lo que Aprendiste",
       "date": "2026-12-02T23:45:29Z",
       "url": "https://www.youtube.com/watch?v=X2n4H9aq9nc",
       "thumbnail": "https://i1.ytimg.com/vi/X2n4H9aq9nc/hqdefault.jpg"
@@ -529,8 +599,8 @@
   "stats": {
     "subscribers": 541,
     "views": 100830,
-    "videos": 135,
-    "fetched_at": "2026-12-04T14:12:43.307861Z",
+    "videos": 145,
+    "fetched_at": "2026-12-04T15:31:41.649744Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
