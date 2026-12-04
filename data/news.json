@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:57:47.019659Z",
+  "generated_at": "2026-12-04T20:43:43.170075Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-256ngr",
+      "title": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-04T20:37:04Z",
+      "author": "Rubén Andrés",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "No conozco a ningún usuario que esté encantado de ver anuncios mientras navega por sus redes en Instagram o Facebook. Sin embargo, la Comisión Europea va un poco más allá y, cree que Meta, la empresa dueña de ambas redes, no está haciendo lo suficiente para impedir que los anunciantes camuflen estafas en forma de anuncios. La acusación de Bruselas llega pocos días después de que la UE aceptara los compromisos de la compañía fundada por Mark Zuckerberg sobre la simplificación de los procedimientos de denuncia de contenido ilegal y la impugnación de la moderación de contenido. Aunque todavía queda procedimiento por delante con esta segunda demanda de Europa, de no alcanzarse un acuerdo puede salirle muy caro a la tecnológica. La acusación es todavía provisional . La Comisión, que es el brazo ejecutivo de la Unión Europea, concluyó este jueves de forma preliminar que Meta incumple la Ley de",
+      "lead": "No conozco a ningún usuario que esté encantado de ver anuncios mientras navega por sus redes en Instagram o Facebook. Sin embargo, la Comisión Europea va un poco más allá y, cree que Meta, la empresa dueña de ambas redes, no está haciendo lo suficiente para impedir que los anunciantes camuflen estafas en forma de anuncios. La acusación de Bruselas llega pocos días después de que la UE aceptara los compromisos de la compañía fundada por Mark Zuckerberg sobre la simplificación de los procedimientos de denuncia de contenido ilegal y la impugnación de la moderación de contenido. Aunque todavía queda procedimiento por delante con esta segunda demanda de Europa, de no alcanzarse un acuerdo puede salirle muy caro a la tecnológica. La acusación es todavía provisional . La Comisión, que es el brazo ejecutivo de la Unión Europea, concluyó este jueves de forma preliminar que Meta incumple la Ley de",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/2112b2/meta-y-la-ue/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-fv6cl0",
       "title": "DAZN no emite esta jornada de LaLiga, pero Movistar Plus sí: tienes el partido del FC Barcelona y, de paso, el estreno de 'El Ser Querido'",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/79f1a9/sennheiser-hd-450-bt/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-oxw7sr",
-      "title": "\"Es más barato que dar servicio a 6 millones de camiones eléctricos\": Mercedes recorre 600.000 kilómetros con hidrógeno y ya prepara su despliegue",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-04T11:56:38Z",
-      "author": "Alberto de la Torre",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/movilidad/barato-que-dar-servicio-a-6-millones-camiones-electricos-mercedes-recorre-600-000-kilometros-hidrogeno-prepara-su-despliegue",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "La batalla entre el eléctrico y el hidrógeno gana relevancia en el transporte pesado. Con una Unión Europea decidida a descarbonizar el transporte, pesado y ligero, la duda ahora es qué camino tomar. Hay empresas que tienen claro que el futuro es completamente eléctrico. Otras, como Mercedes, creen que el hidrógeno es la salida perfecta entre ambos mundos. Y por eso tienen ya en marcha la producción de 100 nuevos camiones. 600.000 kilómetros . Son los que han recorrido con sus camiones de pruebas en Mercedes, explican en Híbridos y Eléctricos . Utilizando sólo cinco camiones, la empresa germana ha estado realizando más de medio millón de kilómetros para estudiar qué implicaciones tiene el uso de esta tecnología en el transporte pesado y si es viable o no. Lo más importante de estas pruebas es que se está haciendo con clientes reales desde el verano de 2024. Esto quiere decir que se han e",
-      "lead": "La batalla entre el eléctrico y el hidrógeno gana relevancia en el transporte pesado. Con una Unión Europea decidida a descarbonizar el transporte, pesado y ligero, la duda ahora es qué camino tomar. Hay empresas que tienen claro que el futuro es completamente eléctrico. Otras, como Mercedes, creen que el hidrógeno es la salida perfecta entre ambos mundos. Y por eso tienen ya en marcha la producción de 100 nuevos camiones. 600.000 kilómetros . Son los que han recorrido con sus camiones de pruebas en Mercedes, explican en Híbridos y Eléctricos . Utilizando sólo cinco camiones, la empresa germana ha estado realizando más de medio millón de kilómetros para estudiar qué implicaciones tiene el uso de esta tecnología en el transporte pesado y si es viable o no. Lo más importante de estas pruebas es que se está haciendo con clientes reales desde el verano de 2024. Esto quiere decir que se han e",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/6134f9/25dt240_025/1024_2000.jpeg",
       "video": "",
       "external": true
     },
