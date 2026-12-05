@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:54:21.483031Z",
+  "generated_at": "2026-12-05T02:24:26.022823Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "fLfT0LpgOPg",
+      "title": "Kevin Mitnick: el hacker que no usaba virus, usaba el teléfono 📞",
+      "date": "2026-12-05T01:20:45Z",
+      "url": "https://www.youtube.com/shorts/fLfT0LpgOPg",
+      "thumbnail": "https://i3.ytimg.com/vi/fLfT0LpgOPg/hqdefault.jpg"
+    },
     {
       "id": "8J7ooxgpfOY",
       "title": "JavaScript en 1 minuto: const y let",
@@ -606,8 +613,8 @@
   "stats": {
     "subscribers": 542,
     "views": 101136,
-    "videos": 146,
-    "fetched_at": "2026-12-05T00:54:22.129645Z",
+    "videos": 147,
+    "fetched_at": "2026-12-05T02:24:26.598689Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
