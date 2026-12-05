@@ -469,7 +469,41 @@ SR.ITEMS = {
   // anotado). Sin lectura de HOY para el resto de precios con más de
   // 7 días, se mantienen.
     { id: 'soundcore-life-q30-negro', name: 'Audífonos Soundcore Life Q30 (negro)', tagline: 'Cancelación de ruido por menos de $68', desc: 'Audífonos inalámbricos de Anker con cancelación híbrida de ruido, sonido Hi-Res, ecualizador en la app y hasta 50 horas de batería.', price: 67.99, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B08HMWZBXC?tag=socialred01-20', image: 'assets/compras/soundcore-life-q30-negro.jpg', hue: 220, icon: 'play', tags: ['soundcore', 'audifonos', 'cancelacion-de-ruido'], rating: 4.4 },
-    { id: 'logitech-blue-yeti-blackout', name: 'Micrófono Logitech Blue Yeti (Blackout)', tagline: 'El micrófono clásico para stream y podcast', desc: 'Micrófono USB con 4 patrones de captación, controles en el cuerpo y monitoreo sin latencia, ideal para streams, podcast y clases en línea.', price: 69.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B00N1YPXW2?tag=socialred01-20', image: 'assets/compras/logitech-blue-yeti-blackout.jpg', hue: 220, icon: 'play', tags: ['logitech', 'microfono', 'streaming', 'podcast'], rating: 4.6 }
+    { id: 'logitech-blue-yeti-blackout', name: 'Micrófono Logitech Blue Yeti (Blackout)', tagline: 'El micrófono clásico para stream y podcast', desc: 'Micrófono USB con 4 patrones de captación, controles en el cuerpo y monitoreo sin latencia, ideal para streams, podcast y clases en línea.', price: 69.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B00N1YPXW2?tag=socialred01-20', image: 'assets/compras/logitech-blue-yeti-blackout.jpg', hue: 220, icon: 'play', tags: ['logitech', 'microfono', 'streaming', 'podcast'], rating: 4.6 },
+  // 5 dic 2026: +2 productos (Elgato Stream Deck + $159.99, ASIN
+  // B0BJL8SJ59, verificado HOY con smartvaluelab.co: lectura 5 dic
+  // 6:02 AM UTC, InStock; rating 4.6 real (4,744 reseñas); corroborado
+  // por streamer.guide ($159.99 el 19 nov) y umatechnology ($159.99
+  // el 24 nov). Es el modelo negro (20GBD9901); la variante blanca es
+  // otro ASIN. Tarjeta Samsung P9 Express microSD 512 GB $92.99, ASIN
+  // B0FT995SPF, verificada HOY con smartvaluelab.co: lectura 5 dic
+  // 2:02 AM UTC, InStock, mínimo en 73 días; rating 4.7 real (2,475
+  // reseñas); corroborada por hothardware, 9to5toys, slickdeals y
+  // kotaku ($92.99). Ojo: la promo de Nintendo corre hasta el 5 dic
+  // o hasta agotar existencias. Quedaron FUERA hoy: Logitech Pebble
+  // Keys 2 K380s (precios en conflicto HOY: $26.98/$28/$28.49 según
+  // la fuente; la verificación de DealNews es del 4 dic), Razer
+  // DeathAdder V3 Pro (conflicto: $51.92 pricehistory.app del 26 nov
+  // vs $64.99 del 16-17 nov vs $99.99 de vendedor tercero el 4 dic),
+  // Anker 737 120W ($64.99/$79.99/$94.99 según la fuente, sin lectura
+  // de HOY), JBL Charge 5 (conflicto $109.20/$114.95/$119.95/$139.95),
+  // Elgato Wave:3 original (confusión con MK.2; lectura $124.99 del
+  // 11 nov, no de hoy), Fire TV Stick 4K Max ($44.99 el 30 nov vs
+  // $39.99 el 2 dic), Echo Show 5 3a gen (solo paquetes con otros
+  // productos; sin lectura limpia de HOY del modelo base), Galaxy
+  // Buds FE (conflicto $54.99/$59.17/$69.99/$84), Soundcore Space Q45
+  // (sin stock nuevo en EE. UU.: solo renovados) y JBL Quantum 360X
+  // (conflicto $74.95/$89.95/$99.95). Alternativas verificadas HOY
+  // para mañana: Logitech G203 LIGHTSYNC negro $17.99 (smartvaluelab
+  // 5 dic 2:02 AM UTC; ASIN B07YN82X3B) y Logitech G413 SE $49.99
+  // (smartvaluelab 5 dic 10:02 AM UTC; ASIN B08Z6X4NK3). MANTENIMIENTO:
+  // sin cambios — HyperX Cloud II sigue a $44.99, Sony WH-CH520 sigue
+  // a $44.99 y Blue Yeti sigue a $69.99 (smartvaluelab.co hoy 5 dic).
+  // Ojo: DealNews marca el Logitech Lift Vertical a $54 (verificado
+  // 4 dic), frente a los $52.24 publicados: sin lectura de HOY para
+  // la variante grafito, se mantiene y se vigila mañana.
+    { id: 'elgato-stream-deck-plus', name: 'Elgato Stream Deck +', tagline: 'Teclas, perillas y pantalla para tu stream', desc: 'Controlador para streamers con 8 teclas LCD, 4 perillas giratorias y tira táctil para mezclar audio en OBS y controlar escenas con un toque.', price: 159.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0BJL8SJ59?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-plus.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.6 },
+    { id: 'samsung-p9-express-512gb', name: 'Tarjeta Samsung P9 Express microSD 512 GB', tagline: '512 GB ultrarrápidos para tu Switch 2', desc: 'Tarjeta microSD Express de 512 GB con lecturas de hasta 800 MB/s, la expansión ideal para Nintendo Switch 2.', price: 92.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0FT995SPF?tag=socialred01-20', image: 'assets/compras/samsung-p9-express-512gb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'microsd', 'almacenamiento', 'switch-2'], rating: 4.7 }
   ]
 };
 
