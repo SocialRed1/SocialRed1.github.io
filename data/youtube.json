@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:34:55.985701Z",
+  "generated_at": "2026-12-05T16:38:19.226460Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "8_cpd-zBk68",
+      "title": "C++ en 1 minuto: cout 🖥️ | Tu programa ya puede hablar",
+      "date": "2026-12-05T16:25:24Z",
+      "url": "https://www.youtube.com/shorts/8_cpd-zBk68",
+      "thumbnail": "https://i1.ytimg.com/vi/8_cpd-zBk68/hqdefault.jpg"
+    },
     {
       "id": "fLfT0LpgOPg",
       "title": "Kevin Mitnick: el hacker que no usaba virus, usaba el teléfono 📞",
@@ -612,9 +619,9 @@
   ],
   "stats": {
     "subscribers": 541,
-    "views": 101380,
-    "videos": 147,
-    "fetched_at": "2026-12-05T15:34:56.500588Z",
+    "views": 101692,
+    "videos": 148,
+    "fetched_at": "2026-12-05T16:38:19.758831Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
