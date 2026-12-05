@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:37:14.236498Z",
+  "generated_at": "2026-12-05T19:44:36.990108Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-ressjt",
+      "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-05T19:00:22Z",
+      "author": "Eva R. de Luis",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Hace unos 2.500 años, allá por la Edad del Hierro, el hierro era mucho más que un metal útil en Europa: era prestigio, estaba ligado al poder y al estatus de las élites. Sin embargo, conocer de dónde salía y cuáles eran sus rutas es uno de los grandes misterios que siguen vigentes de la época. Una de las pocas pistas que se conservan está en los lingotes de doble punta, de los que se conocen unos 2.000 dispersos en yacimientos de toda Europa central . Pues bien, un equipo de investigación ha cogido 20 de ellos y los ha analizado para saber de dónde vienen y el resultado sorprende. El hallazgo . La muestra son 20 lingotes de doble punta encontrados entre Speyer y Schifferstadt, en Alemania, a unos tres kilómetros del Rin. Cada uno de ellos mide medio metro y pesa unos cinco kilos. A partir de radiocarbono se sabe que se fabricaron entre el 800 y el 400 a. C. Con una combinación de análisi",
+      "lead": "Hace unos 2.500 años, allá por la Edad del Hierro, el hierro era mucho más que un metal útil en Europa: era prestigio, estaba ligado al poder y al estatus de las élites. Sin embargo, conocer de dónde salía y cuáles eran sus rutas es uno de los grandes misterios que siguen vigentes de la época. Una de las pocas pistas que se conservan está en los lingotes de doble punta, de los que se conocen unos 2.000 dispersos en yacimientos de toda Europa central . Pues bien, un equipo de investigación ha cogido 20 de ellos y los ha analizado para saber de dónde vienen y el resultado sorprende. El hallazgo . La muestra son 20 lingotes de doble punta encontrados entre Speyer y Schifferstadt, en Alemania, a unos tres kilómetros del Rin. Cada uno de ellos mide medio metro y pesa unos cinco kilos. A partir de radiocarbono se sabe que se fabricaron entre el 800 y el 400 a. C. Con una combinación de análisi",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/687e2a/lingo/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-182groq",
       "title": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/5181c7/33746814728_51a4ea5f64_o/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-ar9kow",
-      "title": "Parte de las devoluciones del Black Friday de El Corte Inglés vienen a parar a este outlet online. Y hay ofertas en teles, iPad y mucho más",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-05T09:30:22Z",
-      "author": "Alberto García",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/parte-devoluciones-black-friday-corte-ingles-vienen-a-parar-a-este-outlet-online-hay-ofertas-teles-ipad-mucho",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Tras el Black Friday, la Navidad o un evento importante de ofertas, lo habitual es que nos encontremos en situaciones en las que algunas personas devuelven los productos comprados o que les han regalado. Tras el Black Friday solemos ver cómo el outlet online de El Corte Inglés se llena de dispositivos tecnológicos, y este año no es ninguna excepción. Por ello, en este artículo vamos a repasar los mejores chollos que hay ahora mismo disponibles. Cabe mencionar que todos los dispositivos que vamos a comentar a continuación están sin estrenar bajo la categoría A estrenar de El Corte Inglés, por lo que están totalmente nuevos, pero con un buen descuento. LG OLED G5 por 999 euros , un excelente televisor con diagonal de 55 pulgadas. iPad Pro M4 por 999 euros , una tablet muy potente y con 2 TB de almacenamiento interno. LG SC9S por 399 euros , una buena barra de sonido compatible con Dolby At",
-      "lead": "Tras el Black Friday, la Navidad o un evento importante de ofertas, lo habitual es que nos encontremos en situaciones en las que algunas personas devuelven los productos comprados o que les han regalado. Tras el Black Friday solemos ver cómo el outlet online de El Corte Inglés se llena de dispositivos tecnológicos, y este año no es ninguna excepción. Por ello, en este artículo vamos a repasar los mejores chollos que hay ahora mismo disponibles. Cabe mencionar que todos los dispositivos que vamos a comentar a continuación están sin estrenar bajo la categoría A estrenar de El Corte Inglés, por lo que están totalmente nuevos, pero con un buen descuento. LG OLED G5 por 999 euros , un excelente televisor con diagonal de 55 pulgadas. iPad Pro M4 por 999 euros , una tablet muy potente y con 2 TB de almacenamiento interno. LG SC9S por 399 euros , una buena barra de sonido compatible con Dolby At",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/797d25/el-corte-ingles/1024_2000.jpeg",
       "video": "",
       "external": true
     },
