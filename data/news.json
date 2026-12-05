@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:37:22.952095Z",
+  "generated_at": "2026-12-05T18:37:14.236498Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-182groq",
+      "title": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-05T18:00:21Z",
+      "author": "José A. Lizana",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/investigacion/cambio-climatico-tiene-efecto-silencioso-tu-taza-cafe-esta-degradando-su-sabor",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Cuando hablamos de cambio climático, nuestra mente se suele ir automáticamente a las variaciones en las temperaturas, los cambios estacionales o incluso en las lluvias, que cada vez son más devastadoras. Pero la realidad es que tiene también importantes implicaciones en otros campos, como por ejemplo en el sector del café de especialidad, donde el cambio climático está alterando tanto el volumen de cosecha como la calidad. Se ha analizado. Para ver el efecto que tienen estos fenómenos sobre la calidad del café que nos tomamos, se tomaron los registros de 17 fincas de la región de Antigua en Guatemala entre 2015 y 2021. La particularidad de esta muestra es que todas ellas estaban gestionadas por los mismos agrónomos que aplicaban los mismos tipos de cuidado para que el resultado no se vea alterado por razones externas al clima. A partir de ahí se aplica el protocolo estándar de cata de 10",
+      "lead": "Cuando hablamos de cambio climático, nuestra mente se suele ir automáticamente a las variaciones en las temperaturas, los cambios estacionales o incluso en las lluvias, que cada vez son más devastadoras. Pero la realidad es que tiene también importantes implicaciones en otros campos, como por ejemplo en el sector del café de especialidad, donde el cambio climático está alterando tanto el volumen de cosecha como la calidad. Se ha analizado. Para ver el efecto que tienen estos fenómenos sobre la calidad del café que nos tomamos, se tomaron los registros de 17 fincas de la región de Antigua en Guatemala entre 2015 y 2021. La particularidad de esta muestra es que todas ellas estaban gestionadas por los mismos agrónomos que aplicaban los mismos tipos de cuidado para que el resultado no se vea alterado por razones externas al clima. A partir de ahí se aplica el protocolo estándar de cata de 10",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/b70e37/cafe-grano/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-12le7co",
       "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/797d25/el-corte-ingles/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-emyp6u",
-      "title": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-05T09:00:26Z",
-      "author": "Eva R. de Luis",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemini o Google, pero hay una larga lista de países que la usan más. Ahora bien, el gráfico que ves sobre estas líneas combina dos métricas diferentes: cuánto usamos la IA y cuánto la tememos . Al fin y al cabo, la IA (con ayuda humana) puede ejecutar ataques a sistemas críticos, quebrar la seguridad de internet , dejarnos sin trabajo y hasta matarnos y no lo digo yo, lo dice Bill Gates. Y la conclusión es bastante poco esperanzadora: se dice que el temor llega por desconocimiento, pero resulta que con la IA funciona al revés. Detrás de esta gráfica está Ananth7e, un divulgador de IA y tecnología, a partir de dos fuentes: por un lado el Microsoft AI Diffusion Report y por otro",
-      "lead": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemini o Google, pero hay una larga lista de países que la usan más. Ahora bien, el gráfico que ves sobre estas líneas combina dos métricas diferentes: cuánto usamos la IA y cuánto la tememos . Al fin y al cabo, la IA (con ayuda humana) puede ejecutar ataques a sistemas críticos, quebrar la seguridad de internet , dejarnos sin trabajo y hasta matarnos y no lo digo yo, lo dice Bill Gates. Y la conclusión es bastante poco esperanzadora: se dice que el temor llega por desconocimiento, pero resulta que con la IA funciona al revés. Detrás de esta gráfica está Ananth7e, un divulgador de IA y tecnología, a partir de dos fuentes: por un lado el Microsoft AI Diffusion Report y por otro",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/32fef9/iaaaa/1024_2000.jpeg",
       "video": "",
       "external": true
     },
