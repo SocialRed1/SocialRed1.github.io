@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:43:28.767755Z",
+  "generated_at": "2026-12-06T08:40:33.304659Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1xpll11",
+      "title": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-06T08:17:00Z",
+      "author": "Eva R. de Luis",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ello. Detrás, ocho empresas tecnológicas que rara vez suelen estar de acuerdo y una larga lista de preocupantes dudas: qué descubrimientos se han hecho, de qué tratan y a qué algoritmos afectan. Pues bien, OpenAI y Anthropic acaban de escribir un nuevo capítulo de \"la privacidad en internet pende de un hilo\": resulta que dos laboratorios rivales trabajando por separado encontraron debilidades en parte de la criptografía actual y de momento, no nos van a contar los detalles. Qué hay de nuevo . Probando modelos de IA que todavía no han lanzado, ambas empresas encontraron debilidades en las matemáticas base de parte de la criptografía actual . Dieron el aviso al gobierno de ",
+      "lead": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen de ello. Detrás, ocho empresas tecnológicas que rara vez suelen estar de acuerdo y una larga lista de preocupantes dudas: qué descubrimientos se han hecho, de qué tratan y a qué algoritmos afectan. Pues bien, OpenAI y Anthropic acaban de escribir un nuevo capítulo de \"la privacidad en internet pende de un hilo\": resulta que dos laboratorios rivales trabajando por separado encontraron debilidades en parte de la criptografía actual y de momento, no nos van a contar los detalles. Qué hay de nuevo . Probando modelos de IA que todavía no han lanzado, ambas empresas encontraron debilidades en las matemáticas base de parte de la criptografía actual . Dieron el aviso al gobierno de ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/3e9077/cerebro-y-claves-hacia-el-candado-digital/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1q9io18",
       "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones de dólares",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/b8b628/photo-1614704491351-999da01877ae/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1lido4z",
-      "title": "Spotify etiqueta la música hecha con IA: YouTube va más allá y dejará de pagarla con las suscripciones",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-05T10:00:00Z",
-      "author": "Eva R. de Luis",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medidas para hacerle frente en ese difícil equilibrio (a veces, contradictorio) entre ganar dinero, aportar valor al usuario y proteger a los artistas. YouTube acaba de posicionarse frente a la música hecha con IA con tres nuevas medidas que van a escocer. Waleed Diab, responsable global de negocio de música grabada de YouTube, la resume en una frase: \"Poner límites mientras permitimos que surjan cosas nuevas\", ha declarado para Axios . Las medidas de YouTube . La medida más dura y llamativa de YouTube con la música hecha con IA pasa por excluirla de los pagos por suscripción. O sea, que esa música seguirá en la plataforma y es libre de que cualquiera pueda reproducirla, pero ",
-      "lead": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medidas para hacerle frente en ese difícil equilibrio (a veces, contradictorio) entre ganar dinero, aportar valor al usuario y proteger a los artistas. YouTube acaba de posicionarse frente a la música hecha con IA con tres nuevas medidas que van a escocer. Waleed Diab, responsable global de negocio de música grabada de YouTube, la resume en una frase: \"Poner límites mientras permitimos que surjan cosas nuevas\", ha declarado para Axios . Las medidas de YouTube . La medida más dura y llamativa de YouTube con la música hecha con IA pasa por excluirla de los pagos por suscripción. O sea, que esa música seguirá en la plataforma y es libre de que cualquiera pueda reproducirla, pero ",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/2574b2/boton-de-youtube-en-sinfonia-digital/1024_2000.jpeg",
       "video": "",
       "external": true
     },
