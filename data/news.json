@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:35:35.047619Z",
+  "generated_at": "2026-12-06T17:33:45.868891Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-19lchyi",
+      "title": "Se suponía que la vivienda protegida debía democratizar el mercado. En Almería ya es tan cara que hay familias renunciando",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-06T17:00:25Z",
+      "author": "Carlos Prego",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/se-suponia-que-vivienda-protegida-debia-democratizar-mercado-almeria-cara-que-hay-familias-renunciando",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "En teoría las VPO (viviendas de protección oficial) están pensadas para facilitar el acceso de las familias al mercado residencial, algo que se consigue sobre todo aplicando precios más ajustados que los que se cobran en el mercado libre. Esa es la teoría, claro. En Almería se han encontrado con un panorama algo distinto, como revela El País : allí la mayor parte de los beneficiarios de viviendas públicas de una promoción municipal han tenido que renunciar por sus altos precios. De media, un apartamento con una superficie útil inferior a 80 metros cuadrados cuesta 238.000 euros. No es un problema nuevo ni exclusivo de Almería. “Vivienda a precio asequible”. Ese fue el objetivo que se marcó en octubre la alcaldesa de Almería, María del Mar Vázquez , durante una visita a las obras de 74 VPO en Vega de Acá , una de las principales zonas de expansión de la ciudad. La construcción la impulsa ",
+      "lead": "En teoría las VPO (viviendas de protección oficial) están pensadas para facilitar el acceso de las familias al mercado residencial, algo que se consigue sobre todo aplicando precios más ajustados que los que se cobran en el mercado libre. Esa es la teoría, claro. En Almería se han encontrado con un panorama algo distinto, como revela El País : allí la mayor parte de los beneficiarios de viviendas públicas de una promoción municipal han tenido que renunciar por sus altos precios. De media, un apartamento con una superficie útil inferior a 80 metros cuadrados cuesta 238.000 euros. No es un problema nuevo ni exclusivo de Almería. “Vivienda a precio asequible”. Ese fue el objetivo que se marcó en octubre la alcaldesa de Almería, María del Mar Vázquez , durante una visita a las obras de 74 VPO en Vega de Acá , una de las principales zonas de expansión de la ciudad. La construcción la impulsa ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/6693d0/htjiqfoxaaa7tjf/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-11cdswy",
       "title": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/3e9077/cerebro-y-claves-hacia-el-candado-digital/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1q9io18",
-      "title": "Elon Musk quiere convertir el Sol en el negocio definitivo y tiene en mente una cifra: 128 trillones de dólares",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-06T07:00:00Z",
-      "author": "Marcos Yasif",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/magnet/elon-musk-quiere-convertir-sol-negocio-definitivo-tiene-mente-cifra-128-trillones-dolares",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "La ciencia ficción lleva décadas alimentando una de las grandes aspiraciones de la humanidad: viajar entre las estrellas o, como mínimo, conquistar nuestro sistema solar. Un logro de semejante magnitud nos acercaría a lo que la escala de Kardashev define como una civilización de tipo II , una capaz de aprovechar buena parte de la energía de su estrella y dar un salto difícil de imaginar hoy en día. Pero no para Elon Musk . El fundador de SpaceX sueña con un futuro así… y lo que podría ganar. Una cifra mareante. En una publicación compartida en X / Twitter la pasada semana, el también dueño de la red social explicó que su empresa de fabricación y servicios de transporte espacial algún día podría valer cerca de un millón de veces lo que vale hoy la economía mundial. ¿Y eso cuánto es? Desde Businnes Insider han cogido la calculadora y la cifra es del todo mareante: 128.000.000.000.000.000.0",
-      "lead": "La ciencia ficción lleva décadas alimentando una de las grandes aspiraciones de la humanidad: viajar entre las estrellas o, como mínimo, conquistar nuestro sistema solar. Un logro de semejante magnitud nos acercaría a lo que la escala de Kardashev define como una civilización de tipo II , una capaz de aprovechar buena parte de la energía de su estrella y dar un salto difícil de imaginar hoy en día. Pero no para Elon Musk . El fundador de SpaceX sueña con un futuro así… y lo que podría ganar. Una cifra mareante. En una publicación compartida en X / Twitter la pasada semana, el también dueño de la red social explicó que su empresa de fabricación y servicios de transporte espacial algún día podría valer cerca de un millón de veces lo que vale hoy la economía mundial. ¿Y eso cuánto es? Desde Businnes Insider han cogido la calculadora y la cifra es del todo mareante: 128.000.000.000.000.000.0",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/3af3d7/elon-musk-quiere-convertir-el-sol-en-el-negocio-definitivo-y-tiene-en-mente-una-cifra-128-trillones-dolares/1024_2000.jpeg",
       "video": "",
       "external": true
     },
