@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:34:48.813683Z",
+  "generated_at": "2026-12-06T16:35:35.990293Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "-VRZk7Sa-Ro",
+      "title": "JavaScript en 1 minuto: arreglos con push",
+      "date": "2026-12-06T16:23:28Z",
+      "url": "https://www.youtube.com/shorts/-VRZk7Sa-Ro",
+      "thumbnail": "https://i2.ytimg.com/vi/-VRZk7Sa-Ro/hqdefault.jpg"
+    },
     {
       "id": "sIkjiUITvOA",
       "title": "Ada Lovelace: la primera programadora de la historia",
@@ -626,9 +633,9 @@
   ],
   "stats": {
     "subscribers": 544,
-    "views": 102036,
-    "videos": 149,
-    "fetched_at": "2026-12-06T15:34:49.203730Z",
+    "views": 102339,
+    "videos": 150,
+    "fetched_at": "2026-12-06T16:35:36.537369Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
