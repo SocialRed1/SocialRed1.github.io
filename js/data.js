@@ -283,7 +283,7 @@ SR.ITEMS = {
   // $77.99-$79.00 son variantes renovadas). Quedaron FUERA hoy:
   // Echo Dot 5a gen (precios en conflicto $39.99/$44.99) y WD_BLACK
   // SN850X 1TB ($219.99-$254.99 según la fuente).
-    { id: 'samsung-990-pro-1tb', name: 'SSD Samsung 990 PRO 1 TB', tagline: 'El SSD NVMe más rápido para gaming', desc: 'SSD NVMe PCIe 4.0 de 1 TB con lecturas de hasta 7,450 MB/s, ideal para PC gamer y PS5.', price: 248.00, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0BHJF2VRN?tag=socialred01-20', image: 'assets/compras/samsung-990-pro-1tb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'ssd', 'almacenamiento', 'gaming'] },
+    { id: 'samsung-990-pro-1tb', name: 'SSD Samsung 990 PRO 1 TB', tagline: 'El SSD NVMe más rápido para gaming', desc: 'SSD NVMe PCIe 4.0 de 1 TB con lecturas de hasta 7,450 MB/s, ideal para PC gamer y PS5.', price: 299.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0BHJF2VRN?tag=socialred01-20', image: 'assets/compras/samsung-990-pro-1tb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'ssd', 'almacenamiento', 'gaming'] },
     { id: 'logitech-mx-master-3s-bluetooth', name: 'Mouse Logitech MX Master 3S (Bluetooth)', tagline: 'El mouse de productividad en mínimo histórico', desc: 'Mouse ergonómico con sensor 8K DPI, clics silenciosos y rueda MagSpeed; solo Bluetooth, sin receptor USB ni cable de carga.', price: 72.19, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0FB21526X?tag=socialred01-20', image: 'assets/compras/logitech-mx-master-3s-bluetooth.jpg', hue: 200, icon: 'game', tags: ['logitech', 'mouse', 'productividad', 'bluetooth'] },
   // 28 nov 2026: +2 productos (Teclado Logitech MX Keys S gris pálido
   // $99.74, ASIN B0BKVZK4TH, verificado HOY con pricehistory.app:
@@ -503,7 +503,36 @@ SR.ITEMS = {
   // 4 dic), frente a los $52.24 publicados: sin lectura de HOY para
   // la variante grafito, se mantiene y se vigila mañana.
     { id: 'elgato-stream-deck-plus', name: 'Elgato Stream Deck +', tagline: 'Teclas, perillas y pantalla para tu stream', desc: 'Controlador para streamers con 8 teclas LCD, 4 perillas giratorias y tira táctil para mezclar audio en OBS y controlar escenas con un toque.', price: 159.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0BJL8SJ59?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-plus.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.6 },
-    { id: 'samsung-p9-express-512gb', name: 'Tarjeta Samsung P9 Express microSD 512 GB', tagline: '512 GB ultrarrápidos para tu Switch 2', desc: 'Tarjeta microSD Express de 512 GB con lecturas de hasta 800 MB/s, la expansión ideal para Nintendo Switch 2.', price: 92.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0FT995SPF?tag=socialred01-20', image: 'assets/compras/samsung-p9-express-512gb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'microsd', 'almacenamiento', 'switch-2'], rating: 4.7 }
+    { id: 'samsung-p9-express-512gb', name: 'Tarjeta Samsung P9 Express microSD 512 GB', tagline: '512 GB ultrarrápidos para tu Switch 2', desc: 'Tarjeta microSD Express de 512 GB con lecturas de hasta 800 MB/s, la expansión ideal para Nintendo Switch 2.', price: 92.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0FT995SPF?tag=socialred01-20', image: 'assets/compras/samsung-p9-express-512gb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'microsd', 'almacenamiento', 'switch-2'], rating: 4.7 },
+  // 6 dic 2026: +2 productos (SSD Samsung 9100 PRO 1 TB $229.99, ASIN
+  // B0DX2G349M, verificado HOY con smartvaluelab.co: lectura 6 dic
+  // 1:02 AM UTC, InStock; rating 4.7 real (2,174 reseñas); corroborado
+  // por pickoryx $229.99, revisado 6 dic 12:16 AM PST, y pcbuildhelper
+  // $229.99. Audífonos Beats Solo 4 negro mate $99.00, ASIN B0CZPLV566,
+  // verificado HOY con smartvaluelab.co: lectura 6 dic 11:02 AM UTC
+  // en la categoría; página del producto 5 dic 10:02 PM UTC, InStock;
+  // rating 4.6 real (30,884 reseñas); corroborado por pricehistory.app
+  // $99.00, buyadvanced $99.00 (5 dic) y MacObserver $99.00 (23 nov,
+  // vendido por Amazon.com). Ojo: la imagen oficial es la variante
+  // negro mate; el rosa nube es otro ASIN (B0CZPGX972, también $99.00).
+  // Quedaron FUERA hoy: Sony WF-1000XM5 (precios en conflicto HOY:
+  // $139/$179.99/$199.99/$209.97 según variante y fuente), Logitech
+  // G915 TKL original (conflicto $148.98/$165/$169.98/$229.95; el
+  // modelo X está a $209.99 con lectura del 7 nov), Galaxy Buds 2 Pro
+  // (conflicto $69.99/$107.20/$129.99/$199.99), Roku Streaming Stick
+  // 4K (conflicto $49.80/$59.70/$59.99) y Soundcore Boom 2 (conflicto
+  // $84.99/$89.99/$99.99). MANTENIMIENTO: Samsung 990 PRO 1 TB
+  // $248.00 -> $299.99 (smartvaluelab.co hoy 6 dic 3:02 AM UTC,
+  // InStock; publicado el 27 nov, 9 días; la subida va con la crisis
+  // de memoria). Soundcore Life Q30 marca $79.99 hoy (smartvaluelab
+  // 6 dic 7:02 AM UTC) frente a los $67.99 publicados el 4 dic: tiene
+  // solo 2 días, no aplica el mantenimiento de 7 días; se vigila.
+  // Sony WH-CH520 sigue a $44.99 hoy (smartvaluelab 6 dic 2:02 PM UTC).
+  // Logitech Lift Vertical: sigue a $52.24 hoy (buyadvanced, actualizado
+  // 6 dic; CNN "desde $52"; knowledgelib $52.24 el 5 dic 15:25 UTC) —
+  // sin cambio. El $54 de DealNews (4 dic) no era la variante grafito.
+    { id: 'samsung-9100-pro-1tb', name: 'SSD Samsung 9100 PRO 1 TB', tagline: 'Velocidad PCIe 5.0 al máximo', desc: 'SSD NVMe PCIe 5.0 de 1 TB con lecturas de hasta 14,700 MB/s, ideal para PC gamer de última generación y trabajo pesado.', price: 229.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0DX2G349M?tag=socialred01-20', image: 'assets/compras/samsung-9100-pro-1tb.jpg', hue: 200, icon: 'cpu', tags: ['samsung', 'ssd', 'almacenamiento', 'pcie-5'], rating: 4.7 },
+    { id: 'beats-solo-4-negro-mate', name: 'Audífonos Beats Solo 4 (negro mate)', tagline: '50 horas de batería, mitad de precio', desc: 'Audífonos inalámbricos on-ear de Beats con hasta 50 horas de batería, audio espacial y USB-C para escuchar con o sin cable.', price: 99.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0CZPLV566?tag=socialred01-20', image: 'assets/compras/beats-solo-4-negro-mate.jpg', hue: 220, icon: 'play', tags: ['beats', 'audifonos', 'bluetooth'], rating: 4.6 }
   ]
 };
 
