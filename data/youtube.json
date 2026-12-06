@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:39:01.430054Z",
+  "generated_at": "2026-12-06T02:02:03.840725Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "sIkjiUITvOA",
+      "title": "Ada Lovelace: la primera programadora de la historia",
+      "date": "2026-12-06T01:16:34Z",
+      "url": "https://www.youtube.com/shorts/sIkjiUITvOA",
+      "thumbnail": "https://i4.ytimg.com/vi/sIkjiUITvOA/hqdefault.jpg"
+    },
     {
       "id": "8_cpd-zBk68",
       "title": "C++ en 1 minuto: cout 🖥️ | Tu programa ya puede hablar",
@@ -620,8 +627,8 @@
   "stats": {
     "subscribers": 544,
     "views": 101692,
-    "videos": 148,
-    "fetched_at": "2026-12-06T00:39:02.060792Z",
+    "videos": 149,
+    "fetched_at": "2026-12-06T02:02:04.333540Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
