@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:52:03.061200Z",
+  "generated_at": "2026-12-07T17:53:09.132994Z",
   "sources": [
     {
       "name": "Xataka",
@@ -22,11 +22,31 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "page": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "feed-tk17kc",
+      "title": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-07T17:00:29Z",
+      "author": "John Tones",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "China ha incluido los microdramas entre las industrias culturales que quiere desarrollar hasta 2030. Ahora exige, eso sí, que salgan muchos menos jefes millonarios y mandones. Menos jefazos - El regulador audiovisual chino, la NRTA, fijó el 1 de diciembre ocho líneas de actuación . Las plataformas deberán reducir las tramas de directivos dominantes, reencarnaciones, romances empalagosos y viajes en el tiempo, que tampoco podrán verse impulsados en recomendaciones ni búsquedas. También desaparecerán los microdramas los que exalten el dinero o la violencia, o difundan lo que Pekín llama ideas \"feudales\". Fiebre de bolsillo . Las series para móvil con episodios que suelen durar entre 60 y 90 segundos suman en China más de 800 millones de usuarios y en 2025 movieron más de 100.000 millones de yuanes (unos 13.800 millones de euros al cambio actual), según el regulador. Hongguo, la aplicación ",
+      "lead": "China ha incluido los microdramas entre las industrias culturales que quiere desarrollar hasta 2030. Ahora exige, eso sí, que salgan muchos menos jefes millonarios y mandones. Menos jefazos - El regulador audiovisual chino, la NRTA, fijó el 1 de diciembre ocho líneas de actuación . Las plataformas deberán reducir las tramas de directivos dominantes, reencarnaciones, romances empalagosos y viajes en el tiempo, que tampoco podrán verse impulsados en recomendaciones ni búsquedas. También desaparecerán los microdramas los que exalten el dinero o la violencia, o difundan lo que Pekín llama ideas \"feudales\". Fiebre de bolsillo . Las series para móvil con episodios que suelen durar entre 60 y 90 segundos suman en China más de 800 millones de usuarios y en 2025 movieron más de 100.000 millones de yuanes (unos 13.800 millones de euros al cambio actual), según el regulador. Hongguo, la aplicación ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/606926/img-20261205-wa0001/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-ih0d4g",
       "title": "Estos auriculares buenos, bonitos y muy baratos (29,99 euros) con descuento del 57% es el regalo perfecto para Navidad",
@@ -424,46 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/691539/satya-nadellla/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1u4kkyu",
-      "title": "Un ciberataque paraliza la red mundial de fábricas de LG que suministran baterías a Tesla, GM y Hyundai",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-07T08:51:00Z",
-      "author": "Javier Marquez",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Cuando pensamos en una fábrica de coches, es fácil que nos vengan a la cabeza enormes instalaciones en las que cientos de robots trabajan de manera coordinada. Pero detrás de cada vehículo hay también una red de proveedores repartidos por distintos países y una infraestructura informática que permite organizar buena parte de esa actividad. En la industria del coche eléctrico, donde las baterías son uno de los componentes fundamentales, esta interdependencia adquiere especial relevancia. Y nos deja ante una situación en la que un problema informático puede acabar teniendo consecuencias a miles de kilómetros de distancia. El último ejemplo de esta vulnerabilidad lo encontramos en LG Energy Solution, uno de los grandes fabricantes de baterías del mundo. La compañía surcoreana ha comunicado este lunes que suspendió la producción en todas sus plantas tras detectar un ciberataque externo duran",
-      "lead": "Cuando pensamos en una fábrica de coches, es fácil que nos vengan a la cabeza enormes instalaciones en las que cientos de robots trabajan de manera coordinada. Pero detrás de cada vehículo hay también una red de proveedores repartidos por distintos países y una infraestructura informática que permite organizar buena parte de esa actividad. En la industria del coche eléctrico, donde las baterías son uno de los componentes fundamentales, esta interdependencia adquiere especial relevancia. Y nos deja ante una situación en la que un problema informático puede acabar teniendo consecuencias a miles de kilómetros de distancia. El último ejemplo de esta vulnerabilidad lo encontramos en LG Energy Solution, uno de los grandes fabricantes de baterías del mundo. La compañía surcoreana ha comunicado este lunes que suspendió la producción en todas sus plantas tras detectar un ciberataque externo duran",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/73d06d/lges_lg-energy-solution-holland-in-michigan-in-usa-production-line_jpg_653kb/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-9x47ex",
-      "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-03T18:44:41Z",
-      "author": "No indicado por la fuente",
-      "sourceName": "BBC Mundo",
-      "sourceUrl": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-      "sourcePage": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
-      "read": 2,
-      "excerpt": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
-      "lead": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
-      "body": [],
-      "facts": [],
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50b4/live/9405fd20-ef3d-11f1-8877-c55f6d31b950.jpg",
       "video": "",
       "external": true
     }
