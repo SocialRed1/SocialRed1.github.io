@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:36:36.063377Z",
+  "generated_at": "2026-12-07T16:52:03.516689Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "qGpULV1mz4s",
+      "title": "Python en 1 minuto: decisiones con if y else 🐍 | Tu programa decide solo",
+      "date": "2026-12-07T16:16:00Z",
+      "url": "https://www.youtube.com/shorts/qGpULV1mz4s",
+      "thumbnail": "https://i2.ytimg.com/vi/qGpULV1mz4s/hqdefault.jpg"
+    },
     {
       "id": "ky9cQh3RNsM",
       "title": "Grace Hopper: la almirante que le enseñó a las computadoras a hablar inglés",
@@ -641,8 +648,8 @@
   "stats": {
     "subscribers": 548,
     "views": 102719,
-    "videos": 151,
-    "fetched_at": "2026-12-07T15:36:36.653514Z",
+    "videos": 152,
+    "fetched_at": "2026-12-07T16:52:03.922966Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
