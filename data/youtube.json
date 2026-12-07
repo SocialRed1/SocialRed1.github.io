@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:27:56.805777Z",
+  "generated_at": "2026-12-07T22:30:31.569193Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,48 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "etdWiIE_vbQ",
+      "title": "🚀 Aprende Desarrollo Web desde CERO | Cap. 10: PROYECTO FINAL ¡Crea tu Página Web Completa!",
+      "date": "2026-12-07T21:49:50Z",
+      "url": "https://www.youtube.com/watch?v=etdWiIE_vbQ",
+      "thumbnail": "https://i2.ytimg.com/vi/etdWiIE_vbQ/hqdefault.jpg"
+    },
+    {
+      "id": "v41E_Cl6P0E",
+      "title": "⚡ Aprende JavaScript desde CERO | Cap. 9: Funciones y Eventos DOM ¡Dale Vida a tu Página Web!",
+      "date": "2026-12-07T21:46:54Z",
+      "url": "https://www.youtube.com/watch?v=v41E_Cl6P0E",
+      "thumbnail": "https://i3.ytimg.com/vi/v41E_Cl6P0E/hqdefault.jpg"
+    },
+    {
+      "id": "6HwAr5_Zna4",
+      "title": "🔥 Aprende JavaScript desde CERO | Cap. 8: Condicionales y Bucles ¡Domina la Lógica de Programación!",
+      "date": "2026-12-07T21:39:28Z",
+      "url": "https://www.youtube.com/watch?v=6HwAr5_Zna4",
+      "thumbnail": "https://i3.ytimg.com/vi/6HwAr5_Zna4/hqdefault.jpg"
+    },
+    {
+      "id": "E6sAIgIY-7Q",
+      "title": "⚡ Aprende JavaScript desde CERO | Cap. 7: Variables y Tipos de Datos Explicados Fácil",
+      "date": "2026-12-07T21:37:04Z",
+      "url": "https://www.youtube.com/watch?v=E6sAIgIY-7Q",
+      "thumbnail": "https://i2.ytimg.com/vi/E6sAIgIY-7Q/hqdefault.jpg"
+    },
+    {
+      "id": "dujcc_EkkBg",
+      "title": "📝 Aprende HTML desde CERO | Cap. 6: Formularios y Tablas ¡Crea Páginas Web Interactivas!",
+      "date": "2026-12-07T21:33:44Z",
+      "url": "https://www.youtube.com/watch?v=dujcc_EkkBg",
+      "thumbnail": "https://i1.ytimg.com/vi/dujcc_EkkBg/hqdefault.jpg"
+    },
+    {
+      "id": "W9yJMHxrOu0",
+      "title": "📦 Aprende CSS desde CERO | Cap. 5: Modelo de Cajas, Flexbox y Diseño Responsive",
+      "date": "2026-12-07T21:29:19Z",
+      "url": "https://www.youtube.com/watch?v=W9yJMHxrOu0",
+      "thumbnail": "https://i4.ytimg.com/vi/W9yJMHxrOu0/hqdefault.jpg"
+    },
     {
       "id": "STtZpUTms6A",
       "title": "🎨 Aprende CSS desde CERO | Cap. 4: Colores, Fuentes y Estilos para Diseñar tu Página Web",
@@ -664,20 +706,13 @@
       "date": "2026-08-22T16:00:29Z",
       "url": "https://www.youtube.com/watch?v=JbeUBrY71G4",
       "thumbnail": "https://i3.ytimg.com/vi/JbeUBrY71G4/hqdefault.jpg"
-    },
-    {
-      "id": "K9UyWvAj63U",
-      "title": "🔥 INSTALA WINDOWS 11 EN CUALQUIER MAC | Guía Fácil y Completa 🍎",
-      "date": "2026-08-18T17:00:09Z",
-      "url": "https://www.youtube.com/watch?v=K9UyWvAj63U",
-      "thumbnail": "https://i4.ytimg.com/vi/K9UyWvAj63U/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 549,
+    "subscribers": 550,
     "views": 103057,
-    "videos": 156,
-    "fetched_at": "2026-12-07T21:27:57.283819Z",
+    "videos": 162,
+    "fetched_at": "2026-12-07T22:30:32.180181Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
