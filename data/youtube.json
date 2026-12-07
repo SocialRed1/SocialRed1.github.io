@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:24:47.640120Z",
+  "generated_at": "2026-12-07T21:27:56.805777Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,34 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "STtZpUTms6A",
+      "title": "🎨 Aprende CSS desde CERO | Cap. 4: Colores, Fuentes y Estilos para Diseñar tu Página Web",
+      "date": "2026-12-07T21:26:16Z",
+      "url": "https://www.youtube.com/watch?v=STtZpUTms6A",
+      "thumbnail": "https://i4.ytimg.com/vi/STtZpUTms6A/hqdefault.jpg"
+    },
+    {
+      "id": "cCagW0ijzLE",
+      "title": "🌐 Aprende HTML desde CERO | Cap. 3: Enlaces, Imágenes y Multimedia en tu Página Web",
+      "date": "2026-12-07T21:07:44Z",
+      "url": "https://www.youtube.com/watch?v=cCagW0ijzLE",
+      "thumbnail": "https://i4.ytimg.com/vi/cCagW0ijzLE/hqdefault.jpg"
+    },
+    {
+      "id": "0bNo191Te8Y",
+      "title": "🌐 Aprende HTML desde CERO | Cap. 2: Etiquetas, Títulos, Párrafos y Listas ¡Paso a Paso!",
+      "date": "2026-12-07T20:51:07Z",
+      "url": "https://www.youtube.com/watch?v=0bNo191Te8Y",
+      "thumbnail": "https://i1.ytimg.com/vi/0bNo191Te8Y/hqdefault.jpg"
+    },
+    {
+      "id": "2v4AQdrc0CE",
+      "title": "🌐 Aprende HTML desde CERO | Cap. 1: Instala WebStorm y Crea tu Primera Página en HTML, CSS y JS",
+      "date": "2026-12-07T20:39:54Z",
+      "url": "https://www.youtube.com/watch?v=2v4AQdrc0CE",
+      "thumbnail": "https://i3.ytimg.com/vi/2v4AQdrc0CE/hqdefault.jpg"
+    },
     {
       "id": "qGpULV1mz4s",
       "title": "Python en 1 minuto: decisiones con if y else 🐍 | Tu programa decide solo",
@@ -648,8 +676,8 @@
   "stats": {
     "subscribers": 549,
     "views": 103057,
-    "videos": 152,
-    "fetched_at": "2026-12-07T20:24:49.813531Z",
+    "videos": 156,
+    "fetched_at": "2026-12-07T21:27:57.283819Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
