@@ -87,7 +87,7 @@ SR.comprasView = function (query = {}) {
         <div class="catalog-tools">
           <label class="search-pill">${SR.icon('search')}<input id="shopSearch" type="search" placeholder="Buscar productos…" autocomplete="off"></label>
           <select id="shopSort" class="select" aria-label="Ordenar productos">
-            <option value="rel">Recomendados</option>
+            <option value="rel">Más recientes</option>
             <option value="cheap">Menor precio</option>
             <option value="exp">Mayor precio</option>
             <option value="az">A – Z</option>
@@ -143,6 +143,12 @@ SR.comprasView = function (query = {}) {
         if (sort.value === 'cheap') list.sort((a, b) => a.price - b.price);
         if (sort.value === 'exp') list.sort((a, b) => b.price - a.price);
         if (sort.value === 'az') list.sort((a, b) => a.name.localeCompare(b.name, 'es'));
+        // Orden por defecto: lo más reciente primero. Los productos
+        // nuevos se agregan al FINAL de SR.ITEMS.compras, así que la
+        // lista se invierte para que lo nuevo quede arriba y lo viejo
+        // vaya bajando (regla de SaId, 2026-12-07). Los otros órdenes
+        // (precio, A–Z) no se invierten.
+        if (sort.value === 'rel') list.reverse();
         // Estado "Muy pronto" solo cuando no hay ningún producto
         // publicado todavía; con productos, el vacío es por filtros.
         empty.hidden = products.length > 0;
