@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:53:36.717287Z",
+  "generated_at": "2026-12-07T20:24:46.178069Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-104xj02",
+      "title": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-07T19:00:24Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Si algo estamos viendo en los últimos años es que el interés por reducir el consumo de combustible de los grandes barcos ha vuelto a poner el viento sobre la mesa. No se trata de recuperar los veleros de hace dos siglos, sino de aprovechar los recursos de los que dispone la ingeniería actual para incorporar la energía eólica a embarcaciones con motores convencionales. El resultado son soluciones que desafían nuestra idea de lo que es una vela y que, en algunos casos, recuperan conceptos que los ingenieros ya exploraban hace cien años. Basta con echar un vistazo al Spirit of Toulouse, un buque entregado el pasado 4 de diciembre en Shanghái , para entender hasta qué punto ha cambiado el aspecto de las velas. Construido por un astillero de la corporación naval china CSSC, tiene unos 169 metros de eslora y 23,32 metros de manga. Sobre su cubierta se alzan seis estructuras cilíndricas de 35 m",
+      "lead": "Si algo estamos viendo en los últimos años es que el interés por reducir el consumo de combustible de los grandes barcos ha vuelto a poner el viento sobre la mesa. No se trata de recuperar los veleros de hace dos siglos, sino de aprovechar los recursos de los que dispone la ingeniería actual para incorporar la energía eólica a embarcaciones con motores convencionales. El resultado son soluciones que desafían nuestra idea de lo que es una vela y que, en algunos casos, recuperan conceptos que los ingenieros ya exploraban hace cien años. Basta con echar un vistazo al Spirit of Toulouse, un buque entregado el pasado 4 de diciembre en Shanghái , para entender hasta qué punto ha cambiado el aspecto de las velas. Construido por un astillero de la corporación naval china CSSC, tiene unos 169 metros de eslora y 23,32 metros de manga. Sobre su cubierta se alzan seis estructuras cilíndricas de 35 m",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/9b6230/spirit-of-toulouse/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-161rmfr",
       "title": "Aldi trae, el miércoles 9 de diciembre, una mochila de cabina de 27,5 litros por 14,99 euros pensada para viajar sin facturar",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/56dc77/gabriel-weyand-pppucaudt5q-unsplash/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-144av5g",
-      "title": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-07T11:00:00Z",
-      "author": "Rubén Andrés",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios . En su entrevista con la periodista Ina Fried, Gates explicó que le preocupa lo que la IA ya permite hacer a quien quiere causar daño. \"Esto es, con diferencia, lo más peligroso que ha inventado la humanidad\", aseguraba el cofundador de Microsoft en su intervención. Un umbral que ya se ha cruzado . Gates explicó el motivo en el cambio de tono de sus últimas declaraciones: \"Mis preocupaciones son bastante extremas por el daño que se puede hacer en el terreno cibernético y biológico\". Según el millonario, los modelos de IA han cruzado el umbral de peligro en el último año, y la reacción política que esperaba no ha llegado. \"Siempre se había dicho que, cuando tuviéramos un modelo c",
-      "lead": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios . En su entrevista con la periodista Ina Fried, Gates explicó que le preocupa lo que la IA ya permite hacer a quien quiere causar daño. \"Esto es, con diferencia, lo más peligroso que ha inventado la humanidad\", aseguraba el cofundador de Microsoft en su intervención. Un umbral que ya se ha cruzado . Gates explicó el motivo en el cambio de tono de sus últimas declaraciones: \"Mis preocupaciones son bastante extremas por el daño que se puede hacer en el terreno cibernético y biológico\". Según el millonario, los modelos de IA han cruzado el umbral de peligro en el último año, y la reacción política que esperaba no ha llegado. \"Siempre se había dicho que, cuando tuviéramos un modelo c",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/0c1b38/bill-gates/1024_2000.jpeg",
       "video": "",
       "external": true
     },
