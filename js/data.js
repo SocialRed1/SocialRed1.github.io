@@ -214,10 +214,10 @@ SR.ITEMS = {
   compras: [
     { id: 'nintendo-switch-2', name: 'Nintendo Switch 2', tagline: 'La consola que todos quieren', desc: 'La nueva consola de Nintendo: pantalla de 7.9 pulgadas, 4K en el dock, 256 GB y los Joy-Con 2.', price: 499.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3GWXLTS?tag=socialred01-20', image: 'assets/compras/switch2.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'consola', 'gaming'] },
     { id: 'dualsense-ps5-blanco', name: 'Control DualSense PS5 (blanco)', tagline: 'El control de PS5 en oferta', desc: 'Control oficial de PS5 con gatillos adaptativos y vibración háptica, ideal para estrenar GTA VI.', price: 54.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CQKLS4RP?tag=socialred01-20', image: 'assets/compras/dualsense.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control'], rating: 4.6 },
-    { id: 'apple-airpods-4', name: 'Apple AirPods 4', tagline: 'Sonido Apple sin cables', desc: 'Audífonos inalámbricos de Apple con audio espacial y estuche USB-C, perfectos para el día a día.', price: 89.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DGHMNQ5Z?tag=socialred01-20', image: 'assets/compras/airpods4.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'bluetooth'] },
+    { id: 'apple-airpods-4', name: 'Apple AirPods 4', tagline: 'Sonido Apple sin cables', desc: 'Audífonos inalámbricos de Apple con audio espacial y estuche USB-C, perfectos para el día a día.', price: 99.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DGHMNQ5Z?tag=socialred01-20', image: 'assets/compras/airpods4.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'bluetooth'] },
     { id: 'jbl-flip-6', name: 'Bocina JBL Flip 6 (negra)', tagline: 'Bocina potente para llevar', desc: 'Bocina Bluetooth resistente al agua con 12 horas de batería y graves que se sienten.', price: 89.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B09GJVTRNZ?tag=socialred01-20', image: 'assets/compras/jbl-flip6.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
-    { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 19.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
-    { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 22.77, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
+    { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 59.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
+    { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 29.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
     { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
     { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 44.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
@@ -532,7 +532,37 @@ SR.ITEMS = {
   // 6 dic; CNN "desde $52"; knowledgelib $52.24 el 5 dic 15:25 UTC) —
   // sin cambio. El $54 de DealNews (4 dic) no era la variante grafito.
     { id: 'samsung-9100-pro-1tb', name: 'SSD Samsung 9100 PRO 1 TB', tagline: 'Velocidad PCIe 5.0 al máximo', desc: 'SSD NVMe PCIe 5.0 de 1 TB con lecturas de hasta 14,700 MB/s, ideal para PC gamer de última generación y trabajo pesado.', price: 229.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0DX2G349M?tag=socialred01-20', image: 'assets/compras/samsung-9100-pro-1tb.jpg', hue: 200, icon: 'cpu', tags: ['samsung', 'ssd', 'almacenamiento', 'pcie-5'], rating: 4.7 },
-    { id: 'beats-solo-4-negro-mate', name: 'Audífonos Beats Solo 4 (negro mate)', tagline: '50 horas de batería, mitad de precio', desc: 'Audífonos inalámbricos on-ear de Beats con hasta 50 horas de batería, audio espacial y USB-C para escuchar con o sin cable.', price: 99.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0CZPLV566?tag=socialred01-20', image: 'assets/compras/beats-solo-4-negro-mate.jpg', hue: 220, icon: 'play', tags: ['beats', 'audifonos', 'bluetooth'], rating: 4.6 }
+    { id: 'beats-solo-4-negro-mate', name: 'Audífonos Beats Solo 4 (negro mate)', tagline: '50 horas de batería, mitad de precio', desc: 'Audífonos inalámbricos on-ear de Beats con hasta 50 horas de batería, audio espacial y USB-C para escuchar con o sin cable.', price: 99.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0CZPLV566?tag=socialred01-20', image: 'assets/compras/beats-solo-4-negro-mate.jpg', hue: 220, icon: 'play', tags: ['beats', 'audifonos', 'bluetooth'], rating: 4.6 },
+  // 7 dic 2026: +2 productos (Mouse Logitech G203 LIGHTSYNC negro
+  // $17.99, ASIN B07YN82X3B, verificado HOY: radarofproducts catálogo
+  // 7 dic, $18 en Amazon; corroborado por gearedgaming $17.99
+  // (precio en vivo, rastreo 6 dic) y por el espejo de la ficha de
+  // Amazon del 2 dic: $17.99, en stock, vendido por Amazon.com.
+  // Rating 4.6 real (19,598 reseñas, ficha de Amazon). Ojo: los
+  // $19.99 que citan varias fuentes son de otros colores (azul, lila,
+  // blanco); el negro es $17.99. Teclado Logitech G413 SE $49.99,
+  // ASIN B08Z6X4NK3, verificado HOY con smartvaluelab.co: lectura
+  // 7 dic 12:02 AM UTC, InStock, mínimo en 89 días; rating 4.5 real
+  // (1,709 reseñas); corroborado por saneprice $49.99 el 6 dic y
+  // pickoryx $49.99 el 6 dic. Imágenes locales: la del G203 es foto
+  // oficial de tienda (Maximus, pieza 910-005793, convertida de WebP
+  // a JPEG); la del G413 SE es la foto oficial de Amazon
+  // (m.media-amazon.com, variante _AC_SY1000_). MANTENIMIENTO:
+  // AirPods 4 $89.00 → $99.00 (la oferta de $89 ya no está disponible
+  // según pickoryx, revisado hoy; la lectura en vivo de Amazon es
+  // $99, vendido por Amazon.com, en stock; corroborado por varias
+  // fuentes: era precio de Cyber Monday). Fire TV Stick 4K $19.99 →
+  // $59.99 (basketprice, verificado 6 dic 6:51 PM ET, vendido por
+  // Amazon.com, en stock; la oferta de $19.99 era de Cyber Monday y
+  // terminó). Anker 735 $22.77 → $29.99 (pickoryx HOY 7 dic 5:52 AM
+  // PST, en stock; corroborado por saneprice 4 dic y anker.com
+  // $29.99; los $22.77 eran el mínimo de Black Friday). Sin cambio:
+  // DualSense blanco $54.00 (technobezz 6 dic cita $54.99, sin
+  // lectura de rastreador de HOY que lo confirme: se vigila) y
+  // Switch 2 $499.00 (sin lectura de HOY del listado base; la oferta
+  // del bundle a $499.99 terminó el 5 dic).
+    { id: 'logitech-g203-lightsync-negro', name: 'Mouse Logitech G203 LIGHTSYNC (negro)', tagline: 'El mouse gamer por menos de $18', desc: 'Mouse gamer con cable, sensor de 8,000 DPI, RGB LIGHTSYNC, 6 botones programables y memoria integrada para tus perfiles.', price: 17.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07YN82X3B?tag=socialred01-20', image: 'assets/compras/logitech-g203-lightsync-negro.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'rgb'], rating: 4.6 },
+    { id: 'logitech-g413-se', name: 'Teclado Logitech G413 SE', tagline: 'Teclado mecánico por menos de $50', desc: 'Teclado mecánico de tamaño completo con switches táctiles GX Brown, teclas PBT de doble inyección y placa superior de aluminio cepillado.', price: 49.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B08Z6X4NK3?tag=socialred01-20', image: 'assets/compras/logitech-g413-se.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'gaming', 'mecanico'], rating: 4.5 }
   ]
 };
 
