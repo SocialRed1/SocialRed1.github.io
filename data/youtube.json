@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:39:16.437347Z",
+  "generated_at": "2026-12-07T02:09:14.042964Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "ky9cQh3RNsM",
+      "title": "Grace Hopper: la almirante que le enseñó a las computadoras a hablar inglés",
+      "date": "2026-12-07T01:24:01Z",
+      "url": "https://www.youtube.com/shorts/ky9cQh3RNsM",
+      "thumbnail": "https://i4.ytimg.com/vi/ky9cQh3RNsM/hqdefault.jpg"
+    },
     {
       "id": "-VRZk7Sa-Ro",
       "title": "JavaScript en 1 minuto: arreglos con push",
@@ -634,8 +641,8 @@
   "stats": {
     "subscribers": 546,
     "views": 102339,
-    "videos": 150,
-    "fetched_at": "2026-12-07T00:39:17.023004Z",
+    "videos": 151,
+    "fetched_at": "2026-12-07T02:09:14.604992Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
