@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:46:29.116821Z",
+  "generated_at": "2026-12-07T05:58:15.313361Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1bsv68u",
+      "title": "Novedad en Lidl: ya disponible (por 11,99 euros) este calefactor cerámico compacto de bajo consumo que no dispara la factura de la luz",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-07T05:46:19Z",
+      "author": "Carlos Castillo",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/seleccion/novedad-lidl-disponible-11-99-euros-este-calefactor-ceramico-compacto-consumo-que-no-dispara-factura-luz",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "El frío ha llegado para quedarse y, como sucede cada otoño e invierno, toca echar un vistazo al mercado en busca de soluciones de calefacción . A poder ser, económicas y de bajo consumo que no disparen la factura de la luz. Y en este terreno, Lidl lanzó el pasado viernes 4 de diciembre un calefactor cerámico muy barato y bastante eficiente, comparando con la mayoría de modelos: ya disponible por sólo 11,99 euros . Amazon Basics Calefactor de cerámica 1800 W Hoy en Amazon — 17,93 € El precio podría variar. Obtenemos comisión por estos enlaces En caso de no llegar a tiempo a tiendas Lidl u online antes de que se agote, en Amazon encontramos una estupenda alternativa (algo más cara pero también más potente): el calefactor cerámico de Amazon Basics , que alcanza los 1.800 W y sale por 17,93 euros . Disponible en dos colores y con doble nivel de calefacción Uno de los últimos folletos de Lidl",
+      "lead": "El frío ha llegado para quedarse y, como sucede cada otoño e invierno, toca echar un vistazo al mercado en busca de soluciones de calefacción . A poder ser, económicas y de bajo consumo que no disparen la factura de la luz. Y en este terreno, Lidl lanzó el pasado viernes 4 de diciembre un calefactor cerámico muy barato y bastante eficiente, comparando con la mayoría de modelos: ya disponible por sólo 11,99 euros . Amazon Basics Calefactor de cerámica 1800 W Hoy en Amazon — 17,93 € El precio podría variar. Obtenemos comisión por estos enlaces En caso de no llegar a tiempo a tiendas Lidl u online antes de que se agote, en Amazon encontramos una estupenda alternativa (algo más cara pero también más potente): el calefactor cerámico de Amazon Basics , que alcanza los 1.800 W y sale por 17,93 euros . Disponible en dos colores y con doble nivel de calefacción Uno de los últimos folletos de Lidl",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/449927/novedad-lidl-calefaccion/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-14l9ceu",
       "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/b1f855/xataka-opinion-openai-mala-pinta-vaca/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1a0l5sh",
-      "title": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-06T10:30:25Z",
-      "author": "Eva R. de Luis",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de Europa. Solo tiene un pequeño, pequeñísimo problema: apenas tiene asegurado el 17,6% de la conexión eléctrica que necesita. Las cuentas de la lechera . El plan contempla 30 edificios, 2,1 GW de potencia informática y como puede leerse en las memorias técnicas del tercer PIGA (Plan de Consolidación de la Región AWS en Aragón), con los centros de datos de esta última hornada funcionando a pleno rendimiento, para 2032 consumirán aproximadamente 15.533,22 GWh de electricidad al año, considerando esos tres campus de San Mateo de Gállego, de La Puebla de Híjar y Huesca. Esto equivale a una potencia continua de 1.773 MW",
-      "lead": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de Europa. Solo tiene un pequeño, pequeñísimo problema: apenas tiene asegurado el 17,6% de la conexión eléctrica que necesita. Las cuentas de la lechera . El plan contempla 30 edificios, 2,1 GW de potencia informática y como puede leerse en las memorias técnicas del tercer PIGA (Plan de Consolidación de la Región AWS en Aragón), con los centros de datos de esta última hornada funcionando a pleno rendimiento, para 2032 consumirán aproximadamente 15.533,22 GWh de electricidad al año, considerando esos tres campus de San Mateo de Gállego, de La Puebla de Híjar y Huesca. Esto equivale a una potencia continua de 1.773 MW",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/162181/centro-/1024_2000.jpeg",
       "video": "",
       "external": true
     },
