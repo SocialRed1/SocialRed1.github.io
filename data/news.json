@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:43:15.240174Z",
+  "generated_at": "2026-12-08T22:45:38.506125Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-x67gb9",
+      "title": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-08T21:40:01Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o incluso meses para poder utilizarlo. Lo hemos visto con Apple y también con OpenAI , aunque las circunstancias de cada lanzamiento son diferentes. Esta vez ha sido el turno de Meta, que desde septiembre ofrece en Estados Unidos un producto con el que quiere cambiar la forma en la que utilizamos la inteligencia artificial en nuestro día a día. Ahora también podemos acceder a él desde España. Se llama Muse y está disponible en la Unión Europea desde el 7 de diciembre . Meta lo define como un agente personal de inteligencia artificial, una categoría de productos que conviene distinguir de los chatbots que llevamos años utilizando. La diferencia está en lo que sucede después de enviar una petición:",
+      "lead": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o incluso meses para poder utilizarlo. Lo hemos visto con Apple y también con OpenAI , aunque las circunstancias de cada lanzamiento son diferentes. Esta vez ha sido el turno de Meta, que desde septiembre ofrece en Estados Unidos un producto con el que quiere cambiar la forma en la que utilizamos la inteligencia artificial en nuestro día a día. Ahora también podemos acceder a él desde España. Se llama Muse y está disponible en la Unión Europea desde el 7 de diciembre . Meta lo define como un agente personal de inteligencia artificial, una categoría de productos que conviene distinguir de los chatbots que llevamos años utilizando. La diferencia está en lo que sucede después de enviar una petición:",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/c719a6/muse/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1r9041b",
       "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/d936e5/rayneo-gt/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-18yrqu1",
-      "title": "A la pregunta de si la mítica sobrasada de Mallorca es saludable o no, los científicos tienen ya una respuesta",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-08T12:00:30Z",
-      "author": "Isra Fdez",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/magnet/a-pregunta-mitica-sobrasada-mallorca-saludable-no-cientificos-tienen-respuesta",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "\"Sobrasada\" y \"saludable\" no suelen ir de la mano ni compartir frase. Pero la historia, la de la receta original al menos, tiene más matices de los que sugiere su fama. Un proyecto en Porreres, municipio del centro-sur de Mallorca, lo está midiendo con números. La ciencia tiene algo que decir. Qué ha pasado El 18 de noviembre, la asociación 'Mallorca fa 70 anys' celebró sus primeras matances en Can Not, en Porreres . El biólogo Francisco Mir, del Centre Balear de Biologia Aplicada, recogió muestras de la pasta fresca. Fueron seis cerdos: tres de porc negre y tres cruzados . El objetivo es un perfil lipídico: cuánta grasa saturada e insaturada hay y cómo influyen raza, alimentación y elaboración. La recuperación de la sobrasada de hace 70 años no es el único proyecto que intenta averiguar qué hace especial al embutido mallorquín. Qué se prueba La dieta. Cebada, garbanzos, habas e higos, q",
-      "lead": "\"Sobrasada\" y \"saludable\" no suelen ir de la mano ni compartir frase. Pero la historia, la de la receta original al menos, tiene más matices de los que sugiere su fama. Un proyecto en Porreres, municipio del centro-sur de Mallorca, lo está midiendo con números. La ciencia tiene algo que decir. Qué ha pasado El 18 de noviembre, la asociación 'Mallorca fa 70 anys' celebró sus primeras matances en Can Not, en Porreres . El biólogo Francisco Mir, del Centre Balear de Biologia Aplicada, recogió muestras de la pasta fresca. Fueron seis cerdos: tres de porc negre y tres cruzados . El objetivo es un perfil lipídico: cuánta grasa saturada e insaturada hay y cómo influyen raza, alimentación y elaboración. La recuperación de la sobrasada de hace 70 años no es el único proyecto que intenta averiguar qué hace especial al embutido mallorquín. Qué se prueba La dieta. Cebada, garbanzos, habas e higos, q",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/625cb8/ciencia/1024_2000.jpeg",
       "video": "",
       "external": true
     },
