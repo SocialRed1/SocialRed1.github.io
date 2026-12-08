@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:47:54.422900Z",
+  "generated_at": "2026-12-08T02:14:03.378524Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "DodEFs0RogQ",
+      "title": "Alan Turing: el padre de la computación que descifró Enigma",
+      "date": "2026-12-08T01:17:39Z",
+      "url": "https://www.youtube.com/shorts/DodEFs0RogQ",
+      "thumbnail": "https://i1.ytimg.com/vi/DodEFs0RogQ/hqdefault.jpg"
+    },
     {
       "id": "etdWiIE_vbQ",
       "title": "🚀 Aprende Desarrollo Web desde CERO | Cap. 10: PROYECTO FINAL ¡Crea tu Página Web Completa!",
@@ -699,20 +706,13 @@
       "date": "2026-08-22T19:44:26Z",
       "url": "https://www.youtube.com/shorts/aSKeb2wlVlo",
       "thumbnail": "https://i2.ytimg.com/vi/aSKeb2wlVlo/hqdefault.jpg"
-    },
-    {
-      "id": "JbeUBrY71G4",
-      "title": "🎬 CapCut para Windows 11 ¡DESCARGA OFICIAL! 💻 | Instalar Paso a Paso 🚀",
-      "date": "2026-08-22T16:00:29Z",
-      "url": "https://www.youtube.com/watch?v=JbeUBrY71G4",
-      "thumbnail": "https://i3.ytimg.com/vi/JbeUBrY71G4/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 551,
     "views": 103057,
-    "videos": 162,
-    "fetched_at": "2026-12-08T00:47:54.836211Z",
+    "videos": 163,
+    "fetched_at": "2026-12-08T02:14:04.014397Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
