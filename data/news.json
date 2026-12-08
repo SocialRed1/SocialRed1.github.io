@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:44:41.004956Z",
+  "generated_at": "2026-12-08T19:55:41.798823Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-12qzcfs",
+      "title": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-08T19:02:19Z",
+      "author": "Marcos Yasif",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo parecido debió ocurrir con la llegada del siglo XXI a Kiruna, una de las ciudades más al norte de Suecia , donde sus cerca de 18.000 habitantes llevan años protagonizando una mudanza urbana prácticamente sin precedentes en Europa. Corría el año 2004 cuando desde Luossavaara-Kiirunavaara AB (LKAB), la empresa encargada de operar el que está considerado hoy el yacimiento subterráneo de hierro más grande y moderno del mundo , advirtió de que profundizar las excavaciones provocaría grietas y deformaciones en el terreno bajo los edificios. Había que parar de cavar, pero, al mismo tiempo, Kiruna necesitaba su mina, era su principal fuente de ingresos y le daba empleo a 1.000 personas, por lo que movier",
+      "lead": "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo parecido debió ocurrir con la llegada del siglo XXI a Kiruna, una de las ciudades más al norte de Suecia , donde sus cerca de 18.000 habitantes llevan años protagonizando una mudanza urbana prácticamente sin precedentes en Europa. Corría el año 2004 cuando desde Luossavaara-Kiirunavaara AB (LKAB), la empresa encargada de operar el que está considerado hoy el yacimiento subterráneo de hierro más grande y moderno del mundo , advirtió de que profundizar las excavaciones provocaría grietas y deformaciones en el terreno bajo los edificios. Había que parar de cavar, pero, al mismo tiempo, Kiruna necesitaba su mina, era su principal fuente de ingresos y le daba empleo a 1.000 personas, por lo que movier",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/0da3e9/en-2016-suecia-traslado-toda-una-ciudad-en-lugar-de-cerrar-su-mina.-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-de-distancia/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-rm5ec8",
       "title": "Lidl trae el 11 de diciembre la solución para iluminar caminos y jardines sin enchufes ni obras por menos de 10 euros",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/50912c/lidl/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-412zh0",
-      "title": "Movistar, Vodafone y Orange suben precios en 2027: este mes es crucial para no pagar más en enero",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-08T11:30:24Z",
-      "author": "Laura Sacristán",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-orange-suben-precios-2027-este-mes-crucial-para-no-pagar-enero",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Como cada año por estas fechas, los tres operadores principales del país están avisando a sus clientes de la actualización de tarifas al alza que llevarán a cabo en enero. Se avecina, por tanto, una nueva subida generalizada de precios en las próximas semanas. Tanto en el caso de Movistar como en el de Orange y en el de Vodafone , la subida media que se aplicará es inferior al IPC e inferior a la que aplicaron, respectivamente, el año pasado . Lo que tendrás que pagar de más dependerá de lo que tengas contratado, pero por lo general, los clientes con televisión serán los más perjudicados. Si tienes alguna promoción vigente en cualquiera de ellos, mantendrás el descuento hasta que termine. Pero si no es así, tienes aún unas semanas para mover ficha y no pagar más a partir de enero. Imagen: Movistar 3,90 euros más de media en Movistar. La oferta comercial de Movistar para particulares sufr",
-      "lead": "Como cada año por estas fechas, los tres operadores principales del país están avisando a sus clientes de la actualización de tarifas al alza que llevarán a cabo en enero. Se avecina, por tanto, una nueva subida generalizada de precios en las próximas semanas. Tanto en el caso de Movistar como en el de Orange y en el de Vodafone , la subida media que se aplicará es inferior al IPC e inferior a la que aplicaron, respectivamente, el año pasado . Lo que tendrás que pagar de más dependerá de lo que tengas contratado, pero por lo general, los clientes con televisión serán los más perjudicados. Si tienes alguna promoción vigente en cualquiera de ellos, mantendrás el descuento hasta que termine. Pero si no es así, tienes aún unas semanas para mover ficha y no pagar más a partir de enero. Imagen: Movistar 3,90 euros más de media en Movistar. La oferta comercial de Movistar para particulares sufr",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/0562e6/vodafone-orange-movistar-02/1024_2000.jpeg",
       "video": "",
       "external": true
     },
