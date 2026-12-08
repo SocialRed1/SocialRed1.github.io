@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:55:41.798823Z",
+  "generated_at": "2026-12-08T20:42:59.004422Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1r9041b",
+      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-08T20:00:26Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Cuando ChatGPT llegó al público en noviembre de 2022 , era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector , cómo las compañías tecnológicas reorganizaban sus prioridades y cómo la capacidad de cómputo adquiría una importancia estratégica. Pero, mientras se sucedían los avances, también hemos escuchado advertencias de investigadores y directivos sobre los riesgos de esta tecnología . Ahora, el debate empieza a centrarse en dónde debemos poner los límites. Microsoft ha dado este martes un paso más en esa dirección. Brad Smith, presidente y vicepresidente del consejo de administración de la compañía, ha presentado una propuesta de cinco puntos con la que insta al Congreso de Estados Unidos a aprobar una legislación bipartidista s",
+      "lead": "Cuando ChatGPT llegó al público en noviembre de 2022 , era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector , cómo las compañías tecnológicas reorganizaban sus prioridades y cómo la capacidad de cómputo adquiría una importancia estratégica. Pero, mientras se sucedían los avances, también hemos escuchado advertencias de investigadores y directivos sobre los riesgos de esta tecnología . Ahora, el debate empieza a centrarse en dónde debemos poner los límites. Microsoft ha dado este martes un paso más en esa dirección. Brad Smith, presidente y vicepresidente del consejo de administración de la compañía, ha presentado una propuesta de cinco puntos con la que insta al Congreso de Estados Unidos a aprobar una legislación bipartidista s",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/f01526/2022_-_press_conferences_sz9_3996_-52473601822-/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-12qzcfs",
       "title": "En 2016, Suecia trasladó toda una ciudad en lugar de cerrar su mina. Literalmente, levantó sus edificios para colocarlos a tres kilómetros de distancia",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/625cb8/ciencia/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-ifbxn8",
-      "title": "Hoy en Lidl, por 44,99 euros, esta cafetera espresso para preparar hasta dos tazas de café",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-08T11:45:00Z",
-      "author": "Alberto García",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/lidl-esta-cafetera-espresso-para-preparar-dos-tazas-44-99-euros",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Hoy en día podemos encontrar precios muy atractivos en cafeteras. Si llevabas un tiempo pensando pasar de las cápsulas al café molido, Lidl tiene, desde ayer 7 de diciembre, la cafetera express Silvercrest por un precio de 44,99 euros . Además, está disponible tanto online como en tiendas físicas. Como alternativa, aunque se trata de una cafetera un poco más cara, la Cecotec Power Espresso 20 está ahora mismo disponible en Amazon por un precio de 59,90 euros . Ofrece 20 bares de presión, permite preparar dos tazas de café a la vez y cuenta con vaporizador para espumar leche. Cecotec Power Espresso 20 Hoy en Amazon — 59,90 € Cecotec — 59,90 € MediaMarkt — 59,90 € El precio podría variar. Obtenemos comisión por estos enlaces Una cafetera muy económica para utilizar café molido En cuanto a la cafetera Silvercrest que podemos encontrar en Lidl, ofrece una potencia de 1.100W y una presión en ",
-      "lead": "Hoy en día podemos encontrar precios muy atractivos en cafeteras. Si llevabas un tiempo pensando pasar de las cápsulas al café molido, Lidl tiene, desde ayer 7 de diciembre, la cafetera express Silvercrest por un precio de 44,99 euros . Además, está disponible tanto online como en tiendas físicas. Como alternativa, aunque se trata de una cafetera un poco más cara, la Cecotec Power Espresso 20 está ahora mismo disponible en Amazon por un precio de 59,90 euros . Ofrece 20 bares de presión, permite preparar dos tazas de café a la vez y cuenta con vaporizador para espumar leche. Cecotec Power Espresso 20 Hoy en Amazon — 59,90 € Cecotec — 59,90 € MediaMarkt — 59,90 € El precio podría variar. Obtenemos comisión por estos enlaces Una cafetera muy económica para utilizar café molido En cuanto a la cafetera Silvercrest que podemos encontrar en Lidl, ofrece una potencia de 1.100W y una presión en ",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/50912c/lidl/1024_2000.jpeg",
       "video": "",
       "external": true
     },
