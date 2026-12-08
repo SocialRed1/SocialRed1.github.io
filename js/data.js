@@ -218,7 +218,7 @@ SR.ITEMS = {
     { id: 'jbl-flip-6', name: 'Bocina JBL Flip 6 (negra)', tagline: 'Bocina potente para llevar', desc: 'Bocina Bluetooth resistente al agua con 12 horas de batería y graves que se sienten.', price: 89.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B09GJVTRNZ?tag=socialred01-20', image: 'assets/compras/jbl-flip6.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
     { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 59.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
     { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 29.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
-    { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
+    { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 37.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
     { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 44.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
     { id: 'steelseries-arctis-nova-5', name: 'Audífonos SteelSeries Arctis Nova 5', tagline: 'Inalámbrico para PC, PS5 y Switch', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth a la vez, 60 horas de batería y más de 100 presets de audio por juego.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D2YBQQ1P?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-5.jpg', hue: 210, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming'], rating: 4.2 },
@@ -562,7 +562,35 @@ SR.ITEMS = {
   // Switch 2 $499.00 (sin lectura de HOY del listado base; la oferta
   // del bundle a $499.99 terminó el 5 dic).
     { id: 'logitech-g203-lightsync-negro', name: 'Mouse Logitech G203 LIGHTSYNC (negro)', tagline: 'El mouse gamer por menos de $18', desc: 'Mouse gamer con cable, sensor de 8,000 DPI, RGB LIGHTSYNC, 6 botones programables y memoria integrada para tus perfiles.', price: 17.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07YN82X3B?tag=socialred01-20', image: 'assets/compras/logitech-g203-lightsync-negro.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'rgb'], rating: 4.6 },
-    { id: 'logitech-g413-se', name: 'Teclado Logitech G413 SE', tagline: 'Teclado mecánico por menos de $50', desc: 'Teclado mecánico de tamaño completo con switches táctiles GX Brown, teclas PBT de doble inyección y placa superior de aluminio cepillado.', price: 49.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B08Z6X4NK3?tag=socialred01-20', image: 'assets/compras/logitech-g413-se.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'gaming', 'mecanico'], rating: 4.5 }
+    { id: 'logitech-g413-se', name: 'Teclado Logitech G413 SE', tagline: 'Teclado mecánico por menos de $50', desc: 'Teclado mecánico de tamaño completo con switches táctiles GX Brown, teclas PBT de doble inyección y placa superior de aluminio cepillado.', price: 49.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B08Z6X4NK3?tag=socialred01-20', image: 'assets/compras/logitech-g413-se.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'gaming', 'mecanico'], rating: 4.5 },
+  // 8 dic 2026: +2 productos (Mouse Logitech MX Anywhere 3S grafito
+  // $69.99, ASIN B0BPY4ZQXG, verificado HOY con eyeontheprice:
+  // lectura 8 dic 6:07 AM ET, $69.99, vendido por Amazon.com, 22%
+  // bajo su precio de lista $89.99; corroborado por pickoryx $69.99
+  // (revisión 7 dic 11:59 PM PST) y saneprice $69.99 (5 dic).
+  // Rating 4.6 real (8,900 reseñas, ficha de Amazon vía Full Of
+  // Deals). Imagen local: foto oficial de Logitech (galería del
+  // producto, variante grafito, fondo compuesto a blanco).
+  // Cargador Anker Nano 30 W blanco $15.99, ASIN B0B2MM1W65,
+  // verificado HOY con pickoryx: revisión 8 dic 6:06 AM PST,
+  // $15.99, nuevo, en stock; corroborado por heyupnow $15.99
+  // (3 dic, vendido por AnkerDirect) y pricehistory.app $15.99
+  // (modelo A2147). Sin rating: el 4.8 de parseshelf es de otro
+  // ASIN (B0B2MLRF93). Imagen local: foto oficial de Amazon
+  // (m.media-amazon.com, variante blanca). Quedaron FUERA hoy:
+  // Roku Streaming Stick 4K (precio hoy $53.00-$53.82 según la
+  // fuente y vendido por tercero DirectSupplyClub, no por
+  // Amazon.com), JBL Charge 5 negro (saneprice 6 dic $124.95 de
+  // vendedor tercero vs $114.95 en SoundGuys: sin precio único
+  // verificado hoy) y SanDisk Extreme 1TB (varias variantes/ASIN
+  // con precios $214.99-$285.99, sin oferta clara de Amazon.com).
+  // MANTENIMIENTO: Logitech G502 HERO $29.99 → $37.99 (la oferta
+  // de Cyber Monday terminó; stierproducts lo verifica HOY 8 dic
+  // a $37.99 vendido por Amazon, corroborado por pickoryx 7 dic
+  // y specpicks 6 dic). Sin cambio: DualSense blanco $54.00
+  // (ipromocodes y dealnews hoy, Kotaku: de nuevo a $54).
+    { id: 'logitech-mx-anywhere-3s-grafito', name: 'Mouse Logitech MX Anywhere 3S (grafito)', tagline: 'El mouse compacto pro para llevar', desc: 'Mouse inalámbrico compacto con sensor 8K DPI, clics silenciosos, rueda MagSpeed y conexión a 3 dispositivos por Bluetooth.', price: 69.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BPY4ZQXG?tag=socialred01-20', image: 'assets/compras/logitech-mx-anywhere-3s-grafito.jpg', hue: 200, icon: 'game', tags: ['logitech', 'mouse', 'productividad', 'bluetooth'], rating: 4.6 },
+    { id: 'anker-nano-30w-blanco', name: 'Cargador Anker Nano 30 W (blanco)', tagline: 'Carga rápida en un cubo mini', desc: 'Cargador GaN de 30 W con USB-C y patas plegables, carga rápida para iPhone, Galaxy, iPad y MacBook Air.', price: 15.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0B2MM1W65?tag=socialred01-20', image: 'assets/compras/anker-nano-30w-blanco.jpg', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c', 'gan'] }
   ]
 };
 
