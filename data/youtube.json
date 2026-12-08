@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:29:15.462940Z",
+  "generated_at": "2026-12-08T16:35:55.101965Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "JNF0y7eMtJs",
+      "title": "Java en 1 minuto: el bucle while ☕ | Tu programa repite solo",
+      "date": "2026-12-08T16:10:01Z",
+      "url": "https://www.youtube.com/shorts/JNF0y7eMtJs",
+      "thumbnail": "https://i3.ytimg.com/vi/JNF0y7eMtJs/hqdefault.jpg"
+    },
     {
       "id": "DodEFs0RogQ",
       "title": "Alan Turing: el padre de la computación que descifró Enigma",
@@ -699,20 +706,13 @@
       "date": "2026-10-22T20:28:42Z",
       "url": "https://www.youtube.com/watch?v=PgVaJ9ETW3c",
       "thumbnail": "https://i1.ytimg.com/vi/PgVaJ9ETW3c/hqdefault.jpg"
-    },
-    {
-      "id": "aSKeb2wlVlo",
-      "title": "¿Te acuerdas del disquete? 💾La evolución #EvolucionDigital #Disquete #Nube #Shorts #CuriosidadesTech",
-      "date": "2026-08-22T19:44:26Z",
-      "url": "https://www.youtube.com/shorts/aSKeb2wlVlo",
-      "thumbnail": "https://i2.ytimg.com/vi/aSKeb2wlVlo/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 550,
+    "subscribers": 551,
     "views": 103344,
-    "videos": 161,
-    "fetched_at": "2026-12-08T15:29:16.136023Z",
+    "videos": 162,
+    "fetched_at": "2026-12-08T16:35:55.802397Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
