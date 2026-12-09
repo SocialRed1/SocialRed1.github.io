@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:53:39.607833Z",
+  "generated_at": "2026-12-09T02:15:18.818912Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "V9jEzVHfCIM",
+      "title": "El software que llevó al hombre a la Luna lo escribió una mujer 🚀",
+      "date": "2026-12-09T01:14:35Z",
+      "url": "https://www.youtube.com/shorts/V9jEzVHfCIM",
+      "thumbnail": "https://i3.ytimg.com/vi/V9jEzVHfCIM/hqdefault.jpg"
+    },
     {
       "id": "JNF0y7eMtJs",
       "title": "Java en 1 minuto: el bucle while ☕ | Tu programa repite solo",
@@ -699,20 +706,13 @@
       "date": "2026-10-27T21:07:48Z",
       "url": "https://www.youtube.com/watch?v=OIm7tGepIKs",
       "thumbnail": "https://i4.ytimg.com/vi/OIm7tGepIKs/hqdefault.jpg"
-    },
-    {
-      "id": "PgVaJ9ETW3c",
-      "title": "🚀 Cómo Descargar e Instalar Google Antigravity y Antigravity IDE en Windows 11 | Tutorial",
-      "date": "2026-10-22T20:28:42Z",
-      "url": "https://www.youtube.com/watch?v=PgVaJ9ETW3c",
-      "thumbnail": "https://i1.ytimg.com/vi/PgVaJ9ETW3c/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 552,
+    "subscribers": 553,
     "views": 103733,
-    "videos": 162,
-    "fetched_at": "2026-12-09T00:53:40.448661Z",
+    "videos": 163,
+    "fetched_at": "2026-12-09T02:15:19.372526Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
