@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:47:01.706112Z",
+  "generated_at": "2026-12-09T16:30:22.296425Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,55 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "_bCceq2OR3Q",
+      "title": "JavaScript en 1 minuto: map() 🚀 | Transforma un arreglo sin bucles",
+      "date": "2026-12-09T16:25:07Z",
+      "url": "https://www.youtube.com/shorts/_bCceq2OR3Q",
+      "thumbnail": "https://i4.ytimg.com/vi/_bCceq2OR3Q/hqdefault.jpg"
+    },
+    {
+      "id": "8mFdAiHfVCo",
+      "title": "🧠 Aprende EXCEL desde CERO | Cap. 6: Función SI, SI.CONJUNTO, Y y O ¡Aprende a Crear Condiciones!",
+      "date": "2026-12-09T16:15:32Z",
+      "url": "https://www.youtube.com/watch?v=8mFdAiHfVCo",
+      "thumbnail": "https://i1.ytimg.com/vi/8mFdAiHfVCo/hqdefault.jpg"
+    },
+    {
+      "id": "tmJaoqnby0E",
+      "title": "🎨 Aprende EXCEL desde CERO | Cap. 5: Formato Condicional y Tablas para Organizar tus Datos",
+      "date": "2026-12-09T16:00:19Z",
+      "url": "https://www.youtube.com/watch?v=tmJaoqnby0E",
+      "thumbnail": "https://i1.ytimg.com/vi/tmJaoqnby0E/hqdefault.jpg"
+    },
+    {
+      "id": "pNnHzfia7Qw",
+      "title": "⚙️ Aprende EXCEL desde CERO | Cap. 4: Referencias Relativas, Absolutas y Autocompletado Paso a Paso",
+      "date": "2026-12-09T15:45:35Z",
+      "url": "https://www.youtube.com/watch?v=pNnHzfia7Qw",
+      "thumbnail": "https://i1.ytimg.com/vi/pNnHzfia7Qw/hqdefault.jpg"
+    },
+    {
+      "id": "unFYnigLQ7U",
+      "title": "🧮 Aprende EXCEL desde CERO | Cap. 3: Domina las Fórmulas SUMA, PROMEDIO, MAX y MIN",
+      "date": "2026-12-09T15:30:29Z",
+      "url": "https://www.youtube.com/watch?v=unFYnigLQ7U",
+      "thumbnail": "https://i2.ytimg.com/vi/unFYnigLQ7U/hqdefault.jpg"
+    },
+    {
+      "id": "JqzM57c-4a4",
+      "title": "📝 Aprende EXCEL desde CERO | Cap. 2: Domina los Datos y el Formato de Números, Textos y Fechas",
+      "date": "2026-12-09T15:15:33Z",
+      "url": "https://www.youtube.com/watch?v=JqzM57c-4a4",
+      "thumbnail": "https://i3.ytimg.com/vi/JqzM57c-4a4/hqdefault.jpg"
+    },
+    {
+      "id": "Jh_yFm7H4c8",
+      "title": "📊 Aprende EXCEL desde CERO | Cap. 1: Conoce Excel y Crea tu Primera Hoja de Cálculo",
+      "date": "2026-12-09T15:00:13Z",
+      "url": "https://www.youtube.com/watch?v=Jh_yFm7H4c8",
+      "thumbnail": "https://i3.ytimg.com/vi/Jh_yFm7H4c8/hqdefault.jpg"
+    },
     {
       "id": "V9jEzVHfCIM",
       "title": "El software que llevó al hombre a la Luna lo escribió una mujer 🚀",
@@ -657,62 +706,13 @@
       "date": "2026-11-11T03:20:15Z",
       "url": "https://www.youtube.com/shorts/DtKS8pS8wzM",
       "thumbnail": "https://i1.ytimg.com/vi/DtKS8pS8wzM/hqdefault.jpg"
-    },
-    {
-      "id": "0g1ejbEnQ1Y",
-      "title": "El celular modular de Dreame 📱🧲",
-      "date": "2026-11-11T01:01:32Z",
-      "url": "https://www.youtube.com/shorts/0g1ejbEnQ1Y",
-      "thumbnail": "https://i1.ytimg.com/vi/0g1ejbEnQ1Y/hqdefault.jpg"
-    },
-    {
-      "id": "E2_mE4yehvY",
-      "title": "Cómo Instalar PYCHARM + PYTHON + MANIM | Tutorial Completo desde CERO (2026) 🔥",
-      "date": "2026-11-10T18:38:22Z",
-      "url": "https://www.youtube.com/watch?v=E2_mE4yehvY",
-      "thumbnail": "https://i2.ytimg.com/vi/E2_mE4yehvY/hqdefault.jpg"
-    },
-    {
-      "id": "V_Ob7R6o4w8",
-      "title": "GTA 6, la precarga ya casi está aquí 🎮",
-      "date": "2026-11-10T01:14:44Z",
-      "url": "https://www.youtube.com/shorts/V_Ob7R6o4w8",
-      "thumbnail": "https://i3.ytimg.com/vi/V_Ob7R6o4w8/hqdefault.jpg"
-    },
-    {
-      "id": "DW6vLsxW3UU",
-      "title": "Crea una lista en 1 línea con Python 🐍",
-      "date": "2026-11-09T17:06:32Z",
-      "url": "https://www.youtube.com/shorts/DW6vLsxW3UU",
-      "thumbnail": "https://i1.ytimg.com/vi/DW6vLsxW3UU/hqdefault.jpg"
-    },
-    {
-      "id": "o2FKVLLa0eM",
-      "title": "Codex llegó a tu celular 📱🤖",
-      "date": "2026-11-09T01:05:19Z",
-      "url": "https://www.youtube.com/shorts/o2FKVLLa0eM",
-      "thumbnail": "https://i4.ytimg.com/vi/o2FKVLLa0eM/hqdefault.jpg"
-    },
-    {
-      "id": "wAbAYY3iXyU",
-      "title": "Intercambia 2 variables en 1 línea con Python 🐍",
-      "date": "2026-11-08T21:10:04Z",
-      "url": "https://www.youtube.com/shorts/wAbAYY3iXyU",
-      "thumbnail": "https://i4.ytimg.com/vi/wAbAYY3iXyU/hqdefault.jpg"
-    },
-    {
-      "id": "OIm7tGepIKs",
-      "title": "La Trampa del \"Adobe Gratis\": El Peligro Oculto de ArtCraft",
-      "date": "2026-10-27T21:07:48Z",
-      "url": "https://www.youtube.com/watch?v=OIm7tGepIKs",
-      "thumbnail": "https://i4.ytimg.com/vi/OIm7tGepIKs/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 553,
     "views": 104006,
-    "videos": 163,
-    "fetched_at": "2026-12-09T14:47:02.382642Z",
+    "videos": 170,
+    "fetched_at": "2026-12-09T16:30:22.866075Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
