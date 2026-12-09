@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:57:13.809862Z",
+  "generated_at": "2026-12-09T21:58:42.524178Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-derapq",
+      "title": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-09T21:00:54Z",
+      "author": "Alexandra Ramírez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "A principios de esta semana, el desajuste entre la demanda eléctrica prevista y la caída en la generación renovable debido a la niebla desató el pánico eléctrico en los mercados europeos, como indica El Economista : primero en los de Francia, luego en los de Alemania y, posteriormente, en parte del resto del continente. Lo curioso de estos dos países es que cada uno tiene una postura diferente sobre su abastecimiento energético que se enfrenta a la otra. Por un lado, Alemania cerró sus tres últimos reactores nucleares en 2023 y sigue decidida con la energía limpia . Por otro, Francia acaba de confirmar los planes para la construcción de ocho nuevos reactores nucleares más a los que ya tenía previstos. Y, por supuesto, entre una y otra, hay quien ve en este enfrentamiento, precisamente, la explicación a la última crisis eléctrica de Europa. ¿Qué ha pasado? Un error importante en las previ",
+      "lead": "A principios de esta semana, el desajuste entre la demanda eléctrica prevista y la caída en la generación renovable debido a la niebla desató el pánico eléctrico en los mercados europeos, como indica El Economista : primero en los de Francia, luego en los de Alemania y, posteriormente, en parte del resto del continente. Lo curioso de estos dos países es que cada uno tiene una postura diferente sobre su abastecimiento energético que se enfrenta a la otra. Por un lado, Alemania cerró sus tres últimos reactores nucleares en 2023 y sigue decidida con la energía limpia . Por otro, Francia acaba de confirmar los planes para la construcción de ocho nuevos reactores nucleares más a los que ya tenía previstos. Y, por supuesto, entre una y otra, hay quien ve en este enfrentamiento, precisamente, la explicación a la última crisis eléctrica de Europa. ¿Qué ha pasado? Un error importante en las previ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/436330/jakub-zerdzicki-qdyl3-tk_ts-unsplash/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1akro15",
       "title": "El ube latte es la nueva bebida de moda. Los estudios sobre sus propiedades tienen una pega importante",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/90ce4c/action-tienda/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1ks4gn7",
-      "title": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-09T14:16:00Z",
-      "author": "Rubén Andrés",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del país. Sin embargo, con el nuevo escenario geopolítico que sitúa a los laboratorios de IA al mismo nivel estratégico que la industria armamentística, esta regla parece que no está aplicando. Según una exclusiva del Washington Post , la CIA estaría ofreciendo sesiones informativas reservadas a los grandes laboratorios de IA sobre qué está haciendo China en este campo. Esta noticia plantea una nueva dificultad para Europa: cómo corre esta carrera quien no tiene un servicio de espionaje tan potente como el de EEUU detrás. Lo que cuenta el Post . La investigación del Washington Post reveló que la CIA estaba compartiendo con empresas privadas información secreta y análisis sobre e",
-      "lead": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del país. Sin embargo, con el nuevo escenario geopolítico que sitúa a los laboratorios de IA al mismo nivel estratégico que la industria armamentística, esta regla parece que no está aplicando. Según una exclusiva del Washington Post , la CIA estaría ofreciendo sesiones informativas reservadas a los grandes laboratorios de IA sobre qué está haciendo China en este campo. Esta noticia plantea una nueva dificultad para Europa: cómo corre esta carrera quien no tiene un servicio de espionaje tan potente como el de EEUU detrás. Lo que cuenta el Post . La investigación del Washington Post reveló que la CIA estaba compartiendo con empresas privadas información secreta y análisis sobre e",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/2f0220/espionaje-china/1024_2000.jpeg",
       "video": "",
       "external": true
     },
