@@ -220,7 +220,7 @@ SR.ITEMS = {
     { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 29.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
     { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 37.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
-    { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 44.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
+    { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 59.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
     { id: 'steelseries-arctis-nova-5', name: 'Audífonos SteelSeries Arctis Nova 5', tagline: 'Inalámbrico para PC, PS5 y Switch', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth a la vez, 60 horas de batería y más de 100 presets de audio por juego.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D2YBQQ1P?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-5.jpg', hue: 210, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming'], rating: 4.2 },
     { id: 'sony-wh-1000xm5-rosa', name: 'Audífonos Sony WH-1000XM5 (rosa ahumado)', tagline: 'Cancelación de ruido de otro nivel', desc: 'Audífonos premium de Sony con cancelación de ruido líder, 30 horas de batería y audio de alta resolución.', price: 188.10, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DDV3FRHR?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm5-rosa.jpg', hue: 330, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
     { id: 'elgato-stream-deck-mini', name: 'Elgato Stream Deck Mini', tagline: '6 teclas para controlar tu stream', desc: 'Controlador con 6 teclas LCD personalizables para cambiar escenas en OBS, silenciar el micrófono, lanzar apps y atajos con un solo toque.', price: 49.93, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07DYRS1WH?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-mini.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.7 },
@@ -590,7 +590,41 @@ SR.ITEMS = {
   // y specpicks 6 dic). Sin cambio: DualSense blanco $54.00
   // (ipromocodes y dealnews hoy, Kotaku: de nuevo a $54).
     { id: 'logitech-mx-anywhere-3s-grafito', name: 'Mouse Logitech MX Anywhere 3S (grafito)', tagline: 'El mouse compacto pro para llevar', desc: 'Mouse inalámbrico compacto con sensor 8K DPI, clics silenciosos, rueda MagSpeed y conexión a 3 dispositivos por Bluetooth.', price: 69.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BPY4ZQXG?tag=socialred01-20', image: 'assets/compras/logitech-mx-anywhere-3s-grafito.jpg', hue: 200, icon: 'game', tags: ['logitech', 'mouse', 'productividad', 'bluetooth'], rating: 4.6 },
-    { id: 'anker-nano-30w-blanco', name: 'Cargador Anker Nano 30 W (blanco)', tagline: 'Carga rápida en un cubo mini', desc: 'Cargador GaN de 30 W con USB-C y patas plegables, carga rápida para iPhone, Galaxy, iPad y MacBook Air.', price: 15.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0B2MM1W65?tag=socialred01-20', image: 'assets/compras/anker-nano-30w-blanco.jpg', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c', 'gan'] }
+    { id: 'anker-nano-30w-blanco', name: 'Cargador Anker Nano 30 W (blanco)', tagline: 'Carga rápida en un cubo mini', desc: 'Cargador GaN de 30 W con USB-C y patas plegables, carga rápida para iPhone, Galaxy, iPad y MacBook Air.', price: 15.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0B2MM1W65?tag=socialred01-20', image: 'assets/compras/anker-nano-30w-blanco.jpg', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c', 'gan'] },
+  // 9 dic 2026: +2 productos (Audífonos Razer BlackShark V2 X negro
+  // $39.99, ASIN B086PKMZ21, verificado HOY con SpecPicks: lectura
+  // 9 dic 11:15 UTC, InStock; corroborado por thetechfinds $39.99.
+  // Sin rating: SpecPicks no publica estrellas de Amazon para este
+  // listado. Audífonos Logitech G PRO X negro $114.99, ASIN
+  // B07PDFBJZD, verificado HOY: headsetatlas $114.99 "as of December
+  // 9, 2026" y gamingperiphreviews $114.99 leído de Amazon al
+  // publicar; rating 4.3 real (12,578 reseñas, ficha de Amazon).
+  // Ojo: pricehistory.app cita $142.35 pero su lectura es del 13 nov,
+  // desactualizada. Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com), ambas de 500x500. Quedaron FUERA hoy:
+  // Elgato Key Light (sin lectura limpia de HOY en Amazon.com:
+  // $155.99 en shopabunda con rastreo de hace 3 días; $138.99 en un
+  // espejo de The Verge sin fecha clara), Razer DeathAdder V3 Pro
+  // negro (sin lectura de HOY: $149.99 en smartvaluelab el 29 nov;
+  // los $64.99 son ofertas de Black Friday ya expiradas) y Amazon
+  // Echo Pop (sin lectura de rastreador de HOY en USD: solo precio
+  // de lista $39.99). MANTENIMIENTO: HyperX Cloud II $44.99 →
+  // $59.95 (la oferta de Black Friday terminó: smartvaluelab $59.95
+  // el 8 dic 8:02 PM UTC, usatoydeals $59.95 verificado 8 dic 9:10
+  // PM UTC vendido por Amazon.com y basketprice $59.95 el 9 dic
+  // 12:43 AM ET; publicado el 20 nov, 19 días). Sin cambio:
+  // Switch 2 $499.00 (radarofproducts 8 dic y CNN), JBL Flip 6
+  // $89.95 (tickclip 2 dic y radarofproducts 7 dic $90) y Arctis
+  // Nova 5 $99.99 (buildmypc, revisado 9 dic). Ojo: el Viper V3 Pro
+  // negro muestra precios en conflicto ($94.99 saneprice 6 dic y
+  // the-gadgeteer 7 dic; $99 recsmatter 8 dic; SpecPicks lo marca
+  // no disponible el 8 dic 17:27 UTC) frente a los $119.99
+  // publicados: sin lectura única de HOY, se mantiene y se vigila
+  // mañana. Nota: la página de SpecPicks del JBL Flip 6 (B09GJVTRNZ)
+  // devolvió 404 y la del Switch 2 no renderizó precio; la
+  // verificación de ambos se hizo con otros rastreadores.
+    { id: 'razer-blackshark-v2-x-negro', name: 'Audífonos Razer BlackShark V2 X (negro)', tagline: 'Sonido esports por menos de $40', desc: 'Audífonos gamer con cable con drivers TriForce de 50 mm, sonido 7.1 en PC y micrófono cardioide HyperClear, para PC, PS5, Switch y Xbox.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B086PKMZ21?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-x-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
+    { id: 'logitech-g-pro-x-negro', name: 'Audífonos Logitech G PRO X (negro)', tagline: 'El headset pro con Blue VO!CE', desc: 'Audífonos gamer con cable para esports, micrófono desmontable con Blue VO!CE, sonido DTS 7.1, drivers PRO-G de 50 mm y tarjeta de sonido USB incluida.', price: 114.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07PDFBJZD?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'esports'], rating: 4.3 }
   ]
 };
 
