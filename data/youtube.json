@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:30:22.296425Z",
+  "generated_at": "2026-12-09T18:09:56.493120Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,34 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "pEpsnhcZk-c",
+      "title": "🚀 Aprende EXCEL desde CERO | Cap. 10: PROYECTO FINAL ¡Crea un Presupuesto Completo en Excel!",
+      "date": "2026-12-09T17:15:18Z",
+      "url": "https://www.youtube.com/watch?v=pEpsnhcZk-c",
+      "thumbnail": "https://i1.ytimg.com/vi/pEpsnhcZk-c/hqdefault.jpg"
+    },
+    {
+      "id": "E94EIlriv5c",
+      "title": "📊 Aprende EXCEL desde CERO | Cap. 9: Ordenar, Filtrar Datos y Crear Tablas Dinámicas Paso a Paso",
+      "date": "2026-12-09T17:00:19Z",
+      "url": "https://www.youtube.com/watch?v=E94EIlriv5c",
+      "thumbnail": "https://i2.ytimg.com/vi/E94EIlriv5c/hqdefault.jpg"
+    },
+    {
+      "id": "fvdgZZ76PkY",
+      "title": "📈 Aprende EXCEL desde CERO | Cap. 8: Crea Gráficos Profesionales para Visualizar tus Datos",
+      "date": "2026-12-09T16:45:17Z",
+      "url": "https://www.youtube.com/watch?v=fvdgZZ76PkY",
+      "thumbnail": "https://i3.ytimg.com/vi/fvdgZZ76PkY/hqdefault.jpg"
+    },
+    {
+      "id": "UnwL3UF_S84",
+      "title": "🔎 Aprende EXCEL desde CERO | Cap. 7: BUSCARV y BUSCARX (XLOOKUP) para Encontrar Datos Fácilmente",
+      "date": "2026-12-09T16:30:25Z",
+      "url": "https://www.youtube.com/watch?v=UnwL3UF_S84",
+      "thumbnail": "https://i2.ytimg.com/vi/UnwL3UF_S84/hqdefault.jpg"
+    },
     {
       "id": "_bCceq2OR3Q",
       "title": "JavaScript en 1 minuto: map() 🚀 | Transforma un arreglo sin bucles",
@@ -678,41 +706,13 @@
       "date": "2026-11-13T01:12:43Z",
       "url": "https://www.youtube.com/shorts/xSCHVlFEbo8",
       "thumbnail": "https://i1.ytimg.com/vi/xSCHVlFEbo8/hqdefault.jpg"
-    },
-    {
-      "id": "pB4LQvwEJ1E",
-      "title": "El iPad mini por fin tiene OLED 📱",
-      "date": "2026-11-12T17:01:29Z",
-      "url": "https://www.youtube.com/shorts/pB4LQvwEJ1E",
-      "thumbnail": "https://i1.ytimg.com/vi/pB4LQvwEJ1E/hqdefault.jpg"
-    },
-    {
-      "id": "HTWrW0htTJA",
-      "title": "Google lanza dos chips de IA contra Nvidia 🤖",
-      "date": "2026-11-12T02:29:46Z",
-      "url": "https://www.youtube.com/shorts/HTWrW0htTJA",
-      "thumbnail": "https://i1.ytimg.com/vi/HTWrW0htTJA/hqdefault.jpg"
-    },
-    {
-      "id": "mMpItBOn3yM",
-      "title": "Tu cámara de seguridad ahora vuela 🚁",
-      "date": "2026-11-11T17:09:57Z",
-      "url": "https://www.youtube.com/shorts/mMpItBOn3yM",
-      "thumbnail": "https://i2.ytimg.com/vi/mMpItBOn3yM/hqdefault.jpg"
-    },
-    {
-      "id": "DtKS8pS8wzM",
-      "title": "Mete variables dentro del texto con f-strings 🐍",
-      "date": "2026-11-11T03:20:15Z",
-      "url": "https://www.youtube.com/shorts/DtKS8pS8wzM",
-      "thumbnail": "https://i1.ytimg.com/vi/DtKS8pS8wzM/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 553,
-    "views": 104006,
-    "videos": 170,
-    "fetched_at": "2026-12-09T16:30:22.866075Z",
+    "views": 104296,
+    "videos": 174,
+    "fetched_at": "2026-12-09T18:09:56.995185Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
