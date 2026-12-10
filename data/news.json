@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:05:23.811749Z",
+  "generated_at": "2026-12-10T00:31:21.742260Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1nhd4lt",
+      "title": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-09T23:02:00Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para almacenar información, procesar datos o mantener sus aplicaciones en funcionamiento. Una de las grandes ventajas de la computación en la nube es precisamente esa capacidad de atender necesidades muy diferentes. Pero la concentración de estos servicios en manos de unas pocas compañías también plantea interrogantes sobre la competencia y la autonomía tecnológica. La Comisión Europea ha reconocido este 8 de diciembre hasta qué punto dos compañías estadounidenses han adquirido poder sobre esa infraestructura. Tras más de un año de investigaciones, ha designado a Amazon y Microsoft com",
+      "lead": "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para almacenar información, procesar datos o mantener sus aplicaciones en funcionamiento. Una de las grandes ventajas de la computación en la nube es precisamente esa capacidad de atender necesidades muy diferentes. Pero la concentración de estos servicios en manos de unas pocas compañías también plantea interrogantes sobre la competencia y la autonomía tecnológica. La Comisión Europea ha reconocido este 8 de diciembre hasta qué punto dos compañías estadounidenses han adquirido poder sobre esa infraestructura. Tras más de un año de investigaciones, ha designado a Amazon y Microsoft com",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-derapq",
       "title": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/e8b1df/dots-portada/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1vw37rt",
-      "title": "Ya en Action la solución barata para encender y apagar las luces de Navidad (o pequeños electrodomésticos) desde el sofá",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-09T14:16:56Z",
-      "author": "Fran León",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/seleccion/action-solucion-para-encender-apagar-luces-navidad-pequenos-electrodomesticos-9-euros",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "No siempre hace falta montar un ecosistema domótico conectado al router ni configurar aplicaciones en el teléfono para encender y apagar una lámpara de pie, las luces navideñas o un calefactor desde el sofá. Para quienes buscan una solución directa, económica y libre de configuraciones, Action incluye en su promoción semanal un juego de interruptores sin cable de Smartware por 8,95 euros (rebajado un 25% respecto a su precio habitual de 11,95 euros). Si no tienes cerca una tienda de la cadena, en Amazon tienes estos tres enchufes con mando a distancia de la firma Deewenwils por 16,49 euros . Admiten potencias de 3.680 W y un alcance de 50 metros, superior al de Action. DEWENWILS Enchufes Inalámbricos con Mando, Plug & Play, 3 Tomas Hoy en Amazon — 16,49 € El precio podría variar. Obtenemos comisión por estos enlaces Un kit que funciona por radiofrecuencia A diferencia de los enchufes int",
-      "lead": "No siempre hace falta montar un ecosistema domótico conectado al router ni configurar aplicaciones en el teléfono para encender y apagar una lámpara de pie, las luces navideñas o un calefactor desde el sofá. Para quienes buscan una solución directa, económica y libre de configuraciones, Action incluye en su promoción semanal un juego de interruptores sin cable de Smartware por 8,95 euros (rebajado un 25% respecto a su precio habitual de 11,95 euros). Si no tienes cerca una tienda de la cadena, en Amazon tienes estos tres enchufes con mando a distancia de la firma Deewenwils por 16,49 euros . Admiten potencias de 3.680 W y un alcance de 50 metros, superior al de Action. DEWENWILS Enchufes Inalámbricos con Mando, Plug & Play, 3 Tomas Hoy en Amazon — 16,49 € El precio podría variar. Obtenemos comisión por estos enlaces Un kit que funciona por radiofrecuencia A diferencia de los enchufes int",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/90ce4c/action-tienda/1024_2000.jpeg",
       "video": "",
       "external": true
     },
