@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:56:28.287894Z",
+  "generated_at": "2026-12-10T21:00:13.184622Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-68mrg7",
+      "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-10T20:01:23Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar software y contar con profesionales preparados para hacerlo . Ahora, con la llegada de herramientas de inteligencia artificial capaces de generar código a partir de instrucciones en lenguaje natural, estamos asistiendo a un cambio que va más allá de la forma de trabajar de los programadores. También está llevando a algunas empresas a replantearse qué profesionales necesitarán en el futuro. Una de las compañías que ya ha tomado una decisión en este sentido es Zoho . Hablamos de una multinacional india que desarrolla aplicaciones empresariales en la nube y que, según las cifras que publicó en febrero , cuenta con más de 150 millones de usuarios en todo el mundo. La particularid",
+      "lead": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar software y contar con profesionales preparados para hacerlo . Ahora, con la llegada de herramientas de inteligencia artificial capaces de generar código a partir de instrucciones en lenguaje natural, estamos asistiendo a un cambio que va más allá de la forma de trabajar de los programadores. También está llevando a algunas empresas a replantearse qué profesionales necesitarán en el futuro. Una de las compañías que ya ha tomado una decisión en este sentido es Zoho . Hablamos de una multinacional india que desarrolla aplicaciones empresariales en la nube y que, según las cifras que publicó en febrero , cuenta con más de 150 millones de usuarios en todo el mundo. La particularid",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/7906e2/diseno-chips-1/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1no92rq",
       "title": "España recortó las ayudas a las renovables hace una década y ahora tres empresas le persiguen para cobrar 49 millones",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/40ecd5/the-finals/1024_2000.png",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-12d5fo5",
-      "title": "El comandante militar de EEUU, sobre China y la isla de Taiwán: “La hora se acerca y su confianza está aumentando\"",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-10T13:27:49Z",
-      "author": "Miguel Jorge",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/magnet/comandante-militar-eeuu-china-isla-taiwan-hora-se-acerca-su-confianza-esta-aumentando",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Lo hemos ido contando . Durante años, 2027 ha sido la fecha que Estados Unidos ha manejado como el momento en que China podría estar preparada militarmente para invadir Taiwán. Sin embargo, el máximo responsable de las fuerzas estadounidenses en el Indo-Pacífico acaba de introducir un matiz mucho más inquietante: el problema ya no es únicamente la capacidad militar de Pekín. “La hora se acerca”. El almirante Samuel Paparo , comandante del Mando Indo-Pacífico de Estados Unidos, aprovechó su intervención en el Reagan National Defense Forum de California para lanzar una advertencia sobre las ambiciones militares de Pekín. “La hora se acerca y su confianza está aumentando”, explicó en unas declaraciones recogidas por The War Zone . Según el almirante, la cuestión cada vez tiene menos que ver con si China está preparada o no para atacar Taiwán y más con la confianza que tiene en sus capacidad",
-      "lead": "Lo hemos ido contando . Durante años, 2027 ha sido la fecha que Estados Unidos ha manejado como el momento en que China podría estar preparada militarmente para invadir Taiwán. Sin embargo, el máximo responsable de las fuerzas estadounidenses en el Indo-Pacífico acaba de introducir un matiz mucho más inquietante: el problema ya no es únicamente la capacidad militar de Pekín. “La hora se acerca”. El almirante Samuel Paparo , comandante del Mando Indo-Pacífico de Estados Unidos, aprovechó su intervención en el Reagan National Defense Forum de California para lanzar una advertencia sobre las ambiciones militares de Pekín. “La hora se acerca y su confianza está aumentando”, explicó en unas declaraciones recogidas por The War Zone . Según el almirante, la cuestión cada vez tiene menos que ver con si China está preparada o no para atacar Taiwán y más con la confianza que tiene en sus capacidad",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/c974d5/chinese-invasion/1024_2000.jpeg",
       "video": "",
       "external": true
     },
