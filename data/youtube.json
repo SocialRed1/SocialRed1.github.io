@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:29:13.445866Z",
+  "generated_at": "2026-12-10T18:00:31.900621Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "yeWOG2DtLQA",
+      "title": "JavaScript en 1 minuto: arreglos con filter 🚀 | Quédate solo con lo que cumple la condición",
+      "date": "2026-12-10T16:30:11Z",
+      "url": "https://www.youtube.com/shorts/yeWOG2DtLQA",
+      "thumbnail": "https://i2.ytimg.com/vi/yeWOG2DtLQA/hqdefault.jpg"
+    },
     {
       "id": "xb-IpRb41pQ",
       "title": "Katherine Johnson: la matemática que llevó a los astronautas a la Luna",
@@ -699,20 +706,13 @@
       "date": "2026-11-14T17:21:41Z",
       "url": "https://www.youtube.com/shorts/RZI5YAjeVB4",
       "thumbnail": "https://i3.ytimg.com/vi/RZI5YAjeVB4/hqdefault.jpg"
-    },
-    {
-      "id": "fog57Qzj_Pc",
-      "title": "Switch 2 en el Buen Fin: ¿$6,498? 🎮",
-      "date": "2026-11-14T01:21:59Z",
-      "url": "https://www.youtube.com/shorts/fog57Qzj_Pc",
-      "thumbnail": "https://i3.ytimg.com/vi/fog57Qzj_Pc/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 555,
-    "views": 104525,
-    "videos": 175,
-    "fetched_at": "2026-12-10T16:29:14.238560Z",
+    "views": 104773,
+    "videos": 176,
+    "fetched_at": "2026-12-10T18:00:32.479423Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
