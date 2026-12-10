@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:00:13.184622Z",
+  "generated_at": "2026-12-10T22:43:08.922591Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-ef39kr",
+      "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-10T21:01:20Z",
+      "author": "Javier Marquez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Hay pocos problemas informáticos tan frustrantes como los que tienen que ver con nuestra conexión a Internet . Podemos tener un ordenador que, en apariencia, funciona perfectamente, una red WiFi con buena cobertura y, aun así, encontrarnos con que una página web no termina de cargar. A veces basta con reiniciar el router, otras veces tenemos que reiniciar el ordenador y, en ocasiones, acabamos conviviendo con un problema cuyo origen desconocemos. Lo curioso es que ni siquiera alguien como Linus Torvalds, el creador de Linux, se ha librado de una situación así. Durante años, Torvalds ha tenido que lidiar con un fallo recurrente en su antiguo Dell XPS 13 . Cada cierto tiempo, el equipo dejaba de transmitir datos a través de la red inalámbrica y el desarrollador tenía que reiniciar manualmente el WiFi para recuperar la conexión. Ahora, según ha explicado en un mensaje dirigido a otros desar",
+      "lead": "Hay pocos problemas informáticos tan frustrantes como los que tienen que ver con nuestra conexión a Internet . Podemos tener un ordenador que, en apariencia, funciona perfectamente, una red WiFi con buena cobertura y, aun así, encontrarnos con que una página web no termina de cargar. A veces basta con reiniciar el router, otras veces tenemos que reiniciar el ordenador y, en ocasiones, acabamos conviviendo con un problema cuyo origen desconocemos. Lo curioso es que ni siquiera alguien como Linus Torvalds, el creador de Linux, se ha librado de una situación así. Durante años, Torvalds ha tenido que lidiar con un fallo recurrente en su antiguo Dell XPS 13 . Cada cierto tiempo, el equipo dejaba de transmitir datos a través de la red inalámbrica y el desarrollador tenía que reiniciar manualmente el WiFi para recuperar la conexión. Ahora, según ha explicado en un mensaje dirigido a otros desar",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/5f7ede/linux-torvalds/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-68mrg7",
       "title": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/fe590d/jensen-huang-unb-dolar/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-pg0nfd",
-      "title": "Nvidia Reflex 2 ya está aquí: la tecnología promete reducir la latencia en todas las tarjetas gráficas GeForce RTX",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-10T13:35:12Z",
-      "author": "Antonio Vallejo",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/videojuegos/nvidia-reflex-2-esta-aqui-tecnologia-promete-reducir-latencia-todas-tarjetas-graficas-geforce-rtx",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Nvidia ha lanzado finalmente Reflex 2, una actualización de su tecnología de reducción de latencia que mostró por primera vez junto a la serie GeForce RTX 50 . De momento hay pocos juegos que admiten la tecnología, muy pocos. De hecho, solo uno: ‘ The Finals’ , el shooter de Embark Studios. La buena noticia es que la función no está limitada a las tarjetas más recientes de Nvidia. Y es que según cuenta la compañía, Reflex 2 funciona en todas las GPU GeForce RTX a partir de la serie RTX 20. También funciona en los recientes equipos con chips RTX Spark . La novedad más destacada de esta tecnología es la incorporación de una técnica que Nvidia denomina ‘Frame Warp’ . El Reflex original, lanzado en 2020 y compatible ahora con más de 200 juegos, reduce la latencia sincronizando la CPU y la GPU para que los fotogramas no se acumulen en una cola de renderizado. Frame Warp aborda el problema des",
-      "lead": "Nvidia ha lanzado finalmente Reflex 2, una actualización de su tecnología de reducción de latencia que mostró por primera vez junto a la serie GeForce RTX 50 . De momento hay pocos juegos que admiten la tecnología, muy pocos. De hecho, solo uno: ‘ The Finals’ , el shooter de Embark Studios. La buena noticia es que la función no está limitada a las tarjetas más recientes de Nvidia. Y es que según cuenta la compañía, Reflex 2 funciona en todas las GPU GeForce RTX a partir de la serie RTX 20. También funciona en los recientes equipos con chips RTX Spark . La novedad más destacada de esta tecnología es la incorporación de una técnica que Nvidia denomina ‘Frame Warp’ . El Reflex original, lanzado en 2020 y compatible ahora con más de 200 juegos, reduce la latencia sincronizando la CPU y la GPU para que los fotogramas no se acumulen en una cola de renderizado. Frame Warp aborda el problema des",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/40ecd5/the-finals/1024_2000.png",
       "video": "",
       "external": true
     },
