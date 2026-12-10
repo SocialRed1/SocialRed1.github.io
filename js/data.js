@@ -624,7 +624,40 @@ SR.ITEMS = {
   // devolvió 404 y la del Switch 2 no renderizó precio; la
   // verificación de ambos se hizo con otros rastreadores.
     { id: 'razer-blackshark-v2-x-negro', name: 'Audífonos Razer BlackShark V2 X (negro)', tagline: 'Sonido esports por menos de $40', desc: 'Audífonos gamer con cable con drivers TriForce de 50 mm, sonido 7.1 en PC y micrófono cardioide HyperClear, para PC, PS5, Switch y Xbox.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B086PKMZ21?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-x-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
-    { id: 'logitech-g-pro-x-negro', name: 'Audífonos Logitech G PRO X (negro)', tagline: 'El headset pro con Blue VO!CE', desc: 'Audífonos gamer con cable para esports, micrófono desmontable con Blue VO!CE, sonido DTS 7.1, drivers PRO-G de 50 mm y tarjeta de sonido USB incluida.', price: 114.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07PDFBJZD?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'esports'], rating: 4.3 }
+    { id: 'logitech-g-pro-x-negro', name: 'Audífonos Logitech G PRO X (negro)', tagline: 'El headset pro con Blue VO!CE', desc: 'Audífonos gamer con cable para esports, micrófono desmontable con Blue VO!CE, sonido DTS 7.1, drivers PRO-G de 50 mm y tarjeta de sonido USB incluida.', price: 114.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07PDFBJZD?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'esports'], rating: 4.3 },
+  // 10 dic 2026: +2 productos (Mouse Razer DeathAdder V3 Pro negro
+  // $99.99, ASIN B0B6XZLNHQ, verificado HOY con neighborhaus:
+  // precio $99.99, en stock, lectura 10 dic 13:03 UTC, 33% bajo
+  // su precio de lista $149.99; corroborado por bestreviews.guide
+  // $94.74 y Best Buy $104.99 en liquidación. Rating 4.2 real
+  // (~2,200 reseñas, ficha de Amazon vía judgeany). Ojo: el precio
+  // ha estado más bajo ($59.99-$64.99 en Black Friday, $149.99 el
+  // 29 nov según smartvaluelab): los $99.99 son la lectura de hoy,
+  // no un mínimo. Teclado Logitech Pebble Keys 2 K380s grafito
+  // tonal $28.49, ASIN B0BT4DP7SC, verificado HOY: pickly.blog
+  // $28.49 "Price as of 2026-12-10"; corroborado por outletpicks
+  // $28.49 (8-9 dic), Slickdeals $28.49 (6 dic) y DealNews $28
+  // verificado hoy (redondeo a dólares enteros). Rating 4.3 real
+  // (2,120 reseñas, ficha de Amazon vía unboxrank). La imagen
+  // oficial de Amazon del K380s venía en 433x213; se usó la
+  // variante _AC_UF1000,1000_QL80_ de 1000x492. Quedaron FUERA
+  // hoy: Anker 737 Power Bank 24,000 mAh (conflicto HOY: $76.99 en
+  // techcats/gamingpcguru/the-gadgeteer frente a $109.99 "no
+  // disponible" en pickoryx el 9 dic), Elgato Key Light (sin
+  // lectura limpia de HOY en Amazon.com), Razer DeathAdder V3
+  // HyperSpeed (precios en conflicto HOY: $79.99/$80-$100 según
+  // la fuente), JBL Charge 5 (conflicto $109.20/$114.95/$119.95/
+  // $124.95) y WD_BLACK SN850X 1TB (sigue ~2.5x su precio habitual
+  // ~$113: no es buena recomendación). MANTENIMIENTO: DualSense
+  // blanco sigue a $54.00 (ipromocodes hoy y Kotaku: de nuevo a
+  // $54, mínimo histórico) — sin cambio. Switch 2 sigue a $499.00
+  // (CNN: $499 en Amazon; ojo: el MSRP actual es $499.99 según
+  // Polygon, queda anotado para vigilar). Sin lectura única de HOY
+  // para el resto de precios con más de 7 días, se mantienen; el
+  // Viper V3 Pro negro sigue en conflicto ($94.99-$119.99) y se
+  // vigila mañana.
+    { id: 'razer-deathadder-v3-pro-negro', name: 'Mouse Razer DeathAdder V3 Pro (negro)', tagline: 'El mouse ergonómico pro de 63 g', desc: 'Mouse gamer inalámbrico ultraligero de 63 g con sensor Focus Pro 30K, switches ópticos Gen-3 y hasta 90 horas de batería.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B6XZLNHQ?tag=socialred01-20', image: 'assets/compras/razer-deathadder-v3-pro-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'gaming', 'esports'], rating: 4.2 },
+    { id: 'logitech-pebble-keys-2-k380s-grafito', name: 'Teclado Logitech Pebble Keys 2 K380s (grafito)', tagline: 'Teclado compacto para 3 dispositivos', desc: 'Teclado Bluetooth compacto y portátil que se conecta a 3 dispositivos a la vez, con teclas silenciosas y hasta 3 años de batería.', price: 28.49, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BT4DP7SC?tag=socialred01-20', image: 'assets/compras/logitech-pebble-keys-2-k380s-grafito.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'bluetooth', 'portatil'], rating: 4.3 }
   ]
 };
 
