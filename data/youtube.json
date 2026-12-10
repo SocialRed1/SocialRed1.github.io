@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:31:22.606826Z",
+  "generated_at": "2026-12-10T02:43:54.561998Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "xb-IpRb41pQ",
+      "title": "Katherine Johnson: la matemática que llevó a los astronautas a la Luna",
+      "date": "2026-12-10T01:19:55Z",
+      "url": "https://www.youtube.com/shorts/xb-IpRb41pQ",
+      "thumbnail": "https://i1.ytimg.com/vi/xb-IpRb41pQ/hqdefault.jpg"
+    },
     {
       "id": "pEpsnhcZk-c",
       "title": "🚀 Aprende EXCEL desde CERO | Cap. 10: PROYECTO FINAL ¡Crea un Presupuesto Completo en Excel!",
@@ -699,20 +706,13 @@
       "date": "2026-11-14T01:21:59Z",
       "url": "https://www.youtube.com/shorts/fog57Qzj_Pc",
       "thumbnail": "https://i3.ytimg.com/vi/fog57Qzj_Pc/hqdefault.jpg"
-    },
-    {
-      "id": "xSCHVlFEbo8",
-      "title": "Sony cancela Fairgames 🎮",
-      "date": "2026-11-13T01:12:43Z",
-      "url": "https://www.youtube.com/shorts/xSCHVlFEbo8",
-      "thumbnail": "https://i1.ytimg.com/vi/xSCHVlFEbo8/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 553,
     "views": 104296,
-    "videos": 174,
-    "fetched_at": "2026-12-10T00:31:23.158970Z",
+    "videos": 175,
+    "fetched_at": "2026-12-10T02:43:55.193365Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
