@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:34:53.591065Z",
+  "generated_at": "2026-12-10T06:37:45.211164Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1yzrzy7",
+      "title": "Action tiene desde ayer, por 19,95 euros, la solución a un problema muy común en casas con chimenea de leña o pellets",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-10T06:15:25Z",
+      "author": "Carlos Castillo",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/seleccion/action-tiene-ayer-19-95-euros-solucion-a-problema-muy-comun-casas-chimenea-lena-pellets",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Como cada semana, Action acaba de renovar su catálogo de ofertas con un buen puñado de rebajas en toda clase de dispositivos y gadgets . Y entre los de su último folleto encontramos un práctico accesorio con el que se soluciona un problema muy común en casas con chimenea: recoger las cenizas de forma rápida y cómoda. Ester aspirador de cenizas VARO, que tiene rebajado a 19,95 euros hasta el próximo martes. Orbegozo APZ 1200 Aspiradora de Ceniza 1200W Hoy en Amazon — 35,99 € PcComponentes — 39,99 € Leroy Merlin — 56,88 € El precio podría variar. Obtenemos comisión por estos enlaces Si no tenemos ninguna tienda Action cerca o no llegamos a tiempo, por un poco más podemos conseguir una estupenda alternativa de Orbezogo en Amazon: el APZ 1200, rebajado también a 35,99 euros en este caso. Con idéntica potencia y capacidad. Y envío gratuito a casa. Con 20 litros de capacidad y acabados de meta",
+      "lead": "Como cada semana, Action acaba de renovar su catálogo de ofertas con un buen puñado de rebajas en toda clase de dispositivos y gadgets . Y entre los de su último folleto encontramos un práctico accesorio con el que se soluciona un problema muy común en casas con chimenea: recoger las cenizas de forma rápida y cómoda. Ester aspirador de cenizas VARO, que tiene rebajado a 19,95 euros hasta el próximo martes. Orbegozo APZ 1200 Aspiradora de Ceniza 1200W Hoy en Amazon — 35,99 € PcComponentes — 39,99 € Leroy Merlin — 56,88 € El precio podría variar. Obtenemos comisión por estos enlaces Si no tenemos ninguna tienda Action cerca o no llegamos a tiempo, por un poco más podemos conseguir una estupenda alternativa de Orbezogo en Amazon: el APZ 1200, rebajado también a 35,99 euros en este caso. Con idéntica potencia y capacidad. Y envío gratuito a casa. Con 20 litros de capacidad y acabados de meta",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/1616a7/action-chimenea-solucion/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1nhd4lt",
       "title": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/2c7714/aldi/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-olgbtf",
-      "title": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-09T15:00:59Z",
-      "author": "Iván Linares",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos razones: su insistencia ejecutando las tareas y que están siempre funcionando, incluso aunque no se lo pidamos. Los Dots, de ChatGPT, son especialmente proactivos : de los agentes que he probado , creo que estos son los más completos en relación con la sencillez. Y están incluidos en su suscripción. ¿Quieres tener tu propio Dot como mayordomo 24/7? OpenAI ha abierto su uso a Europa a la vez que ha relajado los requisitos de acceso: si tienes un mínimo de ChatGPT Plus ya puedes configurar tu agente de IA. Veamos todo lo que necesitas saber para activarlo. Índice de Contenidos (4) Cómo configurar tu Dot de ChatGPT Qué puede hacer tu Dot de ChatGPT Seis prompts rápidos para po",
-      "lead": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos razones: su insistencia ejecutando las tareas y que están siempre funcionando, incluso aunque no se lo pidamos. Los Dots, de ChatGPT, son especialmente proactivos : de los agentes que he probado , creo que estos son los más completos en relación con la sencillez. Y están incluidos en su suscripción. ¿Quieres tener tu propio Dot como mayordomo 24/7? OpenAI ha abierto su uso a Europa a la vez que ha relajado los requisitos de acceso: si tienes un mínimo de ChatGPT Plus ya puedes configurar tu agente de IA. Veamos todo lo que necesitas saber para activarlo. Índice de Contenidos (4) Cómo configurar tu Dot de ChatGPT Qué puede hacer tu Dot de ChatGPT Seis prompts rápidos para po",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/e8b1df/dots-portada/1024_2000.jpeg",
       "video": "",
       "external": true
     },
