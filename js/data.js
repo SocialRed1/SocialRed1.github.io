@@ -750,6 +750,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "the-game-awards-2026-resultados-gta-6-arrasa",
+    "title": "The Game Awards 2026: GTA 6 arrasa con el Juego del Año y 8 premios en total",
+    "category": "Videojuegos",
+    "hue": 320,
+    "icon": "game",
+    "date": "2026-12-11T09:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 5,
+    "excerpt": "Grand Theft Auto VI fue el gran ganador de The Game Awards 2026: se llevó el Juego del Año y siete premios más, entre ellos Mejor Dirección, Mejor Narrativa y la Voz de los Jugadores. Zelda: Ocarina of Time se quedó con la Mejor Dirección de Arte.",
+    "lead": "Grand Theft Auto VI arrasó en The Game Awards 2026, la gala celebrada la noche del jueves 10 de diciembre. El juego de Rockstar Games ganó el premio mayor, el Juego del Año, y sumó ocho premios en total, confirmando el dominio que ya se veía en las nominaciones. La única categoría grande que se le escapó fue la Mejor Dirección de Arte, que ganó The Legend of Zelda: Ocarina of Time.",
+    "body": [
+      "Los ocho premios de GTA 6. Además del Juego del Año, Grand Theft Auto VI ganó Mejor Dirección de Juego, Mejor Narrativa, Mejor Banda Sonora y Música, Mejor Diseño de Audio, Mejor Interpretación para Manni L. Perez por su papel de Lucia, Mejor Juego de Acción/Aventura y la Voz de los Jugadores (Players' Voice), el premio que vota el público. Rob Nelson recibió el Juego del Año en nombre del equipo de Rockstar y lo calificó de un tremendo honor, destacando que los jugadores quieren grandes experiencias para un solo jugador.",
+      "Los otros grandes nombres de la noche. The Legend of Zelda: Ocarina of Time ganó la Mejor Dirección de Arte. Phantom Blade Zero se llevó el Mejor Juego de Acción y The Blood of Dawnwalker el Mejor RPG. Big Walk ganó dos premios, Games for Impact y Mejor Multijugador, y Pokémon Pokopia también sumó dos: Mejor Juego Familiar y Mejor Simulación/Estrategia. Mina the Hollower fue el Mejor Juego Independiente y Orbitals el Mejor Debut Indie.",
+      "El resto de categorías. Marvel's Wolverine ganó Innovación en Accesibilidad; Star Wars: Galactic Racer, Mejor Deportes/Carreras; Marvel Tokon: Fighting Souls, Mejor Juego de Peleas; Where Winds Meet, Mejor Juego Móvil; y Little Nightmares VR: Altered Echoes, Mejor Juego VR/AR. The Witcher 3: Wild Hunt ganó Mejor Juego en Curso, Crimson Desert el Mejor Apoyo a la Comunidad y The Witcher 4 fue el Juego Más Esperado. La Mejor Adaptación fue para la película de Resident Evil y la Mejor Creación de Usuario para A Dream of Silence: Revamped, de Baldur's Gate 3.",
+      "Esports y creadores. League of Legends ganó el Mejor Juego de Esports, Yatoro (Team Spirit) fue el Mejor Atleta de Esports y Team Vitality el Mejor Equipo de Esports. iShowSpeed se llevó el premio a Creador de Contenido del Año. En total, la gala repartió premios en 31 categorías, y la noche dejó claro que 2026 fue el año de GTA 6: ningún otro juego se le acercó en cantidad de trofeos."
+    ],
+    "facts": [
+      "Grand Theft Auto VI ganó el Juego del Año en The Game Awards 2026, la noche del 10 de diciembre, y sumó 8 premios en total (FayerWayer / El Economista / VidaExtra)",
+      "Los 8 premios de GTA 6: Juego del Año, Mejor Dirección, Mejor Narrativa, Mejor Banda Sonora y Música, Mejor Diseño de Audio, Mejor Interpretación (Manni L. Perez como Lucia), Mejor Acción/Aventura y Voz de los Jugadores",
+      "The Legend of Zelda: Ocarina of Time ganó Mejor Dirección de Arte; Phantom Blade Zero, Mejor Acción; The Blood of Dawnwalker, Mejor RPG",
+      "Big Walk ganó Games for Impact y Mejor Multijugador; Pokémon Pokopia, Mejor Familiar y Mejor Sim/Estrategia; Mina the Hollower, Mejor Indie; Orbitals, Mejor Debut Indie",
+      "Marvel's Wolverine ganó Innovación en Accesibilidad; Star Wars: Galactic Racer, Mejor Deportes/Carreras; The Witcher 4, Juego Más Esperado",
+      "League of Legends ganó Mejor Juego de Esports, Yatoro Mejor Atleta de Esports, Team Vitality Mejor Equipo e iShowSpeed Creador de Contenido del Año",
+      "La gala repartió premios en 31 categorías; Rob Nelson recibió el Juego del Año en nombre de Rockstar Games"
+    ],
+    "image": "assets/noticias/the-game-awards-2026-resultados-gta-6-arrasa.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.fayerwayer.com/entretenimiento/2026/12/11/the-game-awards-2026-gta-vi-gana-el-juego-del-ano-y-se-lleva-8-premios-lista-completa-de-ganadores/",
+    "sourceName": "FayerWayer (lista completa de ganadores)"
+  },
+  {
     "id": "fortnite-cinco-colaboraciones-game-awards-2026",
     "title": "Fortnite anuncia cinco colaboraciones en The Game Awards: Final Fantasy VII, Palworld, Stray, Hello Neighbor y REANIMAL",
     "category": "Videojuegos",
