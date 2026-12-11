@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-marvel-tienda-shang-chi-regresa-785-dias",
+    "title": "Marvel regresa a la tienda de Fortnite: Shang-Chi vuelve tras 785 días",
+    "category": "Videojuegos",
+    "hue": 275,
+    "icon": "game",
+    "date": "2026-12-11T15:29:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "La sección Marvel ya está en la tienda de Fortnite: Shang-Chi regresa por primera vez desde octubre de 2024, junto a Gambito, Kate Bishop y el Capitán América de Sam Wilson, hasta el 14 de diciembre.",
+    "lead": "La tienda de Fortnite estrenó hoy viernes 11 de diciembre una sección de Marvel con cuatro trajes, y el regreso más esperado es el de Shang-Chi: según el historial de la tienda, no aparecía desde el 17 de octubre de 2024, hace 785 días. La página oficial de la tienda de Epic Games ya muestra la sección Marvel activa.",
+    "body": [
+      "Shang-Chi cuesta 1,500 paVos e incluye el accesorio mochilero Escudo del Gran Protector. También está su lote por 1,800 paVos (antes 2,300), que suma el pico Estoques del Hermano de la Mano y el envoltorio Escama de dragón, así que por 300 paVos extra te llevas el conjunto completo.",
+      "No viene solo. Gambito cuesta 1,500 paVos con las Cartas cinéticas como accesorio mochilero, y Kate Bishop también cuesta 1,500 paVos con su carcaj. El más caro del grupo es el Capitán América de Sam Wilson (versión MCU), por 2,000 paVos, e incluye el Escudo del Capitán como pico y mochila, además de las alas EXO-7 Falcon como ala delta.",
+      "La sección también vende objetos sueltos: el pico Bō de LeBeau y las alas Naipe deslizador y Pájaro Negro por 800 paVos cada uno, el pico ballesta de Kate Bishop y los Estoques del Hermano de la Mano por 500, y el gesto A repartir y el envoltorio Escama de dragón por 300 paVos.",
+      "Ojo con la fecha de salida: según los datos de la tienda, la sección Marvel se va con el reinicio del lunes 14 de diciembre a las 18:00 hora del centro de México. Epic no anuncia cuándo regresa cada traje, y Shang-Chi ya demostró que puede tardar más de dos años, así que si lo querías, esta es la ventana."
+    ],
+    "facts": [
+      "Sección Marvel activa hoy 11 de diciembre de 2026 en la tienda de Fortnite, confirmada en la página oficial de Epic Games",
+      "Shang-Chi regresa tras 785 días: última aparición el 17 de octubre de 2024; traje 1,500 paVos, lote 1,800 paVos",
+      "Gambito y Kate Bishop cuestan 1,500 paVos cada uno; Capitán América – Sam Wilson (MCU), 2,000 paVos con escudo y alas EXO-7 Falcon",
+      "La sección se va el lunes 14 de diciembre a las 18:00 hora del centro de México, según los datos de la tienda"
+    ],
+    "image": "assets/noticias/fortnite-marvel-tienda-shang-chi-regresa-785-dias.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-11-diciembre-2026/",
+    "sourceName": "CuentaZone (datos de tienda de fortnite-api.com; sección confirmada en fortnite.com/item-shop)"
+  },
+  {
     "id": "meta-muse-integraciones-negocios-adobe-hubspot",
     "title": "Meta conecta su IA Muse a Adobe, HubSpot y 5 apps más de negocios",
     "category": "Inteligencia Artificial",
