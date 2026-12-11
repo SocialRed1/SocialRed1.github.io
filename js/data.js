@@ -750,6 +750,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "xiaomi-18-lanzamiento-china-200mp",
+    "title": "Xiaomi 18: compacto, con dos cámaras de 200 MP y batería gigante",
+    "category": "Teléfonos",
+    "hue": 25,
+    "icon": "app",
+    "date": "2026-12-11T12:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Xiaomi lanzó el 10 de diciembre en China el Xiaomi 18, su insignia compacto de 6.4 pulgadas con dos cámaras de 200 MP con lentes Leica, chip Snapdragon 8 Elite Gen 6 y batería de 7,250 mAh. Desde 5,499 yuanes (unos $826), por ahora solo en China.",
+    "lead": "Xiaomi completó su familia insignia: el jueves 10 de diciembre lanzó en China el Xiaomi 18, el modelo base —y compacto— de la serie cuyos Pro salieron en septiembre. Y de «base» tiene poco: dos cámaras de 200 megapíxeles con lentes Leica, el chip más nuevo de Qualcomm y una batería enorme para su tamaño.",
+    "body": [
+      "Compacto de verdad. El Xiaomi 18 tiene una pantalla LTPO OLED de 6.4 pulgadas con refresco adaptativo de 1 a 120 Hz y hasta 4,000 nits de brillo pico. Por dentro lleva el Snapdragon 8 Elite Gen 6, fabricado en 2 nm y con velocidades de hasta 5 GHz, acompañado de memoria RAM LPDDR5X y almacenamiento UFS 4.1. Corre HyperOS 4 basado en Android 17.",
+      "Las cámaras son el titular: la trasera es triple y está liderada por DOS sensores de 200 MP con óptica Leica —el principal y un periscopio telefoto de 75 mm—, además de un ultra gran angular de 50 MP. La cámara frontal también es de 50 MP. Es una configuración que normalmente se ve en los modelos Pro y Ultra, no en el modelo base.",
+      "La batería rompe la lógica del tamaño: 7,250 mAh con tecnología de silicio-carbono en un teléfono de 6.4 pulgadas, con carga por cable de 100 W e inalámbrica de 50 W. En la práctica, es batería de teléfono grande en cuerpo compacto.",
+      "Precio y disponibilidad, con matiz importante: en China cuesta desde 5,499 yuanes (unos $826) para 12 GB + 256 GB, hasta 7,499 yuanes (unos $1,126) para 16 GB + 1 TB; con el subsidio nacional chino, el modelo base baja a 4,999 yuanes. Viene en negro, morado hielo y blanco. Por ahora solo se vende en China: Xiaomi no ha anunciado fecha global (se espera a principios de 2027) ni lanzamiento en Estados Unidos, así que en México tocará esperar el anuncio internacional y su precio final, que rara vez es la conversión directa del precio chino."
+    ],
+    "facts": [
+      "Xiaomi lanzó el Xiaomi 18 el 10 de diciembre de 2026 en China; es el modelo base y compacto de la familia cuyos Pro salieron en septiembre (Gadgets 360 / Gizmochina)",
+      "Pantalla LTPO OLED de 6.4 pulgadas, 1–120 Hz, hasta 4,000 nits; chip Snapdragon 8 Elite Gen 6 (2 nm, hasta 5 GHz), RAM LPDDR5X y almacenamiento UFS 4.1; HyperOS 4 con Android 17",
+      "Cámara trasera triple con DOS sensores de 200 MP con lentes Leica (incluido periscopio de 75 mm) y frontal de 50 MP",
+      "Batería de 7,250 mAh de silicio-carbono, carga por cable de 100 W e inalámbrica de 50 W",
+      "Precio en China desde 5,499 yuanes (unos $826) para 12 GB + 256 GB, hasta 7,499 yuanes (unos $1,126) para 16 GB + 1 TB; con subsidio chino el base baja a 4,999 yuanes; colores negro, morado hielo y blanco; sin fecha global anunciada ni lanzamiento en EE. UU."
+    ],
+    "image": "assets/noticias/xiaomi-18-lanzamiento-china-200mp.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.gadgets360.com/mobiles/news/xiaomi-18-price-launch-sale-date-specifications-features-12445224",
+    "sourceName": "Gadgets 360 (lanzamiento del Xiaomi 18 en China)"
+  },
+  {
     "id": "python-len-medir-consejo-dia-11",
     "title": "Consejo de programación #11: mide cualquier cosa en Python con len()",
     "category": "Programación",
