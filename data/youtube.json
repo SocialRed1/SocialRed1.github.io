@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:37:45.655894Z",
+  "generated_at": "2026-12-11T16:21:04.504988Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "5QfZp_GPD4o",
+      "title": "JavaScript en 1 minuto: arreglos con reduce 🚀 | Suma todo un arreglo en una línea",
+      "date": "2026-12-11T16:13:23Z",
+      "url": "https://www.youtube.com/shorts/5QfZp_GPD4o",
+      "thumbnail": "https://i2.ytimg.com/vi/5QfZp_GPD4o/hqdefault.jpg"
+    },
     {
       "id": "DO_BLpn_uFw",
       "title": "Dennis Ritchie: el hombre que escribió el lenguaje en el que corre casi todo",
@@ -699,20 +706,13 @@
       "date": "2026-11-15T17:08:30Z",
       "url": "https://www.youtube.com/shorts/fQOenieXvSA",
       "thumbnail": "https://i3.ytimg.com/vi/fQOenieXvSA/hqdefault.jpg"
-    },
-    {
-      "id": "V9pUWKbOO0U",
-      "title": "Grok Bot 1.0 llega a tu Mac 🤖",
-      "date": "2026-11-15T03:25:11Z",
-      "url": "https://www.youtube.com/shorts/V9pUWKbOO0U",
-      "thumbnail": "https://i3.ytimg.com/vi/V9pUWKbOO0U/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 557,
-    "views": 104991,
-    "videos": 177,
-    "fetched_at": "2026-12-11T14:37:46.223619Z",
+    "subscribers": 559,
+    "views": 105229,
+    "videos": 178,
+    "fetched_at": "2026-12-11T16:21:05.227387Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
