@@ -750,6 +750,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "meta-muse-integraciones-negocios-adobe-hubspot",
+    "title": "Meta conecta su IA Muse a Adobe, HubSpot y 5 apps más de negocios",
+    "category": "Inteligencia Artificial",
+    "hue": 265,
+    "icon": "news",
+    "date": "2026-12-11T15:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Meta anunció siete nuevas integraciones para Muse, su agente de IA para pequeños negocios: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero y Zendesk. Además, Muse empezará a probarse en los planes profesionales de Meta One.",
+    "lead": "Meta anunció el 10 de diciembre siete nuevas integraciones para Muse, su agente de inteligencia artificial para pequeños negocios, lanzado en septiembre. Desde ahora, Muse también se conecta con Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero y Zendesk, sumándose a las decenas de aplicaciones que ya tenía, como Shopify y Slack.",
+    "body": [
+      "La idea es que el asistente no trabaje solo con lo que pasa dentro de Facebook e Instagram, sino con los datos reales del negocio. Con estas conexiones, Muse puede combinar la información de la empresa con los resultados de publicidad, la audiencia y las interacciones en las plataformas de Meta, para ayudar a decidir qué publicar, a quién responder primero y dónde conviene invertir.",
+      "Cada integración cubre una parte distinta del negocio. Adobe guía los diseños y puede convertir PDFs en documentos editables; HubSpot identifica clientes potenciales y personaliza los seguimientos; Xero conecta las finanzas con el marketing para ver qué campañas realmente dejan dinero; y Zendesk convierte las quejas y preguntas de los clientes en ideas de contenido. Airtable, Gusto y Hootsuite suman bases de datos, nómina y gestión de redes sociales al mismo asistente.",
+      "Además, Meta empezará a probar Muse dentro de los planes profesionales de Meta One, que cuestan desde 14.99 dólares al mes. En esos planes, Muse tendría más límites de uso, un espacio de trabajo dedicado y espacio para hasta 20 miembros del equipo, sin costo adicional para quienes ya pagan los planes Advanced, Expert y Max. Meta One ya incluye la insignia verificada, el agente de atención al cliente de Meta y herramientas de publicación y análisis.",
+      "Muse sigue siendo gratis para empezar, así que cualquier negocio puede probarlo sin pagar suscripción. La jugada de Meta es clara: convertir a Muse en el asistente central del pequeño negocio, conectado a las herramientas que ya usa todos los días, y que los planes de pago ofrezcan más capacidad para equipos que lo usan intensamente."
+    ],
+    "facts": [
+      "Meta anunció el 10 de diciembre de 2026 siete nuevas integraciones para Muse: Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero y Zendesk (TechCrunch)",
+      "Muse, lanzado en septiembre como agente de IA para pequeños negocios, ya trabajaba con decenas de apps como Shopify y Slack",
+      "Adobe guía diseños y convierte PDFs en documentos editables; HubSpot identifica clientes potenciales; Xero conecta finanzas con marketing; Zendesk convierte quejas en ideas de contenido",
+      "Meta probará Muse en los planes profesionales de Meta One (desde 14.99 dólares al mes): más límites de uso, espacio de trabajo dedicado y hasta 20 miembros del equipo",
+      "Sin costo adicional para suscriptores actuales de Meta One Advanced, Expert y Max; Muse sigue siendo gratis para empezar"
+    ],
+    "image": "assets/noticias/meta-muse-integraciones-negocios-adobe-hubspot.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "sourceName": "TechCrunch"
+  },
+  {
     "id": "windows-win-punto-emojis-gif-simbolos-consejo-dia-5",
     "title": "Consejo de Windows #5: emojis, GIFs y símbolos con Win + . (punto)",
     "category": "Windows",
