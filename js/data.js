@@ -725,6 +725,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-cinco-colaboraciones-game-awards-2026",
+    "title": "Fortnite anuncia cinco colaboraciones en The Game Awards: Final Fantasy VII, Palworld, Stray, Hello Neighbor y REANIMAL",
+    "category": "Videojuegos",
+    "hue": 280,
+    "icon": "game",
+    "date": "2026-12-11T06:32:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Epic Games aprovechó The Game Awards 2026 para anunciar una oleada de colaboraciones: Final Fantasy VII llega en enero de 2027 con Sephiroth, la Buster Sword y chocobos; Palworld trae la skin Depresso el 17 de diciembre; y Stray, Hello Neighbor y REANIMAL ya mostraron sus primeros cosméticos.",
+    "lead": "Fortnite salió de The Game Awards 2026 con cinco colaboraciones nuevas bajo el brazo. La más grande es Final Fantasy VII, que llegará en enero de 2027 con Sephiroth, la Buster Sword y chocobos en la isla, según el tráiler mostrado en la gala y reportado por GameSpot. En el mismo evento, un anuncio de Epic Games Store reveló además a Palworld, Stray, Hello Neighbor y REANIMAL dentro de Fortnite.",
+    "body": [
+      "Final Fantasy VII encabeza la oleada. El tráiler presentado durante The Game Awards confirmó que la serie Final Fantasy VII Remake se cruzará con Fortnite en enero de 2027. GameSpot reportó que el avance mostró a Sephiroth, la Buster Sword y chocobos llegando al juego. Epic todavía no anuncia el día exacto de enero, los precios en V-Bucks ni el resto de personajes, así que cualquier lista más larga que circule por ahora no es oficial.",
+      "Palworld es la colaboración con fecha más cercana. De acuerdo con la página oficial de Palworld en Epic Games Store, quien compre el juego en esa tienda a partir del 15 de diciembre recibirá la skin Depresso y el gesto Depresso's Espresso en Fortnite. Ambos cosméticos se desbloquearán el 17 de diciembre a las 7:00 de la noche, hora del Este de Estados Unidos (6:00 de la tarde, hora de México), y desde ese mismo momento también se venderán por separado en la tienda del juego. Los precios en V-Bucks y la fecha de fin de la promoción aún no se anuncian, y las compras hechas en Steam o en consolas no cuentan para el bono de Epic.",
+      "Las otras tres colaboraciones ya tienen primer vistazo, pero todavía no fecha. Stray llegará con el gato protagonista como Sidekick; REANIMAL mostrará a The Girl como skin; y Hello Neighbor traerá a Theodore Peterson, el vecino de la saga de terror. Epic no ha confirmado cuándo saldrán, cuánto costarán ni si se desbloquearán comprando los juegos en Epic Games Store o directamente en la tienda de Fortnite.",
+      "Como extra, el mismo anuncio incluyó Ember and Blade: quien lo precompre en Epic Games Store hasta el 7 de enero de 2027 recibirá la skin The Shadow of Ariella, que también llegará a la tienda de Fortnite el 25 de enero. En resumen: diciembre trae a Depresso, enero trae a Sephiroth, y Stray, Hello Neighbor y REANIMAL quedan en espera de fecha. En Social Red te avisaremos en cuanto Epic confirme precios y días exactos."
+    ],
+    "facts": [
+      "Final Fantasy VII llegará a Fortnite en enero de 2027, con Sephiroth, la Buster Sword y chocobos, según el tráiler de The Game Awards 2026 reportado por GameSpot",
+      "Palworld: comprar el juego en Epic Games Store desde el 15 de diciembre da la skin Depresso y el gesto Depresso's Espresso, que se desbloquean el 17 de diciembre a las 7:00 pm ET (6:00 pm hora de México) y también se venderán en la tienda del juego",
+      "Stray llegará con el gato como Sidekick, REANIMAL con The Girl como skin y Hello Neighbor con Theodore Peterson; sin fecha ni precio confirmados todavía",
+      "Extra: precomprar Ember and Blade en Epic Games Store hasta el 7 de enero de 2027 da la skin The Shadow of Ariella, que llega a la tienda el 25 de enero de 2027",
+      "MATIZ: Epic no ha anunciado el día exacto de Final Fantasy VII en enero, ni precios en V-Bucks de ninguna de estas colaboraciones"
+    ],
+    "image": "assets/noticias/fortnite-cinco-colaboraciones-game-awards-2026.jpg",
+    "imageCredit": "Epic Games (miniatura del tráiler oficial de Final Fantasy VII x Fortnite)",
+    "sourceUrl": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
+    "sourceName": "GameSpot (The Game Awards 2026)"
+  },
+  {
     id: 'hashicorp-robo-claves-firma-terraform-vault', title: 'HashiCorp: robaron las claves que firman Terraform y Vault', category: 'Ciberseguridad', hue: 200, icon: 'news', date: '2026-12-10T21:00:00-06:00', author: 'Redacción Social Red', read: 4,
     excerpt: 'El 5 de diciembre, atacantes secuestraron dos cuentas bot de HashiCorp y plantaron flujos de trabajo maliciosos en 12 repositorios de GitHub, entre ellos Vault, Consul, Packer y los proveedores de Terraform para AWS, Google y Azure. Se llevaron las claves que firman las versiones de Terraform y Vault, credenciales del servicio de firma y un token para publicar en el Registro de Terraform. HashiCorp frenó los lanzamientos, está rotando las credenciales y el 9 de diciembre suspendió su nube HCP Terraform tras detectar un acceso no autorizado dentro de ella. Hasta la noche de hoy, el servicio sigue suspendido.',
     lead: 'Atacaron a HashiCorp y se llevaron las claves que firman Terraform y Vault. El 5 de diciembre, atacantes secuestraron dos cuentas bot de la empresa y plantaron flujos de trabajo maliciosos en 12 repositorios de GitHub. Con lo que robaron —las claves de firma de las versiones, las credenciales del servicio de firma y un token para publicar en el Registro de Terraform— podrían firmar una versión futura alterada. HashiCorp frenó los lanzamientos y suspendió su nube: hasta la noche de hoy, jueves 10 de diciembre, HCP Terraform sigue caído.',
