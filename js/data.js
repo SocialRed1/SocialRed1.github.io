@@ -750,6 +750,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "python-len-medir-consejo-dia-11",
+    "title": "Consejo de programación #11: mide cualquier cosa en Python con len()",
+    "category": "Programación",
+    "hue": 45,
+    "icon": "code",
+    "date": "2026-12-11T11:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Undécimo consejo diario de programación: len() cuenta cuántos elementos tiene algo en Python — caracteres en un texto, elementos en una lista — en una sola línea. Ejemplo completo verificado.",
+    "lead": "Undécimo consejo diario de programación de Social Red, y hoy volvemos a Python: ¿quieres saber cuánto mide un texto o una lista? len() te lo dice en una línea: cuenta caracteres, elementos, lo que sea.",
+    "body": [
+      "El ejemplo es este: nombre = \"Social Red\" y luego print(len(nombre)) imprime 10. ¿Por qué 10 y no 9? Porque len() cuenta TODOS los caracteres del texto, incluido el espacio entre las dos palabras: S-o-c-i-a-l (6) + espacio (1) + R-e-d (3) = 10.",
+      "Con una lista pasa lo mismo: lista = [5, 8, 2] y print(len(lista)) imprime 3, porque la lista tiene tres elementos. len() siempre responde lo mismo: cuántos elementos tiene lo que le pases entre paréntesis.",
+      "¿Para qué sirve en la vida real? Para validar contraseñas (\"¿tiene al menos 8 caracteres?\" se escribe len(clave) >= 8), para contar cuántos alumnos hay en una lista, o para saber si algo está vacío: si len(x) == 0, no hay nada ahí. Es de las funciones que más vas a usar en Python.",
+      "Pruébalo tú: cambia el texto por tu nombre y la lista por tus números favoritos, y mira cómo cambia el resultado. Mañana llega el consejo de programación #12."
+    ],
+    "facts": [
+      "len() devuelve el número de elementos de un objeto: en un texto cuenta los caracteres (incluidos los espacios) y en una lista cuenta sus elementos (documentación de Python)",
+      "Ejemplo verificado con Python: len(\"Social Red\") es 10 y len([5, 8, 2]) es 3",
+      "len(x) == 0 sirve para saber si un texto o una lista está vacío"
+    ],
+    "image": "assets/noticias/python-len-medir-consejo-dia-11.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://docs.python.org/3/library/functions.html#len",
+    "sourceName": "Documentación de Python"
+  },
+  {
     "id": "microsoft-parche-emergencia-iis-cve-2026-105519",
     "title": "Microsoft lanza parche de emergencia para IIS: segunda falla crítica en la misma semana",
     "category": "Ciberseguridad",
