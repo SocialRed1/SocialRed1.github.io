@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-kung-fu-panda-copa-po-gratis-hoy",
+    "title": "Fortnite: hoy es la Kung Fu Panda Cup y puedes ganar la skin de Po gratis",
+    "category": "Videojuegos",
+    "hue": 95,
+    "icon": "game",
+    "date": "2026-12-11T09:29:04-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "La Kung Fu Panda Cup se juega hoy viernes 11 de diciembre en Fortnite: quien termine dentro del corte de su región se lleva gratis el atuendo de Po, su mochila de dumplings y la Espada de los Héroes, antes de que el set llegue a la tienda.",
+    "lead": "¡Skadoosh! Fortnite juega hoy, viernes 11 de diciembre, la Kung Fu Panda Cup, el torneo de la colaboración con DreamWorks que Epic Games reveló con tráiler oficial el 10 de diciembre. Es la ruta gratuita para conseguir a Po antes de que el set completo llegue a la tienda del juego este fin de semana.",
+    "body": [
+      "Qué se gana. Quien termine dentro del corte Top-X de su región en cualquiera de las sesiones se lleva gratis tres cosméticos: el atuendo de Po, el Guerrero Dragón, la mochila retro Dumplings de Po y el pico Espada de los Héroes. Además, juntar 8 puntos en Dúos (o 5 en la copa móvil) desbloquea el emoticono ¡Po!, un premio mucho más alcanzable para la mayoría de jugadores.",
+      "Cómo y a qué hora jugar desde México. La copa se juega en Reload: Dúos con construcción en Oasis, Dúos Cero Construcción en Surf City y una copa móvil en solitario (solo controles táctiles) en Mini-Venture. En hora del centro de México, las sesiones útiles de hoy son: Brasil, móvil 14:00–15:15 y Dúos 15:00–17:30 (corte Top 100); NA Este, móvil 16:00–17:15 (Top 150) y Dúos 17:00–19:30 (Top 350, el corte más amplio para esta región); y NA Oeste, móvil 19:00–20:15 y Dúos 20:00–22:30 (Top 100). Epic recomienda confirmar la hora exacta en la pestaña Competir del lobby antes de entrar a la cola.",
+      "Requisitos. Para competir necesitas cuenta de nivel 50 o más, autenticación en dos pasos activada en tu cuenta de Epic, tener 13 años o más y una cuenta en buen estado; las cuentas limitadas (Cabined Accounts) no pueden participar. En Dúos, ambos jugadores del equipo deben cumplir los requisitos y cada uno recibe las recompensas si el equipo clasifica. Se juegan hasta 12 partidas en la sesión de Dúos de 2 horas y media.",
+      "Y después, la tienda. El tráiler oficial de Epic del 10 de diciembre confirmó el set completo: atuendos de Po, Tigresa y Tai Lung, el maestro Shifu como compañero Sidekick, 3 picos, 3 mochilas retro, tenis de Po y gestos de cada personaje. Epic solo dijo que llega «esta semana»: la fecha reportada por filtradores es el 12 de diciembre en Estados Unidos (13 de diciembre a las 00:00 UTC), pero ni esa fecha ni los precios en paVos están confirmados oficialmente todavía, así que tómalos como no oficiales hasta verlos en la tienda."
+    ],
+    "facts": [
+      "La Kung Fu Panda Cup se juega hoy viernes 11 de diciembre de 2026 en Fortnite, en sesiones Reload de Dúos y una copa móvil en solitario",
+      "Premio gratis para quien quede dentro del corte de su región: atuendo de Po, mochila Dumplings de Po y pico Espada de los Héroes; el emoticono ¡Po! pide 8 puntos en Dúos o 5 en móvil",
+      "Horarios hora de México (centro): NA Este Dúos 17:00–19:30 (Top 350), NA Oeste Dúos 20:00–22:30 (Top 100), Brasil Dúos 15:00–17:30 (Top 100)",
+      "Requisitos: nivel de cuenta 50+, autenticación en dos pasos, 13 años o más; el set completo (Po, Tigresa, Tai Lung y Shifu Sidekick) llega a la tienda este fin de semana, con fecha y precios aún sin confirmar por Epic"
+    ],
+    "image": "assets/noticias/fortnite-kung-fu-panda-copa-po-gratis-hoy.jpg",
+    "imageCredit": "Epic Games (miniatura del tráiler oficial de Fortnite x Kung Fu Panda)",
+    "sourceUrl": "https://fninfinite.com/news/fortnite-kung-fu-panda-cup-free-po-skin-times-rewards",
+    "sourceName": "Fortnite Infinite (reglas oficiales de la copa)"
+  },
+  {
     "id": "the-game-awards-2026-resultados-gta-6-arrasa",
     "title": "The Game Awards 2026: GTA 6 arrasa con el Juego del Año y 8 premios en total",
     "category": "Videojuegos",
