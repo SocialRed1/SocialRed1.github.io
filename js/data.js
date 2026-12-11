@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "google-gemini-transcribe-1-8-horas-audio",
+    "title": "Google lanza Gemini Transcribe: convierte hasta 8 horas de audio en texto",
+    "category": "Apps y Herramientas",
+    "hue": 200,
+    "icon": "news",
+    "date": "2026-12-11T16:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Google lanzó Gemini Transcribe 1 y Transcribe Live 1: hasta 8 horas de audio en una sola petición, 93 idiomas, hasta 8 voces y un 37% más barato que el modelo anterior.",
+    "lead": "Google lanzó el 10 de diciembre dos nuevos modelos de voz a texto: Gemini Transcribe 1 y Gemini Transcribe Live 1, que reemplazan a Gemini 3.5 Transcribe. El primero procesa grabaciones de hasta 8 horas en una sola petición; el segundo transcribe audio en vivo, como llamadas y agentes de voz, en tiempo real.",
+    "body": [
+      "Gemini Transcribe 1 está pensado para grabaciones largas: clases, reuniones, entrevistas o podcasts completos. Trabaja en 93 idiomas, marca el tiempo de cada palabra, separa hasta 8 hablantes en grabaciones de menos de 15 minutos y acepta un vocabulario personalizado de hasta 1,000 términos, útil para nombres propios y palabras técnicas que otros sistemas suelen escribir mal.",
+      "También bajó el precio: cuesta 1.25 dólares por millón de tokens de audio, unos 0.0032 dólares por minuto, un 37% más barato que el modelo anterior. Para quien transcribe horas de audio cada semana, esa diferencia se nota rápido.",
+      "Gemini Transcribe Live 1 es la versión en tiempo real: transcribe llamadas y agentes de voz mientras ocurren, en 88 idiomas, incluido el audio telefónico comprimido de 8 kHz, con sesiones de hasta 10 minutos. En el benchmark Voice Arena quedó primero en precisión de transcripción en vivo, con una tasa de error de palabra de 6.1%.",
+      "Ambos modelos ya están disponibles en la API de Gemini, Google AI Studio y Gemini para empresas, y llegarán a la app de Gemini y a los subtítulos automáticos de YouTube. El matiz importante: la separación de 8 voces solo está garantizada en grabaciones de menos de 15 minutos; en audios largos esa función puede fallar, así que para una clase completa conviene revisar el resultado antes de compartirlo."
+    ],
+    "facts": [
+      "Google lanzó el 10 de diciembre de 2026 Gemini Transcribe 1 y Transcribe Live 1, que reemplazan a Gemini 3.5 Transcribe",
+      "Transcribe 1 procesa hasta 8 horas de audio en una petición, en 93 idiomas, con marcas de tiempo por palabra y vocabulario personalizado de hasta 1,000 términos",
+      "Separa hasta 8 hablantes solo en grabaciones de menos de 15 minutos; en audios largos no está garantizado",
+      "Precio: 1.25 dólares por millón de tokens de audio (unos 0.0032 por minuto), 37% más barato que antes; Live 1 transcribe en vivo en 88 idiomas"
+    ],
+    "image": "assets/noticias/google-gemini-transcribe-1-8-horas-audio.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://developers.googleblog.com/",
+    "sourceName": "Google Developers / SiliconANGLE"
+  },
+  {
     "id": "fortnite-marvel-tienda-shang-chi-regresa-785-dias",
     "title": "Marvel regresa a la tienda de Fortnite: Shang-Chi vuelve tras 785 días",
     "category": "Videojuegos",
@@ -1089,7 +1117,7 @@ SR.NEWS = [
     lead: 'Samsung hizo la compra más grande de su historia: $14,500 millones por Modexus Solutions, una empresa estadounidense que enfría centros de datos. El acuerdo, anunciado el miércoles 9 de diciembre, convierte a la refrigeración industrial en el nuevo frente de la carrera por la inteligencia artificial: los servidores de IA se calientan tanto que mantenerlos fríos ya es un negocio millonario.',
     body: ['Los números del acuerdo. Samsung Electronics firmó un acuerdo definitivo para comprar el 100% de Modexus Solutions (NYSE: MOD) por un valor de capital de unos $14,460 millones, unos $14,500 millones en efectivo, a $267.35 por acción. Es un 31% por encima del cierre del martes ($204.57) y más del doble del precio que tenía la acción antes de que se reportara el acuerdo. Es la mayor adquisición en la historia de Samsung: supera los $8,000 millones que pagó por Harman en 2017. Modexus quedará como subsidiaria independiente de Samsung.', '¿Por qué una empresa de refrigeración? Los centros de datos de IA necesitan refrigeración industrial. Modexus fabrica chillers —equipos que producen agua helada para enfriar grandes instalaciones— y sistemas de enfriamiento por aire y líquido para centros de datos y edificios comerciales, con clientes entre los grandes hiperescaladores de Norteamérica. La empresa, fundada en Wisconsin en 1916, tiene 29 plantas y centros de venta y servicio en 10 países, y sus ingresos por centros de datos casi se cuadruplicaron en dos años: de $290 millones en el año fiscal 2024 a unos $1,100 millones en el año fiscal 2026.', 'Qué sigue. Se espera que el cierre ocurra a mediados de 2027, en el tercer trimestre, sujeto a la aprobación de al menos dos tercios de los accionistas de Modexus, la autorización antimonopolio de Estados Unidos y la revisión del Comité de Inversión Extranjera (CFIUS). Samsung pagará con efectivo que tiene en caja. Con FläktGroup, comprada en Europa en 2025, y ahora Modexus en Norteamérica, Samsung arma un negocio global de climatización: espera que el mercado de sistemas de climatización a gran escala crezca 11% al año, de $82,800 millones en 2025 a $136,600 millones en 2030, y que la refrigeración de centros de datos crezca aún más rápido, 19% anual, hasta $59,000 millones en 2030.', 'El matiz. No todos aplauden el precio: algunos analistas cuestionan pagar unas 30 veces el EBITDA estimado de 2027 en un momento en que la demanda de centros de datos podría frenarse. Samsung, por su parte, lo ve como una apuesta de largo plazo: "El segmento de infraestructura de IA está listo para una expansión sostenida, y fortalecer nuestra presencia en refrigeración de centros de datos de IA es esencial para el crecimiento futuro de Samsung". La jugada también dice algo sobre el momento: el fabricante de chips más grande del mundo ya no solo vende los componentes de la IA, ahora también quiere vender el aire frío que los mantiene funcionando.'],
     facts: ['Samsung Electronics acordó comprar Modexus Solutions (NYSE: MOD, antes Modine Manufacturing, que cambió de nombre el mes pasado) por unos $14,500 millones en efectivo ($14.46 mil millones de valor de capital), $267.35 por acción (Samsung Newsroom / WSJ / Reuters, 9 dic 2026)', 'Es la mayor adquisición en la historia de Samsung, superando los $8,000 millones de Harman en 2017 (Yonhap / Korea Times, 9 dic 2026)', 'El precio es ~31% por encima del cierre del martes ($204.57) y más del doble del precio previo a los reportes del acuerdo; las acciones de Modexus subieron 24% en operaciones previas al anuncio (WSJ / Nikkei, 9 dic 2026)', 'Modexus quedará como subsidiaria independiente de Samsung; la operación se hará a través de Samsung Electronics America, con fondos aportados por Samsung (Samsung Newsroom / Korea Times, 9 dic 2026)', 'Se espera el cierre a mediados de 2027 (tercer trimestre), sujeto a la aprobación de dos tercios de los accionistas, la autorización antimonopolio de EE. UU. y la revisión del Comité de Inversión Extranjera (CFIUS) (Samsung Newsroom / Nikkei, 9 dic 2026)', 'Modexus, fundada en Wisconsin en 1916, fabrica chillers y sistemas de enfriamiento por aire y líquido para centros de datos y edificios comerciales, con clientes entre los grandes hiperescaladores de Norteamérica; tiene 29 sitios en 10 países (Korea Herald / Samsung Newsroom, 9 dic 2026)', 'Sus ingresos por centros de datos pasaron de $290 millones en el año fiscal 2024 a unos $1,100 millones en el año fiscal 2026 (Korea Herald, 9 dic 2026)', 'Con FläktGroup (Europa, comprada en 2025), Samsung arma un negocio global de climatización; Samsung espera que la refrigeración de centros de datos crezca 19% anual hasta $59,000 millones en 2030 (Samsung Newsroom / Korea Herald, 9 dic 2026)', 'MATIZ: algunos analistas cuestionan el precio (~30 veces el EBITDA estimado de 2027) en un momento en que la demanda de centros de datos podría frenarse (WSJ / Korea Herald, 9 dic 2026)'],
-    image: '', imageCredit: 'Ilustración no disponible; el sitio muestra su portada genérica',
+    image: 'assets/noticias/samsung-compra-modexus-14500-millones.jpg', imageCredit: 'Ilustración original generada para Social Red',
     sourceUrl: 'https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth', sourceName: 'Samsung Newsroom'
   },
   {
