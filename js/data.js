@@ -750,6 +750,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "apolo-17-alunizaje-54-anos-11-diciembre-1972",
+    "title": "Apolo 17: hace 54 años, el último alunizaje de la humanidad",
+    "category": "Historia Tech",
+    "hue": 220,
+    "icon": "globe",
+    "date": "2026-12-11T13:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "El 11 de diciembre de 1972 el módulo lunar Challenger del Apolo 17 alunizó en el valle de Taurus-Littrow. Cernan y Schmitt pasaron casi 75 horas en la superficie y trajeron 110.5 kg de rocas. Nadie ha vuelto a pisar la Luna en 54 años.",
+    "lead": "Hoy hace 54 años, el 11 de diciembre de 1972 a las 19:54 UTC, el módulo lunar Challenger de la misión Apolo 17 tocó la superficie de la Luna en el valle de Taurus-Littrow. Fue el sexto alunizaje tripulado de la historia… y, hasta hoy, el último: ningún ser humano ha vuelto a caminar sobre la Luna desde entonces.",
+    "body": [
+      "La tripulación la formaban tres astronautas: el comandante Eugene Cernan, el piloto del módulo lunar Harrison Schmitt y el piloto del módulo de mando Ronald Evans, que permaneció en órbita lunar mientras sus compañeros bajaban a la superficie. Schmitt era geólogo de profesión, y con ese viaje se convirtió en el primer científico en pisar la Luna.",
+      "Cernan y Schmitt pasaron casi 75 horas en la superficie, la estancia más larga de todo el programa Apolo. En tres caminatas lunares recorrieron unos 35 kilómetros entre caminatas y trayectos en el rover lunar, y recogieron 110.5 kilogramos de muestras de roca, el botín científico más grande traído de la Luna.",
+      "Además de rocas, dejaron instalados instrumentos científicos en el valle: un gravímetro para medir la gravedad lunar, un medidor de meteoritos y cargas explosivas que, al detonar, generaban ondas para estudios sísmicos del interior de la Luna. El Apolo 17 fue, en muchos sentidos, la misión científica más completa del programa.",
+      "El Apolo 17 fue la última misión del programa Apolo. Cuando Eugene Cernan subió de vuelta al módulo lunar, se convirtió en el último ser humano en pisar la superficie de la Luna, un título que conserva 54 años después. La misión amerizó el 19 de diciembre de 1972, cerrando la era de los alunizajes tripulados. Hoy, con nuevos programas lunares en marcha en varios países, la pregunta sigue abierta: ¿quién será la próxima persona en dejar su huella ahí arriba?"
+    ],
+    "facts": [
+      "El 11 de diciembre de 1972 a las 19:54 UTC, el módulo lunar Challenger del Apolo 17 alunizó en el valle de Taurus-Littrow (Wikipedia)",
+      "Tripulación: Eugene Cernan (comandante), Harrison Schmitt (piloto del módulo lunar, geólogo y primer científico en pisar la Luna) y Ronald Evans (piloto del módulo de mando, permaneció en órbita)",
+      "Cernan y Schmitt pasaron casi 75 horas en la superficie —la estancia más larga hasta hoy—, recorrieron 35 km y recogieron 110.5 kg de muestras de roca",
+      "Dejaron un gravímetro, un medidor de meteoritos y cargas explosivas para estudios sísmicos; fue la última misión del programa Apolo",
+      "Cernan fue el último ser humano en pisar la superficie lunar; la misión amerizó el 19 de diciembre de 1972 y nadie ha vuelto en 54 años"
+    ],
+    "image": "assets/noticias/apolo-17-alunizaje-54-anos-11-diciembre-1972.jpg",
+    "imageCredit": "Harrison Schmitt junto a la roca Tracy con el rover lunar en Taurus-Littrow, foto de la NASA del Apolo 17 (dominio público, vía Wikimedia Commons)",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Apolo_17",
+    "sourceName": "Wikipedia (misión Apolo 17)"
+  },
+  {
     "id": "fortnite-first-person-friday-doble-xp-hoy",
     "title": "Fortnite: hoy hay doble XP en Primera Persona y armas Infinite en cofres",
     "category": "Videojuegos",
