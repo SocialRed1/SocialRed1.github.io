@@ -750,6 +750,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "microsoft-parche-emergencia-iis-cve-2026-105519",
+    "title": "Microsoft lanza parche de emergencia para IIS: segunda falla crítica en la misma semana",
+    "category": "Ciberseguridad",
+    "hue": 210,
+    "icon": "shield",
+    "date": "2026-12-11T10:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Microsoft publicó el 10 de diciembre una actualización de emergencia fuera de ciclo para IIS por la falla CVE-2026-105519, ya explotada en el mundo real. Es la segunda falla crítica de su servidor web en la misma semana: si administras un servidor Windows, actualiza hoy mismo.",
+    "lead": "Microsoft rompió su calendario habitual y publicó el jueves 10 de diciembre una actualización de emergencia fuera de ciclo para Internet Information Services (IIS), su servidor web para Windows. La razón es seria: la falla, registrada como CVE-2026-105519, ya está siendo explotada en ataques reales, y es la segunda vulnerabilidad crítica de IIS que aparece en la misma semana.",
+    "body": [
+      "Qué es la falla. CVE-2026-105519 es una resolución incorrecta de equivalencia de rutas (CWE-41) en IIS: con una petición especialmente construida, un atacante SIN iniciar sesión puede saltarse las restricciones de acceso de las aplicaciones alojadas y, según la configuración de cada app, acceder a funciones protegidas, provocar una denegación de servicio o incluso ejecutar código. Tiene una puntuación CVSS de 8.1, pero Microsoft la califica como Crítica y confirmó que hay explotación activa.",
+      "Cómo apareció. Microsoft descubrió esta segunda falla mientras investigaba NemesIIS (CVE-2026-142748), la vulnerabilidad de IIS que había parcheado días antes en la actualización mensual del martes. Es decir: quien aplicó el parche del martes todavía necesita este segundo parche de emergencia, porque son dos fallas distintas con dos correcciones separadas.",
+      "Qué parches instalar. Las actualizaciones de emergencia son: Windows 11 24H2/25H2/26H2, KB5143579; Windows Server 2025, KB5143580; Windows Server 2022, KB5143584; Windows Server 2019, KB5143582; y Windows Server 2016, KB5143581. Microsoft recomienda empezar por los servidores IIS expuestos a internet y los que alojan aplicaciones o datos sensibles, y completar el reinicio requerido: el servidor sigue vulnerable hasta que reinicia.",
+      "La presión oficial. La agencia estadounidense CISA sumó CVE-2026-105519 a su catálogo de vulnerabilidades explotadas conocidas (KEV) el mismo 10 de diciembre, junto con fallas de Palo Alto PAN-OS, JetBrains TeamCity y Fortinet, y dio a las agencias federales hasta el 13 de diciembre para aplicar la corrección. Un matiz importante: las cifras de más de 3,000 servidores afectados que circulan (Huntress contó 3,004 servidores en 2,724 organizaciones) corresponden a la explotación de NemesIIS, no a esta segunda falla; Microsoft no ha dado una cifra de víctimas de CVE-2026-105519. Los parches fuera de ciclo son raros: Microsoft normalmente solo publica actualizaciones de seguridad el segundo martes de cada mes."
+    ],
+    "facts": [
+      "Microsoft publicó el 10 de diciembre de 2026 una actualización de emergencia fuera de ciclo para IIS por CVE-2026-105519, ya explotada en el mundo real (Reuters / Channel News Asia / Help Net Security)",
+      "La falla es una resolución incorrecta de equivalencia de rutas (CWE-41), CVSS 8.1, calificada como Crítica por Microsoft; un atacante sin iniciar sesión puede saltarse restricciones de acceso y, según la configuración, ejecutar código o causar denegación de servicio",
+      "Microsoft la descubrió investigando NemesIIS (CVE-2026-142748): es la segunda falla de IIS en la misma semana y el parche del martes no la cubre",
+      "Parches: Windows 11 KB5143579; Server 2025 KB5143580; Server 2022 KB5143584; Server 2019 KB5143582; Server 2016 KB5143581",
+      "CISA la sumó a su catálogo KEV el 10 de diciembre con plazo federal hasta el 13 de diciembre; la cifra de 3,004 servidores afectados de Huntress es de NemesIIS, no de esta falla"
+    ],
+    "image": "assets/noticias/microsoft-parche-emergencia-iis-cve-2026-105519.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+    "sourceName": "Help Net Security (parche de emergencia de IIS, CVE-2026-105519)"
+  },
+  {
     "id": "fortnite-kung-fu-panda-copa-po-gratis-hoy",
     "title": "Fortnite: hoy es la Kung Fu Panda Cup y puedes ganar la skin de Po gratis",
     "category": "Videojuegos",
