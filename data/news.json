@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:56:37.473944Z",
+  "generated_at": "2026-12-11T19:01:50.489008Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-carng2",
+      "title": "Encontrar una consola para jugar a ‘GTA VI’ es misión (casi) imposible, pero no la necesitas si tienes una tele compatible",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-11T18:31:23Z",
+      "author": "Juan Lorente",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/seleccion/encontrar-consola-para-jugar-a-gta-vi-mision-casi-imposible-no-necesitas-tienes-tele-compatible",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Sin noticias del lanzamiento de 'GTA VI' en PC, solo hay tres consolas donde se puede jugar al GOTY de 2026: PlayStation 5 , Xbox Series X y Xbox Series S. ¿Dónde está el problema? Que encontrar ahora mismo una de estas consolas se ha vuelto muy complicado . No hablamos de encontrarlas rebajadas, sino simplemente de encontrar stock . Tanto en tiendas como Amazon como en las propias tiendas de PlayStation o Microsoft . TV Samsung LED TU75U8005HUXXC 75\" 4K UltraHD 50 Hz Smart TV Tizen HDR10 PVP en PcComponentes — 559,00 € El precio podría variar. Obtenemos comisión por estos enlaces Ahí, con la escasez de consolas sobre el tapete, se abre una ventana para jugar a 'GTA VI': el juego en la nube. Como ya te contamos hace unos días, se puede disfrutar de este juego sin necesidad de consola , aunque solo en teles compatibles (también en Xbox One). Te vamos a contar todo lo que necesitas para el",
+      "lead": "Sin noticias del lanzamiento de 'GTA VI' en PC, solo hay tres consolas donde se puede jugar al GOTY de 2026: PlayStation 5 , Xbox Series X y Xbox Series S. ¿Dónde está el problema? Que encontrar ahora mismo una de estas consolas se ha vuelto muy complicado . No hablamos de encontrarlas rebajadas, sino simplemente de encontrar stock . Tanto en tiendas como Amazon como en las propias tiendas de PlayStation o Microsoft . TV Samsung LED TU75U8005HUXXC 75\" 4K UltraHD 50 Hz Smart TV Tizen HDR10 PVP en PcComponentes — 559,00 € El precio podría variar. Obtenemos comisión por estos enlaces Ahí, con la escasez de consolas sobre el tapete, se abre una ventana para jugar a 'GTA VI': el juego en la nube. Como ya te contamos hace unos días, se puede disfrutar de este juego sin necesidad de consola , aunque solo en teles compatibles (también en Xbox One). Te vamos a contar todo lo que necesitas para el",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/151c12/gta-vi-portada-teles-samsung/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1byuv56",
       "title": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/c66f9c/fire-tv-stick-4k/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1huylo5",
-      "title": "El Hospital La Paz logra un hito mundial: un trasplante bipulmonar con el donante en asistolia y el receptor más joven del mundo",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-11T10:46:07Z",
-      "author": "José A. Lizana",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/medicina-y-salud/hospital-paz-logra-hito-mundial-trasplante-bipulmonar-donante-asistolia-receptor-joven-mundo",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "La cirugía pediátrica española sigue dando pasos agigantados, empujando un poco más los límites de lo que parecía técnicamente imposible en la medicina de trasplantes. En este caso ha sido el Hospital Universitario de La Paz , en Madrid, el que ha completado con éxito un trasplante bipulmonar que bate dos marcas a la vez: reúne al donante en asistolia y a la receptora más jóvenes registrados hasta la fecha en la literatura científica mundial. ¿Qué ha ocurrido? La receptora de estos dos pulmones ha sido una bebé de menos de medio año de edad que sufría desde el nacimiento una insuficiencia respiratoria crítica, que hacía que su sangre no pudiera oxigenarse correctamente. El origen del problema estaba en una alteración genética que impedía a los pulmones producir una sustancia que mantiene los alvéolos para que 'metieran' oxígeno a la sangre y 'sacaran' el CO₂. ras ser derivada desde otro ",
-      "lead": "La cirugía pediátrica española sigue dando pasos agigantados, empujando un poco más los límites de lo que parecía técnicamente imposible en la medicina de trasplantes. En este caso ha sido el Hospital Universitario de La Paz , en Madrid, el que ha completado con éxito un trasplante bipulmonar que bate dos marcas a la vez: reúne al donante en asistolia y a la receptora más jóvenes registrados hasta la fecha en la literatura científica mundial. ¿Qué ha ocurrido? La receptora de estos dos pulmones ha sido una bebé de menos de medio año de edad que sufría desde el nacimiento una insuficiencia respiratoria crítica, que hacía que su sangre no pudiera oxigenarse correctamente. El origen del problema estaba en una alteración genética que impedía a los pulmones producir una sustancia que mantiene los alvéolos para que 'metieran' oxígeno a la sangre y 'sacaran' el CO₂. ras ser derivada desde otro ",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/a793b7/hospital-la-paz/1024_2000.jpeg",
       "video": "",
       "external": true
     }
