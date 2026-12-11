@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-first-person-friday-doble-xp-hoy",
+    "title": "Fortnite: hoy hay doble XP en Primera Persona y armas Infinite en cofres",
+    "category": "Videojuegos",
+    "hue": 265,
+    "icon": "game",
+    "date": "2026-12-11T12:29:06-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "El evento First-Person Friday ya está en vivo en Fortnite: doble XP en Battle Royale Primera Persona hasta mañana sábado 12 de diciembre a las 08:00 hora de México, armas de rareza Infinite en cofres y, hoy de 17:00 a 20:00, caes con la Visera de Cíclope y un fusil rompeescudos.",
+    "lead": "¡A subir de nivel! Fortnite activó hoy, viernes 11 de diciembre, el evento First-Person Friday: 24 horas de doble XP en el modo Battle Royale Primera Persona, el modo limitado Cero Construcción de 100 jugadores de la Temporada 1 de Fortnite Infinite. El evento empezó a las 08:00 hora del centro de México y termina mañana sábado 12 de diciembre a la misma hora.",
+    "body": [
+      "Qué da doble XP. Según el anuncio oficial de Epic Games, cuatro acciones en partida pagan el doble: eliminaciones, asistencias, abrir cofres y registrar cajas de munición. Ojo con la letra chica: el bono aplica solo en Battle Royale Primera Persona; los modos normales en tercera persona (con construcción y Cero Construcción) dan XP normal, y Epic no anunció que el XP de misiones o de posición en la partida se duplique.",
+      "Cofres con armas Infinite. Durante el evento, los cofres pueden soltar directamente armas de rareza Infinite —como la escopeta Shatterpoint, el subfusil Stampede o la pistola Last Gasp en su versión Infinite— sin necesidad de ganar una Invasión ni abrir una bóveda Infinite. El límite de la temporada sigue igual: una arma Infinite por jugador, o dos si llevas equipado el Sprite Fin.",
+      "La ventana especial de hoy: de 17:00 a 20:00 hora del centro de México, en las llamadas Optic Blast Hours, cada jugador cae a la partida ya equipado con la Visera de Cíclope puesta y un fusil de asalto rompeescudos (Shield Breaker AR) en el inventario, para entrar directo a los enfrentamientos sin perder tiempo buscando botín.",
+      "Cómo aprovecharlo: elige en el lobby el modo Battle Royale Primera Persona antes de que termine mañana sábado a las 08:00 hora de México, cae en zonas con muchos cofres y cajas de munición, y juega en dúos o escuadrones para sumar asistencias además de eliminaciones, porque ambas acciones pagan doble. Es una de las rutas más rápidas de la semana para avanzar en el pase de batalla."
+    ],
+    "facts": [
+      "First-Person Friday está en vivo hoy viernes 11 de diciembre de 2026 desde las 08:00 y termina mañana sábado 12 a las 08:00, hora del centro de México (9:00 AM ET a 9:00 AM ET)",
+      "Doble XP solo en Battle Royale Primera Persona (Cero Construcción, 100 jugadores): eliminaciones, asistencias, cofres y cajas de munición",
+      "Los cofres pueden dar armas de rareza Infinite durante el evento; el límite sigue siendo 1 por jugador (2 con el Sprite Fin)",
+      "Hoy de 17:00 a 20:00 hora de México (Optic Blast Hours) caes con la Visera de Cíclope equipada y un fusil rompeescudos Shield Breaker AR"
+    ],
+    "image": "assets/noticias/fortnite-first-person-friday-doble-xp-hoy.jpg",
+    "imageCredit": "Epic Games (arte oficial en primera persona de Fortnite Infinite, Temporada 1)",
+    "sourceUrl": "https://fninfinite.com/news/first-person-friday-double-xp-fortnite-infinite",
+    "sourceName": "Fortnite Infinite (anuncio oficial de Epic Games del First-Person Friday)"
+  },
+  {
     "id": "xiaomi-18-lanzamiento-china-200mp",
     "title": "Xiaomi 18: compacto, con dos cámaras de 200 MP y batería gigante",
     "category": "Teléfonos",
