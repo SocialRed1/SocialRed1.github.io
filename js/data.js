@@ -220,7 +220,7 @@ SR.ITEMS = {
     { id: 'anker-735-charger-65w', name: 'Cargador Anker 735 (65 W)', tagline: 'Carga todo con un solo cubo', desc: 'Cargador GaN de 65 W con dos USB-C y un USB-A para laptop, celular y más.', price: 29.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B09C5RG6KV?tag=socialred01-20', image: 'assets/compras/anker-735.png', hue: 200, icon: 'bolt', tags: ['anker', 'cargador', 'usb-c'] },
     { id: 'logitech-g502-hero', name: 'Mouse Logitech G502 HERO', tagline: 'El clásico gamer a mitad de precio', desc: 'Mouse gamer con cable, sensor HERO 25K, 11 botones programables, RGB y pesas ajustables.', price: 37.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07GBZ4Q68?tag=socialred01-20', image: 'assets/compras/logitech-g502-hero.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-viper-v3-pro', name: 'Mouse Razer Viper V3 Pro (negro)', tagline: 'Ultraligero pro para shooters', desc: 'Mouse inalámbrico de 54 g con sensor Focus Pro 35K, polling de 8 kHz y hasta 95 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CW25XR5R?tag=socialred01-20', image: 'assets/compras/razer-viper-v3-pro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'esports'] },
-    { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 59.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
+    { id: 'hyperx-cloud-ii', name: 'Audífonos HyperX Cloud II (rojos)', tagline: 'Sonido 7.1 para ganar', desc: 'Audífonos gamer con sonido envolvente 7.1, micrófono desmontable y almohadillas de espuma viscoelástica.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B00SAYCXWG?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-ii.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.5 },
     { id: 'steelseries-arctis-nova-5', name: 'Audífonos SteelSeries Arctis Nova 5', tagline: 'Inalámbrico para PC, PS5 y Switch', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth a la vez, 60 horas de batería y más de 100 presets de audio por juego.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D2YBQQ1P?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-5.jpg', hue: 210, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming'], rating: 4.2 },
     { id: 'sony-wh-1000xm5-rosa', name: 'Audífonos Sony WH-1000XM5 (rosa ahumado)', tagline: 'Cancelación de ruido de otro nivel', desc: 'Audífonos premium de Sony con cancelación de ruido líder, 30 horas de batería y audio de alta resolución.', price: 188.10, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DDV3FRHR?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm5-rosa.jpg', hue: 330, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
     { id: 'elgato-stream-deck-mini', name: 'Elgato Stream Deck Mini', tagline: '6 teclas para controlar tu stream', desc: 'Controlador con 6 teclas LCD personalizables para cambiar escenas en OBS, silenciar el micrófono, lanzar apps y atajos con un solo toque.', price: 49.93, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07DYRS1WH?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-mini.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.7 },
@@ -657,7 +657,32 @@ SR.ITEMS = {
   // Viper V3 Pro negro sigue en conflicto ($94.99-$119.99) y se
   // vigila mañana.
     { id: 'razer-deathadder-v3-pro-negro', name: 'Mouse Razer DeathAdder V3 Pro (negro)', tagline: 'El mouse ergonómico pro de 63 g', desc: 'Mouse gamer inalámbrico ultraligero de 63 g con sensor Focus Pro 30K, switches ópticos Gen-3 y hasta 90 horas de batería.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B6XZLNHQ?tag=socialred01-20', image: 'assets/compras/razer-deathadder-v3-pro-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'gaming', 'esports'], rating: 4.2 },
-    { id: 'logitech-pebble-keys-2-k380s-grafito', name: 'Teclado Logitech Pebble Keys 2 K380s (grafito)', tagline: 'Teclado compacto para 3 dispositivos', desc: 'Teclado Bluetooth compacto y portátil que se conecta a 3 dispositivos a la vez, con teclas silenciosas y hasta 3 años de batería.', price: 28.49, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BT4DP7SC?tag=socialred01-20', image: 'assets/compras/logitech-pebble-keys-2-k380s-grafito.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'bluetooth', 'portatil'], rating: 4.3 }
+    { id: 'logitech-pebble-keys-2-k380s-grafito', name: 'Teclado Logitech Pebble Keys 2 K380s (grafito)', tagline: 'Teclado compacto para 3 dispositivos', desc: 'Teclado Bluetooth compacto y portátil que se conecta a 3 dispositivos a la vez, con teclas silenciosas y hasta 3 años de batería.', price: 28.49, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0BT4DP7SC?tag=socialred01-20', image: 'assets/compras/logitech-pebble-keys-2-k380s-grafito.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'bluetooth', 'portatil'], rating: 4.3 },
+  // 11 dic 2026: +2 productos (Audífonos Logitech G325 LIGHTSPEED
+  // blanco $79.99, ASIN B0G12K3GD6, verificado HOY con
+  // smartvaluelab.co: lectura 11 dic 6:02 AM UTC, InStock; rating
+  // 4.4 real, 384 reseñas; Amazon vende directo según el rastreador.
+  // Audífonos HyperX Cloud III S Wireless negro $129.99, ASIN
+  // B0F6NZWPTC, verificado HOY con smartvaluelab.co: lectura 11 dic
+  // 8:02 AM UTC, InStock; rating 4.3 real, 3,107 reseñas;
+  // corroborado por basketprice $129.99 verificado 11 dic 3:54 AM ET,
+  // vendido y enviado por Amazon.com). Imágenes locales: fotos
+  // oficiales de Amazon (m.media-amazon.com, variante _AC_SY1000_).
+  // Quedaron FUERA hoy: Anker 737 Power Bank (conflicto HOY:
+  // $109.99 en powerbankprices/frontdeskreview frente a $76.99 del
+  // 9 dic y pickoryx lo marca no disponible), Elgato Key Light
+  // (sin lectura limpia de HOY: $155.99 del 10 dic en SpecPicks) y
+  // Echo Pop (sin lectura de rastreador de HOY en USD: solo precio
+  // de lista $39.99). MANTENIMIENTO: HyperX Cloud II $59.95 →
+  // $59.99 (smartvaluelab.co HOY 11 dic 7:02 AM UTC). Sin cambio:
+  // Switch 2 $499.00, G305 $26.99, G502 HERO $37.99, G733 $79.96 y
+  // Switch 2 Pro $89.00 (basketprice, lecturas del 10-11 dic).
+  // Viper V3 Pro negro sigue en conflicto: eyeontheprice cita
+  // $94.99 HOY pero de otro ASIN (B0CVRGCGWJ) y vendedor tercero,
+  // frente a los $119.99 publicados (ASIN B0CW25XR5R); se mantiene
+  // y se vigila mañana.
+    { id: 'logitech-g325-lightspeed-blanco', name: 'Audífonos Logitech G325 LIGHTSPEED (blanco)', tagline: 'Inalámbrico ligero para todo el día', desc: 'Audífonos gamer inalámbricos de 212 g con LIGHTSPEED y Bluetooth, audio de 24 bits, micrófono integrado con reducción de ruido y más de 24 horas de batería.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0G12K3GD6?tag=socialred01-20', image: 'assets/compras/logitech-g325-lightspeed-blanco.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'bluetooth'], rating: 4.4 },
+    { id: 'hyperx-cloud-iii-s-wireless-negro', name: 'Audífonos HyperX Cloud III S Wireless (negro)', tagline: 'Hasta 120 horas sin cargar', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth, drivers angulares de 53 mm, micrófono desmontable y hasta 120 horas de batería por dongle.', price: 129.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F6NZWPTC?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-iii-s-wireless-negro.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming', 'bluetooth'], rating: 4.3 }
   ]
 };
 
