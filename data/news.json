@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:05:04.300166Z",
+  "generated_at": "2026-12-11T07:04:04.081697Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1911dht",
+      "title": "Los vecinos de la Casa de Campo estallan ante un expediente que reduciría su protección de 208 hectáreas a solo 10",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-11T07:01:20Z",
+      "author": "Isra Fdez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/vecinos-casa-campo-estallan-expediente-que-reduciria-su-proteccion-208-hectareas-a-solo-10",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Seis metros. Es el ancho de la franja que quedaría como entorno de protección de la Casa de Campo si prospera el expediente que tramita la Comunidad de Madrid. Hoy ese entorno ocupa 208 hectáreas y con el cambio quedaría en 10,75, según las alegaciones de Madrid Ciudadanía y Patrimonio , una reducción del 94,8%. Conviene separar dos cosas. Tras una asamblea ciudadana y como respuesta, la Coordinadora por la Defensa de la Casa de Campo “nace de la necesidad urgente de unir esfuerzos y dar una respuesta organizada ante los planes impulsados por la Comunidad de Madrid para rebajar la protección como Bien de Interés Cultural (BIC) de este parque histórico”. Para qué sirve ese entorno. El parque, de unas 1.700 hectáreas , seguiría siendo BIC con la categoría de Sitio Histórico que tiene desde 2010. Pero si se recorta la zona exterior de amortiguación se podrían perder miles de metros de verde",
+      "lead": "Seis metros. Es el ancho de la franja que quedaría como entorno de protección de la Casa de Campo si prospera el expediente que tramita la Comunidad de Madrid. Hoy ese entorno ocupa 208 hectáreas y con el cambio quedaría en 10,75, según las alegaciones de Madrid Ciudadanía y Patrimonio , una reducción del 94,8%. Conviene separar dos cosas. Tras una asamblea ciudadana y como respuesta, la Coordinadora por la Defensa de la Casa de Campo “nace de la necesidad urgente de unir esfuerzos y dar una respuesta organizada ante los planes impulsados por la Comunidad de Madrid para rebajar la protección como Bien de Interés Cultural (BIC) de este parque histórico”. Para qué sirve ese entorno. El parque, de unas 1.700 hectáreas , seguiría siendo BIC con la categoría de Sitio Histórico que tiene desde 2010. Pero si se recorta la zona exterior de amortiguación se podrían perder miles de metros de verde",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/c21545/casad/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-ef39kr",
       "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
@@ -129,11 +149,11 @@
     },
     {
       "id": "feed-1sv8py8",
-      "title": "Cecotec se estrena en las torres de lavado con 9 kg de lavado, 8 kg de secado y panel único",
+      "title": "Lavadora de 9 kg y secadora de 8 kg en una sola pieza: así es lo nuevo de Cecotec por 799 euros",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-10T17:45:28Z",
+      "date": "2026-12-10T17:45:00Z",
       "author": "Fran León",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/seleccion/cecotec-se-estrena-torres-lavado-9-kg-lavado-8-kg-secado-panel-unico",
@@ -269,11 +289,11 @@
     },
     {
       "id": "feed-14gei7k",
-      "title": "Lidl rebaja a 14,95 euros su pack de 15 velas navideñas LED inalámbricas con mando y temporizador",
+      "title": "Con mando, pinzas orientables y pilas incluidas: Lidl rebaja a 14,99 euros sus 15 velas de Navidad",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-10T16:15:27Z",
+      "date": "2026-12-10T16:15:00Z",
       "author": "Fran León",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/seleccion/lidl-rebaja-a-14-95-euros-su-pack-15-velas-navidenas-led-inalambricas-mando-temporizador",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/087533/huawei-freeclip-2-color-play-4/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-9v14my",
-      "title": "Jensen Huang vuelve a ser el jefe de Nvidia, pero su nómina será la de un becario: un dólar al año hasta 2028",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-10T13:48:00Z",
-      "author": "Rubén Andrés",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/empresas-y-economia/jensen-huang-no-sale-indemne-su-escandalo-nvidia-pierde-189-millones-dolares-su-salario-sera-dolar",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Tras protagonizar todo un sainete digno de Hollywood , con espías, romances e intrigas empresariales, Jensen Huang tardó menos de dos semanas en recuperar su puesto al frente de Nvidia. Visto desde fuera, parecía que el escándalo que le obligó a marcharse iba a salirle casi gratis. Los documentos que Nvidia acaba de entregar a la SEC, el regulador bursátil de EEUU, demuestran que gratis, gratis, no le va a salir . Su regreso, impulsado por Trump , viene acompañado de una factura en acciones y de una nómina que, al menos sobre el papel, es la más baja posible para un CEO: 1 dólar. El precio de dimitir Huang presentó su dimisión el 11 de noviembre, en plena polémica por sus relaciones personales, entre ellas una con una directiva de Megaspeed, cliente de Nvidia investigada por sus conexiones con el espionaje de China y por desviar el destino de sus chips . En el documento 10-Q presentado a",
-      "lead": "Tras protagonizar todo un sainete digno de Hollywood , con espías, romances e intrigas empresariales, Jensen Huang tardó menos de dos semanas en recuperar su puesto al frente de Nvidia. Visto desde fuera, parecía que el escándalo que le obligó a marcharse iba a salirle casi gratis. Los documentos que Nvidia acaba de entregar a la SEC, el regulador bursátil de EEUU, demuestran que gratis, gratis, no le va a salir . Su regreso, impulsado por Trump , viene acompañado de una factura en acciones y de una nómina que, al menos sobre el papel, es la más baja posible para un CEO: 1 dólar. El precio de dimitir Huang presentó su dimisión el 11 de noviembre, en plena polémica por sus relaciones personales, entre ellas una con una directiva de Megaspeed, cliente de Nvidia investigada por sus conexiones con el espionaje de China y por desviar el destino de sus chips . En el documento 10-Q presentado a",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/fe590d/jensen-huang-unb-dolar/1024_2000.jpeg",
       "video": "",
       "external": true
     },
