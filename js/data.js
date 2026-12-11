@@ -750,6 +750,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "windows-win-punto-emojis-gif-simbolos-consejo-dia-5",
+    "title": "Consejo de Windows #5: emojis, GIFs y símbolos con Win + . (punto)",
+    "category": "Windows",
+    "hue": 210,
+    "icon": "news",
+    "date": "2026-12-11T14:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Quinto consejo diario de Windows: pulsa Win + . (punto) y abre el panel de emojis, GIFs y símbolos sin salir del teclado. Busca por nombre y listo, en Windows 10 y Windows 11.",
+    "lead": "Quinto consejo diario de Windows de Social Red. ¿Escribes un mensaje y te falta el emoji perfecto? No necesitas copiarlo de una página ni buscarlo en el teléfono: pulsa la tecla de Windows + . (punto) y se abre el panel de emojis de Windows, justo donde estás escribiendo.",
+    "body": [
+      "El atajo es este: con el cursor en cualquier campo de texto, pulsa Windows + . (punto). También funciona Windows + ; (punto y coma). Se abre un panel flotante con buscador: escribe el nombre del emoji —por ejemplo «fire» o «rocket»— o navega por categorías como caritas, animales, comida y actividades. Haz clic en el emoji y queda insertado en tu texto.",
+      "El panel es más que emojis. Tiene pestañas de GIFs animados y de símbolos: flechas, monedas, signos matemáticos y kaomoji, esas caritas hechas con texto como ¯\\_(ツ)_/¯. Es decir, el mismo atajo sirve para un mensaje divertido o para poner un símbolo que no está en tu teclado.",
+      "Funciona en casi cualquier lugar donde escribas: Word, el navegador, WhatsApp Web, el correo o el chat de un juego, tanto en Windows 10 como en Windows 11. No hay que instalar nada ni activar ninguna opción: viene integrado en el sistema.",
+      "El truco para encontrar emojis más rápido: busca el nombre en inglés, porque el panel suele responder mejor a palabras como «fire», «rocket» o «heart». Y si usas siempre los mismos, el panel recuerda tus recientes para que los tengas a un clic. Mañana llega el consejo de Windows #6."
+    ],
+    "facts": [
+      "Pulsa Windows + . (punto) —también funciona Windows + ; (punto y coma)— para abrir el panel de emojis de Windows",
+      "El panel permite buscar el emoji por nombre o navegar por categorías: caritas, animales, comida, actividades y más",
+      "El mismo panel tiene pestañas de GIFs y de símbolos: flechas, monedas, signos matemáticos y kaomoji como ¯\\_(ツ)_/¯",
+      "Funciona en casi cualquier campo de texto (Word, navegador, WhatsApp Web, chats) en Windows 10 y Windows 11, sin instalar nada",
+      "Truco: buscar el nombre del emoji en inglés, como «fire» o «rocket», suele encontrarlo más rápido"
+    ],
+    "image": "assets/noticias/windows-win-punto-emojis-gif-simbolos-consejo-dia-5.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+    "sourceName": "Microsoft (atajos de teclado en Windows)"
+  },
+  {
     "id": "apolo-17-alunizaje-54-anos-11-diciembre-1972",
     "title": "Apolo 17: hace 54 años, el último alunizaje de la humanidad",
     "category": "Historia Tech",
