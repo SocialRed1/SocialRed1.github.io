@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "maryland-emergencia-ciberataques-ia-17-estados",
+    "title": "Maryland declara emergencia por ciberataques con IA: al menos 17 estados afectados en EE. UU.",
+    "category": "Ciberseguridad",
+    "hue": 210,
+    "icon": "shield",
+    "date": "2026-12-12T15:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Maryland es el primer estado de EE. UU. en declarar emergencia por una ola de ciberataques, presuntamente asistidos por IA, contra sistemas de desempleo y pagos. Este sábado la Administración del Seguro Social cortó conexiones con los estados y varios portales siguen caídos.",
+    "lead": "Maryland se convirtió en el primer estado de Estados Unidos en declarar el estado de emergencia por una ola de ciberataques contra sistemas gubernamentales de desempleo y pagos, que según un funcionario citado por la agencia AP ha alcanzado al menos a 17 estados desde el 4 de diciembre.",
+    "body": [
+      "El gobernador Wes Moore firmó la declaración de emergencia el viernes 11 de diciembre y movilizó a especialistas en ciberseguridad de la Guardia Nacional de Maryland, según reportaron AP y CNN. El portal de seguro de desempleo del estado, BEACON, permanece desconectado desde el 8 de diciembre para proteger los datos de los beneficiarios, sin fecha estimada de regreso; cerca del 90 % de los beneficiarios ya había completado su certificación semanal y recibirá su pago a tiempo, indicó el gobierno estatal.",
+      "La alerta creció este sábado 12 de diciembre: la Administración del Seguro Social (SSA) suspendió temporalmente sus conexiones con los sistemas estatales de desempleo para evitar que un incidente se propague a sus bases de datos, informó AP. La tarde de este sábado los sistemas de desempleo seguían fuera de servicio en al menos cuatro estados: Kansas, Maryland, Misuri y Texas.",
+      "¿Por qué se habla de inteligencia artificial? Funcionarios citados por AP creen que los atacantes usaron herramientas de IA para moverse más rápido y en más lugares de lo habitual, aunque eso aún no está probado públicamente. Entre las señales detectadas hay solicitudes de desempleo a nombre de personas fallecidas y cambios inusuales en correos y datos bancarios de beneficiarios. El Departamento de Trabajo de EE. UU. encabeza una investigación penal federal.",
+      "El presidente Donald Trump ordenó el viernes una revisión de ciberseguridad en las agencias federales y que los estados que reciben ciertos fondos federales sigan protocolos básicos de seguridad. Por ahora no se ha identificado públicamente a los responsables ni se ha confirmado que todos los incidentes formen parte de una sola campaña coordinada."
+    ],
+    "facts": [
+      "Maryland es el primer estado de EE. UU. en declarar emergencia por estos ciberataques (11 de diciembre)",
+      "Al menos 17 estados han sido blanco desde el 4 de diciembre, según un funcionario citado por AP",
+      "Este sábado la SSA cortó conexiones con los sistemas estatales de desempleo, según AP",
+      "Portales de desempleo seguían caídos en Kansas, Maryland, Misuri y Texas la tarde del sábado",
+      "Se cree que los ataques usaron herramientas de IA, pero aún no está probado públicamente"
+    ],
+    "image": "assets/noticias/maryland-emergencia-ciberataques-ia-17-estados.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta",
+    "sourceName": "CNN / Associated Press"
+  },
+  {
     "id": "dario-amodei-persona-del-ano-2026-time",
     "title": "Dario Amodei, CEO de Anthropic, es la Persona del Año 2026 de TIME",
     "category": "Inteligencia Artificial",
