@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "microsoft-modo-xbox-windows-11-juegos-2027",
+    "title": "Microsoft lleva el Modo Xbox a todas las PC con Windows 11 y prepara mejoras para 2027",
+    "category": "Videojuegos",
+    "hue": 120,
+    "icon": "game",
+    "date": "2026-12-11T19:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "El Modo Xbox, la interfaz de juegos a pantalla completa que nació en las portátiles, ya llegó a todas las PC con Windows 11. Y para 2027 Microsoft promete sacar más rendimiento de la computadora que ya tienes, sin comprar hardware nuevo.",
+    "lead": "Microsoft publicó su resumen anual de avances de gaming en Windows, firmado por Ian LeGrow, vicepresidente corporativo de Windows + Devices, con una idea central: más jugar y menos esperar. La novedad más visible es que el Modo Xbox, la experiencia de juego a pantalla completa pensada para control que antes estaba limitada a las PC portátiles de juego, se expandió durante 2026 a todas las computadoras con Windows 11.",
+    "body": [
+      "El Modo Xbox convierte la PC en algo más parecido a una consola: interfaz a pantalla completa, navegación pensada para el control y menos necesidad de salir al escritorio en medio de una partida. Según Microsoft, ahora funciona con más fluidez y es más fácil de manejar con control, y la compañía promete seguir mejorándolo tanto para portátiles como para quienes conectan la PC a la televisión o juegan en el escritorio.",
+      "No es el único avance del año. La app de Xbox para PC abre hasta 60% más rápido en las pruebas internas de Microsoft, y la tecnología Advanced Shader Delivery (ASD) precarga los shaders de los juegos al descargarlos, para que el primer arranque no se quede esperando la compilación: en algunos casos, el inicio es hasta 10 veces más rápido. Microsoft también trabajó en el rendimiento de equipos modestos, optimizando Windows 11 incluso en PC con 8 GB de RAM, algo que también beneficia a equipos de 16 GB y a PC gamer de entrada.",
+      "¿Y en 2027? El plan confirmado es seguir exprimiendo el equipo que la gente ya tiene. Advanced Shader Delivery llegará a más juegos y saldrá de la Microsoft Store y la app de Xbox para llegar también a Steam y Epic Games Store, además de integrarse al motor Unity. LeGrow lo resumió así: junto a desarrolladores y socios de hardware y software, seguirán trabajando para sacar más rendimiento de las PC que la gente ya posee.",
+      "También se espera una actualización mayor de Windows 11 en 2027, conocida como 27H2, con foco en calidad y en la experiencia de juego: arranques más rápidos, actualizaciones menos molestas y una experiencia más parecida a la de una consola. Eso sí, Microsoft todavía no dio fechas ni la lista exacta de funciones, así que habrá que esperar los anuncios oficiales para saber qué llega y cuándo. Por lo pronto, si juegas en PC, la promesa es clara: mejores juegos sin cambiar de computadora."
+    ],
+    "facts": [
+      "El Modo Xbox, antes limitado a PC portátiles de juego, se expandió en 2026 a todas las PC con Windows 11 (Microsoft, resumen anual de Ian LeGrow, 10 dic 2026)",
+      "La app de Xbox para PC abre hasta 60% más rápido en pruebas internas de Microsoft",
+      "Advanced Shader Delivery precarga shaders y acelera el primer arranque de los juegos; en 2027 llegará a más títulos, a Steam y Epic Games Store, y se integrará a Unity",
+      "Para 2027 Microsoft promete sacar más rendimiento de las PC que la gente ya tiene, sin comprar hardware nuevo; aún no hay fechas ni funciones exactas confirmadas"
+    ],
+    "image": "assets/noticias/microsoft-modo-xbox-windows-11-juegos-2027.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://riversidejournal.com/article/microsoft-cvp-ian-legrow-outlines-2026-pc-gaming-changes-and-2027-plans/",
+    "sourceName": "Microsoft (resumen de Ian LeGrow) vía Riverside Journal / The Verge"
+  },
+  {
     "id": "fortnite-tmnt-bleach-99-nights-regresan-tienda-375-dias",
     "title": "Las Tortugas Ninja regresan a Fortnite tras 375 días, junto a Bleach y 99 Nights in the Forest",
     "category": "Videojuegos",
