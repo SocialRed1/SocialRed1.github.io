@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "dario-amodei-persona-del-ano-2026-time",
+    "title": "Dario Amodei, CEO de Anthropic, es la Persona del Año 2026 de TIME",
+    "category": "Inteligencia Artificial",
+    "hue": 0,
+    "icon": "ai",
+    "date": "2026-12-12T15:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "TIME nombró a Dario Amodei, cofundador y CEO de Anthropic, la empresa detrás de Claude, como su Persona del Año 2026. Es el segundo año consecutivo en que el reconocimiento va para figuras de la inteligencia artificial.",
+    "lead": "La revista TIME nombró el jueves 10 de diciembre a Dario Amodei, cofundador y CEO de Anthropic (la empresa detrás de Claude), como su Persona del Año 2026.",
+    "body": [
+      "El editor en jefe Sam Jacobs lo resumió así: «Por ser pionero de una nueva forma de inteligencia, por dar voz a la promesa y los riesgos de esta nueva era, y por liderar una carrera que define una época, Dario Amodei es la Persona del Año 2026 de TIME».",
+      "Es el segundo año consecutivo en que TIME reconoce a figuras de la industria de la inteligencia artificial, una señal de cuánto ha marcado esta tecnología los acontecimientos recientes.",
+      "La edición especial llega a los puestos el 18 de diciembre. Entre los otros elegidos de 2026 están el Icono del Año, Bad Bunny; el Atleta del Año, Jalen Brunson; y el Artista del Año, Nathan Fielder.",
+      "Ojo con el matiz: Persona del Año no es un premio ni un honor. TIME elige a quien más influyó en los acontecimientos del año, para bien o para mal."
+    ],
+    "facts": [
+      "TIME nombró el 10 de diciembre de 2026 a Dario Amodei, cofundador y CEO de Anthropic, como Persona del Año 2026",
+      "Es el segundo año consecutivo en que TIME reconoce a figuras de la industria de la IA",
+      "La edición especial llega a los puestos el 18 de diciembre de 2026",
+      "Otros elegidos 2026: Icono del Año Bad Bunny, Atleta del Año Jalen Brunson, Artista del Año Nathan Fielder"
+    ],
+    "image": "assets/noticias/dario-amodei-persona-del-ano-2026-time.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
+    "sourceName": "TIME vía PR Newswire"
+  },
+  {
       "id": "windows-win-alt-r-grabar-pantalla-consejo-dia-6",
       "title": "Consejo de Windows #6: graba tu pantalla con Win + Alt + R, sin instalar nada",
       "category": "Windows",
