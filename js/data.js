@@ -503,7 +503,7 @@ SR.ITEMS = {
   // 4 dic), frente a los $52.24 publicados: sin lectura de HOY para
   // la variante grafito, se mantiene y se vigila mañana.
     { id: 'elgato-stream-deck-plus', name: 'Elgato Stream Deck +', tagline: 'Teclas, perillas y pantalla para tu stream', desc: 'Controlador para streamers con 8 teclas LCD, 4 perillas giratorias y tira táctil para mezclar audio en OBS y controlar escenas con un toque.', price: 159.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0BJL8SJ59?tag=socialred01-20', image: 'assets/compras/elgato-stream-deck-plus.jpg', hue: 200, icon: 'game', tags: ['elgato', 'streaming', 'stream-deck'], rating: 4.6 },
-    { id: 'samsung-p9-express-512gb', name: 'Tarjeta Samsung P9 Express microSD 512 GB', tagline: '512 GB ultrarrápidos para tu Switch 2', desc: 'Tarjeta microSD Express de 512 GB con lecturas de hasta 800 MB/s, la expansión ideal para Nintendo Switch 2.', price: 92.99, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0FT995SPF?tag=socialred01-20', image: 'assets/compras/samsung-p9-express-512gb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'microsd', 'almacenamiento', 'switch-2'], rating: 4.7 },
+    { id: 'samsung-p9-express-512gb', name: 'Tarjeta Samsung P9 Express microSD 512 GB', tagline: '512 GB ultrarrápidos para tu Switch 2', desc: 'Tarjeta microSD Express de 512 GB con lecturas de hasta 800 MB/s, la expansión ideal para Nintendo Switch 2.', price: 92.49, currency: 'USD', category: 'Almacenamiento', store: 'amazon', url: 'https://www.amazon.com/dp/B0FT995SPF?tag=socialred01-20', image: 'assets/compras/samsung-p9-express-512gb.jpg', hue: 210, icon: 'cpu', tags: ['samsung', 'microsd', 'almacenamiento', 'switch-2'], rating: 4.7 },
   // 6 dic 2026: +2 productos (SSD Samsung 9100 PRO 1 TB $229.99, ASIN
   // B0DX2G349M, verificado HOY con smartvaluelab.co: lectura 6 dic
   // 1:02 AM UTC, InStock; rating 4.7 real (2,174 reseñas); corroborado
@@ -682,7 +682,30 @@ SR.ITEMS = {
   // frente a los $119.99 publicados (ASIN B0CW25XR5R); se mantiene
   // y se vigila mañana.
     { id: 'logitech-g325-lightspeed-blanco', name: 'Audífonos Logitech G325 LIGHTSPEED (blanco)', tagline: 'Inalámbrico ligero para todo el día', desc: 'Audífonos gamer inalámbricos de 212 g con LIGHTSPEED y Bluetooth, audio de 24 bits, micrófono integrado con reducción de ruido y más de 24 horas de batería.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0G12K3GD6?tag=socialred01-20', image: 'assets/compras/logitech-g325-lightspeed-blanco.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'bluetooth'], rating: 4.4 },
-    { id: 'hyperx-cloud-iii-s-wireless-negro', name: 'Audífonos HyperX Cloud III S Wireless (negro)', tagline: 'Hasta 120 horas sin cargar', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth, drivers angulares de 53 mm, micrófono desmontable y hasta 120 horas de batería por dongle.', price: 129.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F6NZWPTC?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-iii-s-wireless-negro.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming', 'bluetooth'], rating: 4.3 }
+    { id: 'hyperx-cloud-iii-s-wireless-negro', name: 'Audífonos HyperX Cloud III S Wireless (negro)', tagline: 'Hasta 120 horas sin cargar', desc: 'Audífonos gamer inalámbricos con 2.4 GHz y Bluetooth, drivers angulares de 53 mm, micrófono desmontable y hasta 120 horas de batería por dongle.', price: 129.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F6NZWPTC?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-iii-s-wireless-negro.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming', 'bluetooth'], rating: 4.3 },
+  // 12 dic 2026: +2 productos (Apple AirPods Pro 3 $149.00, ASIN
+  // B0FQFB8FMG, verificado HOY con smartvaluelab.co: lectura 12 dic
+  // 5:02 AM UTC, InStock, mínimo en 76 días; corroborado por
+  // 9to5Mac 12 dic ($149, reg. $249) y Slickdeals 11 dic. Sin
+  // rating: las fuentes discrepan entre 4.4 y 4.5 estrellas.
+  // Teclado Razer Ornata V3 negro $49.99, ASIN B09X6FKCBD,
+  // verificado HOY con beastcompare (Keepa): revisado 12 dic,
+  // vendido por Amazon.com, mínimo en 3 meses; rating 4.6 real
+  // según la ficha de Amazon vía gamingperiphreviews, leída al
+  // publicar el 11 dic). Imágenes locales: fotos oficiales de
+  // Amazon (m.media-amazon.com). Quedaron FUERA hoy: Logitech
+  // G515 (precios en conflicto según variante: $74.99-$89.99) y
+  // Bose QuietComfort $167 (sin lectura de rastreador de HOY con
+  // ASIN confirmado). MANTENIMIENTO: Samsung P9 Express 512 GB
+  // $92.99 → $92.49 (scoopdeals, revisado hoy 12 dic 1:38 AM PST;
+  // publicado el 5 dic). Sin cambio: HyperX Cloud II $59.99
+  // (smartvaluelab 11 dic 7:02 PM UTC). Viper V3 Pro negro sigue
+  // en conflicto: eyeontheprice cita $123.06 HOY pero de otro
+  // ASIN (B0CVRGCGWJ), frente a $99.00 el 9 dic (saneprice) y los
+  // $119.99 publicados (ASIN B0CW25XR5R); se mantiene y se
+  // vigila mañana.
+    { id: 'apple-airpods-pro-3', name: 'Apple AirPods Pro 3', tagline: '$100 menos que su precio normal', desc: 'Audífonos inalámbricos de Apple con cancelación activa de ruido, traducción en vivo, sensor de ritmo cardíaco y estuche USB-C.', price: 149.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0FQFB8FMG?tag=socialred01-20', image: 'assets/compras/apple-airpods-pro-3.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'cancelacion-de-ruido'] },
+    { id: 'razer-ornata-v3-negro', name: 'Teclado Razer Ornata V3 (negro)', tagline: 'RGB y reposamuñecas por menos de $50', desc: 'Teclado gamer de perfil bajo con switches mecha-membrana, iluminación Chroma RGB de 10 zonas y reposamuñecas magnético.', price: 49.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09X6FKCBD?tag=socialred01-20', image: 'assets/compras/razer-ornata-v3-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'teclado', 'gaming', 'rgb'], rating: 4.6 }
   ]
 };
 
