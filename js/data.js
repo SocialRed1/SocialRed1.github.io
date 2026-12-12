@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "marconi-primera-senal-transatlantica-125-anos-12-diciembre-1901",
+    "title": "Marconi: hace 125 años, tres puntos cruzaron el Atlántico",
+    "category": "Historia Tech",
+    "hue": 210,
+    "icon": "radio",
+    "date": "2026-12-12T13:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "El 12 de diciembre de 1901, Guglielmo Marconi recibió en Terranova la letra S en código Morse enviada desde Inglaterra: la primera señal de radio en cruzar un océano, hace hoy 125 años.",
+    "lead": "Hoy hace 125 años, tres simples puntos cruzaron el Atlántico. El 12 de diciembre de 1901, Guglielmo Marconi, físico italiano de 27 años, recibió en Signal Hill, St. John's, Terranova (hoy Canadá), una señal de radio de tres puntos: la letra S en código Morse, enviada desde Poldhu, Cornualles, Inglaterra, a más de 3,000 kilómetros de distancia.",
+    "body": [
+      "Fue la primera transmisión inalámbrica exitosa a través de un océano. Muchos físicos de la época creían que la curvatura de la Tierra limitaría la radio a unos 320 kilómetros, porque las ondas viajarían en línea recta y se perderían en el espacio. La señal llegó porque se reflejó en la ionosfera, una capa alta de la atmósfera cuya existencia entonces no se conocía.",
+      "Marconi escuchó los tres clics débiles en sus audífonos hacia las 12:30 del mediodía, y su ayudante Kemp también los oyó. No fue una señal fuerte ni clara: fueron apenas tres «pip» tenues, pero bastaron para demostrar que la radio podía cruzar un océano sin cables.",
+      "Ese «pip-pip-pip» abrió el camino a la radio comercial transatlántica, que llegó en 1903, y con el tiempo a toda la comunicación inalámbrica que hoy usamos a diario: la radio, la televisión, los celulares y el Wi-Fi descienden de aquel experimento en una colina fría de Terranova.",
+      "125 años después, cada mensaje que mandas por tu teléfono viaja por el aire gracias a la misma idea que Marconi probó aquel 12 de diciembre: las ondas de radio pueden ir mucho más lejos de lo que nadie imaginaba."
+    ],
+    "facts": [
+      "El 12 de diciembre de 1901 Marconi recibió en Signal Hill, Terranova, la letra S en Morse enviada desde Poldhu, Inglaterra, a más de 3,000 km",
+      "Fue la primera transmisión inalámbrica exitosa a través de un océano; muchos físicos creían que la curvatura terrestre limitaría la radio a unos 320 km",
+      "La señal llegó porque se reflejó en la ionosfera, algo que entonces no se conocía",
+      "Marconi oyó los tres clics hacia las 12:30 y su ayudante Kemp también los escuchó; en 1903 llegó la radio comercial transatlántica"
+    ],
+    "image": "assets/noticias/marconi-primera-senal-transatlantica-125-anos-12-diciembre-1901.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.britannica.com/biography/Guglielmo-Marconi",
+    "sourceName": "Encyclopaedia Britannica"
+  },
+  {
     "id": "fortnite-hello-neighbor-theodore-gratis-hoy-tienda-noche",
     "title": "Hello Neighbor ya se asomó en Fortnite: Theodore sin gastar V-Bucks hoy y tienda esta noche, según filtraciones",
     "category": "Videojuegos",
