@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:32:07.964156Z",
+  "generated_at": "2026-12-12T16:53:30.716915Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "NH11Ao7q4Rc",
+      "title": "Python en 1 minuto: bucles con for y range 🚀 | Repite sin copiar y pegar",
+      "date": "2026-12-12T16:11:13Z",
+      "url": "https://www.youtube.com/shorts/NH11Ao7q4Rc",
+      "thumbnail": "https://i3.ytimg.com/vi/NH11Ao7q4Rc/hqdefault.jpg"
+    },
     {
       "id": "hQityOKej6c",
       "title": "Linus Torvalds creó Linux \"solo por diversión\" 🐧 #Shorts",
@@ -699,20 +706,13 @@
       "date": "2026-11-16T17:21:31Z",
       "url": "https://www.youtube.com/shorts/0CkChjZimmY",
       "thumbnail": "https://i1.ytimg.com/vi/0CkChjZimmY/hqdefault.jpg"
-    },
-    {
-      "id": "29mLurt5NOA",
-      "title": "¡El correo volvió! Microsoft 365 de vuelta 📧",
-      "date": "2026-11-16T01:02:42Z",
-      "url": "https://www.youtube.com/shorts/29mLurt5NOA",
-      "thumbnail": "https://i3.ytimg.com/vi/29mLurt5NOA/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 560,
-    "views": 105554,
-    "videos": 179,
-    "fetched_at": "2026-12-12T15:32:08.462865Z",
+    "views": 106116,
+    "videos": 180,
+    "fetched_at": "2026-12-12T16:53:31.094364Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
