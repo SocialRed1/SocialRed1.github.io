@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-tmnt-bleach-99-nights-regresan-tienda-375-dias",
+    "title": "Las Tortugas Ninja regresan a Fortnite tras 375 días, junto a Bleach y 99 Nights in the Forest",
+    "category": "Videojuegos",
+    "hue": 120,
+    "icon": "game",
+    "date": "2026-12-11T18:32:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Triple regreso en la tienda de Fortnite desde hoy a las 18:00 hora de México: las Tortugas Ninja vuelven tras 375 días fuera, y no vienen solas: también regresaron Bleach y 99 Nights in the Forest, con lotes de 3,400, 4,000 y 2,000 paVos.",
+    "lead": "La tienda de Fortnite se renovó hoy viernes 11 de diciembre a las 18:00 hora del centro de México con tres colaboraciones de regreso al mismo tiempo: Teenage Mutant Ninja Turtles (TMNT), Bleach y 99 Nights in the Forest. El regreso estrella es el de las Tortugas Ninja, que llevaban 375 días fuera de la tienda, una de las ausencias más largas de una colaboración grande en el juego, según reportó The Fortnite Post.",
+    "body": [
+      "El lote principal de TMNT cuesta 3,400 paVos (antes 6,400) y cada tortuga —Leonardo, Raphael, Donatello y Michelangelo— cuesta 1,600 paVos por separado. La sección es enorme: también están April O'Neil (1,500, lote 1,800), Splinter (1,500), Casey Jones (1,500, lote 1,800), Shredder (1,500, lote 2,000), los villanos Bebop y Rocksteady (1,200 cada uno), el Androide de Krang (1,600) y hasta la Turtle Van por 2,500 paVos, según la tienda en vivo y el rastreador locker.gg.",
+      "Bleach regresó con su lote completo en 4,000 paVos (antes 7,100): Ichigo Kurosaki y Rukia Kuchiki cuestan 1,800 cada uno, Orihime Inoue y Uryu Ishida 1,500, y el lote de Yoruichi Shihoin y Kisuke Urahara cuesta 2,400 paVos. También está el BMW M4 GT3 EVO + BLEACH por 2,800 paVos para quienes quieran llevarse el coche temático.",
+      "La tercera colaboración es 99 Nights in the Forest, el fenómeno de terror inspirado en Roblox: su lote cuesta 2,000 paVos (antes 2,900) e incluye al Ciervo (The Deer), que por separado cuesta 1,500 paVos, junto con sus accesorios. Es la opción más barata de los tres regresos si solo quieres un set completo.",
+      "Ojo con los tiempos, porque no se van el mismo día: según el rastreador de la tienda, Bleach sale el martes 15 de diciembre a las 18:00 hora de México, mientras que TMNT y 99 Nights in the Forest se quedan hasta el miércoles 16 de diciembre a las 18:00. Como siempre, Epic no ha anunciado cuándo volverán, así que si te faltaba alguna de estas skins, esta es la ventana segura para conseguirla."
+    ],
+    "facts": [
+      "TMNT regresó a la tienda de Fortnite hoy 11 de diciembre a las 18:00 hora de México tras 375 días fuera (The Fortnite Post); lote principal 3,400 paVos y cada tortuga 1,600",
+      "Bleach también volvió: lote completo 4,000 paVos, Ichigo y Rukia 1,800 cada uno, Orihime y Uryu 1,500 (tienda oficial de Epic / locker.gg)",
+      "99 Nights in the Forest regresó con lote de 2,000 paVos; el Ciervo cuesta 1,500 paVos por separado",
+      "Fechas de salida (hora de México): Bleach el martes 15 de diciembre 18:00; TMNT y 99 Nights el miércoles 16 de diciembre 18:00"
+    ],
+    "image": "assets/noticias/fortnite-tmnt-bleach-99-nights-regresan-tienda-375-dias.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.fortnite.com/item-shop",
+    "sourceName": "Fortnite (Epic Games) / The Fortnite Post"
+  },
+  {
     "id": "apple-siri-acuerdo-250-millones-reclamo-21-diciembre",
     "title": "Apple pagará $250 millones por la Siri que prometió: reclama antes del 21 de diciembre",
     "category": "Apple",
