@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+      "id": "windows-win-alt-r-grabar-pantalla-consejo-dia-6",
+      "title": "Consejo de Windows #6: graba tu pantalla con Win + Alt + R, sin instalar nada",
+      "category": "Windows",
+      "hue": 205,
+      "icon": "windows",
+      "date": "2026-12-12T14:00:00-06:00",
+      "author": "Redacción Social Red",
+      "read": 3,
+      "excerpt": "Sexto consejo diario de Windows: con Win + Alt + R grabas la app o juego que tengas al frente usando Xbox Game Bar, sin instalar programas. El video se guarda en Videos → Capturas.",
+      "lead": "Sexto consejo diario de Windows de Social Red: ¿necesitas grabar tu pantalla y no tienes programa? Windows ya trae uno escondido. Con Win + Alt + R grabas la app que tengas al frente, con todo y tu voz si quieres.",
+      "body": [
+          "Así de fácil: abre la app o el juego que quieres grabar, déjalo al frente y pulsa Windows + Alt + R para empezar a grabar con Xbox Game Bar. Cuando termines, pulsa la misma combinación otra vez para detener la grabación.",
+          "El video se guarda automáticamente como MP4 en la carpeta Videos → Capturas, listo para compartir o subir. Y si quieres narrar lo que haces, con Win + Alt + M enciendes o apagas el micrófono mientras grabas: ideal para un tutorial rápido, una clase o mostrar cómo se hace algo en una app, sin instalar ningún programa.",
+          "Ojo con el matiz honesto: Game Bar graba UNA ventana de app o juego, no el escritorio completo ni el Explorador de archivos. Si necesitas grabar una zona específica de la pantalla, en Windows 11 la herramienta Recortes también graba video con Win + Shift + R.",
+          "Mañana llega el consejo de Windows #7. ¿Ya sabías que tu PC podía grabar sola?"
+      ],
+      "facts": [
+          "Con la app o juego al frente, Windows + Alt + R empieza a grabar con Xbox Game Bar; la misma combinación detiene la grabación (documentación de Microsoft)",
+          "El video se guarda como MP4 en Videos → Capturas",
+          "Win + Alt + M enciende o apaga el micrófono mientras grabas, ideal para narrar un tutorial",
+          "Game Bar graba una ventana de app o juego, no el escritorio ni el Explorador; para una zona de la pantalla, en Windows 11 Recortes graba con Win + Shift + R"
+      ],
+      "image": "assets/noticias/windows-win-alt-r-grabar-pantalla-consejo-dia-6.jpg",
+      "imageCredit": "Imagen de ejemplo generada para Social Red",
+      "sourceUrl": "https://support.microsoft.com/es-es/windows/grabar-un-clip-de-juego-en-el-pc-con-xbox-game-bar-2f477001-54d4-1276-9144-b0416a307f3c",
+      "sourceName": "Microsoft Support"
+  },
+  {
     "id": "marconi-primera-senal-transatlantica-125-anos-12-diciembre-1901",
     "title": "Marconi: hace 125 años, tres puntos cruzaron el Atlántico",
     "category": "Historia Tech",
