@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "apple-cuatro-iphone-pro-2027-reporte",
+    "title": "¿Cuatro iPhone Pro en 2027? Un reporte dice que dos tendrían pantalla curva en los cuatro bordes",
+    "category": "Apple",
+    "hue": 210,
+    "icon": "news",
+    "date": "2026-12-11T21:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Un reporte de la cadena de suministro asegura que Apple prepara cuatro modelos Pro para la segunda mitad de 2027: dos con pantalla plana de siempre y dos rediseñados con pantalla curva en los cuatro bordes. Ojo: todavía no es oficial.",
+    "lead": "Apple podría romper su costumbre en 2027. Según un reporte del medio surcoreano ETNews, citado por MacRumors y 9to5Mac el 10 de diciembre, la compañía estaría desarrollando cuatro modelos de iPhone de gama alta para la segunda mitad de 2027, en lugar de los dos Pro de siempre. Es un reporte, no un anuncio oficial de Apple, así que hay que tomarlo con calma.",
+    "body": [
+      "El plan, según las fuentes de la industria citadas por ETNews, sería este: dos modelos Pro con la pantalla plana convencional y dos versiones rediseñadas con pantalla «quad-curved», es decir, curva en los cuatro bordes —arriba, abajo y ambos lados— para que los marcos prácticamente desaparezcan y el frente se vea casi todo pantalla. Habría un Pro y un Pro Max de cada diseño.",
+      "En tamaños no habría sorpresas: los Pro tendrían pantalla de 6.27 pulgadas y los Pro Max de 6.86 pulgadas, prácticamente igual que los modelos actuales, y compartirían el hardware básico. Samsung Display y LG Display estarían desarrollando los paneles OLED curvos. El contexto importa: 2027 es el 20 aniversario del iPhone, y desde hace meses se rumora un rediseño grande para celebrarlo; este reporte encaja con un rumor de noviembre del filtrador Ice Universe, que ya hablaba de cuatro modelos, dos planos y dos curvos.",
+      "¿Por qué dos diseños y no uno? Por dinero, según el reporte. La pantalla curva en los cuatro bordes es tecnología nueva para Apple, más difícil y cara de fabricar, y los componentes —sobre todo la memoria— ya están subiendo de precio. Ofrecer la versión plana permitiría mantener una opción Pro menos cara, y dejar el diseño futurista como la versión premium para quien quiera pagarlo. Tampoco está claro cómo se llamarían: podrían ser todos «iPhone 20», o reservar el nombre del aniversario para los curvos y llamar a los planos iPhone 19 Pro y 19 Pro Max.",
+      "Lo importante: Apple no ha confirmado nada de esto. Es información de la cadena de suministro a casi un año del lanzamiento, y los planes pueden cambiar —o cancelarse— en el camino. Si el reporte acierta, en otoño de 2027 elegir un iPhone Pro ya no será solo tamaño y almacenamiento: también habrá que decidir entre pantalla plana o curva… y cuánto extra cuesta la curva."
+    ],
+    "facts": [
+      "Reporte de ETNews (10 dic 2026, vía MacRumors y 9to5Mac): Apple desarrollaría cuatro modelos Pro para la segunda mitad de 2027",
+      "Dos serían Pro y Pro Max con pantalla plana convencional; los otros dos, rediseñados con pantalla curva en los cuatro bordes (quad-curved), casi sin marcos",
+      "Tamaños reportados: 6.27 pulgadas para los Pro y 6.86 para los Pro Max; paneles OLED de Samsung Display y LG Display",
+      "La razón sería el costo: la pantalla curva es más cara de fabricar y Apple temería que un solo modelo premium aleje compradores; NO es un anuncio oficial y los planes pueden cambiar"
+    ],
+    "image": "assets/noticias/apple-cuatro-iphone-pro-2027-reporte.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/",
+    "sourceName": "ETNews vía MacRumors / 9to5Mac (10 dic 2026)"
+  },
+  {
     "id": "apple-spotlight-buscar-iphone-consejo-dia-5",
     "title": "Consejo de Apple #5: Spotlight busca apps, archivos y hasta hace cuentas",
     "category": "Apple",
