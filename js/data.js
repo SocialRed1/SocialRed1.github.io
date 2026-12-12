@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "google-playground-crear-juegos-sin-codigo-30-paises",
+    "title": "Google Playground: crea juegos describiéndolos, ya en más de 30 países",
+    "category": "Apps y Herramientas",
+    "hue": 140,
+    "icon": "game",
+    "date": "2026-12-12T16:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Google expandió Playground, su plataforma experimental para crear, jugar y compartir juegos en el navegador sin programar, a más de 30 países nuevos y más de 40 idiomas. Describes tu idea en palabras y la IA construye el juego jugable.",
+    "lead": "¿Te imaginas crear un videojuego solo describiéndolo? Google expandió Playground, su plataforma experimental para crear, jugar y compartir juegos en el navegador sin programar, a más de 30 países nuevos, con soporte para más de 40 idiomas.",
+    "body": [
+      "Entre los países que se suman están India, Canadá, Argentina, Chile, Suiza y Sudáfrica, según el anuncio de Google del 10 de diciembre. Playground se lanzó en Estados Unidos en octubre de 2026 y la idea es simple: describes tu juego en palabras —«un RPG de gatos» o «un concurso de apilar pasteles», ejemplos reales de la comunidad— y Playground lo construye jugable.",
+      "Después puedes ajustarlo pidiendo cambios: la física, las reglas, los personajes o el escenario. Todo corre en el navegador, en celular y computadora, sin instalar nada, desde playground.google.",
+      "Ojo con el matiz honesto: es una plataforma experimental y el acceso a crear se despliega por etapas, así que puede tocar lista de espera. Además, México no aparece entre los países nombrados en el anuncio de Playground —ojo, no confundirlo con Pillowfort, otro experimento de Google Labs donde México sí entró en el grupo inicial—. La lista completa de países compatibles está en el Centro de Ayuda de Google, así que verifica la disponibilidad antes de dar por hecho el acceso.",
+      "Aun así, la dirección es clara: crear un juego ya no exige saber programar, sino saber describir bien lo que imaginas. ¿Qué juego crearías tú con una sola frase?"
+    ],
+    "facts": [
+      "Google expandió Playground a más de 30 países nuevos, entre ellos India, Canadá, Argentina, Chile, Suiza y Sudáfrica (anuncio del 10 de diciembre de 2026)",
+      "Soporta más de 40 idiomas y se lanzó primero en EE. UU. en octubre de 2026",
+      "Describes el juego en palabras y Playground lo construye jugable en el navegador, sin programar ni instalar nada",
+      "Es experimental: el acceso a crear se despliega por etapas y México no aparece entre los países nombrados; verifica la lista completa en el Centro de Ayuda de Google"
+    ],
+    "image": "assets/noticias/google-playground-crear-juegos-sin-codigo-30-paises.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://playground.google/",
+    "sourceName": "Google / Playground"
+  },
+  {
     "id": "maryland-emergencia-ciberataques-ia-17-estados",
     "title": "Maryland declara emergencia por ciberataques con IA: al menos 17 estados afectados en EE. UU.",
     "category": "Ciberseguridad",
