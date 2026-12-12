@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "apple-siri-acuerdo-250-millones-reclamo-21-diciembre",
+    "title": "Apple pagará $250 millones por la Siri que prometió: reclama antes del 21 de diciembre",
+    "category": "Apple",
+    "hue": 210,
+    "icon": "news",
+    "date": "2026-12-11T18:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Apple aceptó pagar $250 millones por anunciar funciones de Siri con Apple Intelligence que no existían al vender los iPhone 15 Pro y 16. Si compraste el tuyo en EE. UU. en las fechas del acuerdo, te tocan de $25 a $95 por teléfono, reclamando antes del 21 de diciembre.",
+    "lead": "Apple aceptó pagar 250 millones de dólares para resolver la demanda colectiva Landsheft v. Apple Inc., que la acusaba de anunciar funciones de Siri con Apple Intelligence que no existían cuando se vendieron los teléfonos: entender el contexto personal del usuario, saber qué hay en pantalla y actuar entre aplicaciones. Apple niega haber hecho algo mal, pero aceptó el acuerdo para evitar el juicio.",
+    "body": [
+      "¿Quién puede reclamar? Quien haya comprado en Estados Unidos, entre el 10 de junio de 2024 y el 29 de marzo de 2025, un iPhone 15 Pro, un iPhone 15 Pro Max o cualquier iPhone 16, incluido el 16e. El reclamo se hace en smartphoneaisettlement.com y la fecha límite es el 21 de diciembre de 2026, así que quedan pocos días.",
+      "El pago base es de 25 dólares por dispositivo, pero según los abogados del caso podría subir hasta 95 dólares dependiendo de cuántas personas reclamen; con las reclamaciones presentadas hasta ahora esperan al menos 61 dólares por teléfono. La audiencia de aprobación final del acuerdo es el 24 de febrero de 2027, así que el dinero no llegaría hasta el próximo año.",
+      "El matiz importante para México: el acuerdo cubre solo compras hechas en Estados Unidos dentro de ese periodo. Si compraste tu iPhone en México, o fuera de esas fechas, no calificas, aunque el teléfono sea uno de los modelos incluidos.",
+      "La historia tiene un cierre curioso: Apple por fin presentó Siri AI en la WWDC 2026 y llegó con iOS 27 en septiembre, todavía en beta. Es decir, la función prometida ya existe, pero llegó más de un año tarde para quienes compraron el teléfono esperándola, y por eso ahora toca pagar."
+    ],
+    "facts": [
+      "Apple pagará $250 millones para resolver la demanda Landsheft v. Apple Inc. por las funciones de Siri con Apple Intelligence anunciadas y no entregadas a tiempo (MacRumors / USA Today, 9–10 dic 2026)",
+      "Califica quien compró en EE. UU. entre el 10 de junio de 2024 y el 29 de marzo de 2025 un iPhone 15 Pro, 15 Pro Max o cualquier iPhone 16, incluido el 16e",
+      "Pago de $25 a $95 por dispositivo (los abogados esperan al menos $61); reclamo en smartphoneaisettlement.com antes del 21 de diciembre de 2026",
+      "Compras en México o fuera de esas fechas NO califican; la audiencia de aprobación final es el 24 de febrero de 2027"
+    ],
+    "image": "assets/noticias/apple-siri-acuerdo-250-millones-reclamo-21-diciembre.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.macrumors.com/",
+    "sourceName": "MacRumors / USA Today"
+  },
+  {
     id: 'ofertas-compras-tech-11-diciembre', title: 'Ofertas tech del 11 de diciembre: audífonos Logitech G325 LIGHTSPEED a $79.99 y HyperX Cloud III S Wireless a $129.99', category: 'Compras', hue: 25, icon: 'cart', date: '2026-12-11T17:30:00-06:00', author: 'Redacción Social Red', read: 3,
     excerpt: 'Dos ofertas verificadas hoy en Amazon: los audífonos Logitech G325 LIGHTSPEED en blanco están en $79.99, ligeros de 212 g con Bluetooth y más de 24 horas de batería, y los HyperX Cloud III S Wireless en negro están en $129.99, con hasta 120 horas de batería. Precios revisados hoy, 11 de diciembre.',
     lead: 'Hoy viernes 11 de diciembre traemos dos ofertas tech verificadas en Amazon, ambas de audífonos gamer inalámbricos: los Logitech G325 LIGHTSPEED en blanco, a $79.99 dólares, y los HyperX Cloud III S Wireless en negro, a $129.99 dólares. Ambos precios fueron revisados hoy con lectores de precios y estaban en stock al momento de la verificación.',
