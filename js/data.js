@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "eeuu-acusa-desvio-chips-nvidia-china-megaspeed",
+    "title": "EE. UU. acusa a tres hombres de desviar $2,500 millones en chips Nvidia a China",
+    "category": "Noticias",
+    "hue": 120,
+    "icon": "cpu",
+    "date": "2026-12-12T18:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Fiscales federales en Nueva York presentaron una acusación ampliada contra tres hombres por presuntamente desviar unos $2,500 millones en servidores con GPU Nvidia hacia China a través de Megaspeed, empresa de Singapur. Son acusaciones, no condenas.",
+    "lead": "El Departamento de Justicia de Estados Unidos acusó a tres hombres de conspirar para desviar servidores con chips Nvidia por unos $2,500 millones hacia China, burlando los controles de exportación, según la acusación ampliada presentada en Nueva York el 8 de diciembre.",
+    "body": [
+      "Los acusados son Shuwei «Sam» Shao, Yih-Shyan «Wally» Liaw y Ruei-Tsang «Steven» Chang. Según la acusación, el esquema movía servidores con GPU Nvidia —incluidas B200 y H200— hacia Megaspeed, empresa de computación en la nube de Singapur, para uso en China, usando empresas intermediarias para ocultar al comprador final. Los mensajes citados en la imputación muestran coordinación de pedidos durante 2025, incluso después de que el fabricante impusiera una restricción de cumplimiento sobre Megaspeed en febrero de ese año.",
+      "Los cargos incluyen conspiración para violar la Ley de Reforma de Controles de Exportación —con una pena máxima de hasta 20 años—, conspiración para contrabandear y conspiración para defraudar a Estados Unidos. Shao y Chang están prófugos; Liaw espera juicio y se declaró no culpable.",
+      "Ojo con el matiz importante: son acusaciones, no condenas, y los tres se presumen inocentes. Ni Nvidia ni Super Micro fueron acusadas como empresas; Nvidia dijo que coopera con el gobierno. Megaspeed, por su parte, negó haber autorizado a Shao a actuar en su nombre, aseguró que nunca fue su empleado y anunció una investigación interna.",
+      "El caso mantiene la presión sobre Jensen Huang, CEO de Nvidia, que ha testificado ante el Congreso por el desvío de chips. Es, además, la primera acusación conocida por desvío de chips relacionada con Nvidia, una de las empresas más valiosas del mundo."
+    ],
+    "facts": [
+      "Acusación ampliada presentada en Nueva York el 8 de diciembre de 2026 contra Shao, Liaw y Chang (Departamento de Justicia de EE. UU.)",
+      "El presunto desvío suma unos $2,500 millones en servidores con GPU Nvidia, incluidas B200 y H200, hacia China vía Megaspeed",
+      "Cargos: conspiración para violar controles de exportación (hasta 20 años), contrabando y defraudar a EE. UU.",
+      "Shao y Chang están prófugos; Liaw espera juicio y se declaró no culpable; los tres se presumen inocentes",
+      "Nvidia no fue acusada como empresa y dice que coopera; Megaspeed niega haber autorizado a Shao e inició una investigación interna"
+    ],
+    "image": "assets/noticias/eeuu-acusa-desvio-chips-nvidia-china-megaspeed.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.infobae.com/estados-unidos/2026/12/09/estados-unidos-acusa-a-tres-personas-por-contrabando-de-servidores-con-chips-de-nvidia-a-china-en-un-esquema-de-usd-2500-millones/",
+    "sourceName": "Infobae / Departamento de Justicia de EE. UU."
+  },
+  {
     "id": "ofertas-compras-tech-12-diciembre",
     "title": "Ofertas tech del 12 de diciembre: Apple AirPods Pro 3 a $149.00 y teclado Razer Ornata V3 a $49.99",
     "category": "Compras",
