@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-infinite-hours-hoy-12-diciembre",
+    "title": "¡Hoy hay Infinite Hours en Fortnite! Progreso doble y armas infinitas en dos tandas",
+    "category": "Videojuegos",
+    "hue": 270,
+    "icon": "game",
+    "date": "2026-12-12T06:35:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Este sábado 12 de diciembre llegan las primeras Infinite Hours de la temporada: dos tandas de dos horas (13:00–15:00 y 20:00–22:00, hora de México) con progreso doble, armas infinitas en cofres normales y Sprites que regresan.",
+    "lead": "¡A cazar Infinitos! Epic Games anunció las primeras Infinite Hours de Fortnite Infinite: Temporada 1 para hoy, sábado 12 de diciembre, en Battle Royale y en Battle Royale en primera persona. Serán dos tandas de dos horas: de 13:00 a 15:00 y de 20:00 a 22:00, hora del centro de México.",
+    "body": [
+      "Durante las Infinite Hours, todos caen de la batalla con la SMG Infinite Stampede y tres granadas de onda de choque, sin tener que buscarlas. Además, las armas de rareza Infinita aparecerán también en los cofres normales, y todas las Invasiones Infinitas estarán en nivel 10, con botín poderoso para toda la partida, según el anuncio oficial de Epic.",
+      "El premio grande es el progreso: eliminar Infinitos dará progreso DOBLE en la Infinite Progression Track, la ruta de recompensas de la temporada. Ojo, Epic no anunció doble XP general ni para el pase de batalla: el multiplicador es solo para esa progresión Infinita.",
+      "También regresan cuatro Sprites de temporadas anteriores con sus variantes: Air, Seven, Aura y Zero Point, según la cobertura del calendario de Sprites. Son los compañeros coleccionables que dan habilidades como saltar más alto sin daño por caída o revelar pasos enemigos, así que es buen momento para completar la colección.",
+      "En resumen: si juegas hoy entre la 1 y las 3 de la tarde o entre las 8 y las 10 de la noche (hora de México), entras con arma infinita, encuentras más en cofres y avanzas el doble en la progresión. Cuatro horas en total para aprovechar. ¿En cuál tanda entras tú?"
+    ],
+    "facts": [
+      "Primeras Infinite Hours de la temporada: hoy sábado 12 de diciembre, 13:00–15:00 y 20:00–22:00 hora del centro de México (2–4 PM y 9–11 PM ET)",
+      "Todos caen con la SMG Infinite Stampede y tres granadas de onda de choque; armas infinitas también en cofres normales",
+      "Invasiones Infinitas en nivel 10 y progreso DOBLE en la Infinite Progression Track al eliminar Infinitos (no es doble XP general)",
+      "Regresan cuatro Sprites con sus variantes: Air, Seven, Aura y Zero Point; vale en Battle Royale y Battle Royale en primera persona"
+    ],
+    "image": "assets/noticias/fortnite-infinite-hours-hoy-12-diciembre.jpg",
+    "imageCredit": "Epic Games",
+    "sourceUrl": "https://www.fortnite.com/@Epic",
+    "sourceName": "Epic Games (anuncio oficial de Fortnite)"
+  },
+  {
     "id": "apple-cuatro-iphone-pro-2027-reporte",
     "title": "¿Cuatro iPhone Pro en 2027? Un reporte dice que dos tendrían pantalla curva en los cuatro bordes",
     "category": "Apple",
