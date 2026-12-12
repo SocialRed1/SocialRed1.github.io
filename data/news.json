@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:59:49.020669Z",
+  "generated_at": "2026-12-12T04:31:01.201929Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-17zzj6e",
+      "title": "Hoy No Circula sabatino: qué autos pueden circular y cuáles descansan el 5 de diciembre",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-12T04:01:22Z",
+      "author": "Alberto de la Torre",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/mexico/hoy-no-circula-sabatino-que-autos-pueden-circular-cuales-descansan-5-diciembre-1",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Este sábado entra nuevamente en vigor la normativa del Hoy No Circula sabatino, el esquema ambiental mediante el cual la Secretaría de Medio Ambiente de la Ciudad de México ( SEDEMA ) restringe el tránsito de determinados vehículos para mitigar los niveles de polución en el Valle de México. Como ocurre cada fin de semana, quienes tengan previsto salir a las calles deberán revisar el último dígito de su matrícula y su holograma de verificación. El alcance de estas medidas no se limita exclusivamente a las 16 alcaldías de la CDMX, sino que también abarca a múltiples municipios conurbados del Estado de México. Así, el dispositivo tiene plena vigencia en: Atizapán de Zaragoza Coacalco de Berriozábal Cuautitlán Cuautitlán Izcalli Chalco Chicoloapan Chimalhuacán Ecatepec de Morelos Huixquilucan Ixtapaluca La Paz Naucalpan de Juárez Nezahualcóyotl Nicolás Romero Tecámac Tlalnepantla de Baz Tult",
+      "lead": "Este sábado entra nuevamente en vigor la normativa del Hoy No Circula sabatino, el esquema ambiental mediante el cual la Secretaría de Medio Ambiente de la Ciudad de México ( SEDEMA ) restringe el tránsito de determinados vehículos para mitigar los niveles de polución en el Valle de México. Como ocurre cada fin de semana, quienes tengan previsto salir a las calles deberán revisar el último dígito de su matrícula y su holograma de verificación. El alcance de estas medidas no se limita exclusivamente a las 16 alcaldías de la CDMX, sino que también abarca a múltiples municipios conurbados del Estado de México. Así, el dispositivo tiene plena vigencia en: Atizapán de Zaragoza Coacalco de Berriozábal Cuautitlán Cuautitlán Izcalli Chalco Chicoloapan Chimalhuacán Ecatepec de Morelos Huixquilucan Ixtapaluca La Paz Naucalpan de Juárez Nezahualcóyotl Nicolás Romero Tecámac Tlalnepantla de Baz Tult",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/6b400e/stephan-louis-c647ilvvmpo-unsplash/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-xfh41i",
       "title": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/9902db/portada/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1gx5uul",
-      "title": "Samsung ha dado un paso inédito en el hardware de sus televisores: montar procesadores de Amlogic que no fabrican ellos",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-11T11:22:43Z",
-      "author": "Rubén Andrés",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/televisores/samsung-ha-dado-paso-inedito-hardware-sus-televisores-montar-procesadores-amlogic-que-no-fabrican-ellos",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Samsung es uno de los mayores fabricantes de semiconductores del mundo, por eso resulta llamativa la noticia que publicaba en exclusiva Digitimes en la que se desvelaba que la compañía surcoreana iba a recurrir a la china Amlogic como proveedor de los procesadores de sus televisores. Amlogic diseña chips, pero no tiene fábricas propias en las que fabricarlos. Por eso llama la atención este movimiento de Samsung. La empresa china ya ha confirmado en su informe trimestral su entrada en la cadena de suministro de televisores de Samsung. El fabricante surcoreano, por su parte, ni ha confirmado ni desmentido el acuerdo: \"No podemos hacer comentarios sobre asuntos relacionados con nuestros socios o nuestra cadena de suministro\". La novedad está en el origen del proveedor. El procesador que proveerá Amlogic es el responsable de mover y gestionar el sistema operativo del televisor y el encargado",
-      "lead": "Samsung es uno de los mayores fabricantes de semiconductores del mundo, por eso resulta llamativa la noticia que publicaba en exclusiva Digitimes en la que se desvelaba que la compañía surcoreana iba a recurrir a la china Amlogic como proveedor de los procesadores de sus televisores. Amlogic diseña chips, pero no tiene fábricas propias en las que fabricarlos. Por eso llama la atención este movimiento de Samsung. La empresa china ya ha confirmado en su informe trimestral su entrada en la cadena de suministro de televisores de Samsung. El fabricante surcoreano, por su parte, ni ha confirmado ni desmentido el acuerdo: \"No podemos hacer comentarios sobre asuntos relacionados con nuestros socios o nuestra cadena de suministro\". La novedad está en el origen del proveedor. El procesador que proveerá Amlogic es el responsable de mover y gestionar el sistema operativo del televisor y el encargado",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/3869b9/televisores-samsung/1024_2000.jpeg",
       "video": "",
       "external": true
     }
