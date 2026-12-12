@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "apple-spotlight-buscar-iphone-consejo-dia-5",
+    "title": "Consejo de Apple #5: Spotlight busca apps, archivos y hasta hace cuentas",
+    "category": "Apple",
+    "hue": 210,
+    "icon": "news",
+    "date": "2026-12-11T20:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Spotlight es el buscador escondido del iPhone: desliza hacia abajo en la pantalla de inicio y escribe lo que buscas. Encuentra apps, fotos, contactos y archivos, y hasta hace cuentas y conversiones sin abrir nada.",
+    "lead": "¿Buscas una app que no recuerdas dónde quedó, una foto, un contacto o cuánto es 25 por 4? Spotlight, el buscador del iPhone, resuelve todo eso desde un solo lugar, sin abrir ninguna aplicación.",
+    "body": [
+      "Cómo se usa: en la pantalla de inicio, desliza hacia abajo desde el centro de la pantalla y empieza a escribir. Spotlight busca en todo el teléfono a la vez: aplicaciones, contactos, fotos, archivos, correos, mensajes y hasta resultados de internet. Desde los resultados puedes abrir la app, llamar al contacto o ir directo al archivo que buscabas.",
+      "El truco que casi nadie usa: Spotlight también es calculadora y conversor. Escribe «25*4» y te da el resultado ahí mismo, sin abrir la calculadora. Lo mismo con conversiones: «50 dólares a pesos» y verás la cantidad convertida al instante, igual que medidas y temperaturas.",
+      "Otro detalle útil: si escribes el nombre de una app que no tienes instalada, Spotlight te ofrece descargarla directamente desde la App Store, sin tener que abrir la tienda y buscarla a mano.",
+      "En la Mac funciona igual de rápido: presiona Cmd + Espacio y escribe lo que buscas. Es de esos atajos que, una vez que los pruebas, ya no quieres soltar."
+    ],
+    "facts": [
+      "Spotlight se abre deslizando hacia abajo desde el centro de la pantalla de inicio del iPhone",
+      "Busca apps, contactos, fotos, archivos, correos y resultados de internet en un solo lugar",
+      "Hace cuentas y conversiones sin abrir la calculadora: escribe «25*4» o «50 dólares a pesos»",
+      "Si la app no está instalada, ofrece descargarla de la App Store; en la Mac es Cmd + Espacio"
+    ],
+    "image": "assets/noticias/apple-spotlight-buscar-iphone-consejo-dia-5.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://support.apple.com/es-mx/guide/iphone/iph3d8b9b47f/ios",
+    "sourceName": "Apple Support"
+  },
+  {
     "id": "broadcom-chips-ia-ventas-245-por-ciento",
     "title": "Broadcom: sus chips de IA vendieron 245% más y ya valen $22,300 millones",
     "category": "Negocios",
