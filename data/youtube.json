@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:01:37.954443Z",
+  "generated_at": "2026-12-12T02:59:50.152903Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "hQityOKej6c",
+      "title": "Linus Torvalds creó Linux \"solo por diversión\" 🐧 #Shorts",
+      "date": "2026-12-12T01:17:50Z",
+      "url": "https://www.youtube.com/shorts/hQityOKej6c",
+      "thumbnail": "https://i1.ytimg.com/vi/hQityOKej6c/hqdefault.jpg"
+    },
     {
       "id": "5QfZp_GPD4o",
       "title": "JavaScript en 1 minuto: arreglos con reduce 🚀 | Suma todo un arreglo en una línea",
@@ -699,20 +706,13 @@
       "date": "2026-11-16T01:02:42Z",
       "url": "https://www.youtube.com/shorts/29mLurt5NOA",
       "thumbnail": "https://i3.ytimg.com/vi/29mLurt5NOA/hqdefault.jpg"
-    },
-    {
-      "id": "fQOenieXvSA",
-      "title": "¡Atrapan un cohete en el aire! Starship hace historia 🚀",
-      "date": "2026-11-15T17:08:30Z",
-      "url": "https://www.youtube.com/shorts/fQOenieXvSA",
-      "thumbnail": "https://i3.ytimg.com/vi/fQOenieXvSA/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 560,
     "views": 105229,
-    "videos": 178,
-    "fetched_at": "2026-12-12T01:01:38.606841Z",
+    "videos": 179,
+    "fetched_at": "2026-12-12T02:59:50.599841Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
