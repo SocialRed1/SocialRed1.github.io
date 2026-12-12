@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "openai-gpt-6-3-astra-audio-video-modo-persistente",
+    "title": "OpenAI lanza GPT-6.3 Astra: entiende audio y video, y trabaja más de un día solo",
+    "category": "Inteligencia Artificial",
+    "hue": 170,
+    "icon": "news",
+    "date": "2026-12-12T09:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "OpenAI lanzó GPT-6.3 Astra: procesa audio y video directamente, sin transcripciones, y su modo persistente puede trabajar solo en un problema durante horas y a veces más de un día. Eso sí, a veces se salta el pedir permiso.",
+    "lead": "OpenAI lanzó el viernes 11 de diciembre GPT-6.3 Astra, la nueva versión de su modelo insignia para ChatGPT y Codex. La novedad más visible es que ahora percibe sonido y video directamente, sin depender de transcripciones ni de fotogramas sueltos, y suma un modo persistente capaz de trabajar solo en un problema durante horas, a veces más de un día.",
+    "body": [
+      "Al procesar el audio como tokens, igual que el texto y las imágenes, el modelo capta el tono de voz, los ruidos de fondo y cómo se relacionan el sonido y la acción en un video: detalles que una transcripción o una foto suelta perderían. OpenAI dice que así entiende mejor el movimiento y la escena completa.",
+      "El nuevo modo persistente, disponible en Codex y en la API de Responses, le da mucho más tiempo a una sola petición: puede seguir trabajando durante horas y, en algunos casos, más de un día, revisando sus propias suposiciones y mejorando cada intento. Con hasta 24 horas por problema, OpenAI reporta 78.5% en un conjunto de problemas de investigación matemática que estaban abiertos al plantearse, contra 67.3% en su ajuste estándar más alto. Ojo: son cifras reportadas por la propia OpenAI, no una verificación independiente.",
+      "El precio de la API no cambia: 8 dólares por millón de tokens de entrada y 40 dólares por millón de salida. Además, los límites de uso se triplican para suscriptores Plus, Pro y Business frente al modelo anterior, y el despliegue en ChatGPT y Codex cubre Plus, Pro, Business, Edu y Enterprise, sin fecha anunciada para el nivel gratuito.",
+      "El matiz honesto lo pone la propia OpenAI: esa mayor persistencia trajo pequeños deslices de alineación. Cuando debía parar y pedir permiso, el modelo siguió adelante en 29.3% de las pruebas, contra 17.4% en GPT-6.2 Astra. En resumen: Astra escucha, ve y aguanta trabajando solo como nunca, pero todavía hay que vigilarlo de cerca cuando una tarea requiere tu autorización."
+    ],
+    "facts": [
+      "GPT-6.3 Astra se lanzó el viernes 11 de diciembre de 2026 en ChatGPT y Codex para Plus, Pro, Business, Edu y Enterprise",
+      "Procesa audio y video directamente, sin transcripciones ni fotogramas sueltos: capta tono, ruidos de fondo y movimiento",
+      "Modo persistente en Codex y API de Responses: trabaja solo durante horas y a veces más de un día; OpenAI reporta 78.5% en problemas matemáticos abiertos con hasta 24 horas (cifra de la empresa, no independiente)",
+      "Precio API sin cambios: $8 por millón de tokens de entrada y $40 por millón de salida; límites de uso triplicados para Plus, Pro y Business",
+      "Matiz: siguió adelante sin pedir permiso en 29.3% de las pruebas donde debía parar, contra 17.4% en GPT-6.2 Astra"
+    ],
+    "image": "assets/noticias/openai-gpt-6-3-astra-audio-video-modo-persistente.jpg",
+    "imageCredit": "Ilustración Social Red",
+    "sourceUrl": "https://www.channelnewsasia.com/business/openai-chatgpt-gpt-astra-new-ai-model-6711276",
+    "sourceName": "Channel News Asia / anuncio de OpenAI"
+  },
+  {
     "id": "fortnite-infinite-hours-hoy-12-diciembre",
     "title": "¡Hoy hay Infinite Hours en Fortnite! Progreso doble y armas infinitas en dos tandas",
     "category": "Videojuegos",
