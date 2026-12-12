@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-hello-neighbor-theodore-gratis-hoy-tienda-noche",
+    "title": "Hello Neighbor ya se asomó en Fortnite: Theodore sin gastar V-Bucks hoy y tienda esta noche, según filtraciones",
+    "category": "Videojuegos",
+    "hue": 35,
+    "icon": "game",
+    "date": "2026-12-12T12:32:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "El set de Hello Neighbor se descifró hoy sábado 12 de diciembre: según los filtradores FireMonkey y HYPEX, Theodore Peterson se consigue como regalo con una compra elegible en la Epic Games Store desde las 11:20, hora de México, y llegaría a la tienda esta noche a las 18:00. Epic aún no lo confirma en sus canales.",
+    "lead": "¡El vecino ya abrió la puerta! La colaboración de Hello Neighbor con Fortnite, revelada oficialmente en The Game Awards el 10 de diciembre, dio hoy sábado 12 de diciembre su paso más importante: el set completo se descifró en los archivos del juego, según reportó el filtrador FireMonkey. Ojo: Epic Games todavía no confirma en sus canales oficiales la fecha de la tienda ni los precios, así que todo lo de hoy viene de filtraciones, aunque coinciden varios filtradores conocidos.",
+    "body": [
+      "Lo descifrado incluye el atuendo Theodore Peterson, con la descripción «Hello, neighbor…», y la pantalla de carga Neighborhood Watch, según FireMonkey. HYPEX mostró el set completo y aseguró que estará disponible esta noche, además de que la skin no tendrá estilos alternativos: es un solo aspecto, el del vecino de bigote, camisa amarilla y chaleco azul.",
+      "La vía para conseguirlo sin gastar V-Bucks, según FireMonkey, es el regalo con compra: si compras un artículo elegible de la franquicia Hello Neighbor en la Epic Games Store, recibes el atuendo Theodore Peterson en Fortnite. La ventana de ese regalo habría abierto hoy a las 12:20 PM ET, es decir, 11:20 de la mañana, hora del centro de México. Antes de pagar, revisa que el artículo esté marcado como elegible y que sea la misma cuenta de Epic vinculada a tu Fortnite.",
+      "Si prefieres comprarlo dentro del juego, el filtrador SamLeakss reportó los precios del set descifrado: paquete completo por 1,800 V-Bucks, skin sola por 1,200, mochila por 400, pico por 800, y gesto, envoltura y pantalla de carga por 500 cada uno. Otros reportes dicen que la mochila es reactiva, la envoltura animada y el gesto sincronizado. Son precios filtrados: pueden cambiar antes de que la tienda se actualice.",
+      "La llegada a la tienda sería esta noche en la rotación de las 7:00 PM ET, las 18:00 hora del centro de México, el mismo día en que también se espera Kung Fu Panda, según las listas filtradas de HYPEX y ShiinaBR. Hasta que Epic lo publique o la tienda lo muestre en vivo, tómalo como filtración muy probable, no como anuncio oficial. ¿Lo consigues con el regalo de la Epic Games Store o esperas el paquete de la tienda?"
+    ],
+    "facts": [
+      "Set de Hello Neighbor descifrado hoy sábado 12 de diciembre: atuendo Theodore Peterson y pantalla de carga Neighborhood Watch, según FireMonkey; HYPEX dice que llega esta noche y que la skin no tiene estilos",
+      "Regalo con compra según la filtración: un artículo elegible de Hello Neighbor en la Epic Games Store da el atuendo sin gastar V-Bucks; la ventana habría abierto hoy 11:20, hora del centro de México (12:20 PM ET)",
+      "Precios filtrados por SamLeakss, sin confirmar: paquete 1,800 V-Bucks, skin 1,200, mochila 400, pico 800, gesto, envoltura y pantalla de carga 500 cada uno",
+      "Tienda esta noche a las 18:00 hora de México (7:00 PM ET) según las listas filtradas, junto a Kung Fu Panda; Epic aún no lo confirma en sus canales oficiales"
+    ],
+    "image": "assets/noticias/fortnite-hello-neighbor-theodore-gratis-hoy-tienda-noche.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://fortnitepost.com/article/561201044",
+    "sourceName": "The Fortnite Post (filtraciones de FireMonkey y HYPEX)"
+  },
+  {
     "id": "bioshock-memento-mori-remake-anunciados",
     "title": "BioShock regresa por partida doble: juego nuevo y remake del original",
     "category": "Videojuegos",
