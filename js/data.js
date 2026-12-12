@@ -773,6 +773,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "arduino-analogread-leer-sensores-consejo-dia-12",
+    "title": "Consejo de programación #12: lee sensores en Arduino con analogRead()",
+    "category": "Programación",
+    "hue": 170,
+    "icon": "code",
+    "date": "2026-12-12T11:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Duodécimo consejo diario de programación: analogRead(A0) lee el voltaje de un pin analógico de Arduino y lo convierte en un número de 0 a 1023. Así se leen potenciómetros y sensores de luz, temperatura o distancia.",
+    "lead": "Duodécimo consejo diario de programación de Social Red, y hoy volvemos a Arduino: ¿quieres que tu placa «sienta» el mundo? Con analogRead() lee sensores y potenciómetros y te da un número según el voltaje que recibe.",
+    "body": [
+      "El ejemplo, de la documentación oficial de Arduino (ReadAnalogVoltage), es este: en setup() abres el puerto serie con Serial.begin(9600); y en loop() guardas la lectura con int valor = analogRead(A0);, la imprimes con Serial.println(valor); y esperas medio segundo con delay(500);. Nada más: con eso ya estás leyendo un sensor.",
+      "¿Qué significa ese número? analogRead(A0) lee el voltaje del pin analógico A0 y lo convierte en un número de 0 a 1023, porque el conversor analógico-digital (ADC) de placas como el Uno es de 10 bits: 0 V da 0, 5 V da 1023 y a la mitad del voltaje obtienes unos 512.",
+      "Pruébalo con un potenciómetro conectado a A0: abre el Monitor Serie, gira la perilla y verás el número subir y bajar en vivo. Es la base para leer sensores de luz, temperatura o distancia y reaccionar según el valor —por ejemplo, encender algo solo si hay poca luz—, no solo encendido/apagado como con digitalWrite().",
+      "Ojo con un matiz importante: en placas de 3.3 V el máximo es 3.3 V, no 5 V. Revisa tu placa antes de conectar, para no dañar el pin. Mañana llega el consejo de programación #13."
+    ],
+    "facts": [
+      "analogRead(A0) lee el voltaje del pin analógico A0 y lo convierte en un número de 0 a 1023 (ADC de 10 bits, documentación oficial de Arduino)",
+      "0 V da 0, 5 V da 1023 y a la mitad unos 512; con un potenciómetro en A0 ves el número subir y bajar en el Monitor Serie",
+      "En placas de 3.3 V el máximo es 3.3 V, no 5 V: revisa tu placa antes de conectar"
+    ],
+    "image": "assets/noticias/arduino-analogread-leer-sensores-consejo-dia-12.jpg",
+    "imageCredit": "Imagen de ejemplo generada para Social Red",
+    "sourceUrl": "https://docs.arduino.cc/language-reference/en/functions/analog-io/analogRead/",
+    "sourceName": "Documentación oficial de Arduino"
+  },
+  {
     "id": "ryanair-wizz-air-jet2-robo-datos-575000-pasajeros",
     "title": "Roban datos de más de 575,000 pasajeros de Ryanair, Wizz Air y Jet2",
     "category": "Ciberseguridad",
