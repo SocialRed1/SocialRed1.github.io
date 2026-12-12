@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "bioshock-memento-mori-remake-anunciados",
+    "title": "BioShock regresa por partida doble: juego nuevo y remake del original",
+    "category": "Videojuegos",
+    "hue": 195,
+    "icon": "game",
+    "date": "2026-12-12T12:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "2K anunció en The Game Awards dos proyectos de BioShock: Memento Mori, la primera historia original desde BioShock Infinite (2013), y un remake completo del original de 2007 que llega a principios de 2028.",
+    "lead": "BioShock está de vuelta, y por partida doble. En The Game Awards, el 10 de diciembre, 2K anunció dos proyectos de la saga: BioShock Memento Mori, una nueva entrega principal, y un remake completo, desde cero, del BioShock original de 2007.",
+    "body": [
+      "Memento Mori será la primera historia original de BioShock desde BioShock Infinite, de 2013. Está en desarrollo en Lightkeeper —el estudio antes conocido como Cloud Chamber— bajo la dirección de Rod Fergusson, y se ambientará en una ciudad imposible nueva. Según la descripción oficial, obligará a los jugadores a enfrentar el verdadero costo de la vida, la muerte y la ambición humana. Por ahora no tiene fecha de salida ni plataformas confirmadas.",
+      "El que sí tiene ventana es el remake del primer BioShock: llega a principios de 2028 para PS5, Xbox Series X|S y PC, antes que Memento Mori. Lo desarrolla Certain Affinity junto a Lightkeeper, con gente que trabajó en los juegos originales. No es una simple remasterización: es una reconstrucción desde cero, con una Rapture expandida y más detallada, escenas y secretos nuevos y controles modernizados, conservando los momentos que hicieron atemporal al original.",
+      "Ojo con no confundirlo con las remasterizaciones anteriores, reagrupadas ahora como BioShock: Legacy Collection: aquello era el juego de 2007 con una mano de pintura; esto es rehacerlo por completo. El matiz honesto: Memento Mori no tiene ventana de salida y, al ir después del remake de 2028, la nueva historia podría tardar años en llegar. Pero tras más de una década de espera, Rapture nos espera otra vez, y eso ya es una gran noticia."
+    ],
+    "facts": [
+      "2K anunció dos proyectos de BioShock en The Game Awards, el 10 de diciembre de 2026",
+      "BioShock Memento Mori: primera historia original desde BioShock Infinite (2013), en desarrollo en Lightkeeper (antes Cloud Chamber), dirigido por Rod Fergusson, en una ciudad imposible nueva; sin fecha ni plataformas confirmadas",
+      "Remake completo desde cero del BioShock de 2007, por Certain Affinity junto a Lightkeeper: Rapture expandida, escenas nuevas y controles modernizados",
+      "El remake llega ANTES que Memento Mori, a principios de 2028, para PS5, Xbox Series X|S y PC",
+      "No confundir con las remasterizaciones anteriores, reagrupadas como BioShock: Legacy Collection"
+    ],
+    "image": "assets/noticias/bioshock-memento-mori-remake-anunciados.jpg",
+    "imageCredit": "Ilustración Social Red",
+    "sourceUrl": "https://www.directoalpixel.com/comienza-una-nueva-era-para-bioshock/",
+    "sourceName": "2K vía Directo al Pixel / Polygon / VGC"
+  },
+  {
     "id": "arduino-analogread-leer-sensores-consejo-dia-12",
     "title": "Consejo de programación #12: lee sensores en Arduino con analogRead()",
     "category": "Programación",
