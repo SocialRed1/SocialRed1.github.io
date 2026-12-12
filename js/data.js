@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "ryanair-wizz-air-jet2-robo-datos-575000-pasajeros",
+    "title": "Roban datos de más de 575,000 pasajeros de Ryanair, Wizz Air y Jet2",
+    "category": "Ciberseguridad",
+    "hue": 200,
+    "icon": "shield",
+    "date": "2026-12-12T10:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Los datos personales de más de 575,000 pasajeros fueron robados en ciberataques reportados el 11 de diciembre en Ryanair, Wizz Air y Jet2. El foco fue APEXX, procesador de pagos que usan Ryanair y Jet2.",
+    "lead": "Los datos personales de más de 575,000 pasajeros fueron robados en ciberataques reportados el viernes 11 de diciembre en tres aerolíneas de bajo costo de Europa: Ryanair, Wizz Air y Jet2, según Reuters. El foco principal fue APEXX, un procesador de pagos con sede en Londres que utilizan Ryanair y Jet2.",
+    "body": [
+      "Ryanair confirmó que el robo en los sistemas de APEXX afectó a unos 500,000 de sus clientes: se expusieron nombres, datos de contacto y referencias de reserva, pero no información de pago ni de pasaporte, y los sistemas propios de Ryanair no fueron afectados. El acceso no autorizado a la base de datos de APEXX ocurrió alrededor del 3 de diciembre. Ryanair suspendió los pagos vía APEXX mientras se resuelve el incidente, y APEXX dijo que contuvo el ataque y trabaja con especialistas en seguridad.",
+      "Jet2 reportó que unos 75,000 de sus clientes fueron afectados por el mismo incidente en APEXX, incluidos 23 cuyos datos de pago sí fueron accedidos. Por separado, Wizz Air informó acceso no autorizado a algunas cuentas de clientes, con correos electrónicos expuestos, pero no contraseñas ni datos de tarjetas; la aerolínea dijo que aseguró el sistema de inmediato y no precisó cuántas cuentas fueron afectadas.",
+      "El matiz importante: aunque en Ryanair no se robaron tarjetas, con nombre, contacto y referencia de reserva los estafadores pueden armar correos de phishing muy convincentes, del tipo 'tu vuelo cambió, paga aquí'. Si te llega un mensaje inesperado de una aerolínea, desconfía de los enlaces y entra siempre desde la app o el sitio oficial."
+    ],
+    "facts": [
+      "Más de 575,000 pasajeros afectados entre Ryanair (unos 500,000), Jet2 (unos 75,000) y Wizz Air (cuentas no cuantificadas), reportado el 11 de diciembre de 2026",
+      "El foco fue APEXX, procesador de pagos de Londres; el acceso no autorizado ocurrió alrededor del 3 de diciembre",
+      "Ryanair: nombres, contactos y referencias de reserva expuestos; sin información de pago ni pasaporte, y sus sistemas propios no fueron afectados",
+      "Jet2: unos 75,000 clientes afectados, incluidos 23 con datos de pago accedidos",
+      "Wizz Air: acceso separado a algunas cuentas, correos expuestos, sin contraseñas ni tarjetas",
+      "Riesgo principal: phishing convincente con nombre + contacto + referencia de reserva; entra siempre desde la app o sitio oficial"
+    ],
+    "image": "assets/noticias/ryanair-wizz-air-jet2-robo-datos-575000-pasajeros.jpg",
+    "imageCredit": "Foto de referencia Ryanair",
+    "sourceUrl": "https://www.channelnewsasia.com/business/data-breaches-hit-european-budget-airlines-including-ryanair-and-wizz-air-6711231",
+    "sourceName": "Reuters vía Channel News Asia"
+  },
+  {
     "id": "openai-gpt-6-3-astra-audio-video-modo-persistente",
     "title": "OpenAI lanza GPT-6.3 Astra: entiende audio y video, y trabaja más de un día solo",
     "category": "Inteligencia Artificial",
