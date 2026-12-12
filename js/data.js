@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "ofertas-compras-tech-12-diciembre",
+    "title": "Ofertas tech del 12 de diciembre: Apple AirPods Pro 3 a $149.00 y teclado Razer Ornata V3 a $49.99",
+    "category": "Compras",
+    "hue": 25,
+    "icon": "cart",
+    "date": "2026-12-12T17:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Dos ofertas verificadas hoy en Amazon: los Apple AirPods Pro 3 están en $149.00, $100 menos que su precio normal, y el teclado Razer Ornata V3 negro está en $49.99, con RGB y reposamuñecas magnético. Precios revisados hoy, 12 de diciembre.",
+    "lead": "Hoy sábado 12 de diciembre traemos dos ofertas tech verificadas en Amazon: los Apple AirPods Pro 3, a $149.00 dólares, y el teclado Razer Ornata V3 en negro, a $49.99 dólares. Ambos precios fueron revisados hoy con lectores de precios y estaban en stock al momento de la verificación.",
+    "body": [
+      "El primer producto son los Apple AirPods Pro 3: audífonos inalámbricos con cancelación activa de ruido, traducción en vivo, sensor de ritmo cardíaco y estuche USB-C. Su precio verificado hoy, 12 de diciembre, es de $149.00 dólares en Amazon, según el rastreador smartvaluelab.co (lectura de hoy a las 5:02 AM UTC, en stock, mínimo en 76 días), corroborado por 9to5Mac hoy ($149, precio regular $249). Es decir, $100 menos que su precio normal.",
+      "El segundo producto es el teclado Razer Ornata V3 en negro: teclado gamer de perfil bajo con switches mecha-membrana, iluminación Chroma RGB de 10 zonas y reposamuñecas magnético. Su precio verificado hoy es de $49.99 dólares en Amazon, según beastcompare con datos de Keepa revisados hoy, vendido por Amazon.com y en su mínimo en 3 meses. Tiene una calificación real de 4.6 estrellas en Amazon.",
+      "¿Por qué valen la pena? Los AirPods Pro 3 a $149 son el precio más bajo en más de dos meses para los audífonos insignia de Apple, con cancelación de ruido y funciones de salud. El Ornata V3 por menos de $50 trae RGB, reposamuñecas y el tacto mecha-membrana de Razer sin pagar precio de teclado mecánico completo. Dos perfiles distintos: audio premium y setup gamer económico, ambos verificados hoy.",
+      "Como siempre en Social Red, los precios se verificaron hoy, 12 de diciembre, con lectores de precios y fuentes independientes, y ambos productos estaban en stock al momento de la verificación. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Los enlaces de afiliado están en el primer comentario de la publicación y también en la sección de Compras de la página."
+    ],
+    "facts": [
+      "Apple AirPods Pro 3 a $149.00 en Amazon, verificado hoy 12 de diciembre: smartvaluelab.co (lectura de hoy 5:02 AM UTC, en stock, mínimo en 76 días), corroborado por 9to5Mac hoy ($149, regular $249); cancelación activa de ruido, traducción en vivo, sensor de ritmo cardíaco, estuche USB-C",
+      "Teclado Razer Ornata V3 negro a $49.99 en Amazon, verificado hoy 12 de diciembre: beastcompare/Keepa revisado hoy, vendido por Amazon.com, mínimo en 3 meses; perfil bajo, switches mecha-membrana, Chroma RGB de 10 zonas, reposamuñecas magnético; calificación de 4.6 estrellas (Amazon)",
+      "Ambos productos estaban en stock al momento de la verificación de hoy y ya están publicados en la sección de Compras de Social Red (Social Red)",
+      "Los precios de Amazon pueden cambiar en cualquier momento; conviene revisar el precio antes de comprar (Social Red)"
+    ],
+    "image": "assets/noticias/ofertas-compras-tech-12-diciembre.jpg",
+    "imageCredit": "Fotos oficiales de los productos: Apple / Razer",
+    "sourceUrl": "https://www.amazon.com/dp/B0FQFB8FMG?tag=socialred01-20",
+    "sourceName": "Amazon"
+  },
+  {
     "id": "google-playground-crear-juegos-sin-codigo-30-paises",
     "title": "Google Playground: crea juegos describiéndolos, ya en más de 30 países",
     "category": "Apps y Herramientas",
