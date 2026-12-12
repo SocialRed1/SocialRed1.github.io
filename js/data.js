@@ -750,6 +750,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "broadcom-chips-ia-ventas-245-por-ciento",
+    "title": "Broadcom: sus chips de IA vendieron 245% más y ya valen $22,300 millones",
+    "category": "Negocios",
+    "hue": 0,
+    "icon": "chart",
+    "date": "2026-12-11T20:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "Mientras todos miran a Nvidia, Broadcom se convirtió en el otro gran ganador de la fiebre de la IA: sus ingresos por chips de IA subieron 245% en un año hasta $22,300 millones en un solo trimestre, y ya proyecta $26,000 millones para el siguiente.",
+    "lead": "Broadcom presentó los resultados de su cuarto trimestre fiscal 2026 (terminado el 1 de noviembre) y los números son enormes: los ingresos por semiconductores de IA crecieron 245% interanual hasta $22,300 millones, el 63% de todo lo que vende la empresa. Los ingresos totales casi se duplicaron: $35,440 millones, un 97% más que un año antes.",
+    "body": [
+      "El motor son los aceleradores personalizados (XPU) y el equipo de red que las grandes empresas de nube usan para entrenar y correr sus modelos de IA. Solo los aceleradores personalizados crecieron 270% interanual y representan cerca del 75% de los ingresos de IA de Broadcom. Es la otra cara de la carrera: en lugar de vender GPU generales como Nvidia, Broadcom diseña chips a la medida para cada gigante de la nube.",
+      "Y la empresa espera que siga acelerando. Para el primer trimestre del año fiscal 2027 proyecta ingresos totales de $38,700 millones (el doble que un año antes), de los cuales $26,000 millones vendrían de chips de IA, un 209% más interanual. Además subió su pronóstico de ingresos de IA para todo el año fiscal 2027 de $115,000 a $125,000 millones.",
+      "Para dimensionarlo: en todo su año fiscal 2026, Broadcom vendió $58,000 millones en chips de IA, un 188% más que el año anterior. Su director ejecutivo, Hock Tan, dijo que los fundamentos del negocio de IA siguen fuertes y que el impulso debería continuar incluso hacia 2028.",
+      "La lectura es clara: la fiebre de la IA tiene más de un ganador. Nvidia se lleva los titulares, pero Broadcom está capturando una parte gigante del gasto de los centros de datos con chips hechos a la medida. Si las grandes tecnológicas siguen construyendo infraestructura de IA a este ritmo, los próximos trimestres dirán si este crecimiento se sostiene o si el mercado empieza a pedir resultados."
+    ],
+    "facts": [
+      "Ingresos por chips de IA de Broadcom: $22,300 millones en el Q4 fiscal 2026 (terminado el 1 de noviembre), +245% interanual; el 63% de los ingresos totales",
+      "Ingresos totales del trimestre: $35,440 millones, +97% interanual; semiconductores $26,530 millones, +140%",
+      "Pronóstico Q1 fiscal 2027: ingresos totales de $38,700 millones, con $26,000 millones de chips de IA (+209% interanual)",
+      "Broadcom subió su guía de ingresos de IA del año fiscal 2027 de $115,000 a $125,000 millones; en el año fiscal 2026 vendió $58,000 millones en IA (+188%)"
+    ],
+    "image": "assets/noticias/broadcom-chips-ia-ventas-245-por-ciento.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+    "sourceName": "Broadcom (resultados Q4 fiscal 2026, 9 dic 2026) vía SiliconANGLE / Zacks"
+  },
+  {
     "id": "microsoft-modo-xbox-windows-11-juegos-2027",
     "title": "Microsoft lleva el Modo Xbox a todas las PC con Windows 11 y prepara mejoras para 2027",
     "category": "Videojuegos",
