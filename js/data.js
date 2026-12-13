@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "ofertas-compras-tech-13-diciembre",
+  "title": "Ofertas tech del 13 de diciembre: audífonos Razer BlackShark V2 HyperSpeed a $79.99 y control DualSense Edge Midnight Black a $169.00",
+  "category": "Compras",
+  "hue": 25,
+  "icon": "cart",
+  "date": "2026-12-13T17:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Dos ofertas verificadas hoy en Amazon: los audífonos Razer BlackShark V2 HyperSpeed en negro están en $79.99 y el control DualSense Edge Midnight Black de PS5 está en $169.00, su mínimo histórico. Precios revisados hoy, 13 de diciembre.",
+  "lead": "Hoy domingo 13 de diciembre traemos dos ofertas tech verificadas en Amazon: los audífonos Razer BlackShark V2 HyperSpeed en negro, a $79.99 dólares, y el control DualSense Edge Midnight Black para PS5, a $169.00 dólares. Ambos precios fueron revisados hoy con lectores de precios y estaban en stock al momento de la verificación.",
+  "body": [
+    "El primer producto son los audífonos Razer BlackShark V2 HyperSpeed en negro: audífonos gamer inalámbricos de 280 gramos con conexión 2.4 GHz, Bluetooth 5.2 y USB, drivers de 50 mm y hasta 70 horas de batería. Su precio verificado hoy, 13 de diciembre, es de $79.99 dólares en Amazon, según SpecPicks (lectura de hoy a las 05:18 UTC, en stock), corroborado por MIXED News hoy ($79.99, nuevo, vendido y enviado por Amazon, frente a un precio de lista de $129.99). Ojo: no son compatibles con Xbox.",
+    "El segundo producto es el control DualSense Edge Midnight Black, el control pro oficial de PS5, con botones traseros mapeables, módulos de stick reemplazables y perfiles personalizables, en color Midnight Black. Su precio verificado hoy es de $169.00 dólares en Amazon, según beastcompare con datos de Keepa revisados hoy, vendido por Amazon.com y en su mínimo histórico: $30 menos que los $199 que costó hasta el 16 de noviembre. La promoción de Sony corre hasta el 14 de diciembre, así que conviene no dormirse.",
+    "¿Por qué valen la pena? Los BlackShark V2 HyperSpeed bajan de su precio de lista de $129.99 a $79.99 con 70 horas de batería y triple conexión, ideales para PC y PlayStation. El DualSense Edge en su mínimo histórico es la oportunidad para quien quiere el control pro de PS5 sin pagar los $199 habituales. Dos perfiles gamer distintos, ambos verificados hoy.",
+    "Como siempre en Social Red, los precios se verificaron hoy, 13 de diciembre, con lectores de precios y fuentes independientes, y ambos productos estaban en stock al momento de la verificación. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Los enlaces de afiliado están en el primer comentario de la publicación y también en la sección de Compras de la página."
+  ],
+  "facts": [
+    "Audífonos Razer BlackShark V2 HyperSpeed (negro) a $79.99 en Amazon, verificado hoy 13 de diciembre: SpecPicks (lectura de hoy 05:18 UTC, en stock), corroborado por MIXED News hoy ($79.99, vendido y enviado por Amazon, lista $129.99); 280 g, 2.4 GHz/Bluetooth 5.2/USB, drivers de 50 mm, hasta 70 horas; no compatibles con Xbox",
+    "Control DualSense Edge PS5 (Midnight Black) a $169.00 en Amazon, verificado hoy 13 de diciembre: beastcompare/Keepa revisado hoy, vendido por Amazon.com, mínimo histórico, $30 bajo los $199 hasta el 16 de noviembre; promo de Sony hasta el 14 de diciembre; botones traseros mapeables, sticks reemplazables, perfiles personalizables",
+    "Ambos productos estaban en stock al momento de la verificación de hoy y ya están publicados en la sección de Compras de Social Red (Social Red)",
+    "Los precios de Amazon pueden cambiar en cualquier momento; conviene revisar el precio antes de comprar (Social Red)"
+  ],
+  "image": "assets/noticias/ofertas-compras-tech-13-diciembre.jpg",
+  "imageCredit": "Fotos oficiales de los productos: Razer / PlayStation",
+  "sourceUrl": "https://www.amazon.com/dp/B0CF3LHQSM?tag=socialred01-20",
+  "sourceName": "Amazon"
+},
+{
     "id": "midjourney-v9-modelo-defecto-4k-vista-previa",
     "title": "Midjourney V9 ya es el modelo por defecto: vista previa en vivo y escalado a 4K",
     "category": "Apps y Herramientas",
