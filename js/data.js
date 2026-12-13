@@ -798,6 +798,34 @@ SR.COURSES = [
 
 /* ---------- Noticias ---------- */
 SR.NEWS = [
+{
+    "id": "deepmind-alphafold-kinome-150-millones-predicciones",
+    "title": "AlphaFold Kinome: la IA de DeepMind publica 150 millones de predicciones sobre cómo se encienden las células",
+    "category": "Inteligencia Artificial",
+    "hue": 175,
+    "icon": "spark",
+    "date": "2026-12-13T15:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Google DeepMind y EMBL-EBI liberaron más de 150 millones de predicciones de AlphaFold Kinome sobre qué enzimas encienden o apagan cada proteína, gratis para investigación no comercial.",
+    "lead": "Google DeepMind publicó más de 150 millones de predicciones de su IA AlphaFold Kinome sobre cómo se encienden y apagan las proteínas de nuestras células. Gratis para la ciencia de todo el mundo.",
+    "body": [
+      "DeepMind presentó AlphaFold Kinome, un modelo construido sobre AlphaFold 3 que predice qué enzimas llamadas quinasas encienden o apagan cada proteína dentro de la célula: es el sistema de mensajería interno que coordina cómo responde la célula y que, cuando falla, participa en enfermedades como el cáncer.",
+      "Junto al Instituto Europeo de Bioinformática (EMBL-EBI), DeepMind liberó más de 150 millones de predicciones —154.7 millones según el preprint— en la AlphaFold Database, cubriendo humanos y cinco organismos modelo, gratis para investigación no comercial.",
+      "Ojo con el matiz honesto: son predicciones, no pruebas. El estudio es un preprint aún sin revisión por pares, las cifras de rendimiento son de la propia DeepMind y el modelo en sí no se liberó, solo sus resultados precalculados. Aun así, es un mapa enorme y gratuito para que laboratorios de todo el mundo decidan qué experimentar primero."
+    ],
+    "facts": [
+      "AlphaFold Kinome, de Google DeepMind, está construido sobre AlphaFold 3 y predice qué quinasas encienden o apagan cada proteína",
+      "Más de 150 millones de predicciones (154.7 millones según el preprint) en la AlphaFold Database, con EMBL-EBI",
+      "Cubre humanos y cinco organismos modelo; gratis para investigación no comercial",
+      "Son predicciones de un preprint sin revisión por pares; el modelo no se liberó, solo sus resultados precalculados"
+    ],
+    "image": "assets/noticias/deepmind-alphafold-kinome-150-millones-predicciones.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://deepmind.google/",
+    "sourceName": "Blog oficial de Google DeepMind / EMBL-EBI"
+  },
+
   {
     "id": "windows-win-h-dictado-por-voz-consejo-dia-7",
     "title": "Consejo de Windows #7: Win + H, dicta por voz y Windows escribe por ti",
