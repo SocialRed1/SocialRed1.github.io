@@ -799,6 +799,32 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "simpsons-hit-and-run-remaster-spyro-fecha-2027",
+    "title": "Los Simpson regresan a los videojuegos: remaster de Hit & Run y fecha para Spyro",
+    "category": "Videojuegos",
+    "hue": 45,
+    "icon": "game",
+    "date": "2026-12-13T12:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Xbox anunció dos regresos de nostalgia: The Simpsons: Hit & Run tendrá remaster en verano de 2027 y Spyro: A Realm Beyond ya tiene fecha firme, el 2 de abril de 2027.",
+    "lead": "¡Springfield está de vuelta! En su resumen de The Game Awards 2026, Xbox anunció dos regresos que la nostalgia venía pidiendo: el remaster de The Simpsons: Hit & Run y la fecha de lanzamiento de Spyro: A Realm Beyond.",
+    "body": [
+      "El primero es The Simpsons: Hit & Run, el juego de conducción por Springfield de 2003. Su remaster, desarrollado por Beenox y publicado por Activision, llega en verano de 2027 para Xbox Series X|S, PS5, Nintendo Switch 2 y Steam, y ya se puede agregar a la lista de deseos. Habrá más detalles el 19 de abril de 2027, Día Mundial de Los Simpson.",
+      "El segundo es Spyro: A Realm Beyond, que ya tiene fecha firme: 2 de abril de 2027. Será un mundo abierto en Emestria con vuelo completo, para Xbox Series X|S, PC, PS5 y Switch 2, día uno en Game Pass; la preventa desbloquea una skin exclusiva Chonky Spyro.",
+      "Ojo con el matiz honesto: Hit & Run es un REMASTER, no un remake desde cero, y todavía no se confirma precio ni si llegará día uno a Game Pass; el alcance exacto de las mejoras se sabrá en abril. Aun así, dos clásicos queridos ya tienen ventana y fecha para 2027."
+    ],
+    "facts": [
+      "The Simpsons: Hit & Run (remaster de Beenox) llega en verano de 2027 a Xbox Series X|S, PS5, Switch 2 y Steam; más detalles el 19 de abril de 2027",
+      "Spyro: A Realm Beyond sale el 2 de abril de 2027, mundo abierto en Emestria, día uno en Game Pass",
+      "Hit & Run es remaster, no remake; precio y Game Pass día uno aún sin confirmar"
+    ],
+    "image": "assets/noticias/simpsons-hit-and-run-remaster-spyro-fecha-2027.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://news.xbox.com/en-us/",
+    "sourceName": "Xbox Wire"
+  },
+  {
     "id": "javascript-encadenamiento-opcional-consejo-dia-13",
     "title": "Consejo de programación #13: el ?. de JavaScript que evita que tu código se rompa",
     "category": "Programación",
