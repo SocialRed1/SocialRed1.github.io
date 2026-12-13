@@ -799,6 +799,32 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "slac-primer-sitio-web-fuera-europa-13-diciembre-1991",
+    "title": "Hace 35 años, la Web salió de Europa: el primer sitio en SLAC",
+    "category": "Historia Tech",
+    "hue": 200,
+    "icon": "globe",
+    "date": "2026-12-13T13:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "El 13 de diciembre de 1991, el laboratorio SLAC en California puso en línea el primer sitio web fuera de Europa, para compartir artículos de física con científicos de todo el mundo.",
+    "lead": "Hoy hace 35 años, la Web salió de Europa por primera vez: el 13 de diciembre de 1991 un laboratorio en California puso en línea el primer sitio web fuera del continente, para compartir ciencia con el mundo.",
+    "body": [
+      "El Stanford Linear Accelerator Center (SLAC), en California, puso en línea ese día el primer sitio web fuera de Europa. Servía para que físicos de todo el mundo consultaran por la Web el texto completo de artículos científicos aún no publicados, guardados en la base de datos SPIRES de SLAC.",
+      "El físico Paul Kunz había conocido la World Wide Web en una visita al CERN, donde Tim Berners-Lee la había creado, y trajo la idea de vuelta. El servidor se instaló el 12 de diciembre y Berners-Lee lo anunció por correo el 13.",
+      "Fue un paso clave para que la Web hiciera honor a su nombre de «mundial»: dejó de ser un experimento europeo y empezó a conectar laboratorios del otro lado del Atlántico. De aquella página sencilla para físicos nació, en pocas décadas, la red que hoy usamos para todo."
+    ],
+    "facts": [
+      "El 13 de diciembre de 1991 SLAC (California) puso en línea el primer sitio web fuera de Europa",
+      "Permitía consultar por la Web artículos de física de la base de datos SPIRES",
+      "Paul Kunz trajo la idea del CERN; el servidor se instaló el 12 de diciembre y Tim Berners-Lee lo anunció el 13"
+    ],
+    "image": "assets/noticias/slac-primer-sitio-web-fuera-europa-13-diciembre-1991.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://www.computerhistory.org/",
+    "sourceName": "Computer History Museum / archivos de SLAC-Stanford"
+  },
+  {
     "id": "simpsons-hit-and-run-remaster-spyro-fecha-2027",
     "title": "Los Simpson regresan a los videojuegos: remaster de Hit & Run y fecha para Spyro",
     "category": "Videojuegos",
