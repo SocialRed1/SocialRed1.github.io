@@ -213,7 +213,7 @@ SR.ITEMS = {
   //   número real o sin campo) }
   compras: [
     { id: 'nintendo-switch-2', name: 'Nintendo Switch 2', tagline: 'La consola que todos quieren', desc: 'La nueva consola de Nintendo: pantalla de 7.9 pulgadas, 4K en el dock, 256 GB y los Joy-Con 2.', price: 499.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3GWXLTS?tag=socialred01-20', image: 'assets/compras/switch2.jpg', hue: 0, icon: 'game', tags: ['nintendo', 'consola', 'gaming'] },
-    { id: 'dualsense-ps5-blanco', name: 'Control DualSense PS5 (blanco)', tagline: 'El control de PS5 en oferta', desc: 'Control oficial de PS5 con gatillos adaptativos y vibración háptica, ideal para estrenar GTA VI.', price: 54.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CQKLS4RP?tag=socialred01-20', image: 'assets/compras/dualsense.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control'], rating: 4.6 },
+    { id: 'dualsense-ps5-blanco', name: 'Control DualSense PS5 (blanco)', tagline: 'El control oficial de PS5', desc: 'Control oficial de PS5 con gatillos adaptativos y vibración háptica, ideal para estrenar GTA VI.', price: 74.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CQKLS4RP?tag=socialred01-20', image: 'assets/compras/dualsense.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control'], rating: 4.6 },
     { id: 'apple-airpods-4', name: 'Apple AirPods 4', tagline: 'Sonido Apple sin cables', desc: 'Audífonos inalámbricos de Apple con audio espacial y estuche USB-C, perfectos para el día a día.', price: 99.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DGHMNQ5Z?tag=socialred01-20', image: 'assets/compras/airpods4.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'bluetooth'] },
     { id: 'jbl-flip-6', name: 'Bocina JBL Flip 6 (negra)', tagline: 'Bocina potente para llevar', desc: 'Bocina Bluetooth resistente al agua con 12 horas de batería y graves que se sienten.', price: 89.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B09GJVTRNZ?tag=socialred01-20', image: 'assets/compras/jbl-flip6.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth'] },
     { id: 'fire-tv-stick-4k-2026', name: 'Fire TV Stick 4K (modelo 2026)', tagline: 'Tu tele, ahora en 4K', desc: 'Convierte cualquier TV en una Smart TV 4K con Alexa y tus apps de streaming.', price: 59.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0G4XRP464?tag=socialred01-20', image: 'assets/compras/firetv-4k.jpg', hue: 28, icon: 'tv', tags: ['amazon', 'streaming', '4k'] },
@@ -705,7 +705,33 @@ SR.ITEMS = {
   // $119.99 publicados (ASIN B0CW25XR5R); se mantiene y se
   // vigila mañana.
     { id: 'apple-airpods-pro-3', name: 'Apple AirPods Pro 3', tagline: '$100 menos que su precio normal', desc: 'Audífonos inalámbricos de Apple con cancelación activa de ruido, traducción en vivo, sensor de ritmo cardíaco y estuche USB-C.', price: 149.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0FQFB8FMG?tag=socialred01-20', image: 'assets/compras/apple-airpods-pro-3.jpg', hue: 210, icon: 'play', tags: ['apple', 'audifonos', 'cancelacion-de-ruido'] },
-    { id: 'razer-ornata-v3-negro', name: 'Teclado Razer Ornata V3 (negro)', tagline: 'RGB y reposamuñecas por menos de $50', desc: 'Teclado gamer de perfil bajo con switches mecha-membrana, iluminación Chroma RGB de 10 zonas y reposamuñecas magnético.', price: 49.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09X6FKCBD?tag=socialred01-20', image: 'assets/compras/razer-ornata-v3-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'teclado', 'gaming', 'rgb'], rating: 4.6 }
+    { id: 'razer-ornata-v3-negro', name: 'Teclado Razer Ornata V3 (negro)', tagline: 'RGB y reposamuñecas por menos de $50', desc: 'Teclado gamer de perfil bajo con switches mecha-membrana, iluminación Chroma RGB de 10 zonas y reposamuñecas magnético.', price: 49.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09X6FKCBD?tag=socialred01-20', image: 'assets/compras/razer-ornata-v3-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'teclado', 'gaming', 'rgb'], rating: 4.6 },
+  // 13 dic 2026: +2 productos (Audífonos Razer BlackShark V2
+  // HyperSpeed negro $79.99, ASIN B0CF3LHQSM, verificado HOY con
+  // SpecPicks: lectura 13 dic 05:18 UTC, InStock; corroborado por
+  // MIXED News 13 dic 04:57 UTC ($79.99, nuevo, vendido y enviado
+  // por Amazon, lista $129.99). Sin rating: SpecPicks no tiene
+  // datos de estrellas para este listado. Ojo: no es compatible
+  // con Xbox. Control PlayStation DualSense Edge Midnight Black
+  // $169.00, ASIN B0DSQQ1P8D, verificado HOY con beastcompare
+  // (Keepa): revisado 13 dic, vendido por Amazon.com, mínimo
+  // histórico, $30 bajo los $199 que costó hasta el 16 nov; la
+  // promo de Sony corre hasta el 14 dic. Sin rating verificado.
+  // Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com). Quedaron FUERA hoy: Bose QuietComfort
+  // (precios en conflicto HOY según color y generación:
+  // $124.88/$167/$199/$219) y Logitech G432 ($39.88 hoy en
+  // smartvaluelab, queda como alternativa para mañana).
+  // MANTENIMIENTO: DualSense blanco $54.00 -> $74.00
+  // (beastcompare HOY 13 dic: el DualSense estándar está a $74,
+  // sobre los $53.99 del 5 dic; ecominsights cita el ASIN blanco
+  // B0CQKLS4RP a $74.00; la promo de Sony terminó el 7 dic).
+  // Viper V3 Pro negro sigue en conflicto: eyeontheprice cita
+  // $99.00 HOY pero de otro ASIN (B0CVRGCGWJ) frente a $123.06 el
+  // 11 dic (saneprice, ASIN B0CW25XR5R) y los $119.99 publicados;
+  // se mantiene y se vigila mañana.
+    { id: 'razer-blackshark-v2-hyperspeed-negro', name: 'Audífonos Razer BlackShark V2 HyperSpeed (negro)', tagline: 'Inalámbrico ligero con 70 horas', desc: 'Audífonos gamer inalámbricos de 280 g con 2.4 GHz, Bluetooth 5.2 y USB, drivers de 50 mm y hasta 70 horas de batería; no compatibles con Xbox.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CF3LHQSM?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-hyperspeed-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'bluetooth'] },
+    { id: 'dualsense-edge-midnight-black', name: 'Control DualSense Edge PS5 (Midnight Black)', tagline: 'El control pro de PS5 en mínimo', desc: 'Control pro oficial de PS5 con botones traseros mapeables, módulos de stick reemplazables y perfiles personalizables, en color Midnight Black.', price: 169.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DSQQ1P8D?tag=socialred01-20', image: 'assets/compras/dualsense-edge-midnight-black.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control', 'gaming'] }
   ]
 };
 
