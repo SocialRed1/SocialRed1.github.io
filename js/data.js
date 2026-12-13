@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "anthropic-entra-nasdaq-100-21-diciembre",
+    "title": "Anthropic entra al Nasdaq-100 el 21 de diciembre, un mes después de salir a bolsa",
+    "category": "Tecnología",
+    "hue": 28,
+    "icon": "chart",
+    "date": "2026-12-13T09:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Nasdaq confirmó que Anthropic, la empresa detrás de Claude, se suma al Nasdaq-100 el 21 de diciembre, apenas un mes después de debutar en bolsa el 19 de noviembre. CoreWeave sale del índice.",
+    "lead": "Anthropic, la empresa detrás de Claude, entrará al Nasdaq-100 el lunes 21 de diciembre de 2026, antes de la apertura del mercado, apenas un mes después de salir a bolsa el 19 de noviembre. Nasdaq lo confirmó el viernes 11 de diciembre al anunciar los resultados de la reconstitución anual de su índice insignia.",
+    "body": [
+      "Entran cinco empresas: Anthropic (ANT), General Motors, Hilton, Kimberly-Clark y Medline. Salen Alnylam, CoreWeave, DexCom, Microchip Technology y Old Dominion Freight Line. La inclusión de Anthropic ya se había anunciado el 3 de diciembre y usa las reglas Fast Entry de Nasdaq, que permiten a una empresa recién listada y muy grande entrar tras unas 15 sesiones bursátiles en vez de esperar meses.",
+      "El Nasdaq-100 reúne a las 100 mayores empresas no financieras que cotizan en Nasdaq, así que llegar ahí en un mes dice mucho del tamaño que alcanzó Anthropic en bolsa, no solo de la fama de Claude.",
+      "El matiz honesto: entrar al índice no es un premio a la tecnología, es tamaño y liquidez. El efecto práctico es que los fondos que replican el Nasdaq-100 tendrán que comprar acciones de Anthropic y vender las de las empresas que salen, como CoreWeave, para ajustar sus carteras.",
+      "En resumen: del debut bursátil del 19 de noviembre al índice de las 100 grandes en poco más de un mes. Una velocidad poco común que muestra cuánto peso han ganado las empresas de inteligencia artificial en los mercados."
+    ],
+    "facts": [
+      "Nasdaq (GlobeNewswire, 11 dic 2026): reconstitución anual del Nasdaq-100 efectiva antes de la apertura del lunes 21 de diciembre de 2026",
+      "Entran Anthropic (ANT), General Motors, Hilton, Kimberly-Clark y Medline; salen Alnylam, CoreWeave, DexCom, Microchip Technology y Old Dominion Freight Line",
+      "La inclusión de Anthropic, anunciada el 3 dic, usa las reglas Fast Entry: una empresa recién listada y muy grande puede entrar tras unas 15 sesiones bursátiles",
+      "Anthropic debutó en bolsa el 19 de noviembre de 2026; el efecto práctico es que los fondos que replican el índice tendrán que comprar sus acciones"
+    ],
+    "image": "assets/noticias/anthropic-entra-nasdaq-100-21-diciembre.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+    "sourceName": "Nasdaq / GlobeNewswire"
+  },
+  {
     "id": "fortnite-winterfest-2026-17-diciembre-regalos-gratis",
     "title": "Fortnite Winterfest 2026 ya es oficial: empieza el 17 de diciembre con regalos gratis",
     "category": "Videojuegos",
