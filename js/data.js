@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "windows-win-h-dictado-por-voz-consejo-dia-7",
+    "title": "Consejo de Windows #7: Win + H, dicta por voz y Windows escribe por ti",
+    "category": "Windows",
+    "hue": 205,
+    "icon": "windows",
+    "date": "2026-12-13T14:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Séptimo consejo diario de Windows: en cualquier campo de texto pulsa Win + H y dicta por voz; Windows escribe por ti, con puntuación automática opcional.",
+    "lead": "Séptimo consejo diario de Windows de Social Red: ¿cansado de teclear? Con Win + H dictas por voz y Windows escribe por ti, hasta con puntuación automática.",
+    "body": [
+      "Así de fácil: haz clic en cualquier campo de texto —Word, el navegador, el correo o casi cualquier app donde puedas escribir—, pulsa Windows + H y se abre el dictado por voz. Hablas y Windows escribe, con puntuación automática opcional.",
+      "También puedes dar formato sin tocar el teclado: di comandos como «nueva línea» o «punto» mientras dictas. Es ideal para redactar rápido, para quien escribe lento o simplemente para descansar las manos un rato.",
+      "Ojo con el matiz honesto: necesitas micrófono y, en la mayoría de los idiomas, conexión para el reconocimiento de voz. En lugares ruidosos la precisión baja, así que revisa el texto antes de enviarlo.",
+      "Mañana llega el consejo de Windows #8. ¿Ya probaste dictarle a tu PC en vez de teclear?"
+    ],
+    "facts": [
+      "En cualquier campo de texto, Windows + H abre el dictado por voz en Windows 11 (documentación de Microsoft)",
+      "Funciona en Word, el navegador, el correo y casi cualquier app donde puedas escribir, con puntuación automática opcional",
+      "Di comandos como «nueva línea» o «punto» para dar formato sin tocar el teclado",
+      "Necesita micrófono y conexión para el reconocimiento en la mayoría de los idiomas; en lugares ruidosos la precisión baja, revisa antes de enviar"
+    ],
+    "image": "assets/noticias/windows-win-h-dictado-por-voz-consejo-dia-7.jpg",
+    "imageCredit": "Imagen de ejemplo generada para Social Red",
+    "sourceUrl": "https://support.microsoft.com/es-es/windows/usar-el-dictado-por-voz-para-hablar-en-vez-de-escribir-en-el-pc",
+    "sourceName": "Microsoft Support"
+  },
+  {
     "id": "slac-primer-sitio-web-fuera-europa-13-diciembre-1991",
     "title": "Hace 35 años, la Web salió de Europa: el primer sitio en SLAC",
     "category": "Historia Tech",
