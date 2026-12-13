@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+    "id": "microsoft-azure-caida-almacenamiento-multirregion-13-diciembre",
+    "title": "Caída grande en Microsoft Azure: el almacenamiento falla en múltiples regiones y arrastra máquinas virtuales y bases de datos",
+    "category": "Tecnología",
+    "hue": 205,
+    "icon": "cloud",
+    "date": "2026-12-13T15:29:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Microsoft confirmó un incidente de Azure Storage en múltiples regiones desde las 12:00 hora del centro de México, con máquinas virtuales, bases de datos y otros servicios afectados. Aún no hay hora de recuperación.",
+    "lead": "Microsoft Azure está teniendo una tarde complicada: un fallo en su capa de almacenamiento afecta a múltiples regiones del mundo y ya arrastra a máquinas virtuales, bases de datos y aplicaciones web. Microsoft dice que ya identificó una mitigación, pero todavía la está validando.",
+    "body": [
+      "Según la página oficial de estado de Microsoft, el impacto comenzó a las 18:00 UTC de este domingo 13 de diciembre, es decir, a las 12:00 hora del centro de México. El incidente se titula «Azure Storage experiencing issues across multiple regions» y Microsoft lo describe como un problema en los servicios de almacenamiento subyacentes que afecta a varias regiones de Azure a la vez.",
+      "La lista de servicios afectados ya creció: máquinas virtuales y conjuntos de escalado, Azure Key Vault, Azure SQL Database, App Service (aplicaciones web), Azure Container Registry, Azure Data Explorer, y en la actualización de las 20:18 UTC (14:18 hora del centro) se sumaron Logic Apps y Cosmos DB. Microsoft advierte que los clientes pueden ver tiempos de espera agotados, problemas de conectividad o recursos no disponibles.",
+      "¿Por qué un fallo de almacenamiento tumba tantas cosas? Porque muchos servicios de Azure dependen de esa capa: los discos de las máquinas virtuales viven ahí, las bases de datos guardan sus datos ahí y los registros de contenedores almacenan sus imágenes ahí. Cuando el almacenamiento se vuelve inestable, todo lo que está encima puede fallar aunque el error no mencione la palabra «almacenamiento».",
+      "En su actualización de las 20:18 UTC, Microsoft dijo que sus equipos trabajan en varias líneas en paralelo y que ya identificó una mitigación que está validando antes de aplicarla de forma amplia. Ojo: eso no significa que el arreglo ya esté desplegado ni que los servicios se hayan recuperado. Microsoft todavía no ha publicado la causa, cuántos clientes están afectados ni una hora estimada de recuperación completa, y no hay confirmación de que servicios para consumidores como Outlook, Teams o Xbox estén afectados.",
+      "Si administras algo en Azure y hoy ves errores raros, revisa Azure Service Health para ver si tu suscripción y tus regiones están dentro del incidente antes de hacer cambios grandes. Actualizaremos esta nota cuando Microsoft confirme la recuperación."
+    ],
+    "facts": [
+      "Inicio del impacto: 18:00 UTC del 13 de diciembre de 2026, 12:00 hora del centro de México, según la página oficial de estado de Microsoft",
+      "Servicios afectados: máquinas virtuales, Key Vault, SQL Database, App Service, Container Registry, Data Explorer, Logic Apps y Cosmos DB",
+      "A las 20:18 UTC Microsoft identificó una mitigación y la estaba validando; el incidente seguía activo",
+      "Sin causa oficial ni hora estimada de recuperación al momento de publicar; sin confirmación de afectación a Outlook, Teams o Xbox"
+    ],
+    "image": "assets/noticias/microsoft-azure-caida-almacenamiento-multirregion-13-diciembre.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://windowsforum.com/news/azure-storage-outage-hits-multiple-regions-disrupts-vms-and-databases-microsoft-tests-mitigation.456783/",
+    "sourceName": "Página oficial de estado de Microsoft Azure, vía WindowsForum"
+  },
+{
     "id": "deepmind-alphafold-kinome-150-millones-predicciones",
     "title": "AlphaFold Kinome: la IA de DeepMind publica 150 millones de predicciones sobre cómo se encienden las células",
     "category": "Inteligencia Artificial",
