@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "apple-check-in-avisar-llegada-iphone-consejo-dia-6",
+    "title": "Consejo de Apple #6: Check In, tu iPhone avisa solo cuando llegas a casa",
+    "category": "Apple",
+    "hue": 150,
+    "icon": "chat",
+    "date": "2026-12-12T20:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Check In vive en Mensajes: lo activas antes de salir y, cuando llegas a tu destino, tu iPhone avisa automáticamente a la persona que elegiste que llegaste bien, sin que tengas que escribir «ya llegué».",
+    "lead": "¿Siempre olvidas avisar que llegaste a casa y alguien se queda preocupado esperándote? Con Check In, tu iPhone hace ese aviso por ti: lo activas en Mensajes y notifica a quien tú elijas en cuanto llegas a tu destino.",
+    "body": [
+      "Cómo se activa: abre la app Mensajes y entra a la conversación con alguien de confianza. Toca el botón + junto al campo de texto, elige Check In y ajusta el destino o un temporizador, según prefieras. Al enviarlo, esa persona recibe el aviso de que estás en camino.",
+      "Cuando llegas al destino que elegiste, tu iPhone avisa automáticamente a tu contacto que llegaste bien, sin que tengas que escribir «ya llegué». Es ideal para trayectos de noche, viajes largos o simplemente para que tu familia duerma tranquila.",
+      "¿Y si algo sale mal? Si te retrasas o dejas de avanzar hacia tu destino, tu iPhone te pregunta si quieres agregar más tiempo. Si no respondes, comparte con tu contacto los datos que elegiste compartir: tu ubicación, el nivel de batería y la señal del celular; en el modo completo también comparte la ruta que seguiste. Todo viaja con cifrado de extremo a extremo.",
+      "El matiz importante: Check In necesita que ambas personas tengan iPhone con iOS 17 o posterior e iMessage activo. No funciona con Android ni con burbujas verdes de SMS. Si tu contacto cumple eso, es de esas funciones que configuras en un minuto y te dan tranquilidad en cada trayecto."
+    ],
+    "facts": [
+      "Check In está en la app Mensajes: conversación con tu contacto, botón +, Check In, destino o temporizador",
+      "Al llegar, tu iPhone avisa automáticamente a esa persona que llegaste bien",
+      "Si te retrasas y no respondes, comparte ubicación, batería y señal (y la ruta en modo completo), con cifrado de extremo a extremo",
+      "Ambas personas necesitan iPhone con iOS 17 o posterior e iMessage activo; no funciona con Android"
+    ],
+    "image": "assets/noticias/apple-check-in-avisar-llegada-iphone-consejo-dia-6.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://support.apple.com/es-mx/105068",
+    "sourceName": "Apple Support"
+  },
+  {
     "id": "nscale-pausa-centro-datos-anthropic-financiamiento",
     "title": "Pausan un megacentro de datos de IA de $69,000 millones por falta de financiamiento",
     "category": "Tecnología",
