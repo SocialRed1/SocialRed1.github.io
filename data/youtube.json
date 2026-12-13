@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:51:28.513622Z",
+  "generated_at": "2026-12-13T09:52:01.585990Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "v1wgkKoh_BU",
+      "title": "Claude Shannon: el hombre que midió la información en bits",
+      "date": "2026-12-13T01:10:54Z",
+      "url": "https://www.youtube.com/shorts/v1wgkKoh_BU",
+      "thumbnail": "https://i3.ytimg.com/vi/v1wgkKoh_BU/hqdefault.jpg"
+    },
     {
       "id": "NH11Ao7q4Rc",
       "title": "Python en 1 minuto: bucles con for y range 🚀 | Repite sin copiar y pegar",
@@ -699,20 +706,13 @@
       "date": "2026-11-17T01:24:29Z",
       "url": "https://www.youtube.com/shorts/QwxUAK7JPfY",
       "thumbnail": "https://i2.ytimg.com/vi/QwxUAK7JPfY/hqdefault.jpg"
-    },
-    {
-      "id": "0CkChjZimmY",
-      "title": "¡Te roban el WhatsApp mientras duermes! 😱",
-      "date": "2026-11-16T17:21:31Z",
-      "url": "https://www.youtube.com/shorts/0CkChjZimmY",
-      "thumbnail": "https://i1.ytimg.com/vi/0CkChjZimmY/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 560,
-    "views": 106116,
-    "videos": 180,
-    "fetched_at": "2026-12-12T22:51:29.285801Z",
+    "subscribers": 563,
+    "views": 106471,
+    "videos": 181,
+    "fetched_at": "2026-12-13T09:52:02.180585Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
