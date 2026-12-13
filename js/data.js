@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "meta-asistentes-ia-rivales-whatsapp-14-diciembre",
+    "title": "Meta saca a los asistentes de IA rivales de WhatsApp desde el 14 de diciembre",
+    "category": "Tecnología",
+    "hue": 145,
+    "icon": "chat",
+    "date": "2026-12-12T19:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Desde el lunes 14 de diciembre, Meta dejará de permitir asistentes de IA de propósito general de terceros en la API de WhatsApp Business en la mayoría de los mercados. Europa, Brasil y Turquía quedan fuera por intervención de los reguladores; México no está entre las excepciones.",
+    "lead": "Si le escribías a un asistente de IA de otra empresa por WhatsApp para que te reservara un vuelo o una mesa, prepárate: desde el lunes 14 de diciembre, Meta dejará de permitir asistentes de IA de propósito general de terceros en la API de WhatsApp Business en la mayoría de los mercados, y solo quedará el suyo, Muse.",
+    "body": [
+      "El primer caso visible es Instinct, un agente personal al que le escribes por WhatsApp para reservar vuelos o restaurantes: dejará de responder fuera de Europa, Brasil y Turquía, donde los reguladores intervinieron para mantener el acceso de los rivales. Twin, otra startup de agentes, recibió un aviso de 30 días para dejar de operar en WhatsApp en la mayoría de los mercados.",
+      "Meta confirmó la política con una frase directa: «Los asistentes de IA de propósito general no pueden usar la API de WhatsApp Business». La regla existe desde enero de 2026, cuando salieron de la plataforma ChatGPT, Copilot y Perplexity; lo nuevo es que ahora se aplica a esta nueva generación de agentes que hacen tareas por ti, justo cuando Meta expande Muse, su propio asistente.",
+      "Los reguladores ya están mirando el movimiento: la Comisión Europea ordenó restaurar el acceso de los asistentes rivales en su territorio y la autoridad de competencia del Reino Unido abrió una investigación el 9 de diciembre. Por eso Europa sigue siendo la excepción, junto con Brasil y Turquía.",
+      "¿Y en México? México no está entre las excepciones, así que estos asistentes rivales dejan de funcionar por WhatsApp aquí. Ojo con el matiz: los chatbots de negocios que solo atienden a los clientes de una empresa —confirmar una cita, responder por un pedido— no son el blanco de la regla. El blanco es el asistente general que compite directamente con Muse. ¿Te parece competencia justa o Meta está cerrando la puerta a la competencia?"
+    ],
+    "facts": [
+      "Desde el lunes 14 de diciembre, Meta bloquea asistentes de IA de propósito general de terceros en la API de WhatsApp Business en la mayoría de los mercados",
+      "Instinct dejará de responder fuera de Europa, Brasil y Turquía; Twin recibió aviso de 30 días",
+      "Meta confirmó: «Los asistentes de IA de propósito general no pueden usar la API de WhatsApp Business»",
+      "La regla existe desde enero de 2026 (cuando salieron ChatGPT, Copilot y Perplexity); ahora se aplica a la nueva generación de agentes",
+      "La Comisión Europea ordenó restaurar el acceso rival y Reino Unido abrió investigación el 9 de diciembre; México no es excepción"
+    ],
+    "image": "assets/noticias/meta-asistentes-ia-rivales-whatsapp-14-diciembre.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://www.moneycontrol.com/artificial-intelligence/meta-to-block-muse-rival-instinct-on-whatsapp-in-india-other-markets-from-december-14-article-14101348.html",
+    "sourceName": "Moneycontrol / TechCrunch vía Engadget"
+  },
+  {
     "id": "fortnite-kung-fu-panda-ya-en-tienda-po-tigress-tai-lung",
     "title": "Fortnite: Kung Fu Panda ya está en la tienda con Po, Tigress, Tai Lung y el paquete completo de 4,000 V-Bucks",
     "category": "Videojuegos",
