@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "openai-hipotesis-riemann-12-manuscritos-abc-schanuel",
+    "title": "OpenAI afirma haber probado la hipótesis de Riemann: 12 manuscritos de su IA y verificaciones externas que pasan",
+    "category": "Inteligencia Artificial",
+    "hue": 230,
+    "icon": "spark",
+    "date": "2026-12-13T09:32:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 4,
+    "excerpt": "OpenAI subió el 12 de diciembre 12 manuscritos de un modelo interno sin nombre que afirman probar la hipótesis de Riemann extendida, la conjetura abc y la de Schanuel. Las verificaciones Lean independientes de la parte de Riemann pasaron, pero nada está revisado por pares todavía.",
+    "lead": "Esto es enorme si se confirma: OpenAI publicó el sábado 12 de diciembre en su repositorio público openai/math 12 manuscritos nuevos, producidos por un modelo interno sin nombre y sin publicar, que afirman probar tres de los problemas más famosos de la teoría de números: la hipótesis de Riemann extendida, la conjetura abc y la conjetura de Schanuel. Ojo con el matiz desde el inicio: son afirmaciones de OpenAI, todavía sin revisión por pares de la comunidad matemática.",
+    "body": [
+      "El manuscrito estrella, de 145 páginas según los reportes, afirma que para todo cuerpo de números los ceros no triviales de su función zeta de Dedekind caen sobre la línea crítica. El caso de los números racionales es exactamente la hipótesis de Riemann clásica, abierta desde 1859 y uno de los Problemas del Milenio del Instituto Clay. Los otros manuscritos reclaman una cota explícita para la conjetura abc y resultados de trascendencia que incluyen la conjetura de Schanuel, que implica por ejemplo que e y pi son algebraicamente independientes.",
+      "Lo que hace distinta a esta afirmación de tantas otras es que viene acompañada de formalizaciones en Lean, el asistente de pruebas que permite que una computadora revise cada paso lógico. Y ya hubo revisión externa: Andrew Sutherland, matemático del MIT, reconstruyó el código de la familia de Riemann y reportó que todas las verificaciones pasan; Michael Rubinstein, de la Universidad de Waterloo, hizo su propia comprobación independiente con el mismo resultado, según los reportes publicados este fin de semana. En la familia abc, Sutherland reportó que 3 de 4 desafíos pasan todas las verificaciones.",
+      "Pero hay una advertencia importante que el propio Sutherland deja en sus páginas de verificación: lo comprobado son los enunciados tal como están escritos en los archivos de desafío de OpenAI; que esos enunciados digan exactamente lo que los manuscritos afirman es otra pregunta, que esas verificaciones no resuelven. Además, OpenAI describe todo el repositorio como datos de investigación en bruto, no como artículos académicos pulidos, y reconoce que solo alrededor del 42% de los resultados principales del catálogo tienen formalización en Lean y que los no formalizados podrían tener errores.",
+      "En resumen: no es todavía 'la IA resolvió Riemann' como hecho cerrado, pero tampoco es un rumor. Hay manuscritos públicos, código de prueba público y verificaciones independientes que pasan para la parte de Riemann. Lo que sigue es el escrutinio lento de los matemáticos sobre los enunciados y los argumentos. Si eso se sostiene, estaríamos ante uno de los momentos más grandes de la historia de las matemáticas… firmado por un modelo de IA que ni siquiera tiene nombre público."
+    ],
+    "facts": [
+      "OpenAI añadió el 12 de diciembre de 2026 12 manuscritos a su repositorio público openai/math, de un modelo interno sin nombre; el catálogo llegó a 748 manuscritos en 379 familias",
+      "Afirman probar la hipótesis de Riemann extendida (cuyo caso racional es la hipótesis de Riemann clásica, de 1859), la conjetura abc con cota explícita y la conjetura de Schanuel",
+      "Andrew Sutherland (MIT) reportó que todas las verificaciones Lean de la familia de Riemann pasan; Michael Rubinstein (Waterloo) obtuvo el mismo resultado en su comprobación independiente",
+      "Aún no es oficial como teorema: sin revisión por pares, OpenAI llama al material datos de investigación en bruto y Sutherland advierte que verificar el código no confirma que los enunciados digan lo que los manuscritos afirman"
+    ],
+    "image": "assets/noticias/openai-hipotesis-riemann-12-manuscritos-abc-schanuel.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://github.com/openai/math",
+    "sourceName": "OpenAI (repositorio openai/math en GitHub)"
+  },
+  {
     "id": "anthropic-entra-nasdaq-100-21-diciembre",
     "title": "Anthropic entra al Nasdaq-100 el 21 de diciembre, un mes después de salir a bolsa",
     "category": "Tecnología",
