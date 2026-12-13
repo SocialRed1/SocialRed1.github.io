@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-kung-fu-panda-ya-en-tienda-po-tigress-tai-lung",
+    "title": "Fortnite: Kung Fu Panda ya está en la tienda con Po, Tigress, Tai Lung y el paquete completo de 4,000 V-Bucks",
+    "category": "Videojuegos",
+    "hue": 35,
+    "icon": "game",
+    "date": "2026-12-12T18:29:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "La colaboración de Fortnite con Kung Fu Panda ya llegó a la tienda este sábado 12 de diciembre: Po, Master Tigress y Tai Lung como atuendos, Master Shifu como compañero Sidekick y un paquete completo de 13 artículos por 4,000 V-Bucks.",
+    "lead": "¡Skadoosh! La colaboración de Fortnite con Kung Fu Panda ya está en vivo en la tienda del juego desde la rotación de este sábado 12 de diciembre a las 18:00 hora del centro de México (7:00 PM ET), tal como Epic Games había adelantado para este fin de semana con su tráiler oficial del 10 de diciembre.",
+    "body": [
+      "El set trae tres atuendos jugables: Po, el Guerrero Dragón; Master Tigress, de los Cinco Furiosos; y Tai Lung, el villano leopardo de las nieves de la primera película. Master Shifu no es una skin, sino un compañero Sidekick que te sigue en partida, como ya se había visto en el tráiler oficial de Epic.",
+      "El paquete completo suma 13 artículos y cuesta 4,000 V-Bucks, según los reportes de la tienda ya en vivo tras la rotación de esta noche. Además de los tres atuendos y Shifu, la colección incluye tres picos, tres mochilas retro —entre ellas el tazón de dumplings de Po y el restraint de Tai Lung—, los Kicks temáticos de Po y gestos nuevos para cada personaje, todo mostrado antes en el tráiler oficial.",
+      "Antes de llegar a la tienda, Po se pudo ganar gratis en la Kung Fu Panda Cup del viernes 11 de diciembre, y quienes tengan un Pirate Token elegible también tenían una ruta gratuita para reclamar la colección, con fecha límite de activación el 15 de diciembre a las 7:00 PM ET según los reportes previos. Si no ganaste la copa ni tienes token, la vía es la tienda, ya sea el paquete completo o los artículos por separado.",
+      "La rotación de esta noche también marca la llegada de Hello Neighbor a la tienda, con Theodore Peterson, en una de las noches más cargadas de la temporada Fortnite Infinite. Y ojo con mañana: según las listas filtradas, el domingo 13 regresarían The Simpsons y Family Guy, aunque eso aún no lo confirma Epic en sus canales oficiales. ¿Te llevas el paquete completo de Kung Fu Panda o solo a Po?"
+    ],
+    "facts": [
+      "Kung Fu Panda ya está en la tienda de Fortnite desde hoy sábado 12 de diciembre a las 18:00 hora de México (7:00 PM ET)",
+      "Atuendos jugables: Po, Master Tigress y Tai Lung; Master Shifu llega como compañero Sidekick",
+      "Paquete completo de 13 artículos por 4,000 V-Bucks, según reportes de la tienda en vivo",
+      "Incluye tres picos, tres mochilas retro, Kicks de Po y gestos nuevos para cada personaje",
+      "Po se pudo ganar gratis en la Kung Fu Panda Cup del 11 de diciembre; Hello Neighbor también llegó a la tienda esta misma noche"
+    ],
+    "image": "assets/noticias/fortnite-kung-fu-panda-ya-en-tienda-po-tigress-tai-lung.jpg",
+    "imageCredit": "Epic Games (miniatura del tráiler oficial de Fortnite x Kung Fu Panda)",
+    "sourceUrl": "https://beebom.com/fortnite-kung-fu-panda-collab-announced/",
+    "sourceName": "Beebom / Epic Games"
+  },
+  {
     "id": "eeuu-acusa-desvio-chips-nvidia-china-megaspeed",
     "title": "EE. UU. acusa a tres hombres de desviar $2,500 millones en chips Nvidia a China",
     "category": "Noticias",
