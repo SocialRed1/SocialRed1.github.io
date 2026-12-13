@@ -799,6 +799,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "javascript-encadenamiento-opcional-consejo-dia-13",
+    "title": "Consejo de programación #13: el ?. de JavaScript que evita que tu código se rompa",
+    "category": "Programación",
+    "hue": 50,
+    "icon": "code",
+    "date": "2026-12-13T11:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Decimotercer consejo diario de programación: el encadenamiento opcional ?. de JavaScript pregunta si un dato existe antes de entrar; si no existe, devuelve undefined en vez de tronar tu programa.",
+    "lead": "Decimotercer consejo diario de programación de Social Red, y hoy volvemos a JavaScript: ¿tu código truena cuando un dato no existe? Con ?. preguntas antes de entrar y el programa sigue vivo.",
+    "body": [
+      "El ejemplo es este: const alumno = { nombre: \"Ana\", contacto: { correo: \"ana@ejemplo.com\" } }; y luego console.log(alumno.contacto?.correo); imprime ana@ejemplo.com, mientras que console.log(alumno.direccion?.calle); imprime undefined, sin error.",
+      "¿Qué hace el ?. ? El encadenamiento opcional pregunta «¿existe esto?» antes de seguir: si contacto existe, da el correo; si direccion no existe, devuelve undefined en vez de tronar el programa con un error. Es perfecto para datos que vienen de una API y a veces llegan incompletos.",
+      "Pruébalo tú: cambia el objeto, quita contacto y vuelve a correrlo; verás undefined en lugar de un error que detiene todo. Así tu código aguanta datos incompletos sin romperse.",
+      "Ojo con un matiz importante: no abuses de él en todo. Si un dato DEBERÍA existir siempre, el error te avisa de un bug que conviene ver, y taparlo con ?. lo esconde. Mañana llega el consejo de programación #14."
+    ],
+    "facts": [
+      "alumno.contacto?.correo da ana@ejemplo.com porque contacto sí existe en el objeto",
+      "alumno.direccion?.calle da undefined, sin error, porque direccion no existe",
+      "El ?. es ideal para datos de una API que a veces llegan incompletos; no lo uses para esconder bugs en datos que siempre deberían existir"
+    ],
+    "image": "assets/noticias/javascript-encadenamiento-opcional-consejo-dia-13.jpg",
+    "imageCredit": "Imagen de ejemplo generada para Social Red",
+    "sourceUrl": "https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Optional_chaining",
+    "sourceName": "MDN Web Docs"
+  },
+  {
     "id": "avant-filtracion-11-millones-datos-bancarios",
     "title": "Filtración en Avant: casi 11 millones de personas expuestas, con datos bancarios incluidos",
     "category": "Ciberseguridad",
