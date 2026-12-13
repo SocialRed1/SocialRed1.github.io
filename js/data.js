@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+    "id": "midjourney-v9-modelo-defecto-4k-vista-previa",
+    "title": "Midjourney V9 ya es el modelo por defecto: vista previa en vivo y escalado a 4K",
+    "category": "Apps y Herramientas",
+    "hue": 265,
+    "icon": "spark",
+    "date": "2026-12-13T16:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Midjourney movió a toda su comunidad a V9 como modelo por defecto: la imagen se forma mientras escribes el prompt, acepta prompts mucho más largos y escala a 4K.",
+    "lead": "Midjourney V9 ya es el modelo por defecto para todos: la imagen se forma mientras escribes, acepta prompts mucho más largos y escala a 4K. Te contamos qué cambió.",
+    "body": [
+      "Midjourney movió a toda su comunidad a V9, su nueva generación de modelo de imágenes, como versión por defecto en web y Discord desde el 9 de diciembre, según su anuncio y documentación oficial.",
+      "Las novedades: una vista previa en vivo que se forma mientras escribes el prompt en la web, prompts hasta cuatro veces más largos que en V8.2, texto legible de varios renglones dentro de la imagen, un modo Thinking para prompts complicados y un nuevo escalador 4K que reemplaza a los viejos de 2K y lleva las imágenes a 4096 píxeles.",
+      "Sin precio aparte: entra en las suscripciones existentes. Eso sí, las salidas más grandes cuestan más tiempo de GPU: el escalado 4K cuesta 2.5 minutos de GPU.",
+      "Ojo con el matiz honesto: Midjourney no publicó benchmarks y no hay medición independiente todavía. Además, el detalle que agrega el escalador lo pinta el modelo, no lo recupera, así que revisa bordes y texto chico antes de imprimir."
+    ],
+    "facts": [
+      "Midjourney V9 es el modelo por defecto en web y Discord desde el 9 de diciembre de 2026",
+      "Vista previa en vivo mientras escribes el prompt, prompts hasta 4 veces más largos que en V8.2 y texto legible de varios renglones",
+      "Nuevo escalador 4K (4096 píxeles) que reemplaza a los de 2K; cuesta 2.5 minutos de GPU",
+      "Sin precio aparte en las suscripciones existentes; sin benchmarks publicados ni medición independiente todavía"
+    ],
+    "image": "assets/noticias/midjourney-v9-modelo-defecto-4k-vista-previa.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://www.midjourney.com/",
+    "sourceName": "Anuncio y documentación oficial de Midjourney"
+  },
+{
     "id": "microsoft-azure-caida-almacenamiento-multirregion-13-diciembre",
     "title": "Caída grande en Microsoft Azure: el almacenamiento falla en múltiples regiones y arrastra máquinas virtuales y bases de datos",
     "category": "Tecnología",
