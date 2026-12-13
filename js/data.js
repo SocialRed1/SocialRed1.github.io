@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "fortnite-winterfest-2026-17-diciembre-regalos-gratis",
+    "title": "Fortnite Winterfest 2026 ya es oficial: empieza el 17 de diciembre con regalos gratis",
+    "category": "Videojuegos",
+    "hue": 200,
+    "icon": "game",
+    "date": "2026-12-13T06:35:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Epic Games confirmó Winterfest 2026 con un tráiler animado hecho junto a Sony Pictures Animation: el evento navideño de Fortnite arranca el jueves 17 de diciembre y, según Polygon, correrá hasta el 8 de enero de 2027 con regalos gratis dentro del juego.",
+    "lead": "¡Ya hay fecha para la Navidad en Fortnite! Epic Games reveló Winterfest 2026 el 12 de diciembre con un tráiler animado de dos minutos creado en colaboración con Sony Pictures Animation. El evento comienza el jueves 17 de diciembre, probablemente junto a la primera actualización de Fortnite Infinite, según reporta Polygon.",
+    "body": [
+      "El tráiler sigue a una criatura amarilla de ojos grandes con gorro de cuernos que, junto a unos amigos, le roba el trineo a Fa-La-La-La-Fishstick para pasear por la isla de Battle Royale. Crackshot, el cascanueces clásico de Winterfest, los persigue en una camioneta, y cuando parece que todo terminará en tregua con un regalo, Fa-La-La-La-Fishstick manda a ambos escuadrones de vuelta al lobby. Es un corto divertido que confirma el regreso de los personajes navideños de siempre y presenta caras nuevas.",
+      "Lo confirmado por Epic es la fecha de inicio, el 17 de diciembre, y que habrá regalos gratis para abrir dentro del juego. Polygon reporta que Winterfest 2026 correrá hasta el 8 de enero de 2027, unas tres semanas de evento. Epic todavía no publica la lista completa de recompensas, la hora exacta de inicio ni el detalle de misiones: cualquier lista de skins gratis que circule hoy es filtración sin confirmar, no un anuncio oficial.",
+      "Si se repite el formato de años anteriores, lo esperable es abrir un regalo por día con recompensas como mochilas retro, pistas musicales y skins festivas, además del posible regreso del lanzador de bolas de nieve y de Sgt. Winter repartiendo regalos por la isla, como anticipa Polygon. Pero ojo: eso es expectativa basada en ediciones pasadas, no confirmación de Epic para 2026.",
+      "El consejo práctico: el 17 de diciembre actualiza el juego en cuanto esté disponible, porque suele haber mantenimiento de servidores, y reclama tus regalos solo dentro de Fortnite. Desconfía de páginas o videos que prometan skins gratis a cambio de tu usuario y contraseña: los regalos de Winterfest se reclaman en el propio juego, sin entregar tus datos a nadie. En Social Red te contaremos la lista oficial en cuanto Epic la publique."
+    ],
+    "facts": [
+      "Epic Games confirmó Winterfest 2026 el 12 de diciembre con un tráiler animado de dos minutos hecho con Sony Pictures Animation (Polygon)",
+      "El evento empieza el jueves 17 de diciembre de 2026, probablemente con la primera actualización de Fortnite Infinite",
+      "Polygon reporta que correrá hasta el 8 de enero de 2027, unas tres semanas, con regalos gratis dentro del juego",
+      "Aún no es oficial: Epic no ha publicado lista de recompensas ni hora exacta; las listas de skins gratis que circulan son filtraciones sin confirmar"
+    ],
+    "image": "assets/noticias/fortnite-winterfest-2026-17-diciembre-regalos-gratis.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+    "sourceName": "Polygon"
+  },
+  {
     "id": "deepseek-salida-bolsa-250000-millones-reporte",
     "title": "DeepSeek buscaría salir a bolsa valuada en $250,000 millones, según un reporte de Reuters",
     "category": "Tecnología",
