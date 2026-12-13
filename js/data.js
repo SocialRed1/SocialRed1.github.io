@@ -773,6 +773,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "deepseek-salida-bolsa-250000-millones-reporte",
+    "title": "DeepSeek buscaría salir a bolsa valuada en $250,000 millones, según un reporte de Reuters",
+    "category": "Tecnología",
+    "hue": 210,
+    "icon": "chart",
+    "date": "2026-12-12T21:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Reuters reporta, citando a dos personas con conocimiento del tema, que DeepSeek buscaría una valuación de unos $250,000 millones en una salida a bolsa en Shanghái, con documentos a principios de febrero de 2027. La empresa no ha confirmado nada.",
+    "lead": "DeepSeek, la empresa china de inteligencia artificial que sacudió a Silicon Valley con modelos potentes y mucho más baratos que los de sus rivales, estaría preparando el salto a la bolsa. Según un reporte de Reuters publicado el 10 de diciembre, la compañía buscaría una valuación de unos $250,000 millones en una oferta pública inicial en Shanghái. Ojo: es un reporte basado en fuentes anónimas, no un anuncio oficial de DeepSeek.",
+    "body": [
+      "De acuerdo con dos personas con conocimiento del tema citadas por Reuters, DeepSeek presentaría los documentos de su salida a bolsa a principios de febrero de 2027, antes del 6 de febrero, fecha en que inicia el Año Nuevo Lunar, y buscaría debutar a mediados de 2027 en el mercado STAR de Shanghái, el tablero tecnológico de esa bolsa, parecido al Nasdaq en Estados Unidos.",
+      "La cifra llama la atención por el salto que implicaría: sería casi el triple de los $90,000 millones a los que DeepSeek fue valuada en octubre, después de levantar más de 100,000 millones de yuanes en una ronda de financiamiento. En apenas unos meses, la empresa pasaría de esa valuación a aspirar a $250,000 millones en el mercado público.",
+      "El matiz importante: DeepSeek no respondió a la solicitud de comentarios de Reuters y, al 12 de diciembre, no ha confirmado ni desmentido el reporte. La propia agencia señala que la valuación y el calendario no están cerrados y pueden cambiar según las condiciones del mercado. Además, las finanzas de DeepSeek no se han hecho públicas, así que no hay ingresos ni ganancias oficiales contra los que contrastar esa valuación.",
+      "Si el plan se concreta, sería una de las salidas a bolsa de IA más grandes de China y una prueba de fuego para el apetito de los inversionistas por las empresas de inteligencia artificial. Hasta que DeepSeek presente documentos o lo anuncie oficialmente, hay que tomarlo como lo que es: un reporte con fuentes identificadas por la agencia, pero todavía sin confirmar."
+    ],
+    "facts": [
+      "Reuters (10 dic 2026), citando a dos personas con conocimiento del tema: DeepSeek buscaría valuarse en unos $250,000 millones en su salida a bolsa en Shanghái",
+      "Presentaría documentos a principios de febrero de 2027, antes del 6 de febrero (Año Nuevo Lunar), con posible debut en el mercado STAR a mediados de 2027",
+      "Sería casi el triple de los $90,000 millones de su valuación de octubre, tras levantar más de 100,000 millones de yuanes",
+      "No es oficial: DeepSeek no respondió a Reuters ni ha confirmado el reporte al 12 de diciembre; valuación y calendario pueden cambiar y sus finanzas no son públicas"
+    ],
+    "image": "assets/noticias/deepseek-salida-bolsa-250000-millones-reporte.jpg",
+    "imageCredit": "Ilustración original generada para Social Red",
+    "sourceUrl": "https://www.reuters.com",
+    "sourceName": "Reuters"
+  },
+  {
     "id": "apple-check-in-avisar-llegada-iphone-consejo-dia-6",
     "title": "Consejo de Apple #6: Check In, tu iPhone avisa solo cuando llegas a casa",
     "category": "Apple",
