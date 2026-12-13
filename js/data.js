@@ -773,6 +773,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "nscale-pausa-centro-datos-anthropic-financiamiento",
+    "title": "Pausan un megacentro de datos de IA de $69,000 millones por falta de financiamiento",
+    "category": "Tecnología",
+    "hue": 28,
+    "icon": "cpu",
+    "date": "2026-12-12T20:00:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "Nscale empezó a reducir por etapas la construcción del Monarch Compute Campus en Virginia Occidental, un proyecto de $69,000 millones que daría capacidad dedicada a Anthropic. La razón: el financiamiento completo aún no está asegurado.",
+    "lead": "La fiebre de la inteligencia artificial también tiene frenos. Nscale, la plataforma de nube de IA respaldada por Nvidia, empezó el 9 de diciembre a reducir por etapas la construcción del Monarch Compute Campus en Virginia Occidental, un proyecto de $69,000 millones considerado uno de los mayores esfuerzos de infraestructura de IA en Estados Unidos. El motivo no es falta de clientes: es que el dinero para terminarlo todavía no está asegurado.",
+    "body": [
+      "Según el comunicado de la empresa citado por Construction Dive, el financiamiento completo del proyecto aún no está cerrado y las condiciones actuales del mercado están alargando el proceso. Nscale espera cerrar el financiamiento en el primer trimestre de 2027 y reanudar entonces la construcción. La pausa será por etapas, no un apagón total de un día para otro: las cuadrillas críticas se quedarán en el sitio por seguridad y cumplimiento, y la obra ya tenía planeado un paro por las fiestas.",
+      "El campus es clave para Anthropic, la empresa detrás de Claude: el acuerdo le daría capacidad de cómputo dedicada por unos $44,600 millones, según un documento regulatorio de noviembre. La primera fase apunta a 1.38 gigawatts de capacidad, con un potencial total de más de 8 gigawatts en fases futuras. Para dimensionar: un gigawatt alcanza, en términos generales, para abastecer a cientos de miles de hogares.",
+      "Nscale negó estar vendiendo el sitio y aseguró que la pausa es temporal: dijo que sigue comprometida con su estrategia de infraestructura en Estados Unidos. Aun así, el matiz importante está en el contrato: si la entrega se retrasa más allá de lo pactado, Anthropic puede terminar tramos del acuerdo sin responsabilidad. Es decir, tener un cliente gigante firmado no garantiza que el dinero para construir llegue solo.",
+      "La señal va más allá de una empresa: construir la infraestructura de la IA cuesta decenas de miles de millones antes de que entre el primer dólar de ingresos, y los mercados están empezando a pedir más garantías. Pausa no es cancelación, pero este freno muestra que ni los proyectos más grandes de la IA están exentos de la realidad financiera. ¿Crees que es un bache temporal o el inicio de un enfriamiento de la fiebre de la IA?"
+    ],
+    "facts": [
+      "Nscale empezó el 9 de diciembre a reducir por etapas la construcción del Monarch Compute Campus en Virginia Occidental, proyecto de $69,000 millones",
+      "La razón: el financiamiento completo aún no está asegurado y las condiciones del mercado lo están alargando; Nscale espera cerrarlo en el primer trimestre de 2027",
+      "El campus daría capacidad dedicada a Anthropic (creador de Claude) por unos $44,600 millones, según un documento regulatorio de noviembre",
+      "La fase 1 apunta a 1.38 gigawatts, con potencial total de más de 8 gigawatts",
+      "Nscale negó estar vendiendo el sitio; si la entrega se retrasa más allá de lo pactado, Anthropic puede terminar tramos del acuerdo sin responsabilidad"
+    ],
+    "image": "assets/noticias/nscale-pausa-centro-datos-anthropic-financiamiento.jpg",
+    "imageCredit": "Ilustración generada para Social Red",
+    "sourceUrl": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
+    "sourceName": "Construction Dive / Bloomberg vía TechCrunch"
+  },
+  {
     "id": "meta-asistentes-ia-rivales-whatsapp-14-diciembre",
     "title": "Meta saca a los asistentes de IA rivales de WhatsApp desde el 14 de diciembre",
     "category": "Tecnología",
