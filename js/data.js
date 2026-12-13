@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
   {
+    "id": "avant-filtracion-11-millones-datos-bancarios",
+    "title": "Filtración en Avant: casi 11 millones de personas expuestas, con datos bancarios incluidos",
+    "category": "Ciberseguridad",
+    "hue": 0,
+    "icon": "shield",
+    "date": "2026-12-13T10:30:00-06:00",
+    "author": "Redacción Social Red",
+    "read": 3,
+    "excerpt": "La fintech estadounidense Avant notificó una filtración que afecta a 10,986,148 personas. La puerta de entrada fueron las credenciales de un proveedor externo, y entre lo expuesto hay datos bancarios y de identidad.",
+    "lead": "Casi 11 millones de personas quedaron expuestas en una filtración de Avant, la fintech estadounidense de préstamos personales y tarjetas. Según los registros presentados ante fiscales estatales, son 10,986,148 personas afectadas, y entre la información expuesta puede haber datos bancarios y de identidad. La puerta de entrada no fue un fallo espectacular: fueron las credenciales de un proveedor externo.",
+    "body": [
+      "Avant contó en su aviso oficial, publicado el 7 de diciembre, que un tercero no autorizado accedió a datos almacenados por la empresa usando las credenciales de un proveedor externo. El acceso más temprano habría sido el 8 de abril de 2026 y la actividad sospechosa se detectó el 27 de octubre, más de seis meses después. El 7 de noviembre la empresa confirmó que había información personal involucrada.",
+      "Según la persona, lo expuesto puede incluir nombre, fecha de nacimiento, número de Seguro Social, identificación oficial, teléfono, dirección, correo electrónico y números de cuenta y ruta bancaria. Es la combinación más delicada: identidad y dinero en el mismo paquete, justo lo que se usa para suplantar a alguien o intentar fraudes bancarios.",
+      "Avant revocó las credenciales del proveedor, contrató expertos externos en ciberseguridad, avisó a las autoridades y ofrece 24 meses de monitoreo de crédito gratis a las personas afectadas. El grupo de extorsión N0n se atribuyó el ataque el 2 de diciembre, pero Avant no ha confirmado su participación ni si los datos fueron extraídos: esa parte sigue sin confirmar.",
+      "Es un caso de Estados Unidos, pero la lección es universal: una sola contraseña de un proveedor puede abrir la puerta de millones de clientes. Para protegerte: activa la verificación en dos pasos en tu banco y tu correo, usa contraseñas únicas, y desconfía de correos o mensajes que pidan datos bancarios, aunque parezcan venir de una empresa real. Ningún banco serio te pide tu contraseña por correo."
+    ],
+    "facts": [
+      "Avant notificó el 7 de diciembre de 2026 una filtración que afecta a 10,986,148 personas, según registros ante fiscales estatales (SecurityWeek / Biometric Update, 11 dic)",
+      "Un tercero no autorizado usó las credenciales de un proveedor externo; el acceso más temprano habría sido el 8 de abril de 2026 y se detectó el 27 de octubre",
+      "Lo expuesto puede incluir nombre, fecha de nacimiento, Seguro Social, identificación oficial, teléfono, dirección, correo y números de cuenta y ruta bancaria",
+      "Avant revocó las credenciales, avisó a las autoridades y ofrece 24 meses de monitoreo de crédito gratis; no ha confirmado la autoría del grupo N0n ni si los datos fueron extraídos"
+    ],
+    "image": "assets/noticias/avant-filtracion-11-millones-datos-bancarios.jpg",
+    "imageCredit": "Ilustración generada por Social Red",
+    "sourceUrl": "https://www.biometricupdate.com/202612/avant-breach-exposes-identity-data-on-nearly-11-million-people",
+    "sourceName": "Biometric Update / SecurityWeek"
+  },
+  {
     "id": "openai-hipotesis-riemann-12-manuscritos-abc-schanuel",
     "title": "OpenAI afirma haber probado la hipótesis de Riemann: 12 manuscritos de su IA y verificaciones externas que pasan",
     "category": "Inteligencia Artificial",
