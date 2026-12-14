@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "fortnite-simpsons-family-guy-regresan-tienda-13-diciembre",
+  "title": "¡Ya están de vuelta! Los Simpson y Padre de familia regresaron a la tienda de Fortnite",
+  "category": "Videojuegos",
+  "hue": 48,
+  "icon": "game",
+  "date": "2026-12-13T18:31:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "La rotación de las 18:00 (hora del centro de México) confirmó el regreso: Bart y Lisa Simpson a 1,500 paVos cada uno, lote de ambos por 2,400, y Cleveland Brown de Padre de familia a 1,500, con lote por 2,000. También volvieron Loserfruit y Typical Gamer.",
+  "lead": "¡Se cumplió la filtración! Los Simpson y Padre de familia ya están de regreso en la tienda de objetos de Fortnite. La rotación de este domingo 13 de diciembre a las 18:00, hora del centro de México (00:00 UTC del 14 de diciembre), trajo de vuelta a Bart y Lisa Simpson, y del lado de Padre de familia a Cleveland Brown, junto a los creadores Loserfruit y Typical Gamer.",
+  "body": [
+    "El regreso venía anunciado por las filtraciones de HYPEX y ShiinaBR del 11 de diciembre, que pusieron a Los Simpson, Padre de familia y creadores invitados en la tienda del domingo 13. Epic Games no lo confirmó antes por sus canales oficiales, así que hasta la rotación era una filtración muy probable, no un hecho. Ahora ya es verificable en la tienda en vivo: Bart Simpson cuesta 1,500 paVos, Lisa Simpson también 1,500, y el lote de Bart y Lisa juntos sale en 2,400 paVos.",
+    "De Padre de familia, el personaje confirmado en esta rotación es Cleveland Brown: su traje cuesta 1,500 paVos y su lote, 2,000. Ojo con el dato que muchos confunden: Peter Griffin no es un traje de tienda, fue recompensa del pase de batalla del Capítulo 5 Temporada 1 en diciembre de 2023 y nunca se ha vendido en la tienda de objetos, así que no lo esperes en esta rotación. En la revisión en vivo de esta tarde tampoco aparecieron Lois Griffin ni el Pollo Gigante: lo de hoy es Cleveland.",
+    "La rotación también devolvió a dos creadores de la Serie de ídolos: Loserfruit, a 1,500 paVos, y Typical Gamer, cuyo lote cuesta 2,700 paVos. Y para los fans de Springfield hay extras en la misma tienda, como el coche de Homer por 2,200 paVos y el reloj despertador de Krusty como pico por 800. En total, la tienda de esta rotación suma 473 objetos, según el registro en vivo consultado.",
+    "Lo que todavía no se sabe es hasta cuándo se quedan: Epic no anunció fecha de salida para estas secciones y las colaboraciones que regresan no siempre duran una semana completa. Si quieres a Bart, Lisa o Cleveland, el consejo es no dejarlo para después y revisar la tienda dentro del juego antes de gastar tus paVos, porque los precios y la disponibilidad finales son los que muestra Fortnite en tu cuenta. Y recuerda: compra solo dentro del juego, desconfía de páginas que prometan skins gratis a cambio de tu contraseña."
+  ],
+  "facts": [
+    "Confirmado en la tienda en vivo: rotación del domingo 13 de diciembre de 2026 a las 18:00 hora del centro de México (00:00 UTC del 14 de diciembre), con 473 objetos",
+    "Bart Simpson 1,500 paVos y Lisa Simpson 1,500 paVos; el lote de Bart y Lisa juntos cuesta 2,400 paVos",
+    "Padre de familia: Cleveland Brown a 1,500 paVos y su lote a 2,000; Peter Griffin no es de tienda (fue pase de batalla en diciembre de 2023) y Lois no apareció en esta rotación",
+    "También regresaron Loserfruit (1,500 paVos) y Typical Gamer (lote de 2,700 paVos); el regreso lo habían filtrado HYPEX y ShiinaBR el 11 de diciembre y Epic no lo anunció antes",
+    "Sin fecha de salida confirmada: Epic no anunció hasta cuándo se quedan estas secciones"
+  ],
+  "image": "assets/noticias/fortnite-simpsons-family-guy-regresan-tienda-13-diciembre.jpg",
+  "imageCredit": "Ilustración generada por Social Red",
+  "sourceUrl": "https://fortnite3.com/es/items/shop",
+  "sourceName": "Tienda de Fortnite en vivo (registro de la rotación) / filtración previa de HYPEX y ShiinaBR"
+},
+{
   "id": "character-ai-quiebra-venta-chats-audiencia-14-diciembre",
   "title": "Tus chats con una IA, ¿se pueden vender en una quiebra? El caso Character.AI se decide esta semana",
   "category": "Privacidad",
