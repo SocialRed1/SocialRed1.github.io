@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:52:01.585990Z",
+  "generated_at": "2026-12-14T01:29:13.762852Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,20 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "XuAFm2Lt_qc",
+      "title": "John von Neumann: el hombre que dibujó el plano de TODAS las computadoras 💻📐",
+      "date": "2026-12-14T01:13:47Z",
+      "url": "https://www.youtube.com/shorts/XuAFm2Lt_qc",
+      "thumbnail": "https://i1.ytimg.com/vi/XuAFm2Lt_qc/hqdefault.jpg"
+    },
+    {
+      "id": "RpUTUAsobrM",
+      "title": "JavaScript en 1 minuto: includes()",
+      "date": "2026-12-13T16:16:17Z",
+      "url": "https://www.youtube.com/shorts/RpUTUAsobrM",
+      "thumbnail": "https://i3.ytimg.com/vi/RpUTUAsobrM/hqdefault.jpg"
+    },
     {
       "id": "v1wgkKoh_BU",
       "title": "Claude Shannon: el hombre que midió la información en bits",
@@ -692,27 +706,13 @@
       "date": "2026-11-18T01:05:30Z",
       "url": "https://www.youtube.com/shorts/SFpZV5Nf2wo",
       "thumbnail": "https://i4.ytimg.com/vi/SFpZV5Nf2wo/hqdefault.jpg"
-    },
-    {
-      "id": "ZUZWQOSNV7k",
-      "title": "¿Se apaga el mundo mañana 17 de noviembre? La verdad 😱🌎",
-      "date": "2026-11-17T16:59:37Z",
-      "url": "https://www.youtube.com/shorts/ZUZWQOSNV7k",
-      "thumbnail": "https://i3.ytimg.com/vi/ZUZWQOSNV7k/hqdefault.jpg"
-    },
-    {
-      "id": "QwxUAK7JPfY",
-      "title": "Los lentes de Apple controlarán tu iPhone con Siri 👓",
-      "date": "2026-11-17T01:24:29Z",
-      "url": "https://www.youtube.com/shorts/QwxUAK7JPfY",
-      "thumbnail": "https://i2.ytimg.com/vi/QwxUAK7JPfY/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 563,
-    "views": 106471,
-    "videos": 181,
-    "fetched_at": "2026-12-13T09:52:02.180585Z",
+    "subscribers": 562,
+    "views": 106844,
+    "videos": 183,
+    "fetched_at": "2026-12-14T01:29:14.404181Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
