@@ -822,6 +822,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "fortnite-doomsday-reload-vengadores-doctor-doom-17-diciembre",
+  "title": "Fortnite: Doomsday llega a Reload el 17 de diciembre, Vengadores contra Doctor Doom",
+  "category": "Videojuegos",
+  "hue": 140,
+  "icon": "game",
+  "date": "2026-12-14T09:28:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Epic reveló Doomsday x Fortnite Reload para este jueves 17 de diciembre: mapa nuevo de Marvel, dos bandos para elegir y botín exclusivo. Llega un día antes del estreno de Avengers: Doomsday en cines.",
+  "lead": "Fortnite ya tiene su próximo gran cruce con Marvel: Doomsday x Fortnite Reload arranca este jueves 17 de diciembre, después de que la actualización entre en vivo y los servidores regresen, según reveló Epic y reporta Polygon. El evento llega un día antes del estreno de Avengers: Doomsday en cines, el 18 de diciembre.",
+  "body": [
+    "La acción será en Reload, no en el Battle Royale principal, con un mapa especial de Doomsday que trae lugares de Marvel nuevos y de regreso, como Castle Doom, Doomstadt, la Balsa (the Raft) y la Mansión X, de acuerdo con Polygon.",
+    "Al llegar a la isla inicial tendrás que elegir bando: los Vengadores o Doctor Doom. Cada jugador tendrá un rival asignado, y al eliminarlo caerá una cápsula con equipo de Marvel. Cuando un equipo alcance la meta de eliminaciones, recibirá botín especial, con objetos como el escudo del Capitán América, el visor de Cíclope, las cartas de Gambito, las garras de Shuri, los guanteletes arcanos de Doctor Doom y el Rompetormentas, según Polygon.",
+    "También podrás capturar el caldero de Doctor Doom para convertirte en Ultra Doom, una versión potenciada del villano; Polygon aclara que todavía no está claro cómo funcionará exactamente esa mecánica. Al capturarlo, aparecerán cápsulas de los Vengadores para ayudar al otro bando.",
+    "Y si no logras transformarte en partida, habrá skins: Doctor Doom y Cíclope llegan a la tienda de objetos el 17 de diciembre a las 7:00 p.m. hora del Este (6:00 p.m. en el centro de México), según Polygon. Epic aún no ha publicado los precios. ¿De qué lado vas a jugar, Vengadores o Doctor Doom?"
+  ],
+  "facts": [
+    "Doomsday x Fortnite Reload comienza el jueves 17 de diciembre de 2026, tras la actualización y el regreso de los servidores (Polygon)",
+    "Mapa especial con Castle Doom, Doomstadt, la Balsa y la Mansión X (Polygon)",
+    "Eliges bando al inicio: Vengadores o Doctor Doom, con rival asignado y cápsulas de equipo de Marvel al eliminarlo (Polygon)",
+    "Capturar el caldero de Doctor Doom te convierte en Ultra Doom; la mecánica exacta aún no está clara (Polygon)",
+    "Skins de Doctor Doom y Cíclope en la tienda el 17 de diciembre a las 7:00 p.m. ET (6:00 p.m. centro de México); precios aún no publicados"
+  ],
+  "image": "assets/noticias/fortnite-doomsday-reload-vengadores-doctor-doom-17-diciembre.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://www.polygon.com/fortnite-avengers-doomsday-collab-reveal/",
+  "sourceName": "Polygon"
+},
+{
   "id": "apple-2027-iphone-20-gafas-robot-reporte-gurman",
   "title": "Apple prepara su año más grande: iPhone 20, gafas inteligentes y un robot en 2027, según reporte",
   "category": "Apple",
