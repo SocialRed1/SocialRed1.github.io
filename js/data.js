@@ -731,7 +731,30 @@ SR.ITEMS = {
   // 11 dic (saneprice, ASIN B0CW25XR5R) y los $119.99 publicados;
   // se mantiene y se vigila mañana.
     { id: 'razer-blackshark-v2-hyperspeed-negro', name: 'Audífonos Razer BlackShark V2 HyperSpeed (negro)', tagline: 'Inalámbrico ligero con 70 horas', desc: 'Audífonos gamer inalámbricos de 280 g con 2.4 GHz, Bluetooth 5.2 y USB, drivers de 50 mm y hasta 70 horas de batería; no compatibles con Xbox.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CF3LHQSM?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-hyperspeed-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'bluetooth'] },
-    { id: 'dualsense-edge-midnight-black', name: 'Control DualSense Edge PS5 (Midnight Black)', tagline: 'El control pro de PS5 en mínimo', desc: 'Control pro oficial de PS5 con botones traseros mapeables, módulos de stick reemplazables y perfiles personalizables, en color Midnight Black.', price: 169.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DSQQ1P8D?tag=socialred01-20', image: 'assets/compras/dualsense-edge-midnight-black.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control', 'gaming'] }
+    { id: 'dualsense-edge-midnight-black', name: 'Control DualSense Edge PS5 (Midnight Black)', tagline: 'El control pro de PS5 en mínimo', desc: 'Control pro oficial de PS5 con botones traseros mapeables, módulos de stick reemplazables y perfiles personalizables, en color Midnight Black.', price: 169.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DSQQ1P8D?tag=socialred01-20', image: 'assets/compras/dualsense-edge-midnight-black.jpg', hue: 220, icon: 'game', tags: ['playstation', 'ps5', 'control', 'gaming'] },
+  // 14 dic 2026: +2 productos (Audífonos Sony WH-1000XM6 negro
+  // $338.00, ASIN B0F3PQHWTZ, verificados HOY con budgetbuzz.deals:
+  // precio revisado 14 dic 2:06 AM ET, nuevo, InStock, mínimo en
+  // 76 días; corroborado por dealmania.me 14 dic 3:16 am ($338,
+  // en stock) y headphonesoffers.com (revisado 14 dic). Otros
+  // colores a $348, por eso se publica el negro. Control 8BitDo
+  // Ultimate 2 Wireless morado con base de carga $59.99, ASIN
+  // B0DRCV3SPH, verificado HOY con SpecPicks: lectura 14 dic
+  // 05:21 UTC, InStock. Ojo: es para PC (2.4G/cable) y Android
+  // por Bluetooth; sin soporte nativo de Switch/PS/Xbox. Sin
+  // rating en ambos: no hay cifra de estrellas verificada hoy.
+  // Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com). Quedaron FUERA hoy: Bose QuietComfort
+  // Sandstone $167 (rrtechpulse marcó la oferta terminada el
+  // 12 dic frente a pickoryx 14 dic: conflicto) y Anker 737
+  // (precios en conflicto $76.99 usado/$109.99, sin stock claro).
+  // MANTENIMIENTO: sin cambios — G502 HERO sigue $37.99
+  // (pickoryx 13 dic, saneprice 12 dic), AirPods 4 en conflicto
+  // ($89 pickoryx 13 dic no disponible vs $99) y Viper V3 Pro
+  // negro sin lectura de HOY para su ASIN (última $123.06 el
+  // 11 dic, saneprice); se mantienen los precios publicados.
+    { id: 'sony-wh-1000xm6-negro', name: 'Audífonos Sony WH-1000XM6 (negro)', tagline: 'El mejor silencio, en mínimo histórico', desc: 'Audífonos premium de Sony con cancelación de ruido adaptativa, 12 micrófonos, audio de alta resolución y hasta 30 horas de batería.', price: 338.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3PQHWTZ?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm6-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
+    { id: '8bitdo-ultimate-2-morado', name: 'Control 8BitDo Ultimate 2 Wireless (morado)', tagline: 'Joysticks TMR sin drift, con base', desc: 'Control inalámbrico para PC y Android con joysticks TMR anti-drift, polling de 1000 Hz, gatillos intercambiables y base de carga incluida.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DRCV3SPH?tag=socialred01-20', image: 'assets/compras/8bitdo-ultimate-2-morado.jpg', hue: 275, icon: 'game', tags: ['8bitdo', 'control', 'gaming', 'pc'] }
   ]
 };
 
