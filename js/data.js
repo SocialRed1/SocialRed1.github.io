@@ -822,6 +822,66 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "fortnite-ultimo-dia-tienda-master-chief-marvel-hollow-knight-miku-14-diciembre",
+  "title": "Últimas horas en Fortnite: Master Chief, Marvel, Hollow Knight y Miku se van hoy a las 6:00 pm",
+  "category": "Videojuegos",
+  "hue": 280,
+  "icon": "game",
+  "date": "2026-12-14T15:33:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Hoy lunes 14 de diciembre es el último día en la tienda de Fortnite para Master Chief, la sección de Marvel, Hollow Knight, Cap'n Hatsune Miku y Leyendas de videojuegos: 91 ofertas salen con el cambio de tienda de las 6:00 pm, hora del centro de México, y Epic no anunció fecha de regreso.",
+  "lead": "Si querías alguna de estas skins, es hoy o quién sabe cuándo: los datos de la tienda de Fortnite marcan este lunes 14 de diciembre como el último día de 91 ofertas, que salen con el cambio de tienda de las 00:00 UTC, es decir, hoy a las 6:00 pm hora del centro de México (7:00 pm en Colombia y Perú, 9:00 pm en Argentina y Chile). Epic no anunció fecha de regreso para ninguna de estas secciones.",
+  "body": [
+    "El nombre más pesado es el Jefe Maestro: volvió el 10 de diciembre después de 101 días fuera y ya se va. Su lote cuesta 2,600 pavos en lugar de 4,000 e incluye el traje, el accesorio mochilero Leyenda de batalla, el pico Martillo de gravedad, el ala delta Pelican de la UNSC y el gesto Lil' Warthog; el traje solo, con su mochila, cuesta 1,500 pavos.",
+    "También se va la sección de Marvel que llegó con el ambiente de Avengers: Doomsday: Capitán América – Sam Wilson (MCU) a 2,000 pavos, el lote de Shang-Chi a 1,800 en lugar de 2,300, y Gambito y Kate Bishop a 1,500 pavos cada uno. Y ojo con el calendario: el 17 de diciembre llega Doomsday a Reload con Doctor Doom y Cíclope a la tienda, así que vale la pena pensar si gastas hoy o guardas pavos para el jueves.",
+    "La lista de salidas sigue con Hollow Knight (lote a 2,000 pavos en lugar de 2,700, con el compañero El Caballero, el pico Aguja del Caballero y la mochila Larva de Hallownest), Cap'n Hatsune Miku (lote a 2,200 en lugar de 4,100, en su primera salida desde que debutó el 15 de noviembre), la sección Leyendas de videojuegos, No hay problema, el lote del auto GMC Sierra 2500 AT4X y varios gestos, tenis y compañeros.",
+    "Lo que sí se queda: Los Simpson y Padre de familia siguen hasta el 17 de diciembre, BLEACH hasta el 15, y las Tortugas Ninja, Typical Gamer, Loserfruit y el lote de esquí de Leyendas de invierno hasta el 16. Recuerda que Epic puede cambiar la tienda en cualquier momento, así que confirma el temporizador dentro del juego antes de comprar. ¿Cuál de estas skins te vas a llevar antes de las 6:00 pm?"
+  ],
+  "facts": [
+    "91 ofertas salen de la tienda de Fortnite hoy, lunes 14 de diciembre de 2026, con el cambio de las 00:00 UTC: 6:00 pm hora del centro de México",
+    "Se van Master Chief, la sección de Marvel, Hollow Knight, Cap'n Hatsune Miku, Leyendas de videojuegos y No hay problema, sin fecha de regreso anunciada por Epic",
+    "Lote de Master Chief: 2,600 pavos en lugar de 4,000; volvió el 10 de diciembre tras 101 días fuera",
+    "Marvel: Capitán América – Sam Wilson 2,000 pavos, lote de Shang-Chi 1,800, Gambito y Kate Bishop 1,500 cada uno",
+    "Hollow Knight lote a 2,000 pavos y Cap'n Hatsune Miku lote a 2,200 pavos",
+    "Se quedan Los Simpson y Padre de familia hasta el 17 de diciembre; el 17 también llegan Doctor Doom y Cíclope con Doomsday en Reload"
+  ],
+  "image": "assets/noticias/fortnite-ultimo-dia-tienda-master-chief-marvel-hollow-knight-miku-14-diciembre.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-14-diciembre-2026/",
+  "sourceName": "CuentaZone (datos de la tienda de Fortnite)"
+},
+{
+  "id": "apple-ios-27-3-siri-ai-lanzamiento-14-diciembre",
+  "title": "Apple lanzó iOS 27.3: Siri AI ya actúa en tus apps (con límites diarios)",
+  "category": "Apple",
+  "hue": 265,
+  "icon": "apple",
+  "date": "2026-12-14T15:32:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Apple liberó hoy iOS 27.3, la actualización más grande de iOS 27 hasta ahora: Siri AI encuentra y actúa sobre hasta 1,000 correos, mensajes, fotos y archivos en una sola petición, llega la app Salud rediseñada y Safari estrena pestañas verticales. Ojo: algunas funciones de IA ahora tienen límites diarios.",
+  "lead": "Ya está disponible: Apple liberó este lunes 14 de diciembre iOS 27.3 junto a iPadOS 27.3 y las versiones 27.3 para Mac, Apple Watch, Vision Pro, Apple TV y HomePod. MacRumors la describe como la actualización más grande de iOS 27 hasta el momento, y Apple la anunció hoy en su sala de prensa oficial.",
+  "body": [
+    "La estrella es Siri AI: según las notas oficiales de Apple, ahora puede encontrar hasta 1,000 correos, mensajes, fotos y archivos en una sola petición y actuar sobre ellos, por ejemplo moverlos, etiquetarlos o compartirlos. También gana acciones nuevas dentro de Calendario, Archivos, Correo, Mapas, Mensajes, Música, Notas, Fotos, Recordatorios, Safari, Atajos y Clima, y su comprensión del contexto personal se extiende a las apps Salud y Fitness. Eso sí: Siri AI requiere un iPhone 16 o posterior, o un iPhone 15 Pro o 15 Pro Max.",
+    "La app Salud llega rediseñada con Apple Intelligence en el centro: una pestaña de información con resúmenes que se actualizan durante el día (corazón, sueño, preparación, actividad, signos vitales) y una pestaña de longevidad que analiza tu historial a largo plazo e incluye una estimación llamada Health Age. Safari, por su parte, estrena pestañas verticales que se apilan al costado y un modo oscuro adaptativo para páginas que no tienen modo oscuro propio, además de poder pedirle a Siri AI que mueva, ordene o cierre pestañas por ti.",
+    "También hay novedades para el iPhone Duo (desbloqueo con la cámara frontal en la pantalla externa y bloqueo automático al cerrarlo), caras nuevas de StandBy con Calendario y Clima para todos los iPhone compatibles, y Siri AI llega al HomePod mini 2 y suma cuatro idiomas nuevos: chino tradicional, noruego, turco y vietnamita, además del español que ya estaba.",
+    "Y ahora el matiz importante, porque no todo es gratis e ilimitado: Apple confirmó que ciertas funciones de Apple Intelligence que dependen de modelos en la nube, incluida Siri AI, ahora tienen límites diarios de uso, y que el acceso ampliado estará disponible en mercados selectos con ciertos planes de iCloud+. Apple no publicó las cifras exactas de esos límites. La actualización es gratuita y se descarga en Ajustes > General > Actualización de software. ¿Ya te apareció en tu iPhone?"
+  ],
+  "facts": [
+    "Apple liberó iOS 27.3 hoy, lunes 14 de diciembre de 2026, junto a iPadOS 27.3 y las versiones 27.3 del resto de sus sistemas (sala de prensa oficial de Apple)",
+    "MacRumors la describe como la actualización más grande de iOS 27 hasta ahora",
+    "Siri AI puede encontrar y actuar sobre hasta 1,000 correos, mensajes, fotos y archivos en una sola petición (notas oficiales de Apple)",
+    "Siri AI y la app Salud rediseñada requieren iPhone 16 o posterior, o iPhone 15 Pro / 15 Pro Max",
+    "Safari estrena pestañas verticales y modo oscuro adaptativo; StandBy gana caras de Calendario y Clima",
+    "Ojo: ciertas funciones de Apple Intelligence y Siri AI ahora tienen límites diarios; el acceso ampliado llega con ciertos planes de iCloud+ en mercados selectos, sin cifras exactas publicadas"
+  ],
+  "image": "assets/noticias/apple-ios-27-3-siri-ai-lanzamiento-14-diciembre.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://www.apple.com/in/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+  "sourceName": "Apple (sala de prensa oficial)"
+},
+{
   "id": "waymo-swiss-re-95-menos-reclamos-lesiones",
   "title": "Los autos sin conductor de Waymo: 95% menos reclamos por lesiones que los humanos",
   "category": "IA",
