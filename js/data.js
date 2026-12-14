@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "apple-namedrop-compartir-contacto-iphone-consejo-dia-7",
+  "title": "Consejo de Apple #7: NameDrop, comparte tu contacto acercando los iPhone",
+  "category": "Apple",
+  "hue": 220,
+  "icon": "phone",
+  "date": "2026-12-13T20:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Con NameDrop compartes tu tarjeta de contacto acercando la parte superior de tu iPhone a la de otro iPhone o Apple Watch, sin dictar tu número dígito por dígito.",
+  "lead": "¿Sigues dictando tu número dígito por dígito cuando conoces a alguien? Con NameDrop, acercas tu iPhone al de la otra persona y comparten contactos en segundos, eligiendo en pantalla qué datos entregar.",
+  "body": [
+    "Cómo funciona: acerca la parte superior de tu iPhone a la parte superior del otro iPhone o a un Apple Watch compatible. En pantalla aparecerá tu tarjeta de contacto y podrás elegir qué números y correos compartir, o tocar la opción de solo recibir el contacto de la otra persona. Ambos confirman en pantalla y el intercambio se completa al instante.",
+    "Es ideal para intercambiar datos en persona: en el trabajo, en un evento o con un nuevo contacto, sin teclear nombres ni dictar el número con riesgo de equivocarse en un dígito. La tarjeta que compartes es la tuya, así que conviene tenerla actualizada en la app Contactos.",
+    "¿Y si no quieres usarlo? NameDrop se activa o desactiva en Ajustes → General → AirDrop → Acercar dispositivos. Ahí puedes apagar la opción para que tu iPhone no inicie el intercambio al acercarse a otro.",
+    "El matiz importante: ambos necesitan iPhone con iOS 17 o posterior (o Apple Watch compatible); no funciona con Android. Y antes de confirmar, revisa en pantalla qué datos estás compartiendo, porque tú decides qué números y correos se entregan."
+  ],
+  "facts": [
+    "NameDrop comparte tu tarjeta de contacto acercando la parte superior de tu iPhone a la de otro iPhone o Apple Watch",
+    "Ambos eligen qué números y correos compartir, o solo recibir el contacto del otro, y confirman en pantalla",
+    "Se activa o desactiva en Ajustes → General → AirDrop → Acercar dispositivos",
+    "Ambos necesitan iPhone con iOS 17 o posterior (o Apple Watch compatible); no funciona con Android"
+  ],
+  "image": "assets/noticias/apple-namedrop-compartir-contacto-iphone-consejo-dia-7.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://support.apple.com/es-mx/105130",
+  "sourceName": "Apple Support"
+},
+{
   "id": "halo-firefight-gratis-15-diciembre-cooperativo",
   "title": "Halo suma modo cooperativo gratis: Firefight llega el 15 de diciembre, también en PS5",
   "category": "Videojuegos",
