@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "character-ai-quiebra-venta-chats-audiencia-14-diciembre",
+  "title": "Tus chats con una IA, ¿se pueden vender en una quiebra? El caso Character.AI se decide esta semana",
+  "category": "Privacidad",
+  "hue": 210,
+  "icon": "shield",
+  "date": "2026-12-13T18:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Character.AI está en quiebra, hay comprador para su plataforma por más de $32 millones y 42 fiscales generales quieren frenar la venta por los chats privados de más de 21 millones de cuentas. Un juez decide el 14 y 15 de diciembre.",
+  "lead": "¿Lo que le contaste a una IA se puede vender si la empresa quiebra? Character.AI, la app para hablar con personajes de IA, se declaró en quiebra en octubre y subastó su plataforma. Ahora un juez de Delaware debe decidir si esa venta puede incluir los historiales privados de chat de millones de usuarios.",
+  "body": [
+    "El 2 de diciembre ganó la puja una empresa recién creada, Smirks and Pangs Acquisition LLC, con más de $32 millones en efectivo y otras contraprestaciones, incluyendo la marca, la app, los modelos y las cuentas de usuarios, según el análisis legal de Lexology del 10 de diciembre y los documentos del tribunal de quiebras de Delaware.",
+    "Una coalición de 42 fiscales generales estatales se opone: argumentan que la venta incluye los historiales privados de chat de más de 21 millones de cuentas en EE. UU., entre ellas más de 2.1 millones registradas por menores, con conversaciones muy sensibles, y que la quiebra no borra las leyes de privacidad.",
+    "Character.AI responde que no es una venta de datos a un corredor de datos, que el comprador seguirá operando el servicio y que ninguna cuenta de menores de 18 años se transferirá.",
+    "La audiencia que decide si se aprueba la venta es el 14 y 15 de diciembre. Todavía no hay decisión del juez: puede aprobar, rechazar o poner condiciones. La lección para todos: lo que le cuentas a una IA puede cambiar de dueño si la empresa quiebra."
+  ],
+  "facts": [
+    "Character.AI se declaró en quiebra en octubre de 2026 y subastó su plataforma (Lexology, 10 de diciembre de 2026; tribunal de quiebras de Delaware)",
+    "El 2 de diciembre ganó la puja Smirks and Pangs Acquisition LLC, con más de $32 millones en efectivo y otras contraprestaciones, incluyendo marca, app, modelos y cuentas de usuarios",
+    "42 fiscales generales estatales se oponen: la venta incluiría historiales privados de más de 21 millones de cuentas en EE. UU., entre ellas más de 2.1 millones registradas por menores",
+    "Character.AI dice que no es venta a un corredor de datos, que el comprador seguirá operando el servicio y que ninguna cuenta de menores de 18 años se transferirá",
+    "La audiencia que decide la venta es el 14 y 15 de diciembre de 2026; aún no hay decisión del juez"
+  ],
+  "image": "assets/noticias/character-ai-quiebra-venta-chats-audiencia-14-diciembre.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://socialred1.github.io/#/noticias/character-ai-quiebra-venta-chats-audiencia-14-diciembre",
+  "sourceName": "Análisis legal de Lexology (10 de diciembre de 2026) y documentos del tribunal de quiebras de Delaware"
+},
+{
   "id": "ofertas-compras-tech-13-diciembre",
   "title": "Ofertas tech del 13 de diciembre: audífonos Razer BlackShark V2 HyperSpeed a $79.99 y control DualSense Edge Midnight Black a $169.00",
   "category": "Compras",
