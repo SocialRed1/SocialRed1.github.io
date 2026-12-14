@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "ofertas-compras-tech-14-diciembre",
+  "title": "Ofertas tech del 14 de diciembre: audífonos Sony WH-1000XM6 a $338.00 y control 8BitDo Ultimate 2 Wireless a $59.99",
+  "category": "Compras",
+  "hue": 25,
+  "icon": "cart",
+  "date": "2026-12-14T17:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Dos ofertas verificadas hoy en Amazon: los audífonos Sony WH-1000XM6 en negro están en $338.00, su mínimo en 76 días, y el control 8BitDo Ultimate 2 Wireless morado con base está en $59.99. Precios revisados hoy, 14 de diciembre.",
+  "lead": "Hoy lunes 14 de diciembre traemos dos ofertas tech verificadas en Amazon: los audífonos Sony WH-1000XM6 en negro, a $338.00 dólares, y el control 8BitDo Ultimate 2 Wireless en morado con base de carga, a $59.99 dólares. Ambos precios fueron revisados hoy con lectores de precios y estaban en stock al momento de la verificación.",
+  "body": [
+    "El primer producto son los audífonos Sony WH-1000XM6 en negro: audífonos premium con cancelación de ruido adaptativa, 12 micrófonos, audio de alta resolución y hasta 30 horas de batería. Su precio verificado hoy, 14 de diciembre, es de $338.00 dólares en Amazon, según budgetbuzz.deals (precio revisado hoy a las 2:06 AM ET, nuevo, en stock, mínimo en 76 días), corroborado por dealmania.me hoy ($338, en stock). Ojo: otros colores están a $348, por eso la oferta es la del negro.",
+    "El segundo producto es el control 8BitDo Ultimate 2 Wireless en morado, con base de carga incluida: joysticks TMR anti-drift, polling de 1000 Hz y gatillos intercambiables. Su precio verificado hoy es de $59.99 dólares en Amazon, según SpecPicks (lectura de hoy a las 05:21 UTC, en stock). Ojo con la compatibilidad: es para PC por 2.4G/cable y Android por Bluetooth; no tiene soporte nativo de Switch, PlayStation ni Xbox.",
+    "¿Por qué valen la pena? Los WH-1000XM6 son el buque insignia de Sony en cancelación de ruido y hoy están en su precio más bajo en 76 días. El Ultimate 2 de 8BitDo ataca el problema más odiado de los controles, el drift, con joysticks TMR y base de carga incluida por $59.99. Dos perfiles distintos, ambos verificados hoy.",
+    "Como siempre en Social Red, los precios se verificaron hoy, 14 de diciembre, con lectores de precios y fuentes independientes, y ambos productos estaban en stock al momento de la verificación. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Los enlaces de afiliado están en el primer comentario de la publicación y también en la sección de Compras de la página."
+  ],
+  "facts": [
+    "Audífonos Sony WH-1000XM6 (negro) a $338.00 en Amazon, verificado hoy 14 de diciembre: budgetbuzz.deals (revisado hoy 2:06 AM ET, nuevo, en stock, mínimo en 76 días), corroborado por dealmania.me hoy; otros colores a $348; cancelación de ruido adaptativa, 12 micrófonos, hasta 30 horas",
+    "Control 8BitDo Ultimate 2 Wireless (morado, con base) a $59.99 en Amazon, verificado hoy 14 de diciembre: SpecPicks (lectura hoy 05:21 UTC, en stock); PC 2.4G/cable y Android Bluetooth, sin soporte nativo de Switch/PS/Xbox; joysticks TMR anti-drift, 1000 Hz",
+    "Ambos productos estaban en stock al momento de la verificación de hoy y ya están publicados en la sección de Compras de Social Red (Social Red)",
+    "Los precios de Amazon pueden cambiar en cualquier momento; conviene revisar el precio antes de comprar (Social Red)"
+  ],
+  "image": "assets/noticias/ofertas-compras-tech-14-diciembre.jpg",
+  "imageCredit": "Fotos oficiales de los productos: Sony / 8BitDo",
+  "sourceUrl": "https://www.amazon.com/dp/B0F3PQHWTZ?tag=socialred01-20",
+  "sourceName": "Amazon"
+},
+{
   "id": "google-nano-banana-3-editar-imagenes-capas-8k",
   "title": "Nano Banana 3: la IA de Google ahora edita imágenes por capas",
   "category": "Apps y Herramientas",
