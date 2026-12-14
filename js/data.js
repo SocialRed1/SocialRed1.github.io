@@ -822,6 +822,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "javascript-destructuring-objetos-consejo-dia-14",
+  "title": "Consejo de programación #14: JavaScript saca datos de un objeto en una línea con destructuring",
+  "category": "Programación",
+  "hue": 50,
+  "icon": "code",
+  "date": "2026-12-14T11:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Decimocuarto consejo diario de programación: con destructuring de JavaScript sacas los datos de un objeto en una sola línea, sin repetir alumno.nombre, alumno.edad una y otra vez.",
+  "lead": "Decimocuarto consejo diario de programación de Social Red, y hoy seguimos en JavaScript: ¿cansado de escribir alumno.nombre, alumno.edad…? Con destructuring sacas los datos de un objeto en una sola línea.",
+  "body": [
+    "El ejemplo es este: const alumno = { nombre: \"Ana\", edad: 12 }; luego const { nombre, edad } = alumno; y al imprimir console.log(nombre, edad); la salida es Ana 12.",
+    "¿Qué hace esa línea? El destructuring «desempaca» un objeto: en una sola línea creas las variables nombre y edad con los valores del objeto, sin repetir alumno. una y otra vez. Es lo que verás en todo el código moderno, sobre todo con datos de APIs y en React.",
+    "Pruébalo tú: cambia los valores del objeto, agrega una clave nueva como ciudad y sácala también en la misma línea. Verás que cada variable toma el valor de su clave, sin escribir alumno. cada vez.",
+    "Ojo con un matiz importante: los nombres deben coincidir con las claves del objeto; si escribes mal una, la variable queda undefined sin avisar. Mañana llega el consejo de programación #15."
+  ],
+  "facts": [
+    "const { nombre, edad } = alumno; crea las variables nombre y edad en una sola línea",
+    "console.log(nombre, edad); imprime Ana 12, verificado ejecutando el ejemplo",
+    "Los nombres deben coincidir con las claves del objeto; si escribes mal una, la variable queda undefined sin avisar"
+  ],
+  "image": "assets/noticias/javascript-destructuring-objetos-consejo-dia-14.jpg",
+  "imageCredit": "Imagen de ejemplo generada para Social Red",
+  "sourceUrl": "https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Destructuring",
+  "sourceName": "MDN Web Docs"
+},
+{
   "id": "posthog-robo-329-claves-ia-texto-plano",
   "title": "Roban 329 claves de IA que estaban en texto plano en PostHog",
   "category": "Ciberseguridad",
