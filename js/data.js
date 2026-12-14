@@ -822,6 +822,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "google-lanza-agente-gemini-usuarios-14-diciembre",
+  "title": "Google lanza su agente Gemini para usuarios: compra, llama y organiza tu día",
+  "category": "IA",
+  "hue": 230,
+  "icon": "news",
+  "date": "2026-12-14T12:29:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Google lanzó este lunes 14 de diciembre un nuevo agente Gemini para usuarios: vive en una pestaña «Agent», se conecta con Gmail, Calendar y Drive, puede comparar precios, llamar a negocios y seguir trabajando aunque bloquees el teléfono. Es gratis, pero por ahora solo en EE. UU., Canadá, Australia y Corea del Sur.",
+  "lead": "Google dio este lunes 14 de diciembre su paso más fuerte en la carrera de los agentes de IA para el público general: lanzó un nuevo agente Gemini que no solo responde, también hace encargos en segundo plano, como marcar correos urgentes, organizar horarios, comparar precios y hasta llamar a negocios por ti, según reportaron Reuters y TechCrunch.",
+  "body": [
+    "El agente vive en una nueva pestaña llamada «Agent» dentro de la app de Gemini y trabaja en un solo hilo de conversación que conserva el contexto de mensajes anteriores. Se conecta con aplicaciones de Google como Gmail, Calendar y Drive, y desde una sola petición puede arrancar varias tareas a la vez en correo, calendario, documentos, hojas de cálculo y la web; incluso sigue trabajando cuando bloqueas el teléfono y te avisa de los avances, de acuerdo con TechCrunch.",
+    "Entre lo que puede hacer están redactar respuestas de Gmail, investigar y vigilar productos, comparar precios y seguir ofertas. En Estados Unidos también puede completar compras con Google Pay y, en mercados seleccionados, llamar a negocios en tu nombre para preguntar por existencias, pedir precios de servicios o reservar una cita, y luego entregarte un resumen. Google aclaró, citado por Reuters, que el usuario debe aprobar acciones como enviar mensajes o hacer compras.",
+    "El lanzamiento es gratuito para usuarios elegibles de Estados Unidos, Canadá, Australia y Corea del Sur, en Android, iOS, web, macOS y Windows, con más países a principios del próximo año, así que todavía no llega oficialmente a México. Además, en Android en EE. UU. estrena un conector para Google Messages que resume chats y ayuda a redactar y enviar respuestas.",
+    "Por separado, Google está añadiendo funciones de agente a Gemini Live en Android e iOS en más de 70 idiomas: podrás mostrarle tu cámara o tu pantalla y encargarle tareas que siguen corriendo aunque termine la sesión. El movimiento llega en plena competencia con los agentes de Meta y OpenAI, y se suma al agente Gemini para empresas que Google ya había desplegado la semana pasada, por lo que conviene no confundirlos: este nuevo es el pensado para usuarios comunes."
+  ],
+  "facts": [
+    "Google lanzó el agente Gemini para usuarios este lunes 14 de diciembre de 2026 (Reuters / TechCrunch)",
+    "Vive en una pestaña «Agent» y se conecta con Gmail, Calendar y Drive",
+    "Puede redactar correos, comparar precios, seguir ofertas y llamar a negocios en mercados seleccionados",
+    "En EE. UU. puede completar compras con Google Pay, siempre con aprobación del usuario",
+    "Es gratis en EE. UU., Canadá, Australia y Corea del Sur; más países a principios de 2027, México aún no",
+    "Gemini Live recibe funciones de agente en más de 70 idiomas en Android e iOS"
+  ],
+  "image": "assets/noticias/google-lanza-agente-gemini-usuarios-14-diciembre.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://www.reuters.com/business/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/",
+  "sourceName": "Reuters"
+},
+{
   "id": "it-takes-another-two-secuela-2028-hazelight",
   "title": "It Takes Two tendrá secuela: It Takes Another Two llega en 2028",
   "category": "Videojuegos",
