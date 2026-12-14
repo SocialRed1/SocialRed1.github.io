@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "halo-firefight-gratis-15-diciembre-cooperativo",
+  "title": "Halo suma modo cooperativo gratis: Firefight llega el 15 de diciembre, también en PS5",
+  "category": "Videojuegos",
+  "hue": 120,
+  "icon": "game",
+  "date": "2026-12-13T20:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Halo Studios anunció que el 15 de diciembre llega gratis la actualización Firefight Winter Update para Halo: Campaign Evolved: modo cooperativo de oleadas para hasta 4 jugadores, 9 modos, 10 mapas y juego cruzado entre PS5, Xbox Series X|S y PC.",
+  "lead": "Halo se pone cooperativo. Halo Studios anunció el 12 de diciembre que el 15 de diciembre llega gratis la actualización Firefight Winter Update para Halo: Campaign Evolved, el remake de la campaña del Halo original lanzado en julio de 2026. Firefight es el modo cooperativo de sobrevivir oleadas de enemigos, y esta vez también se podrá jugar en PS5.",
+  "body": [
+    "El contenido es generoso: hasta 4 jugadores en cooperativo, 9 modos y 10 mapas, con juego cruzado entre PS5, Xbox Series X|S y PC. Es decir, no importa en qué plataforma juegue cada integrante de tu escuadrón: podrán defender la posición juntos contra oleada tras oleada de enemigos, que es justo la esencia de Firefight desde que el modo se hizo favorito de los fans.",
+    "El matiz honesto: la actualización es gratis, pero necesitas el juego base, Halo: Campaign Evolved, para jugarla; no es un juego independiente ni se descarga por separado. La hora de salida ya se anunció: el 15 de diciembre a las 10:00 a. m. hora del Pacífico, que equivale a las 12:00 del mediodía, hora del centro de México.",
+    "Para quienes crecieron con Halo en Xbox, ver Firefight con juego cruzado incluyendo PS5 es una señal de los tiempos: la saga ya no vive encerrada en una sola consola. Si tienes el remake guardado desde julio, el 15 de diciembre es buen momento para desempolvarlo y armar escuadrón. ¿Con quién lo vas a jugar?"
+  ],
+  "facts": [
+    "Halo Studios anunció el 12 de diciembre de 2026 la actualización Firefight Winter Update para Halo: Campaign Evolved, el remake de la campaña original lanzado en julio de 2026",
+    "Llega gratis el 15 de diciembre de 2026 a las 10:00 a. m. hora del Pacífico (12:00, hora del centro de México)",
+    "Firefight es el modo cooperativo de sobrevivir oleadas de enemigos: hasta 4 jugadores, 9 modos y 10 mapas",
+    "Juego cruzado entre PS5, Xbox Series X|S y PC",
+    "La actualización es gratis, pero necesitas el juego base para jugarla"
+  ],
+  "image": "assets/noticias/halo-firefight-gratis-15-diciembre-cooperativo.jpg",
+  "imageCredit": "Ilustración generada por Social Red",
+  "sourceUrl": "https://www.halowaypoint.com",
+  "sourceName": "Halo Waypoint (anuncio oficial, 12 dic 2026)"
+},
+{
   "id": "idroid-ios-dentro-android-proyecto-experimental",
   "title": "iDroid: un proyecto que arranca iOS dentro de un Android",
   "category": "Tecnología",
