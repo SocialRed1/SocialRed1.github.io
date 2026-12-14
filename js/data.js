@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "whatsapp-stickers-fotos-no-salen-caida-meta-14-diciembre",
+  "title": "¿No salen tus stickers de WhatsApp? No es tu celular: Meta sufrió una caída global",
+  "category": "Redes Sociales",
+  "hue": 145,
+  "icon": "bolt",
+  "date": "2026-12-14T04:55:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Desde la noche del domingo, miles de usuarios reportaron que en WhatsApp no salían fotos, videos ni stickers. La falla afectó también a Instagram y Facebook; Meta reconoció interrupciones y el servicio se está recuperando, aunque pueden quedar fallos puntuales.",
+  "lead": "Si tus stickers de WhatsApp se quedaron con el relojito y no salen, no es tu celular: Meta sufrió una caída global que afectó a WhatsApp, Instagram y Facebook desde la noche del domingo 13 de diciembre. El servicio ya se está recuperando, pero todavía pueden aparecer fallos puntuales en algunos usuarios.",
+  "body": [
+    "Los reportes empezaron la noche del domingo: en México, Downdetector registró el pico de quejas de WhatsApp alrededor de las 22:13, hora del centro, con miles de reportes. El síntoma más repetido fue muy específico: los mensajes de texto a veces sí pasaban, pero las fotos, los videos, los documentos y los stickers se quedaban atascados sin enviarse. En Instagram y Facebook fallaban la carga del feed, las historias y las publicaciones.",
+    "No fue un caso aislado ni de un solo país. Hubo reportes en México, Estados Unidos, España, India y otros países, y Meta reconoció el problema: su página de estado para empresas marcó «interrupciones importantes» en la API de WhatsApp Business y en el Administrador de anuncios, y un portavoz dijo que sabían que algunas personas tenían problemas para acceder a sus plataformas y que trabajaban para volver a la normalidad. La causa, eso sí, no se ha explicado.",
+    "Durante la madrugada del lunes los reportes fueron bajando y los servicios comenzaron a recuperarse de forma gradual. Aun así, la propia Meta advirtió que la vuelta completa a la normalidad puede tardar un poco, así que si todavía notas que un sticker o una foto no sale, probablemente es un fallo residual de la caída y no de tu teléfono.",
+    "Qué hacer mientras tanto: espera y reintenta en unos minutos; si es urgente, manda texto, que es lo que mejor ha estado pasando. No desinstales WhatsApp ni borres sus datos: la falla está en los servidores de Meta, reinstalar no la arregla y podrías perder chats sin copia de seguridad. Tampoco hace falta borrar la caché a lo loco. Mantén la app actualizada y, si el problema persiste horas después de que todo se normalice, entonces sí revisa tu conexión y el espacio libre del teléfono."
+  ],
+  "facts": [
+    "La caída empezó la noche del domingo 13 de diciembre; en México el pico de reportes de WhatsApp fue cerca de las 22:13, hora del centro, según Downdetector",
+    "En WhatsApp fallaba sobre todo el envío de fotos, videos, documentos y stickers; el texto a veces sí pasaba",
+    "También se vieron afectados Instagram, Facebook, Messenger y WhatsApp Business en varios países",
+    "Meta reconoció «interrupciones importantes» y dijo que trabajaba para restablecer el servicio; no ha explicado la causa",
+    "El servicio se recupera gradualmente y pueden quedar fallos puntuales: no desinstales la app ni borres datos, porque el problema es de los servidores"
+  ],
+  "image": "assets/noticias/whatsapp-stickers-fotos-no-salen-caida-meta-14-diciembre.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
+  "sourceName": "El País / Downdetector (14 dic 2026)"
+},
+{
   "id": "mozilla-ia-146-errores-firefox-actualiza",
   "title": "Una IA encontró 146 errores en Firefox en tres semanas: actualiza tu navegador",
   "category": "Ciberseguridad",
