@@ -822,6 +822,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "whirlwind-computadora-tiempo-real-14-diciembre-1944",
+  "title": "Whirlwind: la computadora que aprendió a responder en tiempo real",
+  "category": "Historia Tech",
+  "hue": 200,
+  "icon": "news",
+  "date": "2026-12-14T13:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Hoy hace 82 años empezó Whirlwind, la computadora del MIT que aprendió a responder en tiempo real. Ocupaba dos pisos y salió hasta en televisión.",
+  "lead": "El 14 de diciembre de 1944, la Marina de Estados Unidos envió al MIT la carta de intención que dio inicio al proyecto Whirlwind, dirigido por Jay W. Forrester. Así nació, sin que nadie lo supiera aún, la computación interactiva.",
+  "body": [
+    "Whirlwind nació para simular el vuelo: la Marina quería una máquina capaz de analizar la estabilidad y el control de un avión. Pero el proyecto, dirigido por Jay W. Forrester en el MIT, terminó yendo mucho más lejos y se convirtió en la primera computadora digital electrónica de alta velocidad capaz de operar en tiempo real con confiabilidad: respondía al instante, no horas después, como hacían las máquinas de su época.",
+    "Esa diferencia lo cambió todo. Una computadora que responde en el momento puede conversar con una persona, mostrar resultados en pantalla y reaccionar a lo que pasa afuera. Es la semilla de todo lo interactivo que usamos hoy, desde un videojuego hasta una videollamada.",
+    "Para diciembre de 1954, Whirlwind ocupaba un edificio de dos pisos con 12,500 tubos de vacío y 23,800 diodos de cristal. Ese mismo mes salió en televisión nacional en el programa See It Now, de Edward R. Murrow, algo impensable para una máquina de laboratorio.",
+    "Whirlwind funcionó hasta 1959 y fue el prototipo del sistema de defensa aérea SAGE. Ochenta y dos años después de aquella carta, cada vez que tu teléfono responde al instante a un toque, hay un pedacito de Whirlwind ahí."
+  ],
+  "facts": [
+    "El 14 de diciembre de 1944 la Marina de EE. UU. envió al MIT la carta de intención que inició el proyecto Whirlwind",
+    "Dirigido por Jay W. Forrester, nació para simular el vuelo de un avión",
+    "Fue la primera computadora digital electrónica de alta velocidad capaz de operar en tiempo real con confiabilidad",
+    "En diciembre de 1954 ocupaba un edificio de dos pisos con 12,500 tubos de vacío y 23,800 diodos de cristal",
+    "Ese mes salió en televisión nacional en el programa See It Now",
+    "Funcionó hasta 1959 y fue prototipo del sistema de defensa aérea SAGE"
+  ],
+  "image": "assets/noticias/whirlwind-computadora-tiempo-real-14-diciembre-1944.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://www.computerhistory.org/tdih/december/14/",
+  "sourceName": "Computer History Museum"
+},
+{
   "id": "google-lanza-agente-gemini-usuarios-14-diciembre",
   "title": "Google lanza su agente Gemini para usuarios: compra, llama y organiza tu día",
   "category": "IA",
