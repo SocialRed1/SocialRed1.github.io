@@ -822,6 +822,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "google-nano-banana-3-editar-imagenes-capas-8k",
+  "title": "Nano Banana 3: la IA de Google ahora edita imágenes por capas",
+  "category": "Apps y Herramientas",
+  "hue": 45,
+  "icon": "sparkles",
+  "date": "2026-12-14T16:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Nano Banana 3, el nuevo modelo de imágenes de Google, ya está en la app de Gemini, Google Search, Flow y la API: separa tu foto en capas editables, quita fondos, exporta SVG con texto editable y escala hasta 8K.",
+  "lead": "Google DeepMind lanzó el 8 de diciembre Nano Banana 3, su nuevo modelo de generación y edición de imágenes, disponible en la app de Gemini, Google Search, Flow y la API. La novedad grande no es generar imágenes más bonitas, sino tratarlas como capas editables.",
+  "body": [
+    "El modelo separa una imagen plana en fondo, objetos y texto —de 3 a 6 capas— y rellena lo que quedaba oculto detrás de cada pieza. Así puedes mover, recolorear o borrar una parte sin regenerar toda la imagen, y el cambio se mantiene en ediciones siguientes.",
+    "También exporta PNG con fondo transparente para recortar objetos, y SVG con texto editable desde Flow y la API, algo útil para diseño: el texto queda como texto real, no como píxeles. Suma control de colores exactos por código hexadecimal y escalado de imágenes hasta 8K.",
+    "En la API cuesta unos $0.034 por imagen 1K, el mismo precio base que la versión anterior, aunque las resoluciones altas cuestan más: la 8K ronda los $0.34 por imagen.",
+    "El matiz honesto: las cifras de calidad son de Google, sin verificación independiente, y las funciones avanzadas como capas y SVG viven sobre todo en Flow y la API; no todo llega igual a la app gratuita. Aun así, editar por capas cambia el juego para quien diseña con IA. ¿Lo probarías para tus fotos o tus diseños?"
+  ],
+  "facts": [
+    "Nano Banana 3 se lanzó el 8 de diciembre de 2026 y está en la app de Gemini, Google Search, Flow y la API",
+    "Separa una imagen en 3 a 6 capas editables (fondo, objetos y texto) y rellena lo que quedaba oculto detrás",
+    "Exporta PNG con fondo transparente y SVG con texto editable, con colores exactos por código hexadecimal",
+    "Escala imágenes hasta 8K; en la API la imagen 1K cuesta unos $0.034, igual que la versión anterior",
+    "Matiz: las cifras de calidad son de Google sin verificación independiente y capas/SVG viven sobre todo en Flow y la API"
+  ],
+  "image": "assets/noticias/google-nano-banana-3-editar-imagenes-capas-8k.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://aifrontierpost.com/articles/nano-banana-3-launch/",
+  "sourceName": "AI Frontier Post (anuncio de Google DeepMind)"
+},
+{
   "id": "fortnite-ultimo-dia-tienda-master-chief-marvel-hollow-knight-miku-14-diciembre",
   "title": "Últimas horas en Fortnite: Master Chief, Marvel, Hollow Knight y Miku se van hoy a las 6:00 pm",
   "category": "Videojuegos",
