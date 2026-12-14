@@ -822,6 +822,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "apple-2027-iphone-20-gafas-robot-reporte-gurman",
+  "title": "Apple prepara su año más grande: iPhone 20, gafas inteligentes y un robot en 2027, según reporte",
+  "category": "Apple",
+  "hue": 210,
+  "icon": "phone",
+  "date": "2026-12-14T09:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Según Mark Gurman, de Bloomberg, Apple prepararía para 2027 el ciclo de productos más grande de su historia, por el 20 aniversario del iPhone. Ojo: es un reporte, Apple no ha confirmado nada.",
+  "lead": "Apple estaría preparando para 2027 «el ciclo de productos más grande de su historia», según el boletín Power On de Mark Gurman, de Bloomberg, publicado el 13 de diciembre. La fecha no es casual: en 2027 el iPhone cumple 20 años. Eso sí, hay que leerlo con calma: es un reporte, no un anuncio de Apple, y los nombres, las fechas y los productos pueden cambiar.",
+  "body": [
+    "Según Gurman, Apple lanzaría en 2027 más iPhones que nunca en un solo año. A principios de año llegarían el iPhone 18 y el iPhone 18e, en primavera el iPhone Air 2, y en otoño los modelos del aniversario: iPhone 20 Pro, iPhone 20 Pro Max y Duo 2, con bordes casi invisibles y cristal curvado en los cuatro lados.",
+    "La otra gran apuesta serían las primeras gafas inteligentes de Apple, con una posible presentación en la WWDC de junio. Gurman también habla de una versión robótica del HomeView que gira su pantalla hacia la persona, AirPods con cámaras, chips M7 para Mac y un rediseño del Apple Watch.",
+    "El matiz honesto es importante: Apple no ha confirmado ninguno de estos productos. Es el reporte de Gurman, recogido por medios como TechCrunch y MacRumors, y el propio periodista advierte que los planes pueden cambiar conforme se acerquen las fechas. Las gafas, además, dependen de resolver dudas de privacidad.",
+    "Si el reporte se cumple, 2027 sería un año histórico para Apple y para quienes siguen sus productos. Por ahora toca esperar: lo primero que podría verse sería en la WWDC de junio. ¿Qué te emociona más, el iPhone 20, las gafas o el robot para la casa?"
+  ],
+  "facts": [
+    "Reporte de Mark Gurman (Bloomberg, boletín Power On, 13 de diciembre de 2026), vía TechCrunch y MacRumors",
+    "2027 sería «el ciclo de productos más grande» de Apple, por el 20 aniversario del iPhone",
+    "Más iPhones que nunca en un año: iPhone 18 y 18e a principios de año, iPhone Air 2 en primavera, y en otoño iPhone 20 Pro, 20 Pro Max y Duo 2 con cristal curvado en los cuatro lados",
+    "Primeras gafas inteligentes de Apple, posible presentación en la WWDC de junio; también un HomeView robótico que gira su pantalla, AirPods con cámaras, chips M7 y rediseño del Apple Watch",
+    "Apple no ha confirmado nada: nombres, fechas y productos pueden cambiar, y las gafas dependen de resolver dudas de privacidad"
+  ],
+  "image": "assets/noticias/apple-2027-iphone-20-gafas-robot-reporte-gurman.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "sourceName": "Bloomberg (Mark Gurman, Power On), vía TechCrunch"
+},
+{
   "id": "fortnite-mastery-monday-hoy-doble-xp-polvo-sprites-14-diciembre",
   "title": "Fortnite: hoy es Mastery Monday, con doble XP y doble Polvo de Sprite",
   "category": "Videojuegos",
