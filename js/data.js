@@ -799,6 +799,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "idroid-ios-dentro-android-proyecto-experimental",
+  "title": "iDroid: un proyecto que arranca iOS dentro de un Android",
+  "category": "Tecnología",
+  "hue": 265,
+  "icon": "phone",
+  "date": "2026-12-13T19:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Un proyecto de código abierto llamado iDroid logra arrancar iOS dentro de un teléfono Android compatible, sin rootear y sin conectarlo a una computadora. Es experimental: las apps de la App Store no funcionan.",
+  "lead": "¿iOS corriendo dentro de un Android? Un proyecto de código abierto llamado iDroid, de un programador identificado como tiann, permite arrancar iOS 27.2.1, basado en el firmware del iPhone 14, dentro de un teléfono Android compatible, sin rootear y sin conectarlo a una computadora. Se ha reportado funcionando incluso en un Pixel 6.",
+  "body": [
+    "Para intentarlo no basta cualquier teléfono: el proyecto pide un procesador ARM64 con soporte LSE, al menos 8 GB de RAM y 50 GB libres de almacenamiento, porque la preparación descarga unos 11 GB de firmware de Apple. Con eso, iDroid arranca el sistema y logra que funcione lo básico: la pantalla de inicio, Ajustes, Safari, los gestos y el audio.",
+    "Ahora, el matiz honesto: es un experimento para curiosos, no un iPhone dentro de tu Android. Las apps de la App Store no corren porque están cifradas, el rendimiento gráfico es limitado y hay dudas de licencia, porque iOS está pensado para dispositivos Apple. Ver la pantalla de inicio de iOS en un Pixel es impresionante como hazaña técnica, pero no convierte tu teléfono en un iPhone usable.",
+    "¿Vale la pena probarlo? Solo si te gusta experimentar y tienes un equipo compatible que no sea tu teléfono principal. Entre la descarga de 11 GB, los 50 GB libres que exige y las limitaciones de apps y gráficos, lo sensato es verlo como lo que es: una curiosidad de laboratorio que muestra hasta dónde puede llegar el código abierto, no una forma práctica de usar iOS en Android."
+  ],
+  "facts": [
+    "iDroid es un proyecto de código abierto de un programador identificado como tiann; arranca iOS 27.2.1, basado en el firmware del iPhone 14, dentro de un Android compatible",
+    "No requiere root ni conectarse a una computadora; se ha reportado funcionando incluso en un Pixel 6",
+    "Requisitos: procesador ARM64 con soporte LSE, al menos 8 GB de RAM y 50 GB libres; la preparación descarga unos 11 GB de firmware de Apple",
+    "Funciona lo básico: pantalla de inicio, Ajustes, Safari, gestos y audio",
+    "Es experimental: las apps de la App Store no corren porque están cifradas, el rendimiento gráfico es limitado y hay dudas de licencia"
+  ],
+  "image": "assets/noticias/idroid-ios-dentro-android-proyecto-experimental.jpg",
+  "imageCredit": "Ilustración generada por Social Red",
+  "sourceUrl": "https://www.moneycontrol.com",
+  "sourceName": "Moneycontrol (12 dic 2026), sobre la documentación del proyecto en GitHub"
+},
+{
   "id": "fortnite-simpsons-family-guy-regresan-tienda-13-diciembre",
   "title": "¡Ya están de vuelta! Los Simpson y Padre de familia regresaron a la tienda de Fortnite",
   "category": "Videojuegos",
