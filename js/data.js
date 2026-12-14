@@ -822,6 +822,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "posthog-robo-329-claves-ia-texto-plano",
+  "title": "Roban 329 claves de IA que estaban en texto plano en PostHog",
+  "category": "Ciberseguridad",
+  "hue": 0,
+  "icon": "shield",
+  "date": "2026-12-14T10:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Un atacante se llevó 329 claves de proveedores de IA —250 de Google, 26 de OpenAI y 25 de Anthropic, entre otras— que clientes habían enviado en texto plano dentro de PostHog. La lección: nunca pegues tu clave API en un chat o una consulta.",
+  "lead": "PostHog, la plataforma de analítica de producto, contó el 11 de diciembre que entre el 6 y el 8 de diciembre un atacante encadenó varios errores de su sistema y se llevó 329 claves de proveedores de inteligencia artificial. Lo más llamativo no es solo el robo: es dónde estaban las claves. No salieron de una bóveda cifrada, sino de textos que los propios clientes habían enviado en texto plano.",
+  "body": [
+    "Según la divulgación oficial de PostHog, el atacante encadenó un fallo en su servidor MCP que le dejó llegar a sistemas internos, una inyección SQL en un endpoint viejo y un error de validación que le subió el nivel de acceso. Con eso buscó secretos y encontró 329 claves de proveedores de IA: 250 de Google, 26 de OpenAI, 25 de Anthropic, 13 de Groq, 12 de OpenRouter y 3 de xAI.",
+    "¿Cómo llegaron ahí? Clientes las habían enviado en texto plano dentro de trazas de LLM, chats de IA y consultas SQL. Es decir, alguien pegó su clave API en un lugar donde quedó guardada como texto común, y ese texto terminó en manos del atacante. Quien tiene tu clave puede gastar a tu nombre en el proveedor, por eso todos los proveedores insisten en tratarla como una contraseña.",
+    "El atacante también vio nombres y correos de 321 clientes. PostHog dice que cerró los huecos el 8 de diciembre, cerró sesión a todos sus usuarios en Estados Unidos y Europa, y trabajó con los proveedores para revocar las claves robadas. También afirma que no tiene evidencia de que se descargaran eventos de analítica ni grabaciones de sesión, y que ahora añadirá protecciones para detectar y borrar claves enviadas en texto plano.",
+    "La lección es para cualquiera que programe con IA, desde un estudiante hasta una empresa: nunca pegues tu clave API en un chat, una traza o una consulta SQL. Guárdala en variables de entorno o en un gestor de secretos, y si alguna vez la compartiste en texto plano, revócala y genera una nueva. ¿Alguna vez pegaste una clave donde no debías?"
+  ],
+  "facts": [
+    "Divulgación oficial de PostHog, 11 de diciembre de 2026: ataque entre el 6 y el 8 de diciembre",
+    "329 claves de IA robadas: 250 de Google, 26 de OpenAI, 25 de Anthropic, 13 de Groq, 12 de OpenRouter y 3 de xAI",
+    "Las claves estaban en texto plano en trazas de LLM, chats de IA y consultas SQL, no en una bóveda cifrada",
+    "El atacante también vio nombres y correos de 321 clientes",
+    "PostHog cerró los huecos el 8 de diciembre, cerró sesión a todos en EE. UU. y Europa y revocó las claves con los proveedores; dice no tener evidencia de descarga de eventos ni grabaciones"
+  ],
+  "image": "assets/noticias/posthog-robo-329-claves-ia-texto-plano.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://posthog.com/blog/posthog-attack-dec-2026.md",
+  "sourceName": "PostHog (divulgación oficial)"
+},
+{
   "id": "fortnite-doomsday-reload-vengadores-doctor-doom-17-diciembre",
   "title": "Fortnite: Doomsday llega a Reload el 17 de diciembre, Vengadores contra Doctor Doom",
   "category": "Videojuegos",
