@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "it-takes-another-two-secuela-2028-hazelight",
+  "title": "It Takes Two tendrá secuela: It Takes Another Two llega en 2028",
+  "category": "Videojuegos",
+  "hue": 140,
+  "icon": "game",
+  "date": "2026-12-14T12:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Hazelight anunció It Takes Another Two, la primera secuela de su historia: esta vez Cody juega junto a su hija Rose, ya adolescente, en una aventura cooperativa que llega en 2028.",
+  "lead": "¡Hay secuela! Hazelight Studios y EA Originals anunciaron el 10 de diciembre, en The Game Awards, It Takes Another Two: la primera secuela en la historia del estudio y continuación de It Takes Two, el Juego del Año 2021.",
+  "body": [
+    "Esta vez la pareja no es Cody y May, sino Cody y su hija Rose, ya adolescente. Padre e hija emprenden una aventura más allá de la puerta de su casa, pensada para dos jugadores en cooperativo, con el humor y el corazón marca de la casa de Hazelight.",
+    "El juego llega en 2028 para PS5, Xbox Series X|S, Nintendo Switch 2 y PC, y ya se puede agregar a la lista de deseos en las tiendas de cada plataforma.",
+    "Ojo con el matiz honesto: por ahora solo hay año, sin fecha exacta ni precio. Tampoco se ha confirmado si volverá el Friend's Pass, el sistema que dejaba jugar gratis al segundo jugador en los títulos anteriores del estudio.",
+    "¿Con quién lo vas a jugar? Cuéntanos en los comentarios."
+  ],
+  "facts": [
+    "It Takes Another Two es la primera secuela de Hazelight y continúa It Takes Two (Juego del Año 2021)",
+    "La pareja jugable es Cody y su hija Rose, ya adolescente, en cooperativo para dos jugadores",
+    "Llega en 2028 para PS5, Xbox Series X|S, Nintendo Switch 2 y PC; ya se puede agregar a la lista de deseos",
+    "Aún no hay fecha exacta, precio ni confirmación del Friend's Pass"
+  ],
+  "image": "assets/noticias/it-takes-another-two-secuela-2028-hazelight.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://www.businesswire.com/news/home/20261210707673/en/Hazelight-Studios-and-EA-Originals-Reveals-It-Takes-Another-Two-the-Sequel-to-2021s-Game-of-the-Year-It-Takes-Two-Arriving-in-2028",
+  "sourceName": "Business Wire (comunicado de Hazelight y EA Originals)"
+},
+{
   "id": "javascript-destructuring-objetos-consejo-dia-14",
   "title": "Consejo de programación #14: JavaScript saca datos de un objeto en una línea con destructuring",
   "category": "Programación",
