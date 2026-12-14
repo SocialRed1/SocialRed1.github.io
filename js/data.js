@@ -822,6 +822,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "waymo-swiss-re-95-menos-reclamos-lesiones",
+  "title": "Los autos sin conductor de Waymo: 95% menos reclamos por lesiones que los humanos",
+  "category": "IA",
+  "hue": 160,
+  "icon": "news",
+  "date": "2026-12-14T15:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Tras 220.7 millones de millas sin conductor, los autos de Waymo generaron 95.2% menos reclamos por lesiones y 93.7% menos por daños a propiedad que conductores humanos en los mismos códigos postales, según el tercer y mayor estudio de Swiss Re.",
+  "lead": "Dato fuerte: la reaseguradora Swiss Re publicó el 10 de diciembre su tercer y mayor estudio de seguridad de Waymo, con reclamos de seguros auditados sobre 220.7 millones de millas totalmente autónomas recorridas entre 2019 y marzo de 2026 en Atlanta, Austin, Los Ángeles, Phoenix y la Bahía de San Francisco.",
+  "body": [
+    "El resultado: 95.2% menos reclamos por lesiones corporales y 93.7% menos reclamos por daños a propiedad que los conductores humanos promedio en los mismos códigos postales donde opera Waymo. En otras palabras, unas 20.8 veces menos reclamos por lesiones y 15.9 veces menos por daños.",
+    "Y no es solo contra el conductor promedio: incluso comparando contra los autos más nuevos (modelo 2020 en adelante), los equipados con asistentes de manejo y los conductores de menor riesgo, la ventaja de Waymo se mantiene arriba del 90%.",
+    "Ahora, el matiz honesto de qué mide y qué no: el estudio cuenta reclamos de responsabilidad, es decir, casos en los que la aseguradora pagó (o apartó dinero para pagar) a un tercero por daños o lesiones. No cuenta todos los choques, solo aquellos donde el conductor tuvo responsabilidad total o parcial.",
+    "También hay que leer el contexto: son cinco ciudades de Estados Unidos y calles urbanas, y el estudio es una alianza de investigación entre Swiss Re y Waymo desde 2022, aunque Swiss Re construyó los comparativos humanos de forma independiente. La propia reaseguradora advierte que otros sistemas autónomos, en otros lugares, pueden rendir distinto: esto no es un certificado para toda la categoría.",
+    "Aun así, es la evidencia actuarial más grande hasta hoy sobre conducción sin conductor, y apunta en una dirección clara. ¿Te subirías a un robotaxi en tu ciudad?"
+  ],
+  "facts": [
+    "Swiss Re publicó el 10 de diciembre de 2026 su tercer y mayor estudio de seguridad de Waymo",
+    "Analiza 220.7 millones de millas totalmente autónomas entre 2019 y marzo de 2026 en Atlanta, Austin, Los Ángeles, Phoenix y la Bahía de San Francisco",
+    "95.2% menos reclamos por lesiones corporales y 93.7% menos por daños a propiedad que conductores humanos en los mismos códigos postales",
+    "La ventaja se mantiene arriba del 90% incluso contra los autos más nuevos y los conductores de menor riesgo",
+    "Mide reclamos de responsabilidad (cuando el seguro paga a un tercero), no todos los choques",
+    "Es una alianza de investigación con Waymo desde 2022; Swiss Re construyó los comparativos humanos de forma independiente y advierte que otros sistemas pueden rendir distinto"
+  ],
+  "image": "assets/noticias/waymo-swiss-re-95-menos-reclamos-lesiones.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+  "sourceName": "Swiss Re"
+},
+{
   "id": "windows-win-d-mostrar-escritorio-consejo-dia-8",
   "title": "Consejo de Windows #8: Win + D, muestra el escritorio al instante",
   "category": "Windows",
