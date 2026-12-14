@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "windows-win-d-mostrar-escritorio-consejo-dia-8",
+  "title": "Consejo de Windows #8: Win + D, muestra el escritorio al instante",
+  "category": "Windows",
+  "hue": 205,
+  "icon": "windows",
+  "date": "2026-12-14T14:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Octavo consejo diario de Windows: pulsa Win + D y todas las ventanas se minimizan al instante para mostrar el escritorio; púlsalo otra vez y todo vuelve a su lugar.",
+  "lead": "Octavo consejo diario de Windows de Social Red: ¿veinte ventanas abiertas y necesitas el escritorio ya? Con Win + D todo se minimiza al instante, y con otro Win + D vuelve.",
+  "body": [
+    "Así de fácil: pulsa Windows + D y todas las ventanas se minimizan al instante para mostrar el escritorio. Púlsalo otra vez y todo vuelve a su lugar, tal como estaba.",
+    "Es ideal cuando tienes veinte ventanas abiertas y necesitas un archivo del escritorio, o para despejar la pantalla en un segundo antes de compartirla en una clase o reunión. Funciona igual en Windows 10 y Windows 11.",
+    "Ojo con el matiz honesto: no cierra nada, solo minimiza. Y si abres otra ventana en el camino, el segundo Win + D ya no restaura todo igual.",
+    "Mañana llega el consejo de Windows #9. ¿Cuántas ventanas tienes abiertas ahora mismo?"
+  ],
+  "facts": [
+    "Windows + D minimiza todas las ventanas y muestra el escritorio al instante (documentación de Microsoft)",
+    "Pulsarlo otra vez restaura las ventanas a su lugar",
+    "Funciona en Windows 10 y Windows 11; no cierra nada, solo minimiza",
+    "Si abres otra ventana en el camino, el segundo Win + D ya no restaura todo igual"
+  ],
+  "image": "assets/noticias/windows-win-d-mostrar-escritorio-consejo-dia-8.jpg",
+  "imageCredit": "Imagen de ejemplo generada para Social Red",
+  "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "sourceName": "Microsoft (atajos de teclado en Windows)"
+},
+{
   "id": "whirlwind-computadora-tiempo-real-14-diciembre-1944",
   "title": "Whirlwind: la computadora que aprendió a responder en tiempo real",
   "category": "Historia Tech",
