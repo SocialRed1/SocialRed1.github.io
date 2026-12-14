@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "mozilla-ia-146-errores-firefox-actualiza",
+  "title": "Una IA encontró 146 errores en Firefox en tres semanas: actualiza tu navegador",
+  "category": "Ciberseguridad",
+  "hue": 25,
+  "icon": "shield",
+  "date": "2026-12-13T21:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Mozilla construyó un flujo de agentes con GPT-6 Cyber, el modelo de seguridad de OpenAI, que en unas tres semanas encontró 146 errores en Firefox, 17 de ellos de severidad alta. La lección práctica: mantén tu navegador actualizado.",
+  "lead": "Una IA ayudó a Mozilla a encontrar 146 errores en Firefox en solo tres semanas, 17 de ellos graves. Así lo cuenta la historia de cliente publicada por OpenAI el 11 de diciembre de 2026, citando a Brian Grinstead, ingeniero distinguido de Mozilla. La moraleja para cualquier usuario es sencilla: mantén tu navegador actualizado.",
+  "body": [
+    "¿Cómo lo hicieron? Mozilla construyó un flujo de agentes con GPT-6 Cyber, el modelo de seguridad de OpenAI, y lo puso a probar el código actual de Firefox durante unas tres semanas. El resultado, según esa historia, fueron 146 errores encontrados, 17 de ellos de severidad alta, en un navegador que Mozilla lleva décadas endureciendo.",
+    "No era cuestión de creerle todo a la IA. Cada hallazgo debía pasar una comprobación automática, como un caso que hace fallar el navegador, y la revisión de un segundo agente antes de llegar a un ingeniero humano. Es decir, la IA propone y verifica, pero la última palabra sigue siendo de las personas que mantienen Firefox.",
+    "El cambio de ritmo es grande: Mozilla dice que en 2026 encuentra y corrige unas ocho veces más errores que en 2025, con ayuda de modelos de IA de varios proveedores. Si los navegadores ahora se revisan a esta velocidad, las correcciones de seguridad también llegan más seguido… siempre que instales las actualizaciones.",
+    "El matiz honesto: las cifras vienen de la historia publicada por OpenAI, sin auditoría independiente, y no todos los 146 errores están necesariamente corregidos ya en la versión que descargas. Por eso la lección práctica no es preocuparse, sino actualizar: mantener Firefox al día es la forma de recibir las correcciones conforme salen."
+  ],
+  "facts": [
+    "Mozilla construyó un flujo de agentes con GPT-6 Cyber, el modelo de seguridad de OpenAI",
+    "En unas tres semanas de pruebas sobre el código actual de Firefox encontró 146 errores, 17 de ellos de severidad alta",
+    "Cada hallazgo debía pasar una comprobación automática, como un caso que hace fallar el navegador, y la revisión de un segundo agente antes de llegar a un ingeniero humano",
+    "Mozilla dice que en 2026 encuentra y corrige unas ocho veces más errores que en 2025, con ayuda de modelos de IA de varios proveedores",
+    "Las cifras vienen de la historia publicada por OpenAI el 11 de diciembre de 2026, sin auditoría independiente; no todos los 146 errores están necesariamente corregidos ya en la versión que descargas"
+  ],
+  "image": "assets/noticias/mozilla-ia-146-errores-firefox-actualiza.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+  "sourceName": "OpenAI (historia de cliente, 11 dic 2026)"
+},
+{
   "id": "apple-namedrop-compartir-contacto-iphone-consejo-dia-7",
   "title": "Consejo de Apple #7: NameDrop, comparte tu contacto acercando los iPhone",
   "category": "Apple",
