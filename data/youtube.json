@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:29:13.762852Z",
+  "generated_at": "2026-12-14T16:09:22.641608Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "qe--lmRpSAI",
+      "title": "Python en 1 minuto: diccionarios",
+      "date": "2026-12-14T16:05:38Z",
+      "url": "https://www.youtube.com/shorts/qe--lmRpSAI",
+      "thumbnail": "https://i2.ytimg.com/vi/qe--lmRpSAI/hqdefault.jpg"
+    },
     {
       "id": "XuAFm2Lt_qc",
       "title": "John von Neumann: el hombre que dibujó el plano de TODAS las computadoras 💻📐",
@@ -699,20 +706,13 @@
       "date": "2026-11-18T17:02:48Z",
       "url": "https://www.youtube.com/shorts/pIs2muG7fxs",
       "thumbnail": "https://i1.ytimg.com/vi/pIs2muG7fxs/hqdefault.jpg"
-    },
-    {
-      "id": "SFpZV5Nf2wo",
-      "title": "La IA durmiente: hackearon un modelo de IA tocando solo 7 neuronas",
-      "date": "2026-11-18T01:05:30Z",
-      "url": "https://www.youtube.com/shorts/SFpZV5Nf2wo",
-      "thumbnail": "https://i4.ytimg.com/vi/SFpZV5Nf2wo/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 562,
-    "views": 106844,
-    "videos": 183,
-    "fetched_at": "2026-12-14T01:29:14.404181Z",
+    "subscribers": 565,
+    "views": 107647,
+    "videos": 184,
+    "fetched_at": "2026-12-14T16:09:23.128741Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
