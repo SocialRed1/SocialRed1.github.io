@@ -799,6 +799,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "fortnite-mastery-monday-hoy-doble-xp-polvo-sprites-14-diciembre",
+  "title": "Fortnite: hoy es Mastery Monday, con doble XP y doble Polvo de Sprite",
+  "category": "Videojuegos",
+  "hue": 270,
+  "icon": "game",
+  "date": "2026-12-14T06:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Epic confirmó que este lunes 14 de diciembre regresa Mastery Monday a Fortnite: doble XP de Sprite, doble Polvo de Sprite y cofres de Sprite potenciados. Es el mejor día de la semana para subir tus Sprites al nivel 5 y extraerlos.",
+  "lead": "¡A subir Sprites! Epic Games confirmó en la cuenta oficial de Fortnite que este lunes 14 de diciembre regresa Mastery Monday, el evento de progresión con doble XP de Sprite, doble Polvo de Sprite y cofres de Sprite potenciados. Si tienes Sprites a medio subir, hoy es el día de jugar.",
+  "body": [
+    "El anuncio llegó el domingo 13 de diciembre a las 16:00 hora del centro de México (22:00 UTC) en la cuenta oficial @Fortnite: «Mastery Monday is BACK tomorrow. It's time to level up» («Mastery Monday REGRESA mañana. Es hora de subir de nivel»). Es la segunda edición del evento en Fortnite Infinite Temporada 1, después de la primera del lunes 7 de diciembre, con los mismos tres bonos.",
+    "Los tres bonos de hoy son claros: la XP de Sprite se duplica, así que tus Sprites suben de nivel el doble de rápido al abrir cofres, derribar y eliminar rivales y extraer Sprites; el Polvo de Sprite también se duplica, y ese polvo sirve para invocar un Sprite que ya extrajiste o mejorar sus poderes y su botín; y los cofres de Sprite llegan potenciados en el mapa. Ojo con el matiz: lo que se duplica es la progresión de los Sprites, no necesariamente la XP del Pase de Batalla.",
+    "El objetivo del día es dominar Sprites: un Sprite se considera dominado cuando llega al nivel máximo 5 y luego lo extraes en la partida, lo que te hace avanzar en la ruta de recompensas de maestría, con XP del Pase de Batalla, Polvo de Sprite y cosméticos, según las notas de Epic. Por eso conviene equipar un Sprite que todavía no esté en nivel 5 —por ejemplo, uno de los que regresaron el 12 de diciembre, como Air, Seven, Aura o Zero Point— y extraerlo antes de arriesgarte en otra pelea.",
+    "Sobre el horario hay que ser honestos: el anuncio de Epic para hoy no publica hora exacta de inicio ni de fin. En ediciones anteriores, Mastery Monday solía arrancar a las 9:00 AM ET, es decir, a las 8:00 hora del centro de México, y durar unas 24 horas, pero eso es el patrón histórico, no una confirmación para hoy. Revisa la tarjeta del evento dentro del juego al entrar para ver la ventana exacta, y no des por hecho que el bono dura todo el día. ¿Qué Sprite vas a llevar hoy al nivel 5?"
+  ],
+  "facts": [
+    "Epic confirmó en la cuenta oficial @Fortnite, el domingo 13 de diciembre a las 22:00 UTC, que Mastery Monday regresa hoy lunes 14 de diciembre de 2026",
+    "Bonos de hoy: doble XP de Sprite, doble Polvo de Sprite y cofres de Sprite potenciados",
+    "Un Sprite se domina al llegar al nivel 5 y extraerlo; eso avanza la ruta de recompensas de maestría",
+    "Es la segunda edición en Fortnite Infinite Temporada 1, tras la del lunes 7 de diciembre",
+    "Epic no publicó hora exacta de inicio/fin para hoy; en ediciones anteriores solía empezar 9:00 AM ET (8:00 centro de México) y durar unas 24 horas: confirma la ventana en la tarjeta del evento dentro del juego"
+  ],
+  "image": "assets/noticias/fortnite-mastery-monday-hoy-doble-xp-polvo-sprites-14-diciembre.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://fortniteinsider.gg/fortnite-mastery-monday/",
+  "sourceName": "Cuenta oficial de Fortnite (@Fortnite), vía Fortnite Insider"
+},
+{
   "id": "whatsapp-stickers-fotos-no-salen-caida-meta-14-diciembre",
   "title": "¿No salen tus stickers de WhatsApp? No es tu celular: Meta sufrió una caída global",
   "category": "Redes Sociales",
