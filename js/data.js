@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "meta-project-vellum-libros-escanear-ia-documentos",
+ "title": "Project Vellum: el plan de Meta para comprar millones de libros, cortarles el lomo y escanearlos",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "news",
+ "date": "2026-12-15T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Documentos judiciales revelan Project Vellum: el plan de Meta para comprar millones de libros, cortarles el lomo y escanearlos para entrenar su IA. ¿Uso legítimo o abuso?",
+ "lead": "📚 Documentos judiciales revelan Project Vellum: el plan de Meta para comprar millones de libros, cortarles el lomo y escanearlos para entrenar su IA. ¿Uso legítimo o abuso? Te contamos qué dicen los papeles.",
+ "body": [
+  "Documentos internos de Meta, desclasificados en demandas por derechos de autor y reportados por Politico y 404 Media el 14 de diciembre, revelan un programa interno llamado Project Vellum: comprar libros impresos en masa, cortarles el lomo para escanear las páginas rápidamente y entrenar modelos de inteligencia artificial con ese texto.",
+  "La escala impresiona. Una propuesta valoró comprar 1 millón de libros por entre 20 y 80 millones de dólares en una o dos semanas, y la meta discutida en los documentos llegaba a 20 millones de libros en cuestión de meses, sobre todo textos educativos y de ciencia y tecnología. Ojo: esos 20 millones eran la meta en los papeles, no un conteo de libros ya escaneados.",
+  "La lógica legal quedó resumida en una diapositiva interna: entrenar con libros de sitios piratas, no; comprar el libro, cortar el lomo y escanearlo, sí. Meta se apoya en el fallo de junio de 2025 en el caso Bartz v. Anthropic, donde un juez consideró uso legítimo entrenar con libros comprados y escaneados, pero no quedarse con copias piratas.",
+  "Meta respondió que los tribunales han considerado esta práctica uso legítimo y no dijo si Project Vellum sigue activo. Y el matiz honesto: todavía no hay un fallo que declare responsable a Meta en estos casos, y los juicios serían a partir de mayo de 2027. Comprar el libro y destruirlo para escanearlo, ¿es uso legítimo o un abuso? Cuéntanos qué piensas."
+ ],
+ "facts": [
+  "Project Vellum planeaba comprar libros impresos en masa, cortarles el lomo, escanear las páginas y entrenar modelos de IA con el texto, según documentos desclasificados reportados por Politico y 404 Media el 14 de diciembre de 2026",
+  "Una propuesta valoró comprar 1 millón de libros por 20 a 80 millones de dólares en una o dos semanas",
+  "La meta discutida llegaba a 20 millones de libros en meses, sobre todo textos educativos y de ciencia y tecnología; era la meta en los documentos, no un conteo de libros escaneados",
+  "Meta se apoya en el fallo de junio de 2025 en Bartz v. Anthropic: uso legítimo entrenar con libros comprados y escaneados, no quedarse con copias piratas",
+  "Meta no dijo si Project Vellum sigue activo; no hay fallo que la declare responsable y los juicios serían desde mayo de 2027"
+ ],
+ "image": "assets/noticias/meta-project-vellum-libros-escanear-ia-documentos.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+ "sourceName": "Engadget / Politico / 404 Media (documentos judiciales desclasificados)"
+},
+{
  "id": "windows-win-l-bloquear-pc-consejo-dia-9",
  "title": "Consejo de Windows #9: bloquea tu PC en un segundo con Win + L",
  "category": "Windows",
