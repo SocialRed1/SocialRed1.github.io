@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-l-bloquear-pc-consejo-dia-9",
+ "title": "Consejo de Windows #9: bloquea tu PC en un segundo con Win + L",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-15T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Noveno consejo diario de Windows: pulsa Windows + L y tu PC se bloquea al instante sin cerrar tus programas. Ideal al levantarte del salón o la oficina.",
+ "lead": "💡 ¡Consejo de Windows #9! ¿Te levantas y dejas tu PC abierta? Con Win + L se bloquea en un segundo y tus programas quedan como estaban.",
+ "body": [
+  "El atajo es simple: pulsa la tecla Windows + L y tu PC se bloquea al instante y vuelve a la pantalla de inicio de sesión, sin cerrar tus programas. Funciona en Windows 10 y Windows 11.",
+  "Es ideal al levantarte del salón o la oficina: nadie toca tu sesión mientras no estás, y al volver todo sigue abierto justo donde lo dejaste, con tus documentos y ventanas intactos.",
+  "Ojo con el matiz honesto: bloquear no apaga la computadora ni cierra tu sesión; solo la protege detrás de la pantalla de inicio de sesión. Y si tu cuenta no tiene contraseña o PIN, cualquiera puede volver a entrar con un clic, así que el atajo protege de verdad solo si tu inicio de sesión está protegido.",
+  "Pruébalo ahora: Win + L, y luego entra con tu PIN o contraseña. Es un segundo que puede ahorrarte un susto. Mañana llega el consejo de Windows #10."
+ ],
+ "facts": [
+  "Windows + L bloquea la PC al instante y muestra la pantalla de inicio de sesión, sin cerrar programas",
+  "Funciona en Windows 10 y Windows 11",
+  "Bloquear no apaga ni cierra sesión: al volver, todo sigue abierto donde lo dejaste",
+  "Sin contraseña o PIN en tu cuenta, cualquiera puede volver a entrar: el atajo protege solo si tu inicio de sesión está protegido"
+ ],
+ "image": "assets/noticias/windows-win-l-bloquear-pc-consejo-dia-9.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+ "sourceName": "Microsoft (atajos de teclado en Windows)"
+},
+{
  "id": "altavista-buscador-15-diciembre-1995-historia",
  "title": "AltaVista: el buscador que reinó antes de Google cumple 31 años",
  "category": "Historia Tech",
