@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "claude-widgets-pantalla-inicio-iphone-android",
+ "title": "Claude ahora crea widgets para tu pantalla de inicio con solo pedirlo",
+ "category": "Apps y Herramientas",
+ "hue": 28,
+ "icon": "news",
+ "date": "2026-12-15T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Claude puede generar widgets personalizados para la pantalla de inicio describiéndolos en un chat normal, sin programar. Es beta y solo para planes pagos Pro, Max y Ultra.",
+ "lead": "📱 Claude ahora crea widgets para tu pantalla de inicio: se lo describes en el chat y aparece tu mini-app en el iPhone o Android, sin programar.",
+ "body": [
+  "Anthropic abrió en beta, el 14 de diciembre, una función nueva de Claude: crear widgets personalizados para la pantalla de inicio describiéndolos en un chat normal. Le pides, por ejemplo, un panel con tu próxima reunión y un botón para unirte, una cuenta regresiva con las tareas pendientes, un marcador deportivo o un rastreador personal, y Claude lo construye y lo deja listo para colocar en tu pantalla de inicio.",
+  "Funciona en iPhone e iPad con iOS o iPadOS 26.4 o posterior, y en Android 12 o posterior con Android System WebView 140 o posterior, siempre con la app de Claude actualizada. Ojo con el matiz importante: es beta solo para planes pagos —suscriptores Pro, Max y Ultra—; el plan gratuito no entra.",
+  "Los widgets se actualizan solos, normalmente cada 15 a 60 minutos, aunque la app esté cerrada, con un tope de 30 consultas al día por widget y dispositivo. Pueden nutrirse de aplicaciones que hayas conectado a Claude, aunque la mayoría de los conectores de salud y finanzas están bloqueados por ahora.",
+  "Y el resto de matices honestos de la beta: el primer intento no siempre sale bien —Anthropic recomienda usar sus modelos Sonnet u Opus más recientes—, todavía no se pueden compartir los widgets con otras personas, y crearlos y actualizarlos consume el límite de uso de tu plan, incluso con la app cerrada. Si pagas Claude, es una mini-app a tu medida sin escribir una línea de código; si estás en el plan gratuito, toca esperar."
+ ],
+ "facts": [
+  "Claude genera widgets personalizados para la pantalla de inicio describiéndolos en un chat normal: reunión con botón para unirte, cuenta regresiva con tareas, marcador o rastreador personal",
+  "Beta desde el 14 de diciembre de 2026, solo para suscriptores Pro, Max y Ultra; el plan gratuito no entra",
+  "Requisitos: iPhone/iPad con iOS/iPadOS 26.4+ o Android 12+ con WebView 140+, con la app de Claude actualizada",
+  "Se actualizan solos cada 15 a 60 minutos aunque la app esté cerrada, con tope de 30 consultas al día por widget y dispositivo",
+  "Matices: el primer intento no siempre sale bien, no se pueden compartir todavía, la mayoría de conectores de salud y finanzas están bloqueados y crear/actualizar consume el límite de uso del plan"
+ ],
+ "image": "assets/noticias/claude-widgets-pantalla-inicio-iphone-android.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/15/claude-ya-permite-crear-widgets-propios-para-el-celular-con-solo-describirlos/?outputType=amp-type",
+ "sourceName": "Anthropic (anuncio y centro de ayuda) vía Infobae / TechCrunch"
+},
+{
  "id": "google-lyria-4-musica-ia-15-diciembre",
  "title": "Google lanza Lyria 4: su IA musical ya planea la canción y edita por secciones",
  "category": "Inteligencia artificial",
