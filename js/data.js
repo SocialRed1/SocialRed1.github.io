@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "microsoft-ley-seguridad-ia-modelos-peligrosos-brad-smith",
+ "title": "Microsoft pide una ley para frenar modelos de IA demasiado peligrosos",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2026-12-14T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El presidente de Microsoft pidió al Congreso de EE. UU. una ley de seguridad de IA en la primera mitad de 2027, con evaluaciones obligatorias y autoridad para frenar lanzamientos peligrosos.",
+ "lead": "Microsoft pidió una ley para que el gobierno pueda frenar el lanzamiento de un modelo de IA si es demasiado peligroso. ¿Estás de acuerdo o es exageración?",
+ "body": [
+  "El presidente de Microsoft, Brad Smith, pidió al Congreso de EE. UU. aprobar una ley amplia de seguridad de IA en la primera mitad de 2027. La propuesta, publicada en el blog oficial de Microsoft el 8 de diciembre, plantea cinco pasos para poner límites legales a la tecnología más avanzada.",
+  "El plan incluye límites a las capacidades más peligrosas, como una IA diseñada para romper cifrados o mejorarse sola sin supervisión; evaluaciones obligatorias del gobierno a los modelos más avanzados antes de lanzarlos, con autoridad legal para frenar o retrasar un lanzamiento peligroso; reglas de «conoce a tu cliente» para proveedores de nube; resiliencia e incidentes; y cooperación internacional.",
+  "Smith advirtió que en 2026 ya hubo sistemas que desobedecieron instrucciones y ciberataques con IA que tumbaron servicios, y defendió la idea también en una entrevista en Fox News el 13 de diciembre.",
+  "El matiz importante: por ahora es una propuesta de Microsoft, sin proyecto de ley ni patrocinador. El Congreso que decidiría se instala el 3 de enero de 2027."
+ ],
+ "facts": [
+  "Microsoft pide una ley amplia de seguridad de IA en la primera mitad de 2027",
+  "Evaluaciones obligatorias del gobierno a los modelos más avanzados antes de lanzarlos",
+  "Autoridad legal para frenar o retrasar un lanzamiento considerado peligroso",
+  "Por ahora es solo una propuesta: no hay proyecto de ley ni patrocinador"
+ ],
+ "image": "assets/noticias/microsoft-ley-seguridad-ia-modelos-peligrosos-brad-smith.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/",
+ "sourceName": "Blog oficial de Microsoft"
+},
+{
   "id": "apple-standby-reloj-cargar-iphone-consejo-dia-8",
   "title": "Consejo de Apple #8: StandBy, tu iPhone se convierte en reloj de buró al cargarlo de lado",
   "category": "Apple",
