@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "apple-standby-reloj-cargar-iphone-consejo-dia-8",
+  "title": "Consejo de Apple #8: StandBy, tu iPhone se convierte en reloj de buró al cargarlo de lado",
+  "category": "Apple",
+  "hue": 220,
+  "icon": "phone",
+  "date": "2026-12-14T20:30:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Con StandBy, tu iPhone bloqueado y cargando en horizontal muestra en pantalla completa un reloj, tus fotos o widgets como calendario, clima y música.",
+  "lead": "¿Sabías que tu iPhone se convierte en reloj de buró? Cárgalo de lado y StandBy te muestra la hora, fotos y widgets en pantalla completa. Te enseñamos cómo.",
+  "body": [
+    "Cómo funciona: bloquea tu iPhone y ponlo a cargar en horizontal, ideal con MagSafe o un soporte. StandBy aparece solo en pantalla completa con un reloj, tus fotos o widgets como calendario, clima y música, según la vista que elijas.",
+    "Desliza para cambiar de vista y mantén presionado para personalizar colores y widgets a tu gusto. De noche, StandBy baja el brillo y se tiñe de rojo para no deslumbrar mientras duermes.",
+    "Es perfecto para el buró o el escritorio: ves la hora de un vistazo, el clima antes de salir o la música que suena, sin desbloquear el teléfono.",
+    "El matiz importante: necesitas iOS 17 o posterior y cargar en horizontal. En modelos sin pantalla siempre activa, la vista se apaga tras unos segundos y despierta con un toque."
+  ],
+  "facts": [
+    "StandBy muestra en pantalla completa un reloj, fotos o widgets con el iPhone bloqueado y cargando en horizontal",
+    "Desliza para cambiar de vista y mantén presionado para personalizar colores y widgets",
+    "De noche baja el brillo y se tiñe de rojo para no deslumbrar",
+    "Necesitas iOS 17 o posterior; sin pantalla siempre activa, la vista se apaga y despierta con un toque"
+  ],
+  "image": "assets/noticias/apple-standby-reloj-cargar-iphone-consejo-dia-8.jpg",
+  "imageCredit": "Ilustración original generada para Social Red",
+  "sourceUrl": "https://support.apple.com/es-mx/118285",
+  "sourceName": "Apple Support"
+},
+{
   "author": "Redacción Social Red",
   "body": [
     "El récord no cayó el día del lanzamiento, sino el domingo: el viernes 11, con la salida de la versión 1.0, el pico en Steam rondó los 573,000 jugadores, todavía por debajo de la marca del acceso anticipado. El sábado ya se superó ese récord y el domingo 13 llegó el máximo histórico: 682,105 jugadores simultáneos solo en Steam, unos 100,000 más que los 578,569 de diciembre de 2024, cuando abrió el acceso anticipado de pago.",
