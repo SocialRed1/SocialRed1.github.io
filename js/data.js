@@ -822,6 +822,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "id": "anthropic-encuesta-490000-usuarios-dependencia-ia",
+  "title": "490,000 personas le dijeron a Anthropic qué quieren de la IA… y temen depender de ella",
+  "category": "Inteligencia Artificial",
+  "hue": 20,
+  "icon": "sparkles",
+  "date": "2026-12-14T18:00:00-06:00",
+  "author": "Redacción Social Red",
+  "read": 3,
+  "excerpt": "Anthropic entrevistó a 490,074 usuarios de Claude en 180 países: lo más pedido es una IA más segura (32%), pero 215,038 personas mencionaron sin que se les preguntara el temor a depender demasiado de la IA.",
+  "lead": "Anthropic publicó el 10 de diciembre los resultados de una entrevista masiva: 490,074 usuarios de Claude en 180 países conversaron unos 15 minutos con una herramienta entrevistadora basada en Claude, entre el 29 de septiembre y el 7 de octubre. Lo que pidieron dice mucho del momento que vive la IA.",
+  "body": [
+    "Lo más pedido a Anthropic fue que la IA se desarrolle de forma más segura, con 32% de las respuestas, seguido de un mejor acceso, con 27%. La prioridad cambia según la región: en América Latina y en regiones de menores ingresos, el acceso y el precio fueron la prioridad número uno, mientras que en países de mayores ingresos pesó más la seguridad.",
+    "El dato más llamativo salió solo. Nadie preguntó por la dependencia, y aun así 215,038 personas mencionaron sin que se les preguntara el temor a depender demasiado de la IA y perder la capacidad de pensar por sí mismas. Es decir, casi la mitad de los entrevistados sacó el tema por iniciativa propia.",
+    "El matiz honesto: son usuarios de Claude que aceptaron participar, no una muestra representativa de la población mundial. La propia Anthropic lo reconoce en su estudio, así que los resultados reflejan sobre todo a quienes ya usan IA, no a todo el mundo.",
+    "Aun así, el mensaje es claro: la gente no solo pide IA más potente o más barata; pide IA en la que pueda confiar sin dejar de pensar por sí misma. ¿Tú qué le pedirías a Anthropic?"
+  ],
+  "facts": [
+    "Anthropic entrevistó a 490,074 usuarios de Claude en 180 países, entre el 29 de septiembre y el 7 de octubre de 2026, en conversaciones de unos 15 minutos (Anthropic Institute, 10 de diciembre)",
+    "Lo más pedido: que la IA se desarrolle de forma más segura (32%), seguido de mejor acceso (27%)",
+    "En América Latina y regiones de menores ingresos, el acceso y el precio fueron la prioridad número uno",
+    "215,038 personas mencionaron sin que se les preguntara el temor a depender demasiado de la IA y perder la capacidad de pensar por sí mismas",
+    "Matiz: son usuarios de Claude que aceptaron participar, no una muestra representativa de la población; la propia Anthropic lo reconoce"
+  ],
+  "image": "assets/noticias/anthropic-encuesta-490000-usuarios-dependencia-ia.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+  "sourceName": "Anthropic Institute"
+},
+{
   "id": "ofertas-compras-tech-14-diciembre",
   "title": "Ofertas tech del 14 de diciembre: audífonos Sony WH-1000XM6 a $338.00 y control 8BitDo Ultimate 2 Wireless a $59.99",
   "category": "Compras",
