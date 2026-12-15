@@ -822,6 +822,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-reanimal-colaboracion-hoy-15-diciembre",
+ "title": "REANIMAL llegaría hoy a Fortnite: la niña de la máscara de conejo, esta noche en la tienda",
+ "category": "Videojuegos",
+ "hue": 230,
+ "icon": "game",
+ "date": "2026-12-15T06:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Según filtraciones de HYPEX y datos de secciones de la tienda, la colaboración de REANIMAL con Fortnite se activaría hoy martes 15 de diciembre a las 18:00, hora del centro de México. Epic aún no lo confirma oficialmente.",
+ "lead": "🐰 El terror llega a Fortnite: REANIMAL se activaría hoy en la noche, según filtraciones. Epic todavía no lo confirma, así que ojo con el reinicio de la tienda. ¿Te gusta esta colaboración?",
+ "body": [
+  "La colaboración entre Fortnite y REANIMAL, revelada en The Game Awards 2026 el pasado 10 de diciembre sin fecha de lanzamiento, ya tendría día y hora: según el filtrador HYPEX y los datos de secciones de la tienda compartidos por FNAssist, la sección de REANIMAL se activaría hoy martes 15 de diciembre a las 19:00, hora del este de EE. UU., es decir, a las 18:00, hora del centro de México, con el reinicio diario de la tienda de objetos.",
+  "Lo que se mostró en la revelación oficial fue el traje de la Niña de REANIMAL, con su máscara blanca de conejo y su vestido azul claro sobre un fondo de bosque oscuro. REANIMAL es la aventura de terror cooperativo de Tarsier Studios, los creadores de Little Nightmares, y la versión de Fortnite apuesta por ese mismo ambiente inquietante.",
+  "Importante: es una filtración, no un anuncio oficial. Epic Games todavía no ha confirmado en sus canales la fecha, el precio en pavos ni si el traje llegará solo a la tienda de objetos o también ligado a la compra de REANIMAL en la Epic Games Store, como ha pasado con otras colaboraciones recientes. Tampoco se sabe aún si vendrá con mochila, pico, gesto o pantalla de carga.",
+  "Con el mismo reinicio de esta noche también volverían secciones como David Beckham, FNCS, Leyendas de invierno y la Tienda de envoltorios, según los datos de secciones filtrados. La recomendación es revisar tanto la tienda de objetos de Fortnite como la Epic Games Store a partir de las 18:00, hora del centro de México, por si Epic lo confirma en el último momento. En Social Red te avisaremos cuando sea oficial."
+ ],
+ "facts": [
+  "Filtración: REANIMAL se activaría hoy 15 de diciembre a las 18:00, hora del centro de México",
+  "El traje mostrado es la Niña, con máscara blanca de conejo y vestido azul claro",
+  "Epic Games aún no confirma fecha, precio en pavos ni método de desbloqueo",
+  "Revisa la tienda de objetos y la Epic Games Store en el reinicio de esta noche"
+ ],
+ "image": "assets/noticias/fortnite-reanimal-colaboracion-hoy-15-diciembre.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://fortnitepost.com/article/572841671",
+ "sourceName": "The Fortnite Post (filtraciones de HYPEX y FNAssist)"
+},
+{
  "id": "microsoft-ley-seguridad-ia-modelos-peligrosos-brad-smith",
  "title": "Microsoft pide una ley para frenar modelos de IA demasiado peligrosos",
  "category": "Inteligencia Artificial",
