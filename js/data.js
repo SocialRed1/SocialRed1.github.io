@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "deepseek-v41-flash-1214-usa-computadora-pesos-abiertos",
+ "title": "DeepSeek aprende a usar tu computadora… y regala el modelo",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "cpu",
+ "date": "2026-12-15T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "DeepSeek actualizó su modelo Flash: ahora puede leer la pantalla, hacer clic y escribir por ti con tu permiso, y publicó los pesos gratis con licencia MIT. Te contamos qué puede hacer y qué permisos pide.",
+ "lead": "🤖 DeepSeek aprendió a usar la computadora: su nuevo modelo lee la pantalla, hace clic y escribe por ti… y además publicaron los pesos gratis con licencia MIT. ¿Le darías las llaves de tu pantalla?",
+ "body": [
+  "DeepSeek actualizó el 14 de diciembre el modelo detrás de deepseek-flash a DeepSeek-V4.1-Flash-1214, en su web, su app y su API, sin cambiar el precio de la API. Es decir: si ya usabas DeepSeek Flash, desde ayer te responde el modelo nuevo sin que muevas nada.",
+  "La novedad grande es el uso de computadora: con un entorno agente y tus permisos, el modelo lee la pantalla, hace clic, escribe y puede trabajar en segundo plano en tareas largas. Funciona en macOS 14 o posterior y Windows 11 x64 (sin WSL); en macOS pide permisos de Accesibilidad y Grabación de pantalla, y el consentimiento es app por app por defecto: tú decides qué programas puede tocar. También suma llamadas a herramientas en paralelo, para que las tareas de agente avancen más rápido sin esperar una herramienta a la vez.",
+  "Y hay regalo: los pesos del modelo están publicados en Hugging Face y ModelScope con licencia MIT, así que cualquiera puede descargarlos y usarlos. Ojo con el tamaño: son 763 mil millones de parámetros totales con contexto de 1 millón de tokens, y el checkpoint ronda los 510 GB. Es un modelo de servidor multi-GPU, no algo que corra en tu laptop.",
+  "El matiz honesto: las cifras de benchmarks que presume DeepSeek son de la propia empresa, sin verificación independiente todavía, así que tómalas como publicidad hasta que otros las repliquen. Y darle a una IA control de tu pantalla es una decisión de permisos, no solo de capacidad: revisa app por app qué le dejas ver y tocar antes de soltarla a trabajar sola."
+ ],
+ "facts": [
+  "DeepSeek-V4.1-Flash-1214 llegó el 14 de diciembre a web, app y API, sin cambiar el precio",
+  "Nuevo: uso de computadora (lee pantalla, hace clic, escribe) y llamadas a herramientas en paralelo",
+  "Funciona en macOS 14+ y Windows 11 x64, sin WSL; el consentimiento es app por app",
+  "Pesos gratis con licencia MIT en Hugging Face y ModelScope: 763 mil millones de parámetros, ~510 GB",
+  "Las cifras de benchmarks son de la propia DeepSeek, sin verificación independiente todavía"
+ ],
+ "image": "assets/noticias/deepseek-v41-flash-1214-usa-computadora-pesos-abiertos.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+ "sourceName": "DeepSeek (ficha del modelo en Hugging Face y registro de cambios de su API)"
+},
+{
  "id": "fortnite-reanimal-colaboracion-hoy-15-diciembre",
  "title": "REANIMAL llegaría hoy a Fortnite: la niña de la máscara de conejo, esta noche en la tienda",
  "category": "Videojuegos",
