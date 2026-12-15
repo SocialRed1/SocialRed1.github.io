@@ -824,6 +824,34 @@ SR.NEWS = [
 {
   "author": "Redacción Social Red",
   "body": [
+    "El récord no cayó el día del lanzamiento, sino el domingo: el viernes 11, con la salida de la versión 1.0, el pico en Steam rondó los 573,000 jugadores, todavía por debajo de la marca del acceso anticipado. El sábado ya se superó ese récord y el domingo 13 llegó el máximo histórico: 682,105 jugadores simultáneos solo en Steam, unos 100,000 más que los 578,569 de diciembre de 2024, cuando abrió el acceso anticipado de pago.",
+    "La clave es doble. Primero, el juego ahora es gratis para todos: durante dos años el acceso anticipado costó dinero, y la 1.0 eliminó esa barrera de entrada. Segundo, la versión completa por fin cierra la historia: los Actos 5 y 6 completan la campaña y se suman dos clases nuevas, Duelist y Shadow, además de la liga Conquerors of Wraeclast y un endgame renovado.",
+    "Ojo con el matiz: los 682,105 son solo de Steam. Path of Exile 2 también se juega en su cliente propio, en Epic Games Store y en PS5 y Xbox Series X|S, así que el total real de jugadores simultáneos fue todavía mayor. Y si te animas a probarlo, revisa tu disco antes: la instalación ronda los 150 GB.",
+    "¿Ya lo probaste ahora que es gratis o sigues esperando? Cuéntanos en los comentarios."
+  ],
+  "category": "Videojuegos",
+  "date": "2026-12-14T20:00:00-06:00",
+  "excerpt": "Path of Exile 2 salió de acceso anticipado el viernes 11 de diciembre con su versión 1.0 gratuita y el domingo 13 alcanzó 682,105 jugadores simultáneos en Steam, nuevo récord histórico del juego.",
+  "facts": [
+    "Path of Exile 2 salió de acceso anticipado el viernes 11 de diciembre de 2026 con su versión 1.0 gratuita (Insider Gaming / SteamDB, 13 dic 2026)",
+    "El domingo 13 alcanzó 682,105 jugadores simultáneos en Steam, nuevo récord histórico, unos 100,000 más que su marca del acceso anticipado en diciembre de 2024 (SteamDB)",
+    "La 1.0 completa la campaña con los Actos 5 y 6, suma las clases Duelist y Shadow y está en PC, PS5 y Xbox Series X|S",
+    "La cifra es solo de Steam; con el cliente propio, Epic y consolas, el total real fue mayor, y la instalación ronda los 150 GB"
+  ],
+  "hue": 265,
+  "icon": "game",
+  "id": "path-of-exile-2-record-682000-jugadores-steam",
+  "image": "assets/noticias/path-of-exile-2-record-682000-jugadores-steam.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "lead": "Path of Exile 2 se volvió gratis el viernes y el domingo rompió su récord: 682,105 jugadores a la vez solo en Steam, la cifra más alta de su historia, según datos de SteamDB reportados por Insider Gaming.",
+  "read": 3,
+  "sourceName": "Insider Gaming (vía SteamDB)",
+  "sourceUrl": "https://80.lv/articles/path-of-exile-2-tops-680-000-steam-players-after-going-free-to-play",
+  "title": "Path of Exile 2 rompe su récord: 682,000 jugadores a la vez tras volverse gratis"
+},
+{
+  "author": "Redacción Social Red",
+  "body": [
     "GTA VI salió el 19 de noviembre solo para PS5 y Xbox Series X|S, y Rockstar no ha anunciado versión ni fecha para PC. Aun así, internet está lleno de supuestos instaladores y emuladores para computadora: aparecen en sitios de piratería, en los primeros resultados de Google, en videos de YouTube y en repositorios de GitHub clonados en masa para parecer proyectos legítimos.",
     "La firma de seguridad Huntress desarmó tres de estas campañas y encontró que no comparten código ni servidores: son grupos distintos usando el mismo anzuelo. La primera, un falso emulador, roba contraseñas del navegador, cookies de sesión y cuentas de Steam y Roblox mientras muestra un error de instalación falso. La segunda instala una puerta trasera disfrazada de proceso de Windows, capaz de recibir más programas dañinos. La tercera esconde el ladrón REVSTEALER, que va tras inicios de sesión, billeteras de criptomonedas y documentos.",
     "Las señales de alerta son claras: archivos comprimidos con la contraseña incluida en el README, instaladores que piden permisos de administrador una y otra vez, instrucciones para apagar el antivirus o agregar exclusiones, y páginas que te piden pegar comandos en PowerShell. Si ves alguna de estas cosas, cierra todo: ningún juego legítimo te pide desactivar tu protección.",
