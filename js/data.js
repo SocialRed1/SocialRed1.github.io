@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-lyria-4-musica-ia-15-diciembre",
+ "title": "Google lanza Lyria 4: su IA musical ya planea la canción y edita por secciones",
+ "category": "Inteligencia artificial",
+ "hue": 265,
+ "icon": "news",
+ "date": "2026-12-15T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google presentó hoy Lyria 4, su nuevo modelo de música con IA: planea la estructura de la canción antes de generarla, parte de tus propias grabaciones y permite cambiar una sección o un instrumento sin rehacer todo.",
+ "lead": "🎵 Google estrenó hoy Lyria 4, una IA musical que trabaja como colaboradora de estudio: primero planea la canción y luego la produce por partes.",
+ "body": [
+  "Google presentó este martes 15 de diciembre Lyria 4, su modelo de música más nuevo, pensado según la compañía para trabajar como un colaborador en el estudio y no como un generador de clips de una sola vez. La novedad principal es que el modelo planea la canción antes de generarla: arma un esquema con introducción, verso, coro, puente y cierre, junto con el tempo, la instrumentación y la letra de cada sección, para temas de 45 segundos hasta cinco minutos.",
+  "Lyria 4 también puede partir de tus propias grabaciones. Puedes subir un patrón de batería, un riff de guitarra grabado con el teléfono, una línea de sintetizador o una melodía tarareada, y el modelo construye el arreglo completo alrededor de ese audio, capa por capa. Incluso puede convertir una melodía tarareada en un instrumento o generar una canción original a partir de una grabación de voz.",
+  "La edición es la otra gran apuesta: si una parte no convence, puedes reescribir la letra de una sección o cambiar un pasaje instrumental sin regenerar toda la canción. También permite extraer, sustituir o reorquestar instrumentos alrededor de la voz, crear versiones que conservan la voz pero cambian el acompañamiento, y hasta pasar un tema completo a otro género manteniendo la melodía.",
+  "En voces y letras, Google promete una interpretación más expresiva y traducción de letras entre idiomas —incluido el español— conservando el timbre, la melodía y el ritmo del cantante. El audio se genera a 48 kHz y cada pista creada o editada lleva una marca de agua imperceptible SynthID para identificar que fue hecha con IA.",
+  "Lyria 4 ya se está desplegando en Google Flow Music, la API de Gemini y Google AI Studio, y llega como vista previa anticipada a la app de Gemini para suscriptores elegibles de Google AI Ultra, con acceso más amplio en los próximos meses. También se usará en Dream Track de YouTube, primero en Shorts y después en Studio, según el anuncio oficial. Google reconoce que aún hay limitaciones, como ajustes muy finos dentro de mezclas densas o la pronunciación de letras en ciertos idiomas."
+ ],
+ "facts": [
+  "Lyria 4 fue presentado hoy 15 de diciembre por Google como su modelo de música más nuevo",
+  "Planea la estructura completa de la canción antes de generarla, con temas de 45 segundos a cinco minutos",
+  "Parte de tus grabaciones: un riff, un ritmo o una melodía tarareada, y edita por secciones e instrumentos",
+  "Ya llega a Google Flow Music, la API de Gemini y AI Studio; en la app de Gemini, primero para Google AI Ultra"
+ ],
+ "image": "assets/noticias/google-lyria-4-musica-ia-15-diciembre.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+ "sourceName": "Google (blog oficial)"
+},
+{
  "id": "meta-project-vellum-libros-escanear-ia-documentos",
  "title": "Project Vellum: el plan de Meta para comprar millones de libros, cortarles el lomo y escanearlos",
  "category": "Inteligencia Artificial",
