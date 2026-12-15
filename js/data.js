@@ -824,6 +824,34 @@ SR.NEWS = [
 {
   "author": "Redacción Social Red",
   "body": [
+    "GTA VI salió el 19 de noviembre solo para PS5 y Xbox Series X|S, y Rockstar no ha anunciado versión ni fecha para PC. Aun así, internet está lleno de supuestos instaladores y emuladores para computadora: aparecen en sitios de piratería, en los primeros resultados de Google, en videos de YouTube y en repositorios de GitHub clonados en masa para parecer proyectos legítimos.",
+    "La firma de seguridad Huntress desarmó tres de estas campañas y encontró que no comparten código ni servidores: son grupos distintos usando el mismo anzuelo. La primera, un falso emulador, roba contraseñas del navegador, cookies de sesión y cuentas de Steam y Roblox mientras muestra un error de instalación falso. La segunda instala una puerta trasera disfrazada de proceso de Windows, capaz de recibir más programas dañinos. La tercera esconde el ladrón REVSTEALER, que va tras inicios de sesión, billeteras de criptomonedas y documentos.",
+    "Las señales de alerta son claras: archivos comprimidos con la contraseña incluida en el README, instaladores que piden permisos de administrador una y otra vez, instrucciones para apagar el antivirus o agregar exclusiones, y páginas que te piden pegar comandos en PowerShell. Si ves alguna de estas cosas, cierra todo: ningún juego legítimo te pide desactivar tu protección.",
+    "El matiz es simple y contundente: cualquier \"GTA VI para PC\" que circule hoy es, en el mejor de los casos, código filtrado sin autorización y, casi siempre, malware. Si ya descargaste uno, desconecta la computadora de la red, cambia tus contraseñas desde otro dispositivo, cierra sesiones abiertas y activa la verificación en dos pasos. La versión de PC llegará cuando Rockstar la anuncie, y se descargará de tiendas oficiales."
+  ],
+  "category": "Ciberseguridad",
+  "date": "2026-12-14T19:30:00-06:00",
+  "excerpt": "No existe GTA VI para PC: Rockstar no ha anunciado versión ni fecha. Los instaladores que circulan en Google, YouTube y GitHub son virus que roban contraseñas y cuentas de Steam, según Huntress.",
+  "facts": [
+    "GTA VI salió el 19 de noviembre de 2026 solo para PS5 y Xbox Series X|S; Rockstar no ha anunciado versión ni fecha para PC (Huntress, 10 dic 2026; TechRadar, 12 dic 2026)",
+    "Los instaladores falsos circulan en sitios de piratería, resultados de Google, videos de YouTube y repositorios de GitHub clonados en masa (Huntress)",
+    "Huntress desarmó tres campañas sin código compartido: un falso emulador que roba contraseñas del navegador, cookies y cuentas de Steam y Roblox; una puerta trasera disfrazada de proceso de Windows; y el ladrón REVSTEALER (Huntress)",
+    "Señales de alerta: contraseña del archivo incluida en el README, pedir permisos de administrador, apagar el antivirus o pegar comandos en PowerShell; cualquier \"GTA VI PC\" hoy es código filtrado sin autorización o, casi siempre, malware (Huntress)"
+  ],
+  "hue": 0,
+  "icon": "shield",
+  "id": "gta-vi-pc-falso-malware-roba-contrasenas-huntress",
+  "image": "assets/noticias/gta-vi-pc-falso-malware-roba-contrasenas-huntress.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "lead": "Ojo, gamer: no existe GTA VI para PC. Rockstar no ha anunciado versión ni fecha para computadora, y los instaladores que circulan por Google, YouTube y GitHub son virus que roban contraseñas y cuentas de Steam, según una investigación de la firma de seguridad Huntress publicada el 10 de diciembre.",
+  "read": 3,
+  "sourceName": "Huntress (vía TechRadar)",
+  "sourceUrl": "https://www.huntress.com/blog/gta-vi-malware",
+  "title": "Cuidado: los \"GTA VI para PC\" que circulan son virus que roban contraseñas"
+},
+{
+  "author": "Redacción Social Red",
+  "body": [
     "Lo más llamativo es Bob Esponja: su lote completo cuesta 3,000 pavos en lugar de 7,800, e incluye a Bob Esponja como compañero (sidekick, no como traje jugable), que suelto cuesta 1,800 pavos. También están el coche Patty Wagon, el de la hamburguesa, a 2,000 pavos, las pantuflas de Bob Esponja y de Gary a 1,000 cada una, y las Crocs de Patricio y de Calamardo a 1,000 cada una.",
     "Patricio Estrella también aparece como compañero a 1,800 pavos, y el lote de Ice Spice de Fondo de Bikini junto a Patricio cuesta 3,400 pavos en lugar de 8,700. Es decir, la colaboración completa se puede armar por partes o con los lotes, que salen mucho más baratos que comprar todo suelto.",
     "Del lado de Marvel entraron los Thunderbolts a pluma y tinta: Viuda Blanca y Soldado de Invierno cuestan 1,500 pavos cada uno, el lote de Ant-Man está a 2,100 en lugar de 2,900 y el lote de Loki a 2,000 en lugar de 2,800. Ojo: esto es distinto a la sección Marvel que se fue hoy (Gambito, Kate Bishop, Shang-Chi y Capitán América), que ya salió de la tienda con este mismo cambio.",
