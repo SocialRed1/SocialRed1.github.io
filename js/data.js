@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-15-diciembre",
+ "title": "Ofertas tech del 15 de diciembre: bocina JBL Charge 6 a $139.95 y audífonos SteelSeries Arctis Nova 7 a $159.95",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-15T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: la bocina JBL Charge 6 en blanco está en $139.95 y los audífonos SteelSeries Arctis Nova 7 en negro en $159.95. Precios revisados hoy, 15 de diciembre.",
+ "lead": "🛒 Hoy martes 15 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: la bocina JBL Charge 6 en blanco, a $139.95 dólares, y los audífonos SteelSeries Arctis Nova 7 en negro, a $159.95 dólares.",
+ "body": [
+  "El primer producto es la bocina JBL Charge 6 en blanco: bocina Bluetooth portátil con sonido JBL Pro, hasta 28 horas de batería, resistencia IP68 al agua y función de powerbank para cargar tu celular. Su precio verificado hoy, 15 de diciembre, es de $139.95 dólares en Amazon. Enlace de afiliado: https://www.amazon.com/dp/B0DPKYBDDJ?tag=socialred01-20",
+  "El segundo producto son los audífonos SteelSeries Arctis Nova 7 en negro: audífonos gaming inalámbricos multiplataforma con doble conexión 2.4 GHz y Bluetooth simultánea, audio espacial 360° y hasta 38 horas de batería. Su precio verificado hoy es de $159.95 dólares en Amazon. Enlace de afiliado: https://www.amazon.com/dp/B0B15QM5LL?tag=socialred01-20",
+  "¿Por qué valen la pena? La Charge 6 es para llevar la música a todas partes sin miedo al agua, con batería para todo el fin de semana y carga de emergencia para tu celular. Los Arctis Nova 7 resuelven el clásico dilema gamer: juegas en tu consola o PC por 2.4 GHz y al mismo tiempo sigues conectado por Bluetooth a tu celular, sin quitarte los audífonos.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 15 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. A ti te cuesta lo mismo: la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Bocina JBL Charge 6 (blanca) a $139.95 en Amazon, precio verificado hoy 15 de diciembre; sonido JBL Pro, hasta 28 horas de batería, IP68 y powerbank: https://www.amazon.com/dp/B0DPKYBDDJ?tag=socialred01-20",
+  "Audífonos SteelSeries Arctis Nova 7 (negro) a $159.95 en Amazon, precio verificado hoy 15 de diciembre; doble conexión 2.4 GHz + Bluetooth simultánea, audio espacial 360°, hasta 38 horas: https://www.amazon.com/dp/B0B15QM5LL?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Los precios de Amazon pueden cambiar en cualquier momento; conviene revisar el precio antes de comprar"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-15-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: JBL / SteelSeries",
+ "sourceUrl": "https://www.amazon.com/dp/B0DPKYBDDJ?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "claude-widgets-pantalla-inicio-iphone-android",
  "title": "Claude ahora crea widgets para tu pantalla de inicio con solo pedirlo",
  "category": "Apps y Herramientas",
