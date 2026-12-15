@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:09:22.641608Z",
+  "generated_at": "2026-12-15T12:53:51.200925Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "C1rQ1kGtjXo",
+      "title": "Radia Perlman: la mujer que salvó internet en UNA noche 🌐🌳",
+      "date": "2026-12-15T01:13:39Z",
+      "url": "https://www.youtube.com/shorts/C1rQ1kGtjXo",
+      "thumbnail": "https://i4.ytimg.com/vi/C1rQ1kGtjXo/hqdefault.jpg"
+    },
     {
       "id": "qe--lmRpSAI",
       "title": "Python en 1 minuto: diccionarios",
@@ -699,20 +706,13 @@
       "date": "2026-11-19T01:03:36Z",
       "url": "https://www.youtube.com/shorts/V15wNq-T7bc",
       "thumbnail": "https://i3.ytimg.com/vi/V15wNq-T7bc/hqdefault.jpg"
-    },
-    {
-      "id": "pIs2muG7fxs",
-      "title": "13 años esperando… y mañana por fin llega GTA VI ⏳",
-      "date": "2026-11-18T17:02:48Z",
-      "url": "https://www.youtube.com/shorts/pIs2muG7fxs",
-      "thumbnail": "https://i1.ytimg.com/vi/pIs2muG7fxs/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 565,
-    "views": 107647,
-    "videos": 184,
-    "fetched_at": "2026-12-14T16:09:23.128741Z",
+    "subscribers": 573,
+    "views": 108016,
+    "videos": 185,
+    "fetched_at": "2026-12-15T12:53:51.788148Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
