@@ -824,6 +824,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-enumerate-numerar-lista-consejo-dia-15",
+ "title": "Consejo de programación #15: Python numera tu lista sin contar a mano con enumerate",
+ "category": "Programación",
+ "hue": 50,
+ "icon": "code",
+ "date": "2026-12-15T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoquinto consejo diario de programación: con enumerate() de Python obtienes posición y valor a la vez, y con start=1 cuentas desde 1, como contamos las personas.",
+ "lead": "Decimoquinto consejo diario de programación de Social Red, y hoy toca Python: ¿numerando una lista a mano? Con enumerate() obtienes posición y valor a la vez.",
+ "body": [
+  "El ejemplo es este: frutas = [\"manzana\", \"pera\", \"uva\"] y luego for numero, fruta in enumerate(frutas, start=1): print(numero, fruta). La salida es 1 manzana, 2 pera, 3 uva, verificado ejecutando el código.",
+  "¿Qué hace enumerate()? Recorre la lista entregándote dos cosas a la vez: la posición y el valor. Con start=1 la cuenta empieza en 1, como contamos las personas, y te ahorras llevar un contador manual que siempre se desincroniza.",
+  "Es ideal para menús, rankings y listas numeradas: cualquier lugar donde necesites mostrar «1. esto, 2. aquello» sin pelear con una variable contador que hay que aumentar a mano en cada vuelta.",
+  "Ojo con el matiz: sin start, la cuenta empieza en 0, porque así cuentan las computadoras. Pruébalo tú: quita start=1 y mira cómo cambia la salida. Mañana llega el consejo de programación #16."
+ ],
+ "facts": [
+  "enumerate(frutas, start=1) entrega posición y valor a la vez en cada vuelta del for",
+  "La salida verificada es 1 manzana, 2 pera, 3 uva",
+  "Sin start, la cuenta empieza en 0; con start=1 empieza en 1"
+ ],
+ "image": "assets/noticias/python-enumerate-numerar-lista-consejo-dia-15.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://docs.python.org/es/3/library/functions.html#enumerate",
+ "sourceName": "Documentación oficial de Python"
+},
+{
  "id": "nemesiis-falla-microsoft-iis-gobierno-eeuu-ataques-ia",
  "title": "Una falla de Microsoft dejó entrar a atacantes con IA en decenas de servidores del gobierno de EE. UU.",
  "category": "Ciberseguridad",
