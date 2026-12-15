@@ -824,6 +824,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nemesiis-falla-microsoft-iis-gobierno-eeuu-ataques-ia",
+ "title": "Una falla de Microsoft dejó entrar a atacantes con IA en decenas de servidores del gobierno de EE. UU.",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2026-12-15T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "NemesIIS, una falla grave en ASP.NET clásico sobre IIS, permitió ejecutar código sin iniciar sesión. Según registros de los propios atacantes recopilados por investigadores, en horas plantaron puertas traseras en decenas de servidores del gobierno de EE. UU. Y parchear no basta.",
+ "lead": "🛡️ Una falla grave de Microsoft permitió a atacantes ayudados por IA entrar en decenas de servidores del gobierno de EE. UU. en horas. Y ojo: parchear no basta si ya te plantaron una puerta trasera.",
+ "body": [
+  "La falla se llama NemesIIS (CVE-2026-142748, gravedad 9.8 de 10): está en ASP.NET clásico sobre IIS, el servidor web de Microsoft, y permite ejecutar código en un servidor sin iniciar sesión, con una sola petición preparada. Microsoft la corrigió el 8 de diciembre, pero al día siguiente apareció código de explotación público y empezaron los ataques masivos, varios de ellos con ARTEX, un marco de agentes de IA que automatiza buena parte del trabajo del atacante.",
+  "Las cifras son fuertes: SOCRadar contó 150 webshells (puertas traseras web) en 92 hosts de 78 organizaciones y ejecución de código confirmada en 96 organizaciones, con control total (SYSTEM) en 38 hosts. Infrawatch registró acceso a 81 servidores de gobierno de EE. UU. en menos de 13 horas. Además, robaron las claves MachineKeys de más de 30 hosts, que sirven para volver a entrar aunque se cierre la falla original.",
+  "El matiz honesto, y es importante: estas cifras vienen de registros de los propios atacantes recopilados por investigadores que encontraron sus servidores expuestos, no de confirmaciones oficiales de cada agencia afectada. Es decir, describen lo que los atacantes anotaron, no una lista verificada de brechas confirmadas por cada gobierno.",
+  "La lección para cualquier administrador: parchear no basta. El parche cierra la puerta de entrada, pero no borra las webshells ya plantadas ni invalida las claves MachineKeys robadas. Hay que buscar puertas traseras, revisar procesos sospechosos y rotar las claves. CISA, la agencia de ciberseguridad de EE. UU., añadió la falla a su catálogo de vulnerabilidades explotadas el 9 de diciembre, señal de que la explotación activa ya era un hecho."
+ ],
+ "facts": [
+  "NemesIIS (CVE-2026-142748, gravedad 9.8): falla en ASP.NET clásico sobre IIS que permite ejecutar código sin iniciar sesión",
+  "Microsoft la corrigió el 8 de diciembre; el código de explotación público apareció al día siguiente y empezaron los ataques masivos, varios con el marco de agentes de IA ARTEX",
+  "SOCRadar contó 150 webshells en 92 hosts de 78 organizaciones, ejecución confirmada en 96 organizaciones y control total (SYSTEM) en 38 hosts",
+  "Infrawatch registró acceso a 81 servidores de gobierno de EE. UU. en menos de 13 horas; robaron claves MachineKeys de más de 30 hosts",
+  "Las cifras vienen de registros de los propios atacantes recopilados por investigadores, no confirmadas oficialmente por cada agencia; CISA la añadió a su catálogo de vulnerabilidades explotadas el 9 de diciembre",
+  "Parchear no basta: el parche no borra las webshells ya plantadas ni invalida las claves robadas"
+ ],
+ "image": "assets/noticias/nemesiis-falla-microsoft-iis-gobierno-eeuu-ataques-ia.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://hol.org/blog/cve-2026-142748-nemesiis-iis-rce",
+ "sourceName": "SOCRadar e Infrawatch (registros de atacantes recopilados por investigadores), vía cobertura del 14 de diciembre de 2026"
+},
+{
  "id": "nvidia-suspende-envios-chips-ia-china-15-diciembre",
  "title": "Nvidia frena en seco: suspende envíos de chips de IA a China",
  "category": "Chips",
