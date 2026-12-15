@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "anthropic-tom-brown-accion-20-millones-ninos",
+ "title": "Un cofundador de Anthropic regalará una acción a casi 20 millones de niños",
+ "category": "Inteligencia artificial",
+ "hue": 28,
+ "icon": "news",
+ "date": "2026-12-15T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Tom Brown, cofundador de Anthropic, y su esposa Michelle Valentine donarán acciones personales: una para cada niño nacido en EE. UU. entre 2022 y 2026, casi 20 millones de niños, vía las Trump Accounts.",
+ "lead": "🎁 Un cofundador de Anthropic regalará una acción de la empresa a casi 20 millones de niños en EE. UU., unos 2,400 millones de dólares de su propio bolsillo. ¿Te imaginas crecer siendo dueño de un pedacito de la IA?",
+ "body": [
+  "Tom Brown, cofundador y director de cómputo de Anthropic —la empresa detrás de Claude—, anunció el 11 de diciembre junto a su esposa Michelle Valentine que donarán acciones personales de Anthropic: una para cada niño nacido en Estados Unidos entre 2022 y 2026. En total, casi 20 millones de niños recibirán una acción de regalo a través de las cuentas de inversión infantil conocidas como Trump Accounts.",
+  "El gesto se estima en unos 2,300 a 2,400 millones de dólares al precio de la acción del 11 de diciembre, cerca del 8% de las acciones personales de Brown. Es, en palabras del propio anuncio, un regalo de sus acciones personales: no es dinero de la empresa ni una emisión nueva de Anthropic.",
+  "Las Trump Accounts son cuentas de inversión con ventajas fiscales para menores de 18 años en EE. UU. Las familias deben activar o reclamar la cuenta de sus hijos para poder recibir la acción, así que el regalo no llega solo: hay que hacer el trámite.",
+  "Y el matiz honesto: son acciones personales, no dinero de la empresa; el valor final dependerá del precio de la acción cuando se transfieran, y no hay fecha anunciada de entrega. Aun así, millones de niños crecerían siendo dueños de un pedacito de una de las empresas de IA más importantes del mundo. ¿Te imaginas?"
+ ],
+ "facts": [
+  "Tom Brown, cofundador y director de cómputo de Anthropic, y su esposa Michelle Valentine donarán acciones personales de Anthropic (anuncio del 11 de diciembre de 2026)",
+  "Una acción para cada niño nacido en EE. UU. entre 2022 y 2026: casi 20 millones de niños, a través de las Trump Accounts",
+  "El regalo se estima en unos 2,300-2,400 millones de dólares al precio del 11 de diciembre, cerca del 8% de las acciones de Brown",
+  "Matiz honesto: son acciones personales, no dinero de la empresa; el valor final dependerá del precio al transferirse, no hay fecha anunciada de entrega y las familias deben activar las cuentas de sus hijos para reclamarlas"
+ ],
+ "image": "assets/noticias/anthropic-tom-brown-accion-20-millones-ninos.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/13/cofundador-de-anthropic-sigue-los-pasos-de-musk-donara-acciones-a-casi-20-millones-de-ninos/",
+ "sourceName": "Anuncio de Tom Brown (11 dic) vía Infobae / Fast Company / TechCrunch / CNBC"
+},
+{
  "id": "ofertas-compras-tech-15-diciembre",
  "title": "Ofertas tech del 15 de diciembre: bocina JBL Charge 6 a $139.95 y audífonos SteelSeries Arctis Nova 7 a $159.95",
  "category": "Compras",
