@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nvidia-suspende-envios-chips-ia-china-15-diciembre",
+ "title": "Nvidia frena en seco: suspende envíos de chips de IA a China",
+ "category": "Chips",
+ "hue": 140,
+ "icon": "cpu",
+ "date": "2026-12-15T09:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Según Reuters, Nvidia avisó a clientes chinos que suspende los envíos de varios chips de IA que sí cumplían las reglas de exportación de EE. UU. y canceló envíos pequeños de diciembre del nuevo RTX Pro 5500. Hay pedidos por más de 35,000 millones de dólares en el aire.",
+ "lead": "🚨 Giro enorme en la guerra de chips: Nvidia estaría frenando incluso los chips que sí podía vender legalmente en China, según Reuters. ¿Qué pasa con los pedidos de ByteDance, Alibaba y Tencent?",
+ "body": [
+  "Nvidia comunicó a clientes en China que suspende los envíos de varios de sus chips de inteligencia artificial que cumplían con los controles de exportación de Estados Unidos, según reportó Reuters este 15 de diciembre citando a dos personas familiarizadas con el asunto. La agencia lo describe como un giro mayor frente a la estrategia que la empresa sostuvo durante años: vender en China versiones menos potentes, pero legales, de sus productos.",
+  "La suspensión cubriría cuatro productos, entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D, de acuerdo con esas fuentes, que hablaron bajo condición de anonimato. Esos chips se usan sobre todo para ejecutar modelos de IA ya entrenados, aunque algunas empresas chinas también los han usado para entrenar modelos más pequeños ante la escasez de hardware avanzado causada por las restricciones estadounidenses.",
+  "El golpe más llamativo es otro: Nvidia también habría cancelado los envíos pequeños del nuevo RTX Pro 5500 previstos para diciembre. Las entregas comerciales de ese chip se esperaban para el primer trimestre de 2027, y gigantes chinos como ByteDance, Alibaba y Tencent habían pedido más de 3 millones de tarjetas RTX Pro 5500 con un precio conjunto superior a 35,000 millones de dólares, según había reportado Reuters en octubre. Ojo: que esos pedidos estén en el aire no significa todavía que se hayan cancelado por completo.",
+  "El matiz honesto: las fuentes no dijeron por qué Nvidia pausó los envíos ni cuánto durará la suspensión, y la empresa no respondió de inmediato a la petición de comentarios de Reuters, así que esto aún no es un anuncio oficial de Nvidia. El contexto sí es claro: el movimiento llega mientras la empresa y su CEO, Jensen Huang, enfrentan escrutinio bipartidista en Estados Unidos por sus prácticas comerciales y por el presunto desvío de chips potentes hacia China, y después de que los ingresos de clientes con sede en China y Hong Kong subieran a 11,050 millones de dólares en el trimestre cerrado el 25 de octubre de 2026. En Social Red seguiremos si Nvidia confirma, explica o revierte la pausa."
+ ],
+ "facts": [
+  "Reuters reportó el 15 de diciembre que Nvidia avisó a clientes chinos que suspende envíos de varios chips de IA que cumplían los controles de exportación de EE. UU.",
+  "La suspensión cubriría cuatro productos, entre ellos L20, RTX Pro 5000 y RTX Pro 6000D, según dos personas familiarizadas citadas por Reuters",
+  "También se cancelaron los envíos pequeños de diciembre del nuevo RTX Pro 5500, cuyas entregas comerciales se esperaban en el primer trimestre de 2027",
+  "ByteDance, Alibaba y Tencent habían pedido más de 3 millones de RTX Pro 5500 por más de 35,000 millones de dólares en conjunto, según Reuters",
+  "Las fuentes no dijeron el motivo ni la duración de la pausa, y Nvidia no respondió de inmediato a Reuters: aún no es anuncio oficial"
+ ],
+ "image": "assets/noticias/nvidia-suspende-envios-chips-ia-china-15-diciembre.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+ "sourceName": "Reuters"
+},
+{
  "id": "deepseek-v41-flash-1214-usa-computadora-pesos-abiertos",
  "title": "DeepSeek aprende a usar tu computadora… y regala el modelo",
  "category": "Inteligencia Artificial",
