@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-skins-salen-tienda-16-diciembre-tmnt",
+ "title": "Fortnite: las Tortugas Ninja y 31 skins salen de la tienda mañana",
+ "category": "Videojuegos",
+ "hue": 120,
+ "icon": "game",
+ "date": "2026-12-15T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Última llamada: mañana miércoles 16 de diciembre a las 18:00 hora de México salen de la tienda de Fortnite 31 outfits, incluida toda la línea de las Tortugas Ninja, justo antes de Winterfest.",
+ "lead": "🐢 ¡Última llamada en Fortnite! Mañana salen de la tienda las Tortugas Ninja y 30 skins más, justo antes de Winterfest. Te dejamos la lista completa y los precios.",
+ "body": [
+  "Según los datos de tienda (fortnite-api.com), 31 outfits salen de la tienda el miércoles 16 de diciembre con el reinicio de las 18:00 hora de México (23:59 UTC).",
+  "Se va toda la línea TMNT, 12 outfits: Leonardo, Raphael, Donatello y Michelangelo cuestan 1,600 V-Bucks cada uno, y el paquete TMNT con las cuatro tortugas sale en 3,400 V-Bucks. Las Tortugas habían vuelto el 12 de diciembre tras 376 días fuera de la tienda.",
+  "También salen los 14 outfits Winter Ski de Winter Legends (Alpine Ace y Mogul Master, 1,500 V-Bucks cada uno, paquete por país 2,100), The Deer de 99 Nights in the Forest y los outfits de creadores Loserfruit, Typical Gamer, Redway Ruby y FFC Sparkplug.",
+  "Al día siguiente, 17 de diciembre, empiezan Winterfest y Doomsday en Reload. Ojo con el matiz honesto: Epic no anuncia cuándo volverán estas skins; la fecha y hora de salida vienen de los datos de tienda, así que si quieres alguna, no lo dejes para después del reinicio."
+ ],
+ "facts": [
+  "31 outfits salen el miércoles 16 de diciembre a las 18:00 hora de México (23:59 UTC), según datos de tienda",
+  "TMNT: 12 outfits; cada tortuga 1,600 V-Bucks, paquete TMNT 3,400 V-Bucks; volvieron el 12 de diciembre tras 376 días fuera",
+  "Winter Ski: 14 outfits, Alpine Ace y Mogul Master a 1,500 V-Bucks cada uno, paquete por país 2,100",
+  "También salen The Deer, Loserfruit, Typical Gamer, Redway Ruby y FFC Sparkplug; el 17 de diciembre llegan Winterfest y Doomsday en Reload"
+ ],
+ "image": "assets/noticias/fortnite-skins-salen-tienda-16-diciembre-tmnt.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://cuentazone.com/blog/skins-se-van-tienda-fortnite-16-diciembre/",
+ "sourceName": "Datos de tienda fortnite-api.com vía Cuentazone"
+},
+{
  "id": "python-enumerate-numerar-lista-consejo-dia-15",
  "title": "Consejo de programación #15: Python numera tu lista sin contar a mano con enumerate",
  "category": "Programación",
