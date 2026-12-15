@@ -822,6 +822,64 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+  "author": "Redacción Social Red",
+  "body": [
+    "Lo más llamativo es Bob Esponja: su lote completo cuesta 3,000 pavos en lugar de 7,800, e incluye a Bob Esponja como compañero (sidekick, no como traje jugable), que suelto cuesta 1,800 pavos. También están el coche Patty Wagon, el de la hamburguesa, a 2,000 pavos, las pantuflas de Bob Esponja y de Gary a 1,000 cada una, y las Crocs de Patricio y de Calamardo a 1,000 cada una.",
+    "Patricio Estrella también aparece como compañero a 1,800 pavos, y el lote de Ice Spice de Fondo de Bikini junto a Patricio cuesta 3,400 pavos en lugar de 8,700. Es decir, la colaboración completa se puede armar por partes o con los lotes, que salen mucho más baratos que comprar todo suelto.",
+    "Del lado de Marvel entraron los Thunderbolts a pluma y tinta: Viuda Blanca y Soldado de Invierno cuestan 1,500 pavos cada uno, el lote de Ant-Man está a 2,100 en lugar de 2,900 y el lote de Loki a 2,000 en lugar de 2,800. Ojo: esto es distinto a la sección Marvel que se fue hoy (Gambito, Kate Bishop, Shang-Chi y Capitán América), que ya salió de la tienda con este mismo cambio.",
+    "Como siempre, Epic no anuncia cuánto tiempo se quedan estas secciones, así que si algo te gusta, no lo dejes para después: la tienda cambia cada día a las 18:00, hora del centro de México. ¿Vas por Bob Esponja, por Marvel o guardas tus pavos para el Festival de Invierno del 17 de diciembre?"
+  ],
+  "category": "Videojuegos",
+  "date": "2026-12-14T18:32:00-06:00",
+  "excerpt": "Con el cambio de tienda de las 18:00 (centro de México) entraron las secciones de Bob Esponja y Marvel: lote de Bob Esponja a 3,000 pavos, Patricio Estrella a 1,800 y Viuda Blanca y Soldado de Invierno a pluma y tinta a 1,500 cada uno.",
+  "facts": [
+    "La tienda cambió el lunes 14 de diciembre a las 18:00, hora del centro de México (tienda del martes 15 de diciembre en UTC), con 465 artículos disponibles",
+    "Lote de Bob Esponja: 3,000 pavos en lugar de 7,800; Bob Esponja es compañero (sidekick), no traje jugable, y suelto cuesta 1,800",
+    "Coche Patty Wagon a 2,000 pavos; pantuflas de Bob Esponja y de Gary a 1,000 cada una; Crocs de Patricio y Calamardo a 1,000 cada una",
+    "Patricio Estrella como compañero a 1,800 pavos; lote Ice Spice de Fondo de Bikini + Patricio a 3,400 en lugar de 8,700",
+    "Marvel: Viuda Blanca y Soldado de Invierno (a pluma y tinta) a 1,500 cada uno, lote Ant-Man 2,100 y lote Loki 2,000; Epic no anunció fecha de salida"
+  ],
+  "hue": 45,
+  "icon": "gamepad",
+  "id": "fortnite-tienda-15-diciembre-bob-esponja-marvel",
+  "image": "assets/noticias/fortnite-tienda-15-diciembre-bob-esponja-marvel.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "lead": "La tienda de Fortnite cambió esta noche de lunes 14 de diciembre a las 18:00, hora del centro de México (la tienda del martes 15 en UTC), y llegaron dos secciones muy pedidas: Bob Esponja y Marvel. La tienda quedó con 465 artículos disponibles, según los datos en vivo de la rotación.",
+  "read": 3,
+  "sourceName": "Datos en vivo de la tienda de Fortnite",
+  "sourceUrl": "https://fortnite3.com/items/shop",
+  "title": "¡Bob Esponja y Marvel invaden la tienda de Fortnite! Esto llegó con el cambio de esta noche"
+},
+{
+  "author": "Redacción Social Red",
+  "body": [
+    "La diferencia con lo anterior es cómo ve tu computadora. Antes, ChatGPT se guiaba con una serie de capturas de pantalla; Skydive recibe un video en vivo de todo tu escritorio, así que reacciona al momento, incluso mientras tú sigues hablando. OpenAI afirma que ese video no se guarda ni se usa para entrenar sus modelos, según reporta 9to5Mac.",
+    "Un ejemplo que da OpenAI: le pides que agregue una máscara de capa a una foto y, a mitad del trabajo, cambias de opinión y le pides que mejor te enseñe cómo hacerlo. Skydive puede rodear con un círculo el botón exacto que debes presionar, dentro de tu app de edición. Es decir, no solo hace el trabajo: también te puede enseñar en tu propia pantalla.",
+    "Skydive usa el modelo GPT-6.1 Terra en su lanzamiento y se activa desde un nuevo ícono junto a tu perfil en la versión más reciente de ChatGPT para Mac. Por ahora llega a suscriptores Pro fuera de Europa (Espacio Económico Europeo, Reino Unido y Suiza) y a usuarios Business Premium en todo el mundo. Todavía no hay fecha para Windows ni para los usuarios gratuitos.",
+    "Es otro paso en la carrera de los agentes de IA que usan la computadora por ti, el mismo día en que Google lanzó su agente Gemini para usuarios. La pregunta ya no es si la IA va a manejar tu computadora, sino cuándo le vas a dejar el mouse. ¿Se lo dejarías?"
+  ],
+  "category": "Inteligencia Artificial",
+  "date": "2026-12-14T18:31:00-06:00",
+  "excerpt": "OpenAI lanzó hoy Skydive en ChatGPT para Mac: le hablas o le escribes y hace clic, teclea y navega por tus apps en tiempo real, viendo tu pantalla en video en vivo. Empieza para usuarios Pro y Business Premium.",
+  "facts": [
+    "OpenAI lanzó Skydive hoy, 14 de diciembre de 2026, en la app de ChatGPT para Mac (9to5Mac)",
+    "Le hablas o le escribes y hace clic, teclea y navega por tus apps en tiempo real",
+    "Ve tu escritorio en video en vivo, ya no con capturas; OpenAI afirma que no guarda ese video ni lo usa para entrenar",
+    "Usa el modelo GPT-6.1 Terra y se activa desde un nuevo ícono junto a tu perfil en ChatGPT para Mac",
+    "Llega primero a Pro fuera de Europa (EEE, Reino Unido y Suiza) y a Business Premium en todo el mundo; sin fecha para Windows ni plan gratuito"
+  ],
+  "hue": 160,
+  "icon": "sparkles",
+  "id": "openai-skydive-chatgpt-controla-mac-voz-14-diciembre",
+  "image": "assets/noticias/openai-skydive-chatgpt-controla-mac-voz-14-diciembre.jpg",
+  "imageCredit": "Ilustración generada para Social Red",
+  "lead": "OpenAI lanzó hoy, lunes 14 de diciembre, Skydive, una nueva forma de usar ChatGPT en la Mac: le dices por voz o por texto lo que quieres y la IA hace clic, teclea y se mueve por tus aplicaciones mientras tú miras. La propia OpenAI lo resume así: tú hablas, Skydive hace.",
+  "read": 3,
+  "sourceName": "9to5Mac",
+  "sourceUrl": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+  "title": "¡ChatGPT ya maneja tu Mac con tu voz! OpenAI lanzó Skydive hoy"
+},
+{
   "id": "anthropic-encuesta-490000-usuarios-dependencia-ia",
   "title": "490,000 personas le dijeron a Anthropic qué quieren de la IA… y temen depender de ella",
   "category": "Inteligencia Artificial",
