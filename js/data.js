@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "altavista-buscador-15-diciembre-1995-historia",
+ "title": "AltaVista: el buscador que reinó antes de Google cumple 31 años",
+ "category": "Historia Tech",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-15T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Hoy hace 31 años nació AltaVista, el buscador que reinó antes de Google: indexó 16 millones de páginas cuando eso parecía imposible. Así buscábamos en los 90.",
+ "lead": "🔎 Hoy hace 31 años nació AltaVista, el buscador que reinó antes de Google: indexó 16 millones de páginas cuando eso parecía imposible. Así buscábamos en los 90.",
+ "body": [
+  "El 15 de diciembre de 1995, Digital Equipment Corporation lanzó AltaVista, creado por sus laboratorios para presumir sus servidores Alpha. No nació pensando en ser un producto para el público: era una demostración de potencia que terminó convirtiéndose en la puerta de entrada a la web.",
+  "Su rastreador Scooter indexó unos 16 millones de páginas, muchísimo para la época, y fue la primera base de datos de texto completo de la web con una interfaz simple: buscabas palabras dentro de las páginas, no solo en los títulos. Para 1996 ya daba los resultados de Yahoo!.",
+  "Después vino la parte triste de la historia: AltaVista pasó por Compaq, Overture y Yahoo!, se convirtió en portal y cambió de dueños una y otra vez, mientras Google se quedaba con la búsqueda. Cerró el 8 de julio de 2013.",
+  "El matiz honesto es que no lo mató la tecnología, que era adelantada para su tiempo, sino perder el foco. Treinta y un años después, cada vez que escribes algo en un buscador y aparece al instante, hay un pedacito de AltaVista ahí."
+ ],
+ "facts": [
+  "AltaVista se lanzó el 15 de diciembre de 1995, creado por Digital Equipment Corporation para presumir sus servidores Alpha",
+  "Su rastreador Scooter indexó unos 16 millones de páginas, una cifra enorme para la época",
+  "Fue la primera base de datos de texto completo de la web con interfaz simple: buscaba palabras dentro de las páginas",
+  "En 1996 ya daba los resultados de Yahoo!; pasó por Compaq, Overture y Yahoo! y cerró el 8 de julio de 2013"
+ ],
+ "image": "assets/noticias/altavista-buscador-15-diciembre-1995-historia.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://es.wikipedia.org/wiki/AltaVista",
+ "sourceName": "Historia de AltaVista / DEC"
+},
+{
  "id": "meta-multa-275-millones-euros-francia-publicidad-15-diciembre",
  "title": "Francia multa a Meta con 275 millones de euros por abusar de su dominio en publicidad",
  "category": "Redes sociales",
