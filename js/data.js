@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "meta-multa-275-millones-euros-francia-publicidad-15-diciembre",
+ "title": "Francia multa a Meta con 275 millones de euros por abusar de su dominio en publicidad",
+ "category": "Redes sociales",
+ "hue": 215,
+ "icon": "news",
+ "date": "2026-12-15T12:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La autoridad de competencia de Francia multó hoy a Meta con 275 millones de euros (unos 295 millones de dólares) por restringir el acceso de verificadores independientes de anuncios a sus datos publicitarios.",
+ "lead": "⚖️ Golpe millonario para Meta: Francia le impuso hoy una multa de 275 millones de euros por abusar de su posición dominante en la publicidad en redes sociales.",
+ "body": [
+  "La Autoridad de la Competencia de Francia multó este martes 15 de diciembre a Meta, dueña de Facebook e Instagram, con 275 millones de euros (unos 295 millones de dólares), según reportó Reuters. El regulador concluyó que la empresa abusó de su posición dominante en la publicidad en línea al restringir injustamente el acceso de las empresas independientes de verificación de anuncios a sus datos y herramientas de analítica.",
+  "Esas verificadoras son las que ayudan a los anunciantes a comprobar que sus anuncios realmente se vieron, detectar tráfico fraudulento y evitar que su publicidad aparezca junto a contenido que dañe su marca. Según la autoridad, Meta controlaba cerca del 60% de la publicidad en redes sociales en Francia, un mercado valorado en unos 4,200 millones de euros el año pasado.",
+  "El caso viene de una queja presentada en 2022 por la empresa francesa Adloox, hoy propiedad de la estadounidense Scope3, tras años de intentar sin éxito acceder a las herramientas de Meta. En 2023 el regulador ya había señalado que el sistema de acceso solo por invitación favorecía a los operadores más grandes; Meta cambió sus criterios en julio de 2023 y admitió a Adloox, pero la investigación concluyó que aun así hubo abuso de posición dominante.",
+  "La vicepresidenta de la autoridad, Anne Wachsmann Guigon, dijo que la multa refleja el carácter deliberado de unas prácticas que se mantuvieron durante casi seis años. Meta respondió que está decepcionada con la decisión y que considerará todas sus opciones una vez que la reciba formalmente, así que todavía podría impugnarla.",
+  "La sanción se suma a la presión regulatoria que Meta enfrenta en Europa: la semana pasada perdió una batalla judicial contra el regulador de protección de datos de la Unión Europea y el regulador de competencia británico anunció una nueva investigación, de acuerdo con Reuters."
+ ],
+ "facts": [
+  "Multa de 275 millones de euros (unos 295 millones de dólares) impuesta hoy 15 de diciembre por la Autoridad de la Competencia de Francia",
+  "Meta controla cerca del 60% de la publicidad en redes sociales en Francia, un mercado de unos 4,200 millones de euros",
+  "El caso nació de la queja de Adloox en 2022; las prácticas duraron casi seis años, según el regulador",
+  "Meta dijo estar decepcionada y que considerará todas sus opciones, incluida una posible impugnación"
+ ],
+ "image": "assets/noticias/meta-multa-275-millones-euros-francia-publicidad-15-diciembre.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.reuters.com/legal/litigation/french-competition-watchdog-fines-meta-275-million-abusing-position-online-ad-2026-12-15/",
+ "sourceName": "Reuters"
+},
+{
  "id": "fortnite-skins-salen-tienda-16-diciembre-tmnt",
  "title": "Fortnite: las Tortugas Ninja y 31 skins salen de la tienda mañana",
  "category": "Videojuegos",
