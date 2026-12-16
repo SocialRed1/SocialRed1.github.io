@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:53:51.200925Z",
+  "generated_at": "2026-12-16T06:13:03.217218Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,90 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "_4EWVjyiU9g",
+      "title": "Brendan Eich: creó JavaScript en 10 días y cambió la web para siempre",
+      "date": "2026-12-16T01:13:20Z",
+      "url": "https://www.youtube.com/shorts/_4EWVjyiU9g",
+      "thumbnail": "https://i4.ytimg.com/vi/_4EWVjyiU9g/hqdefault.jpg"
+    },
+    {
+      "id": "7wVU7scFNlQ",
+      "title": "Python en 1 minuto: funciones",
+      "date": "2026-12-15T16:13:21Z",
+      "url": "https://www.youtube.com/shorts/7wVU7scFNlQ",
+      "thumbnail": "https://i4.ytimg.com/vi/7wVU7scFNlQ/hqdefault.jpg"
+    },
+    {
+      "id": "ODhkhaidHtQ",
+      "title": "🚀 Aprende WORD desde CERO | Cap. 10: PROYECTO FINAL, Crea un Documento Profesional Completo",
+      "date": "2026-12-15T14:25:28Z",
+      "url": "https://www.youtube.com/watch?v=ODhkhaidHtQ",
+      "thumbnail": "https://i4.ytimg.com/vi/ODhkhaidHtQ/hqdefault.jpg"
+    },
+    {
+      "id": "lGyAnP4vZLo",
+      "title": "🎨 Aprende WORD desde CERO | Cap. 9: Diseño de Página, Márgenes, Columnas y Portadas",
+      "date": "2026-12-15T14:23:03Z",
+      "url": "https://www.youtube.com/watch?v=lGyAnP4vZLo",
+      "thumbnail": "https://i1.ytimg.com/vi/lGyAnP4vZLo/hqdefault.jpg"
+    },
+    {
+      "id": "doqcmbWWIC0",
+      "title": "📚 Aprende WORD desde CERO | Cap. 8: Insertar Notas al Pie, Citas y Bibliografía",
+      "date": "2026-12-15T14:21:19Z",
+      "url": "https://www.youtube.com/watch?v=doqcmbWWIC0",
+      "thumbnail": "https://i1.ytimg.com/vi/doqcmbWWIC0/hqdefault.jpg"
+    },
+    {
+      "id": "UaZBoUGmw6M",
+      "title": "🔍 Aprende WORD desde CERO | Cap. 7: Revisar Ortografía, Agregar Comentarios y Control de Cambios",
+      "date": "2026-12-15T14:19:14Z",
+      "url": "https://www.youtube.com/watch?v=UaZBoUGmw6M",
+      "thumbnail": "https://i2.ytimg.com/vi/UaZBoUGmw6M/hqdefault.jpg"
+    },
+    {
+      "id": "Wy767xdyDAI",
+      "title": "📄 Aprende WORD desde CERO | Cap. 6: Encabezados, Pies de Página y Numeración de Páginas",
+      "date": "2026-12-15T14:14:54Z",
+      "url": "https://www.youtube.com/watch?v=Wy767xdyDAI",
+      "thumbnail": "https://i4.ytimg.com/vi/Wy767xdyDAI/hqdefault.jpg"
+    },
+    {
+      "id": "l4iNHUsEtlE",
+      "title": "🖼️ Aprende WORD desde CERO | Cap. 5: Insertar Imágenes, Formas y Crear Tablas",
+      "date": "2026-12-15T14:12:49Z",
+      "url": "https://www.youtube.com/watch?v=l4iNHUsEtlE",
+      "thumbnail": "https://i1.ytimg.com/vi/l4iNHUsEtlE/hqdefault.jpg"
+    },
+    {
+      "id": "XPyuHeDxkfI",
+      "title": "📑 Aprende WORD desde CERO | Cap. 4: Estilos, Títulos y Tabla de Contenido Automática",
+      "date": "2026-12-15T14:09:03Z",
+      "url": "https://www.youtube.com/watch?v=XPyuHeDxkfI",
+      "thumbnail": "https://i1.ytimg.com/vi/XPyuHeDxkfI/hqdefault.jpg"
+    },
+    {
+      "id": "8AVOoaUpGR8",
+      "title": "📝 Aprende WORD desde CERO | Cap. 3: Párrafos, Alineación, Interlineado y Listas",
+      "date": "2026-12-15T13:55:14Z",
+      "url": "https://www.youtube.com/watch?v=8AVOoaUpGR8",
+      "thumbnail": "https://i1.ytimg.com/vi/8AVOoaUpGR8/hqdefault.jpg"
+    },
+    {
+      "id": "9RNVgTuJ2Eo",
+      "title": "✍️ Aprende WORD desde CERO | Cap. 2: Formato de Texto, Fuentes, Tamaños y Colores",
+      "date": "2026-12-15T13:49:24Z",
+      "url": "https://www.youtube.com/watch?v=9RNVgTuJ2Eo",
+      "thumbnail": "https://i2.ytimg.com/vi/9RNVgTuJ2Eo/hqdefault.jpg"
+    },
+    {
+      "id": "YvhqVS5NwIU",
+      "title": "📘 Aprende WORD desde CERO | Cap. 1: Conoce Microsoft Word y Crea tu Primer Documento",
+      "date": "2026-12-15T13:44:51Z",
+      "url": "https://www.youtube.com/watch?v=YvhqVS5NwIU",
+      "thumbnail": "https://i2.ytimg.com/vi/YvhqVS5NwIU/hqdefault.jpg"
+    },
     {
       "id": "C1rQ1kGtjXo",
       "title": "Radia Perlman: la mujer que salvó internet en UNA noche 🌐🌳",
@@ -622,97 +706,13 @@
       "date": "2026-11-22T20:28:34Z",
       "url": "https://www.youtube.com/shorts/3qi9-pUxdPI",
       "thumbnail": "https://i4.ytimg.com/vi/3qi9-pUxdPI/hqdefault.jpg"
-    },
-    {
-      "id": "ypVAH3xdVZ8",
-      "title": "El teléfono de OpenAI: qué es verdad y qué es rumor 📱",
-      "date": "2026-11-22T16:03:31Z",
-      "url": "https://www.youtube.com/shorts/ypVAH3xdVZ8",
-      "thumbnail": "https://i2.ytimg.com/vi/ypVAH3xdVZ8/hqdefault.jpg"
-    },
-    {
-      "id": "WmGY5fZcF1E",
-      "title": "El gadget de IA sin pantalla que llega el 8 de diciembre 👀",
-      "date": "2026-11-22T01:01:39Z",
-      "url": "https://www.youtube.com/shorts/WmGY5fZcF1E",
-      "thumbnail": "https://i4.ytimg.com/vi/WmGY5fZcF1E/hqdefault.jpg"
-    },
-    {
-      "id": "fv32g7QVTnA",
-      "title": "Una supercomputadora de IA que cabe en tu escritorio 🤖",
-      "date": "2026-11-21T20:30:31Z",
-      "url": "https://www.youtube.com/shorts/fv32g7QVTnA",
-      "thumbnail": "https://i3.ytimg.com/vi/fv32g7QVTnA/hqdefault.jpg"
-    },
-    {
-      "id": "G7jV7rGVbqQ",
-      "title": "En GTA VI la policía te recuerda: así escapas del Heat 🚔",
-      "date": "2026-11-21T16:02:27Z",
-      "url": "https://www.youtube.com/shorts/G7jV7rGVbqQ",
-      "thumbnail": "https://i4.ytimg.com/vi/G7jV7rGVbqQ/hqdefault.jpg"
-    },
-    {
-      "id": "TYgCkjBvoKY",
-      "title": "Lucía y Jason: la pareja que cambia GTA para siempre 💥",
-      "date": "2026-11-21T00:59:07Z",
-      "url": "https://www.youtube.com/shorts/TYgCkjBvoKY",
-      "thumbnail": "https://i1.ytimg.com/vi/TYgCkjBvoKY/hqdefault.jpg"
-    },
-    {
-      "id": "-7XG_kMq4Ho",
-      "title": "El tráiler de GTA VI se filtró… y aun así rompió un récord Guinness 👀",
-      "date": "2026-11-20T20:28:23Z",
-      "url": "https://www.youtube.com/shorts/-7XG_kMq4Ho",
-      "thumbnail": "https://i2.ytimg.com/vi/-7XG_kMq4Ho/hqdefault.jpg"
-    },
-    {
-      "id": "ulRVZm-xo24",
-      "title": "El mapa de GTA VI es un estado entero: 6 regiones de Leonida 🗺️",
-      "date": "2026-11-20T16:02:32Z",
-      "url": "https://www.youtube.com/shorts/ulRVZm-xo24",
-      "thumbnail": "https://i2.ytimg.com/vi/ulRVZm-xo24/hqdefault.jpg"
-    },
-    {
-      "id": "_g4q5atrwhU",
-      "title": "Tus primeras horas en GTA VI: qué hacer y qué NO hacer 🚨",
-      "date": "2026-11-20T01:20:49Z",
-      "url": "https://www.youtube.com/shorts/_g4q5atrwhU",
-      "thumbnail": "https://i4.ytimg.com/vi/_g4q5atrwhU/hqdefault.jpg"
-    },
-    {
-      "id": "iCw_qKGYWy4",
-      "title": "¿Sabías que una canción de 1986 rompió Spotify por GTA VI? 🎵",
-      "date": "2026-11-19T23:27:34Z",
-      "url": "https://www.youtube.com/shorts/iCw_qKGYWy4",
-      "thumbnail": "https://i2.ytimg.com/vi/iCw_qKGYWy4/hqdefault.jpg"
-    },
-    {
-      "id": "SGaQdHRcTSg",
-      "title": "📌 Cómo ELIMINAR una PÁGINA de FACEBOOK desde CERO | Guía Completa.",
-      "date": "2026-11-19T19:26:55Z",
-      "url": "https://www.youtube.com/watch?v=SGaQdHRcTSg",
-      "thumbnail": "https://i4.ytimg.com/vi/SGaQdHRcTSg/hqdefault.jpg"
-    },
-    {
-      "id": "5PGjkosXFM0",
-      "title": "¡YA ESTÁ AQUÍ! GTA VI abre Vice City hoy 🎮",
-      "date": "2026-11-19T16:19:52Z",
-      "url": "https://www.youtube.com/shorts/5PGjkosXFM0",
-      "thumbnail": "https://i2.ytimg.com/vi/5PGjkosXFM0/hqdefault.jpg"
-    },
-    {
-      "id": "V15wNq-T7bc",
-      "title": "¡No juegues mañana sin hacer esto! GTA VI: 3 cosas para esta noche 🛡️",
-      "date": "2026-11-19T01:03:36Z",
-      "url": "https://www.youtube.com/shorts/V15wNq-T7bc",
-      "thumbnail": "https://i3.ytimg.com/vi/V15wNq-T7bc/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 573,
-    "views": 108016,
-    "videos": 185,
-    "fetched_at": "2026-12-15T12:53:51.788148Z",
+    "subscribers": 577,
+    "views": 108673,
+    "videos": 197,
+    "fetched_at": "2026-12-16T06:13:03.834666Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
