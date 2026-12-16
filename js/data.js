@@ -227,7 +227,7 @@ SR.ITEMS = {
     { id: 'logitech-g305-lightspeed', name: 'Mouse Logitech G305 LIGHTSPEED', tagline: 'Inalámbrico gamer por menos de $30', desc: 'Mouse gamer inalámbrico con sensor HERO 12K, 250 horas de batería con una sola pila AA y 6 botones programables.', price: 26.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07CMS5Q6P?tag=socialred01-20', image: 'assets/compras/logitech-g305-lightspeed.jpg', hue: 160, icon: 'game', tags: ['logitech', 'mouse', 'gaming'], rating: 4.6 },
     { id: 'razer-blackshark-v2-pro-blanco', name: 'Audífonos Razer BlackShark V2 Pro (blancos)', tagline: 'Sonido pro con 70 horas de batería', desc: 'Audífonos gamer inalámbricos con micrófono HyperClear, drivers de 50 mm y hasta 70 horas de batería.', price: 99.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0BY1HQBSX?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-pro-blanco.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
     { id: 'hyperx-cloud-iii-negro-rojo', name: 'Audífonos HyperX Cloud III (negro/rojo)', tagline: 'Comodidad legendaria por menos de $60', desc: 'Audífonos gamer con cable, drivers de 53 mm, audio espacial DTS y almohadillas de espuma viscoelástica.', price: 57.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0C3BV19Q3?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-iii-negro-rojo.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming'], rating: 4.3 },
-    { id: 'sony-wh-ch720n-negro', name: 'Audífonos Sony WH-CH720N (negro)', tagline: 'Cancelación de ruido por menos de $135', desc: 'Audífonos inalámbricos de Sony con cancelación de ruido, sonido claro y hasta 35 horas de batería.', price: 131.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BTDX26B2?tag=socialred01-20', image: 'assets/compras/sony-wh-ch720n-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
+    { id: 'sony-wh-ch720n-negro', name: 'Audífonos Sony WH-CH720N (negro)', tagline: 'Cancelación de ruido por menos de $80', desc: 'Audífonos inalámbricos de Sony con cancelación de ruido, sonido claro y hasta 35 horas de batería.', price: 78.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BTDX26B2?tag=socialred01-20', image: 'assets/compras/sony-wh-ch720n-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
   // 25 nov 2026: +2 productos (Apple AirPods Pro 2 USB-C $249.00,
   // ASIN B0CHWRXH8B, verificado HOY con pricehistory.app: página
   // rastreada 25 nov 14:11 UTC, InStock; sin rating: el 9.4/10 del
@@ -756,7 +756,31 @@ SR.ITEMS = {
     { id: 'sony-wh-1000xm6-negro', name: 'Audífonos Sony WH-1000XM6 (negro)', tagline: 'El mejor silencio, en mínimo histórico', desc: 'Audífonos premium de Sony con cancelación de ruido adaptativa, 12 micrófonos, audio de alta resolución y hasta 30 horas de batería.', price: 338.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0F3PQHWTZ?tag=socialred01-20', image: 'assets/compras/sony-wh-1000xm6-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido'] },
     { id: '8bitdo-ultimate-2-morado', name: 'Control 8BitDo Ultimate 2 Wireless (morado)', tagline: 'Joysticks TMR sin drift, con base', desc: 'Control inalámbrico para PC y Android con joysticks TMR anti-drift, polling de 1000 Hz, gatillos intercambiables y base de carga incluida.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DRCV3SPH?tag=socialred01-20', image: 'assets/compras/8bitdo-ultimate-2-morado.jpg', hue: 275, icon: 'game', tags: ['8bitdo', 'control', 'gaming', 'pc'] },
     { id: 'jbl-charge-6-blanca', name: 'Bocina JBL Charge 6 (blanca)', tagline: '28 horas y a prueba de agua', desc: 'Bocina Bluetooth portátil con sonido JBL Pro, hasta 28 horas de batería, resistencia IP68 al agua y función de powerbank para cargar tu celular.', price: 139.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0DPKYBDDJ?tag=socialred01-20', image: 'assets/compras/jbl-charge-6-blanca.jpg', hue: 24, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth', 'audio'] },
-    { id: 'steelseries-arctis-nova-7-negro', name: 'Audífonos SteelSeries Arctis Nova 7 (negro)', tagline: 'Juego y celular a la vez', desc: 'Audífonos gaming inalámbricos multiplataforma con doble conexión 2.4 GHz y Bluetooth simultánea, audio espacial 360° y hasta 38 horas de batería.', price: 159.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B15QM5LL?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-7-negro.jpg', hue: 220, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming', 'inalambricos'] }
+    { id: 'steelseries-arctis-nova-7-negro', name: 'Audífonos SteelSeries Arctis Nova 7 (negro)', tagline: 'Juego y celular a la vez', desc: 'Audífonos gaming inalámbricos multiplataforma con doble conexión 2.4 GHz y Bluetooth simultánea, audio espacial 360° y hasta 38 horas de batería.', price: 159.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B15QM5LL?tag=socialred01-20', image: 'assets/compras/steelseries-arctis-nova-7-negro.jpg', hue: 220, icon: 'game', tags: ['steelseries', 'audifonos', 'gaming', 'inalambricos'] },
+  // 16 dic 2026: +2 productos (Audífonos Logitech G432 negro
+  // $39.88, ASIN B07MRMHML9, verificados HOY con smartvaluelab.co:
+  // lectura 16 dic 5:02 AM UTC, InStock; corroborado por
+  // headsetatlas $39.88 al 15 dic y pickoryx $39.88 el 14 dic.
+  // Sin rating: smartvaluelab muestra 4.2 en el encabezado y 4.3
+  // en el texto. Router TP-Link Archer AX73 AX5400 $99.99, ASIN
+  // B08TH4D3QV, verificado HOY con smartvaluelab.co: lectura
+  // 16 dic 5:02 AM UTC, InStock, rating 4.5 real (8,821 reseñas);
+  // corroborado por technobezz $99.99 el 8 dic). Imágenes
+  // locales: fotos oficiales de Amazon (m.media-amazon.com).
+  // Quedaron FUERA hoy: Apple AirTag 2 4-pack $79 (sin lectura de
+  // rastreador de HOY: pickoryx y basketprice son del 15 dic;
+  // 9to5Toys lo cita hoy pero es medio, no rastreador), Anker 737
+  // (conflicto $93.49 hoy frente a $109.99 no disponible en
+  // pickoryx el 15 dic) y Elgato Key Light (sin precio único hoy:
+  // $149.99-$155.99 según la fuente). MANTENIMIENTO: Sony
+  // WH-CH720N negro $131.00 -> $78.00 (savlume HOY 16 dic
+  // 4:05 AM EST, vendido por Amazon.com, oferta hasta el 21 dic;
+  // corroborado por idevice, revisado hoy 16 dic; publicado hace
+  // más de 7 días). Sin cambio: Switch 2 $499.00 (ntprices hoy).
+  // Viper V3 Pro negro sigue en conflicto ($99 el 15-16 dic sin
+  // color confirmado frente a $119.99 publicados); se mantiene.
+    { id: 'logitech-g432-negro', name: 'Audífonos Logitech G432 (negro)', tagline: 'Sonido 7.1 por menos de $40', desc: 'Audífonos gamer con cable, drivers de 50 mm, sonido envolvente DTS Headphone:X 2.0 por USB y micrófono abatible que se silencia al subirlo.', price: 39.88, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07MRMHML9?tag=socialred01-20', image: 'assets/compras/logitech-g432-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming'] },
+    { id: 'tp-link-archer-ax73', name: 'Router TP-Link Archer AX73 WiFi 6', tagline: 'WiFi 6 rápido para toda la casa', desc: 'Router WiFi 6 AX5400 de doble banda con seis antenas, canales de 160 MHz y HomeShield, ideal para gaming, streaming 4K y casas grandes.', price: 99.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B08TH4D3QV?tag=socialred01-20', image: 'assets/compras/tp-link-archer-ax73.jpg', hue: 160, icon: 'globe', tags: ['tp-link', 'router', 'wifi-6', 'hogar'], rating: 4.5 }
   ]
 };
 
