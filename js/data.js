@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-ctrl-shift-esc-administrador-tareas-consejo-dia-10",
+ "title": "Consejo de Windows #10: Ctrl + Shift + Esc, el Administrador de tareas directo, sin rodeos",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-16T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Décimo consejo diario de Windows: pulsa Ctrl + Shift + Esc y el Administrador de tareas se abre de inmediato, sin pasar por la pantalla de Ctrl+Alt+Supr.",
+ "lead": "💡 ¡Consejo de Windows #10! ¿Un programa congelado? Con Ctrl + Shift + Esc abres el Administrador de tareas directo, sin la pantalla azul.",
+ "body": [
+  "Cuando un programa se congela en Windows, casi todos hacen el camino largo: Ctrl+Alt+Supr, esperar la pantalla azul y luego elegir el Administrador de tareas. Hay un atajo directo que casi nadie conoce.",
+  "Pulsa Ctrl + Shift + Esc y el Administrador de tareas aparece al instante, encima de todo, incluso si el programa congelado ocupa la pantalla.",
+  "Ahí puedes ver qué aplicación está consumiendo más procesador o memoria, ordenando por la columna que quieras, y cerrar la culpable con «Finalizar tarea» sin reiniciar la computadora.",
+  "Solo ten cuidado de cerrar programas que reconozcas: terminar procesos del sistema puede reiniciar el escritorio o cerrar tu sesión. Para el programa trabado de siempre, este atajo te ahorra el reinicio."
+ ],
+ "facts": [
+  "Ctrl + Shift + Esc abre el Administrador de tareas de inmediato, sin pasar por la pantalla de Ctrl+Alt+Supr",
+  "Funciona en Windows 10 y Windows 11",
+  "Desde ahí ves qué programa consume CPU, memoria o disco y puedes cerrarlo con «Finalizar tarea»",
+  "Cerrar un proceso del sistema puede reiniciar el explorador o cerrar sesión: úsalo con programas que reconozcas, no a ciegas"
+ ],
+ "image": "assets/noticias/windows-ctrl-shift-esc-administrador-tareas-consejo-dia-10.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+ "sourceName": "Microsoft (atajos de teclado en Windows)"
+},
+{
  "id": "transistor-16-diciembre-1947-79-anos-historia",
  "title": "El transistor cumple 79 años: el invento diminuto dentro de todo tu celular",
  "category": "Historia Tech",
