@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "new-york-times-google-acuerdo-ia-contenido",
+ "title": "El New York Times firma con Google: su contenido alimentará la IA de Google",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "chat",
+ "date": "2026-12-16T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El New York Times firmó un acuerdo multianual para que Google use su contenido en productos y servicios de IA; según reportes, incluye resúmenes, extractos y entrenamiento de modelos, con términos económicos no revelados.",
+ "lead": "📰 El New York Times firmó con Google: su contenido alimentará la IA de Google en un acuerdo multianual. El periodismo de calidad ahora se cobra, no se regala.",
+ "body": [
+  "El New York Times y Google firmaron un acuerdo multianual para que el contenido del periódico alimente los productos de inteligencia artificial de Google. Es un giro notable: el medio que demandó a gigantes tecnológicos por usar su trabajo sin permiso ahora vende licencias a quien paga.",
+  "Según reportes, el acuerdo incluye resúmenes en tiempo real, extractos cortos y el uso del texto para entrenar los modelos de Google, aunque las cifras del contrato no se hicieron públicas.",
+  "Es el segundo acuerdo de este tipo del Times, después del firmado con Amazon en 2025, y Google asegura trabajar ya con más de 400 medios en su programa de IA para noticias.",
+  "La lectura es clara: el contenido periodístico de calidad se volvió materia prima valiosa para la IA, y los medios que lo tienen están cobrando por él en lugar de regalarlo."
+ ],
+ "facts": [
+  "Acuerdo de licencia ampliado y multianual anunciado por el New York Times el 15 de diciembre de 2026: Google podrá usar su contenido en productos y servicios de IA",
+  "Según TheWrap, citando a una persona familiarizada con el acuerdo, incluye resúmenes en tiempo real, extractos cortos y uso del texto para entrenar los modelos fundacionales de Google",
+  "Los términos económicos no se revelaron y el detalle del entrenamiento viene de una fuente anónima; el anuncio oficial solo habla de uso en «productos y servicios de IA»",
+  "Es el segundo acuerdo de licencia de IA del Times, tras el de Amazon en mayo de 2025; Google dijo en octubre que ya trabaja con más de 400 medios en su programa News AI"
+ ],
+ "image": "assets/noticias/new-york-times-google-acuerdo-ia-contenido.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
+ "sourceName": "Reuters"
+},
+{
  "id": "ofertas-compras-tech-16-diciembre",
  "title": "Ofertas tech del 16 de diciembre: audífonos Logitech G432 a $39.88 y router TP-Link Archer AX73 a $99.99",
  "category": "Compras",
