@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "reino-unido-meta-whatsapp-ia-rivales-cma",
+ "title": "Reino Unido ordena a Meta no expulsar a las IA rivales de WhatsApp",
+ "category": "Tecnología y vida diaria",
+ "hue": 145,
+ "icon": "news",
+ "date": "2026-12-15T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El regulador británico ordenó a Meta permitir que asistentes de IA de terceros sigan enviando mensajes a usuarios de WhatsApp con números del Reino Unido (+44) mientras investiga si Meta favorece a su propio agente.",
+ "lead": "💬 Reino Unido le puso un alto a Meta: no puede expulsar a las IA rivales de WhatsApp mientras investiga si favorece a la suya. ¿Tú elegirías qué IA vive en tu WhatsApp?",
+ "body": [
+  "El regulador de competencia del Reino Unido, la CMA, ordenó a Meta permitir que asistentes y agentes de IA de terceros sigan enviando mensajes a usuarios de WhatsApp con números británicos (+44), en términos no peores que los que tenía cualquier otro negocio en la plataforma el 8 de diciembre. La orden interina se emitió el 14 de diciembre de 2026.",
+  "Meta tiene cinco días laborables para cambiar sus términos y, mientras tanto, no puede aplicar la restricción a esos mensajes. La medida puede durar hasta tres años mientras continúa la investigación abierta el 9 de diciembre sobre si Meta favorece a su propio agente de IA excluyendo a los rivales de WhatsApp.",
+  "La preocupación del regulador es la elección del consumidor: si la única IA disponible dentro de WhatsApp es la de Meta, los usuarios británicos pierden opciones justo cuando estos agentes empiezan a llegar al mercado. Por eso actuó de urgencia, antes de que los rivales fueran expulsados.",
+  "Y el matiz honesto: es una medida temporal de protección, no un fallo de que Meta rompió la ley; aplica a números británicos (+44), no a todo el mundo, y no garantiza acceso a todas las funciones de WhatsApp. La investigación sigue y el resultado final podría ser distinto. ¿Tú elegirías qué IA vive en tu WhatsApp?"
+ ],
+ "facts": [
+  "La CMA del Reino Unido emitió una orden interina el 14 de diciembre de 2026: Meta debe permitir que asistentes y agentes de IA de terceros envíen mensajes a usuarios de WhatsApp con números británicos (+44)",
+  "Los términos no pueden ser peores que los de cualquier otro negocio en la plataforma el 8 de diciembre; Meta tiene cinco días laborables para cambiar sus términos y no puede aplicar la restricción mientras tanto",
+  "La medida puede durar hasta tres años mientras dura la investigación abierta el 9 de diciembre sobre si Meta favorece a su propio agente excluyendo rivales",
+  "Matiz honesto: es una medida temporal de protección, no un fallo de que Meta rompió la ley; aplica solo a números británicos y no garantiza acceso a todas las funciones de WhatsApp"
+ ],
+ "image": "assets/noticias/reino-unido-meta-whatsapp-ia-rivales-cma.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/",
+ "sourceName": "CMA del Reino Unido (orden interina, 14 dic 2026) vía TechRepublic / TechCrunch"
+},
+{
  "id": "fortnite-david-beckham-vuelve-tienda-15-diciembre",
  "title": "David Beckham volvió a la tienda de Fortnite tras casi cinco meses fuera",
  "category": "Videojuegos",
