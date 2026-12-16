@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "motorola-plegable-ancho-6-enero-ces-2027",
+ "title": "Motorola confirma su plegable «ancho» para el 6 de enero: rival directo del iPhone Duo",
+ "category": "Celulares",
+ "hue": 28,
+ "icon": "phone",
+ "date": "2026-12-16T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Motorola presentará el 6 de enero de 2027 en el CES un plegable de formato ancho, rival directo del iPhone Duo. La fecha y el formato están confirmados; el nombre y las especificaciones son filtraciones sin confirmar.",
+ "lead": "📱 Motorola ya tiene fecha: el 6 de enero presenta su plegable «ancho», rival directo del iPhone Duo. Te contamos qué está confirmado y qué es solo filtración.",
+ "body": [
+  "Motorola ya puso fecha a su próximo plegable: el 6 de enero de 2027, en pleno CES de Las Vegas, presentará un teléfono que se dobla «a lo ancho», un formato distinto al Razr tipo concha que la marca ha vendido por años. El teaser oficial promete «una forma completamente nueva de doblarse».",
+  "Las imágenes filtradas lo comparan directamente con el iPhone Duo y muestran un equipo más compacto en ambas pantallas, lo que sugiere que Motorola busca un plegable más cómodo de bolsillo y de una mano.",
+  "Según las filtraciones —todavía sin confirmar— llevaría pantalla interna cercana a 6.92 pulgadas, externa de 4.97, batería de 5,000 mAh y doble cámara trasera de 50 megapíxeles; ni siquiera el nombre comercial está confirmado.",
+  "El 6 de enero saldremos de dudas. Lo que ya es un hecho es que el formato ancho tendrá competencia directa en 2027, y eso suele significar mejores precios para todos."
+ ],
+ "facts": [
+  "Confirmado: presentación el 6 de enero de 2027 en el CES / Lenovo Tech World en Las Vegas",
+  "Confirmado: formato plegable «ancho», distinto al Razr tipo concha",
+  "Sin confirmar (filtración): nombre Razr Flex 27, pantallas de 6.92\" y 4.97\", batería de 5,000 mAh y doble cámara de 50 MP",
+  "El precio que circula es especulación; Motorola no lo ha anunciado"
+ ],
+ "image": "assets/noticias/motorola-plegable-ancho-6-enero-ces-2027.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.gsmarena.com/motorola_razr_flex_27_set_for_ces_2027_debut_new_leaked_images_compare_it_with_iphone_duo-news-75912.php",
+ "sourceName": "GSMArena"
+},
+{
  "id": "fortnite-angry-birds-egg-wars-hoy-16-diciembre",
  "title": "Angry Birds llega hoy a Fortnite: Egg Wars pone a 4 equipos a defender sus huevos",
  "category": "Videojuegos",
