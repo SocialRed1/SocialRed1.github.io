@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "transistor-16-diciembre-1947-79-anos-historia",
+ "title": "El transistor cumple 79 años: el invento diminuto dentro de todo tu celular",
+ "category": "Historia Tech",
+ "hue": 35,
+ "icon": "cpu",
+ "date": "2026-12-16T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 16 de diciembre de 1947, en Bell Labs, John Bardeen y Walter Brattain hicieron funcionar el primer transistor. Hoy miles de millones viven dentro de tu celular.",
+ "lead": "🔌 Hoy hace 79 años nació el transistor: dos contactos de oro sobre germanio que terminaron dentro de tu celular, tu consola y tu PC, miles de millones de veces.",
+ "body": [
+  "Hoy hace 79 años, el 16 de diciembre de 1947, dos físicos de Bell Labs lograron algo que parecía imposible: amplificar una señal eléctrica sin tubos de vacío. John Bardeen y Walter Brattain presionaron dos contactos de oro, separados por una fracción de milímetro, sobre una lámina de germanio, y la señal salió hasta cien veces más fuerte. Había nacido el transistor.",
+  "Una semana después lo mostraron a la dirección del laboratorio y en junio de 1948 se anunció al mundo. William Shockley, jefe del grupo, diseñó luego el transistor de unión, más robusto y fabricable, y los tres compartieron el Nobel de Física de 1956.",
+  "El transistor reemplazó a los tubos de vacío, que eran grandes, calientes y frágiles, y permitió que la electrónica se hiciera pequeña, barata y confiable. Sin él no hay radio de bolsillo, ni computadora personal, ni celular.",
+  "Hoy un solo chip lleva miles de millones de transistores microscópicos. Cada foto que tomas, cada mensaje y cada partida pasan por descendientes de aquel pedacito de germanio con dos contactos de oro."
+ ],
+ "facts": [
+  "16 de diciembre de 1947: primer funcionamiento en Bell Labs (Murray Hill, Nueva Jersey), por John Bardeen y Walter Brattain; señal amplificada hasta unas 100 veces",
+  "23 de diciembre de 1947: demostración interna ante la dirección de Bell Labs; anuncio público el 30 de junio de 1948",
+  "William Shockley dirigía el grupo y después diseñó el transistor de unión; los tres compartieron el Nobel de Física de 1956",
+  "Fue trabajo de equipo, no de una sola persona en un día; la versión práctica llegó con desarrollos posteriores"
+ ],
+ "image": "assets/noticias/transistor-16-diciembre-1947-79-anos-historia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://computerhistory.org/press-releases/lsi-60th-anniversary-of-transistor/",
+ "sourceName": "Computer History Museum / Linda Hall Library"
+},
+{
  "id": "fortnite-mobile-test-cup-hoy-16-diciembre",
  "title": "Fortnite pone a prueba a los móviles hoy: Mobile Test Cup en Solo Recarga, sin premios",
  "category": "Videojuegos",
