@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-barra-espaciadora-cursor-trackpad-consejo-dia-9",
+ "title": "Consejo de Apple #9: mueve el cursor como un trackpad con la barra espaciadora",
+ "category": "Apple",
+ "hue": 220,
+ "icon": "phone",
+ "date": "2026-12-15T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Al escribir en tu iPhone, mantén presionada la barra espaciadora y desliza el dedo: el teclado se convierte en un trackpad y el cursor se mueve por el texto con precisión.",
+ "lead": "💡 ¿Peleas para poner el cursor justo donde quieres en tu iPhone? Mantén presionada la barra espaciadora y el teclado se vuelve trackpad. Te enseñamos cómo.",
+ "body": [
+  "Cómo funciona: mientras escribes en tu iPhone, mantén presionada la barra espaciadora del teclado y desliza el dedo sin soltar. El teclado se convierte en un trackpad y el cursor se mueve por el texto con precisión, sin pelear con el dedo tapando las letras.",
+  "Cuando llegues justo al punto que querías corregir, suelta el dedo y sigues escribiendo exactamente ahí. Es ideal para arreglar una letra en medio de un mensaje largo sin borrar media frase.",
+  "Pruébalo en cualquier app donde uses el teclado de Apple: Mensajes, Notas, WhatsApp o tu correo. Una vez que lo dominas, corregir texto se vuelve rapidísimo.",
+  "El matiz honesto: funciona en el teclado de Apple; con teclados de terceros puede variar. Y en modelos antiguos sin 3D Touch se activa igual, manteniendo presionada la barra espaciadora."
+ ],
+ "facts": [
+  "Mantén presionada la barra espaciadora y desliza el dedo: el teclado del iPhone se convierte en trackpad",
+  "El cursor se mueve por el texto con precisión, sin que el dedo tape las letras",
+  "Al soltar, sigues escribiendo justo donde quedó el cursor",
+  "Funciona en el teclado de Apple; con teclados de terceros puede variar"
+ ],
+ "image": "assets/noticias/apple-barra-espaciadora-cursor-trackpad-consejo-dia-9.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/guide/iphone/iph3c50f96e/ios",
+ "sourceName": "Apple Support"
+},
+{
  "id": "kling-45-preview-video-45-segundos-dialogo",
  "title": "Kling 4.5: video con IA de 45 segundos, con diálogo y música, de una sola vez",
  "category": "Inteligencia artificial",
