@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "galileo-app-ordenar-chats-ia-chatgpt-claude-gemini",
+ "title": "Galileo: todos tus chats de ChatGPT, Claude, Gemini y Copilot ordenados en un solo lugar",
+ "category": "Apps y Herramientas",
+ "hue": 260,
+ "icon": "chat",
+ "date": "2026-12-16T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Joe Belfiore, exdirectivo de Microsoft, y su hijo Alexander lanzaron Galileo en beta experimental: importa tus historiales de ChatGPT, Claude, Gemini y Copilot y los ordena por temas en páginas de conocimiento editables.",
+ "lead": "🧰 ¿Tus chats de IA viven regados entre ChatGPT, Claude y Gemini? Galileo los junta y ordena en un solo lugar. Te contamos cómo funciona y su letra pequeña.",
+ "body": [
+  "Si usas varias IA, tus conversaciones viven regadas: unas en ChatGPT, otras en Claude, otras en Gemini. Galileo, la nueva app de Joe Belfiore —exdirectivo de Microsoft— y su hijo Alexander, quiere juntarlas todas en un solo lugar ordenado por temas.",
+  "La app, en beta experimental con registro abierto desde el 15 de diciembre para Windows y Mac, con compañeras en iOS y Android, importa tus historiales de ChatGPT, Claude, Gemini y Copilot y los convierte en «páginas de conocimiento» editables, como una wiki personal de todo lo que has preguntado. Para seguir chateando usa modelos de Claude.",
+  "El proyecto se construyó en menos de un año programando con ayuda de IA, y sus creadores lo llaman un «proyecto de ciencia»: la cuota gratuita dura unas semanas y después necesitarás tu propia clave API si lo usas mucho.",
+  "Ojo con la letra pequeña: la importación es manual, sin sincronización continua, y no hay cifrado de extremo a extremo. Aun así, para quien vive entre asistentes, es una idea que hacía falta."
+ ],
+ "facts": [
+  "Galileo, de Joe Belfiore (exdirectivo de Microsoft) y su hijo Alexander, abrió el registro de su beta experimental el 15 de diciembre de 2026 para Windows y Mac, con apps compañeras en iOS y Android",
+  "Importa historiales de ChatGPT, Claude, Gemini y Copilot, los organiza por temas y genera «páginas de conocimiento» editables; para chatear usa modelos de Anthropic (Claude)",
+  "Se construyó en menos de un año con ayuda de Claude Code y Codex; la cuota gratuita de IA dura unas 2-3 semanas y luego los usuarios intensivos necesitan su propia clave API",
+  "Letra pequeña: importación manual sin sincronización continua (exportar de ChatGPT puede tardar días) y sin cifrado de extremo a extremo: el texto pasa por servidores de ScooberLabs hacia Claude"
+ ],
+ "image": "assets/noticias/galileo-app-ordenar-chats-ia-chatgpt-claude-gemini.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://mezha.net/eng/news/mezha-9edcb407240201e9bcd3ae6a_joe_belfiore-s_ai/",
+ "sourceName": "Mezha (reportando a The Verge) / AI in Context"
+},
+{
  "id": "cuatro-estados-demandan-gigantes-ia-frenar-modelos",
  "title": "Cuatro estados demandan a los gigantes de la IA y piden frenar los modelos de alto riesgo",
  "category": "Inteligencia Artificial",
