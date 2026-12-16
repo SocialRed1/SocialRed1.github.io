@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "corea-del-sur-ia-gratis-para-todos-modu-ai",
+ "title": "Corea del Sur enciende hoy su IA gratuita para todo el país",
+ "category": "Inteligencia artificial",
+ "hue": 350,
+ "icon": "news",
+ "date": "2026-12-15T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "«IA para Todos» (Modu AI) arrancó hoy a las 10:00 hora coreana: un servicio gratuito respaldado por el gobierno, operado por SK Telecom, KT y Kakao, usable por llamada, mensaje, KakaoTalk o TV sin instalar nada.",
+ "lead": "🇰🇷 Corea del Sur encendió hoy una IA gratuita para todo el país: se usa por llamada, mensaje, KakaoTalk o TV, sin instalar nada. ¿Debería México hacer algo así?",
+ "body": [
+  "Hoy, 15 de diciembre de 2026 a las 10:00 hora coreana, arrancó «IA para Todos» (Modu AI), un servicio gratuito respaldado por el gobierno de Corea del Sur y operado por tres consorcios liderados por SK Telecom, KT y Kakao, según anunció el Ministerio de Ciencia y TIC. La idea es sencilla y potente: que cualquier ciudadano pueda usar inteligencia artificial sin pagar suscripción y sin instalar una app nueva.",
+  "Cada consorcio ofrece su propia versión. SK Telecom tiene A.ll, al que se llega por llamada o mensaje de texto, sin instalar aplicación. KT ofrece Ieum Cube, con agentes especializados en finanzas, educación, bienestar y trámites, accesible también desde la televisión. Y Kakao pone Toktok Baksa dentro de KakaoTalk, la app de mensajería que ya usa casi todo el país.",
+  "Y no solo responde preguntas: hace tareas, da información en tiempo real y ayuda con servicios públicos y beneficios personalizados, como avisar a cada persona de apoyos a los que tiene derecho. Del 15 al 30 de diciembre corre una prueba pública que recogerá opiniones sobre precisión, sesgos y seguridad antes de seguir expandiendo el servicio.",
+  "El matiz honesto: «gratis» para el usuario significa pagado con dinero público. El propio presidente cuestionó que sea gratis para siempre y se discute un modelo de cupones, así que el esquema futuro puede cambiar. Aun así, es un experimento enorme: un país entero con IA de bolsillo pagada por el Estado. ¿Debería México hacer algo así?"
+ ],
+ "facts": [
+  "«IA para Todos» (Modu AI) arrancó el 15 de diciembre de 2026 a las 10:00 hora coreana, respaldado por el gobierno y operado por consorcios de SK Telecom, KT y Kakao",
+  "SK Telecom: A.ll por llamada o mensaje de texto sin instalar app; KT: Ieum Cube con agentes de finanzas, educación, bienestar y trámites, también por TV; Kakao: Toktok Baksa dentro de KakaoTalk",
+  "No solo responde: hace tareas, da información en tiempo real y ayuda con servicios públicos y beneficios personalizados",
+  "Del 15 al 30 de diciembre corre una prueba pública sobre precisión, sesgos y seguridad",
+  "Matiz honesto: «gratis» es pagado con dinero público; se discute un modelo de cupones y el esquema futuro puede cambiar"
+ ],
+ "image": "assets/noticias/corea-del-sur-ia-gratis-para-todos-modu-ai.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://dbr.donga.com/kfocus/view/en/article_no/4162",
+ "sourceName": "Ministerio de Ciencia y TIC de Corea del Sur / Donga Business Review"
+},
+{
  "id": "apple-barra-espaciadora-cursor-trackpad-consejo-dia-9",
  "title": "Consejo de Apple #9: mueve el cursor como un trackpad con la barra espaciadora",
  "category": "Apple",
