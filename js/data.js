@@ -824,6 +824,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-angry-birds-egg-wars-hoy-16-diciembre",
+ "title": "Angry Birds llega hoy a Fortnite: Egg Wars pone a 4 equipos a defender sus huevos",
+ "category": "Videojuegos",
+ "hue": 28,
+ "icon": "game",
+ "date": "2026-12-16T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Hoy 16 de diciembre se estrena en Fortnite Angry Birds: Egg Wars, la primera isla UEFN de la franquicia: 4 equipos de 3 jugadores, resortera en mano, protegiendo sus huevos y destruyendo bases rivales.",
+ "lead": "🐦 ¡Los pájaros más enojados aterrizan en Fortnite! Hoy llega Angry Birds: Egg Wars, una isla nueva donde la resortera manda.",
+ "body": [
+  "Hoy miércoles 16 de diciembre se estrena en Fortnite Angry Birds: Egg Wars, la primera experiencia de la franquicia creada con UEFN (Unreal Editor for Fortnite), desarrollada por Rovio en alianza con Team Unite. El lanzamiento fue anunciado oficialmente por Rovio y confirmado en el tráiler publicado en el canal oficial de Angry Birds, que fijó esta fecha desde principios de diciembre.",
+  "El formato es directo y muy distinto al Battle Royale clásico: cuatro equipos de tres jugadores —12 en total cuando la partida está llena— se enfrentan en islas flotantes. Cada equipo debe proteger sus huevos, destruir las bases de los rivales y resistir los ataques de los cerdos, hasta que solo quede un equipo en pie, según la descripción oficial del tráiler.",
+  "La resortera icónica de Angry Birds es el centro de la acción: los jugadores la usan para lanzar pájaros, cada uno con habilidades únicas, además de reunir recursos, construir estructuras y mejorar su base durante la partida. Rovio no ha publicado todavía la lista completa de pájaros jugables ni el detalle de cada habilidad, así que eso se descubrirá jugando.",
+  "Un dato importante para buscarla: en las fuentes oficiales revisadas no se anunció una hora exacta de apertura ni un código de isla. La forma de encontrarla es abrir Fortnite, entrar al buscador de Descubrir y escribir «Angry Birds: Egg Wars», verificando que la isla sea la de Team Unite, el socio de desarrollo de Rovio.",
+  "Egg Wars llega una semana antes del estreno de The Angry Birds Movie 3, previsto para el 23 de diciembre, y forma parte de una expansión mayor de la franquicia que también incluye experiencias en otras plataformas. Y ojo: mañana 17 de diciembre Fortnite suma además el Festival de invierno y la Isla de Doomsday en Recarga, así que vienen dos días seguidos de novedades fuertes en el juego."
+ ],
+ "facts": [
+  "Angry Birds: Egg Wars se estrena hoy 16 de diciembre en Fortnite, anunciado oficialmente por Rovio",
+  "Es la primera isla UEFN de Angry Birds, creada con Team Unite",
+  "4 equipos de 3 jugadores: protege tus huevos, destruye bases rivales y resiste a los cerdos",
+  "Sin hora ni código oficial anunciados: búscala por nombre en Descubrir dentro de Fortnite"
+ ],
+ "image": "assets/noticias/fortnite-angry-birds-egg-wars-hoy-16-diciembre.jpg",
+ "imageCredit": "Rovio / Angry Birds (tráiler oficial)",
+ "sourceUrl": "https://bleedingcool.com/games/angry-birds-launches-a-plethora-of-new-updates-crossovers/",
+ "sourceName": "Bleeding Cool (con anuncio oficial de Rovio)"
+},
+{
  "id": "corea-del-sur-ia-gratis-para-todos-modu-ai",
  "title": "Corea del Sur enciende hoy su IA gratuita para todo el país",
  "category": "Inteligencia artificial",
