@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-david-beckham-vuelve-tienda-15-diciembre",
+ "title": "David Beckham volvió a la tienda de Fortnite tras casi cinco meses fuera",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "game",
+ "date": "2026-12-15T18:31:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La Serie de Ídolos de David Beckham regresó esta noche a la tienda de Fortnite con el cambio de las 18:00, hora del centro de México: traje por 1,500 paVos, versión propietario del club por 1,500 y lote completo por 2,400.",
+ "lead": "⚽ ¡Beckham está de vuelta en Fortnite! Su set de la Serie de Ídolos regresó esta noche a la tienda tras casi cinco meses fuera. ¿Lo vas a fichar para tu casillero?",
+ "body": [
+  "David Beckham volvió a la tienda de objetos de Fortnite esta noche, martes 15 de diciembre, con el cambio de tienda de las 18:00, hora del centro de México. El regreso se comprobó en la tienda en vivo: su sección aparece entre las destacadas junto a la llegada de The Girl, de REANIMAL, que también entró esta noche.",
+  "No es un estreno, es un regreso muy esperado: el set de Beckham solo había estado una vez en la tienda, del 18 al 27 de julio de 2026, según el historial de tienda de fortnite-api.com. Es decir, llevaba casi cinco meses sin aparecer, y era de los futbolistas que más tiempo llevaban fuera.",
+  "Los precios de esta noche son los mismos de su debut: el traje David Beckham cuesta 1,500 paVos e incluye la mochila Beckham's Number; la versión David Beckham, propietario del club, también cuesta 1,500 paVos; y el lote completo David Beckham Bundle sale en 2,400 paVos, frente a un valor total de 5,000. Por separado también están la mochila Beckham's Number por 400 paVos, el gesto Beckham's Shot por 400, y los picos Meteor Baller y Number Seven Scythe por 800 paVos cada uno.",
+  "El matiz honesto: Epic no ha anunciado hasta cuándo se queda esta vez, así que la fecha de salida no está confirmada; como siempre con la tienda, puede irse en cualquier cambio nocturno. Si lo querías desde julio y se te escapó, esta es tu segunda oportunidad. ¿Jugador o propietario del club, con cuál te quedas?"
+ ],
+ "facts": [
+  "David Beckham volvió a la tienda de Fortnite esta noche, 15 de diciembre, con el cambio de las 18:00, hora del centro de México",
+  "Solo había estado una vez: del 18 al 27 de julio de 2026, según el historial de fortnite-api.com; casi cinco meses fuera",
+  "Precios: traje 1,500 paVos con mochila incluida, propietario del club 1,500, lote completo 2,400 (valor 5,000), gesto 400 y picos 800 cada uno",
+  "Epic no ha anunciado fecha de salida; puede irse en cualquier cambio nocturno de tienda"
+ ],
+ "image": "assets/noticias/fortnite-david-beckham-vuelve-tienda-15-diciembre.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://fortnite3.com/items/shop",
+ "sourceName": "Tienda de Fortnite en vivo (fortnite3.com, datos de fortnite-api.com) e historial de tienda de cuentazone.com"
+},
+{
  "id": "anthropic-tom-brown-accion-20-millones-ninos",
  "title": "Un cofundador de Anthropic regalará una acción a casi 20 millones de niños",
  "category": "Inteligencia artificial",
