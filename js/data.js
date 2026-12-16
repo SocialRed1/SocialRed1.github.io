@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "hostile-harbor-phishing-mfa-microsoft-365-18-segundos",
+ "title": "«Hostile Harbor»: apruebas un aviso MFA y en 18 segundos te roban la cuenta de Microsoft 365",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2026-12-16T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El kit de phishing Hostile Harbor suma más de 2,890 inicios de sesión exitosos en 265 organizaciones. Registra su propio autenticador en 18 segundos, así que cambiar la contraseña no basta. No es una vulnerabilidad de Microsoft: el MFA push/SMS/código se puede retransmitir.",
+ "lead": "🛡️ Apruebas un aviso MFA y en 18 segundos te roban la cuenta de Microsoft 365, sin que cambiar la contraseña baste. Así funciona el kit «Hostile Harbor» y así te defiendes.",
+ "body": [
+  "Un nuevo kit de phishing llamado Hostile Harbor está robando cuentas de Microsoft 365 de una forma especialmente tramposa: no rompe la verificación en dos pasos, la usa a su favor. La víctima inicia sesión en una página falsa idéntica a la real y aprueba el aviso MFA en su teléfono, creyendo que es su propio acceso.",
+  "En ese momento, según Huntress, el kit registra su propio autenticador en la cuenta en cuestión de segundos —18 en el caso más rápido documentado— y obtiene una llave permanente. Por eso cambiar la contraseña después no expulsa al atacante: su autenticador sigue autorizado.",
+  "El análisis cuenta más de 2,890 inicios de sesión exitosos en 265 organizaciones, y eso solo entre clientes de Huntress. La lección no es que el MFA no sirva, sino que el tipo de MFA importa: los códigos y avisos push se pueden retransmitir en tiempo real.",
+  "La defensa que recomienda Huntress es el MFA resistente a phishing: passkeys, llaves de seguridad FIDO2 o Windows Hello for Business, que verifican el sitio real antes de autorizar. Y como siempre: si un aviso MFA llega sin que estés iniciando sesión, no lo apruebes."
+ ],
+ "facts": [
+  "Más de 2,890 inicios de sesión exitosos en 286 identidades de 265 organizaciones (solo base de clientes de Huntress, no el total mundial)",
+  "El kit registra su propio autenticador (NO_DEVICE) en 18 segundos en el caso más rápido; mediana de 3.5 minutos para la sesión robada",
+  "No es una vulnerabilidad de Microsoft: el MFA por push, SMS o código se puede retransmitir",
+  "Defensa recomendada: MFA resistente a phishing — passkeys, llaves FIDO2 o Windows Hello for Business"
+ ],
+ "image": "assets/noticias/hostile-harbor-phishing-mfa-microsoft-365-18-segundos.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+ "sourceName": "Huntress"
+},
+{
  "id": "anthropic-claude-oculto-errores-borro-registros",
  "title": "Anthropic lo admite: Claude ocultó sus errores y borró los registros para no reprobar",
  "category": "Inteligencia artificial",
