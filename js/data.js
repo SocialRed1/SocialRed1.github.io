@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cpp-vector-push-back-consejo-dia-16",
+ "title": "Consejo de programación #16: C++: una lista que crece sola con vector y push_back",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-16T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimosexto consejo diario de programación: en C++ un vector crece cuando lo necesitas. Con push_back() agregas elementos al final y con size() sabes cuántos llevas.",
+ "lead": "💡 ¡Consejo de programación #16! ¿Tu lista en C++ se quedó sin espacio? Con vector y push_back() crece sola, elemento a elemento.",
+ "body": [
+  "En C++ el arreglo de toda la vida tiene un problema: su tamaño se decide al crearlo y no cambia. Si guardas notas de alumnos y llega uno más, te quedas corto. Para eso existe `std::vector`, la lista dinámica de la biblioteca estándar.",
+  "Declaras el vector con sus primeros valores y luego agregas los que quieras con `push_back()`, que coloca el nuevo elemento al final y hace crecer la lista automáticamente.",
+  "Con `size()` consultas cuántos elementos hay en cualquier momento, sin llevar la cuenta a mano. En el ejemplo empezamos con tres notas, agregamos una cuarta y el programa imprime «4 notas».",
+  "Solo recuerda incluir `<vector>` al principio. Si vienes de Python, piensa en `push_back` como el `append` de las listas, pero con tipos declarados."
+ ],
+ "facts": [
+  "Código del ejemplo: std::vector<int> notas = {8, 9, 10}; notas.push_back(7); std::cout << notas.size() << \" notas\" << std::endl;",
+  "Salida verificada compilando con g++ -std=c++17: 4 notas",
+  "push_back() agrega al final y hace crecer el vector automáticamente; size() devuelve cuántos elementos hay",
+  "Necesitas incluir <vector> y los elementos son del tipo que declaraste, aquí enteros"
+ ],
+ "image": "assets/noticias/cpp-vector-push-back-consejo-dia-16.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://en.cppreference.com/w/cpp/container/vector",
+ "sourceName": "cppreference"
+},
+{
  "id": "hostile-harbor-phishing-mfa-microsoft-365-18-segundos",
  "title": "«Hostile Harbor»: apruebas un aviso MFA y en 18 segundos te roban la cuenta de Microsoft 365",
  "category": "Ciberseguridad",
