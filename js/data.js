@@ -824,6 +824,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "kling-45-preview-video-45-segundos-dialogo",
+ "title": "Kling 4.5: video con IA de 45 segundos, con diálogo y música, de una sola vez",
+ "category": "Inteligencia artificial",
+ "hue": 265,
+ "icon": "news",
+ "date": "2026-12-15T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Kling 4.5 Preview, de Kuaishou, genera clips de 3 a 45 segundos en una sola generación, con diálogo, música y efectos de sonido, y ya está abierto a suscriptores en la web.",
+ "lead": "🎬 Kling 4.5 ya genera video de 45 segundos de una sola vez, con diálogo, música y efectos incluidos. ¿Estamos viendo el futuro del cine hecho con IA?",
+ "body": [
+  "Kling AI, la herramienta de video con inteligencia artificial de Kuaishou, anunció el 14 de diciembre de 2026 la vista previa de Kling 4.5. Su gran salto es la duración: genera clips de 3 a 45 segundos en una sola generación, cuando el tope anterior era de 30 segundos. Eso da espacio para plantear una escena, desarrollarla y cerrarla sin pegar pedacitos que cambien de luz o de cara a mitad de camino.",
+  "Funciona desde texto o desde una imagen, y el sonido nace junto con la imagen: diálogo con sincronización de labios, música y efectos de sonido en la misma pasada. Además acepta prompts de hasta 16,000 tokens, así que puedes describir tomas, acciones y el ritmo de toda la escena con mucho más detalle que antes.",
+  "También estrena un modo borrador en 480p para probar ideas barato antes de generar el final en 1080p, algo clave cuando cada intento cuesta créditos. La vista previa está abierta a suscriptores en la web y vía MCP/CLI; la API, por ahora, es solo para clientes y desarrolladores seleccionados.",
+  "Y el matiz honesto: es una vista previa para suscriptores, no la versión final; las afirmaciones de calidad vienen de demostraciones de la propia empresa, sin evaluación independiente al lanzamiento, y el plan gratuito queda fuera. Aun así, 45 segundos con diálogo y música de una sola vez es un paso serio. ¿Estamos viendo el futuro del cine hecho con IA?"
+ ],
+ "facts": [
+  "Kling 4.5 Preview fue anunciado por Kling AI/Kuaishou el 14 de diciembre de 2026 y genera clips de 3 a 45 segundos en una sola generación; antes el tope era 30",
+  "Desde texto o imagen, con diálogo, música y efectos de sonido junto a la imagen, y prompts de hasta 16,000 tokens",
+  "Nuevo modo borrador en 480p para probar ideas antes del final en 1080p; abierto a suscriptores en la web y vía MCP/CLI, API solo para clientes y desarrolladores seleccionados",
+  "Matiz honesto: es una vista previa, no la versión final; la calidad se apoya en demostraciones de la empresa, sin evaluación independiente al lanzamiento, y el plan gratuito queda fuera"
+ ],
+ "image": "assets/noticias/kling-45-preview-video-45-segundos-dialogo.jpg",
+ "imageCredit": "Ilustración original generada para Social Red",
+ "sourceUrl": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+ "sourceName": "Kling AI / Kuaishou (anuncio oficial, 14 dic 2026)"
+},
+{
  "id": "reino-unido-meta-whatsapp-ia-rivales-cma",
  "title": "Reino Unido ordena a Meta no expulsar a las IA rivales de WhatsApp",
  "category": "Tecnología y vida diaria",
