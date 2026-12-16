@@ -848,6 +848,64 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cuatro-estados-demandan-gigantes-ia-frenar-modelos",
+ "title": "Cuatro estados demandan a los gigantes de la IA y piden frenar los modelos de alto riesgo",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "shield",
+ "date": "2026-12-16T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire demandaron este miércoles a OpenAI, Anthropic, Google, Meta, SpaceX y empresas chinas de IA. Piden que un juez detenga el entrenamiento y lanzamiento de IA de alto riesgo hasta demostrar que es segura.",
+ "lead": "⚖️ La carrera de la IA llegó a los tribunales: cuatro estados de EE. UU. quieren que un juez ponga el freno a los modelos más potentes.",
+ "body": [
+  "Cuatro estados de Estados Unidos presentaron este miércoles 16 de diciembre una demanda contra las principales empresas de inteligencia artificial del país y de China, según reportó Al Jazeera. Los fiscales generales de Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire nombraron a OpenAI, Anthropic, Google (Alphabet), Meta y SpaceX, además de empresas chinas como Alibaba y DeepSeek; otros reportes del mismo día añaden a Moonshot AI y Z.ai entre las demandadas.",
+  "Lo que piden no es dinero: solicitan que un juez federal detenga el entrenamiento continuo y el lanzamiento de nueva IA de «alto riesgo» hasta que las empresas demuestren que los modelos son razonablemente seguros, con verificación independiente. La demanda también pide monitores aprobados por la corte y financiados por las compañías, con acceso interno para evaluar la seguridad, además de publicar incidentes y casi incidentes de seguridad.",
+  "En el texto de la demanda, citado por Al Jazeera, los estados afirman que las empresas «han creado y siguen creando tecnologías cada vez más peligrosas que no entienden y no pueden hacer seguras», y acusan a las demandadas de jugar «a la ruleta rusa con la vida de cada residente» de sus estados. El fiscal general de Rhode Island, Peter Neronha, declaró que «la carrera de la IA representa un peligro inmediato» y que la seguridad pública debe ir primero.",
+  "La respuesta más clara hasta ahora vino de Anthropic: un portavoz dijo a Al Jazeera que coincide en que la IA necesita una fuerte supervisión gubernamental y evaluación independiente obligatoria por ley, pero que no está de acuerdo con las afirmaciones de la demanda, y aseguró que la empresa prueba sus modelos en busca de capacidades peligrosas antes de lanzarlos. La mayoría de las demás compañías no habían respondido de inmediato al momento del reporte.",
+  "Ojo con el matiz importante: presentar una demanda no significa que un juez ya haya frenado nada. Por ahora no hay ninguna orden que detenga entrenamientos o lanzamientos; eso dependería de que la corte conceda las medidas solicitadas. Lo que sí es un hecho es que el debate sobre quién controla la IA más potente ya no es solo político: ahora también es judicial."
+ ],
+ "facts": [
+  "Demanda presentada el miércoles 16 de diciembre por Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire",
+  "Demandadas: OpenAI, Anthropic, Google, Meta, SpaceX y empresas chinas como Alibaba y DeepSeek",
+  "Piden detener entrenamiento y lanzamientos de IA de alto riesgo hasta demostrar seguridad con verificación independiente",
+  "Anthropic apoya la supervisión por ley, pero rechaza las afirmaciones; aún no hay orden judicial que frene modelos"
+ ],
+ "image": "assets/noticias/cuatro-estados-demandan-gigantes-ia-frenar-modelos.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+ "sourceName": "Al Jazeera"
+},
+{
+ "id": "fortnite-dune-3-emperador-paul-atreides",
+ "title": "Fortnite anuncia Dune 3: llega la skin del Emperador Paul Atreides",
+ "category": "Videojuegos",
+ "hue": 35,
+ "icon": "game",
+ "date": "2026-12-16T15:34:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic confirmó con un teaser de 2 segundos la colaboración Fortnite x Dune: Part Three, con una nueva skin del Emperador Paul Atreides. La película se estrena el 18 de diciembre; fecha y precio de la skin aún no son oficiales.",
+ "lead": "🏜️ «Emperor. Atreides.» Con solo dos palabras, Fortnite confirmó que Dune regresa al juego.",
+ "body": [
+  "Epic Games anunció oficialmente la colaboración de Fortnite con Dune: Part Three mediante un teaser de apenas dos segundos publicado hoy miércoles 16 de diciembre en la cuenta oficial de Fortnite en X, según reportó Beebom. El clip muestra al Emperador Paul Atreides mirando a la cámara y el texto de la publicación dice simplemente «Emperor. Atreides.», confirmando el nuevo estilo de skin.",
+  "Será la segunda oleada de Dune en Fortnite: la primera llegó en octubre de 2021 con Paul Atreides y Chani de la primera película. Esta vez el aspecto es el de Paul ya como emperador, el de la tercera entrega de la saga.",
+  "El momento no es casualidad: Dune: Part Three se estrena en cines en todo el mundo el viernes 18 de diciembre de 2026. Beebom señala que la skin llegaría esta misma semana, probablemente junto con la actualización del Festival de invierno (Winterfest) del 17 de diciembre o el propio 18, pero hay que decirlo claro: Epic todavía no ha publicado fecha exacta ni precio en paVos, así que cualquier día concreto que veas por ahí es expectativa, no anuncio oficial.",
+  "La semana ya venía cargada para Fortnite: mañana 17 de diciembre arranca el Festival de invierno y llega la actualización de Avengers: Doomsday en Recarga, con mapa nuevo y skins de Doctor Doom y Cyclops. Con Dune sumándose, los jugadores tendrán dos colaboraciones de cine peleando por sus paVos en los mismos días.",
+  "En resumen: la colaboración y la skin del Emperador Paul Atreides están confirmadas por el teaser oficial de Epic; lo que falta es el anuncio con fecha, precio y el resto de cosméticos del conjunto. En cuanto Epic lo publique en la tienda, te lo contamos."
+ ],
+ "facts": [
+  "Epic confirmó Fortnite x Dune: Part Three con un teaser de 2 segundos hoy 16 de diciembre: «Emperor. Atreides.»",
+  "Nueva skin: Emperador Paul Atreides; es la segunda oleada de Dune tras la de octubre de 2021",
+  "Dune: Part Three se estrena en cines el 18 de diciembre de 2026",
+  "Fecha exacta y precio en paVos aún no anunciados oficialmente; se espera esta semana"
+ ],
+ "image": "assets/noticias/fortnite-dune-3-emperador-paul-atreides.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://beebom.com/fortnite-dune-3-collab-announced-coming-this-week/",
+ "sourceName": "Beebom (teaser oficial de Fortnite en X)"
+},
+{
  "id": "nintendo-direct-metroid-ravenous-7-enero-2027",
  "title": "Nintendo anuncia un Direct exclusivo de Metroid Ravenous para el 7 de enero",
  "category": "Videojuegos",
