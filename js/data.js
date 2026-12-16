@@ -848,6 +848,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-mobile-test-cup-hoy-16-diciembre",
+ "title": "Fortnite pone a prueba a los móviles hoy: Mobile Test Cup en Solo Recarga, sin premios",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "game",
+ "date": "2026-12-16T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Hoy miércoles 16 de diciembre Fortnite celebra otra Mobile Test Cup: torneo de prueba solo para jugadores móviles, en Solo Recarga y sin premios. Revisa tu horario en la pestaña Competir.",
+ "lead": "📱 ¡Jugadores de Fortnite en móvil, hoy les toca! Epic abre otra Mobile Test Cup para medir cómo rinde la competencia en pantallas táctiles.",
+ "body": [
+  "Hoy miércoles 16 de diciembre se juega una nueva Mobile Test Cup de Fortnite, confirmada por la cuenta oficial de Fortnite Competitive y respaldada por el calendario competitivo oficial de Epic Games, donde la sesión de hoy aparece listada en el modo Recarga, en solitario. Es un torneo de prueba pensado específicamente para jugadores móviles, justo antes de que mañana 17 de diciembre llegue la actualización con el Festival de invierno y la Isla de Doomsday.",
+  "Lo primero que debes saber: no hay premios. Epic lo deja claro en los detalles oficiales del evento: es una sesión de prueba, así que no esperes skin gratis, paVos ni dinero por quedar arriba. El objetivo es probar el emparejamiento, el rendimiento y cómo se sostiene un campo competitivo formado solo por jugadores móviles; incluso las puntuaciones se borran al terminar el periodo de prueba, según la página oficial.",
+  "El formato es Solo Recarga, y los horarios varían por región, por lo que la fuente segura para tu ventana exacta es la pestaña Competir dentro de Fortnite en tu dispositivo móvil, donde aparece la ficha de la Mobile Test Cup. No te guíes por horarios convertidos de otra región.",
+  "Los requisitos base que lista Epic son dos: tener al menos 13 años (o la edad mínima de tu país) y tener activada la autenticación en dos pasos (MFA) en tu cuenta. Si te falta alguno, resuélvelo antes de que abra la sesión para no quedarte fuera en la fila.",
+  "No es la primera prueba de este tipo en diciembre: los jugadores móviles ya tuvieron una sesión anterior, y que Epic repita hoy sugiere que sigue recopilando datos sobre la competencia móvil. Que esto se convierta en un calendario regular con premios todavía no está confirmado; por ahora, lo oficial es esto: hoy hay prueba, en Solo Recarga y sin premios."
+ ],
+ "facts": [
+  "Mobile Test Cup hoy miércoles 16 de diciembre, confirmada por Fortnite Competitive y el calendario oficial de Epic",
+  "Formato: Solo Recarga, solo para jugadores móviles",
+  "Sin premios: es una sesión de prueba y las puntuaciones se borran al terminar",
+  "Requisitos: 13 años o más y autenticación en dos pasos (MFA) activada; horario exacto en la pestaña Competir"
+ ],
+ "image": "assets/noticias/fortnite-mobile-test-cup-hoy-16-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/competitive/events/CelebrationCup_Test?region=NAC",
+ "sourceName": "Epic Games (calendario competitivo oficial de Fortnite)"
+},
+{
  "id": "fortnite-tienda-hoy-16-diciembre-winterfest-doomsday-manana",
  "title": "Fortnite: la tienda de hoy y mañana llegan Winterfest y Doomsday",
  "category": "Gaming",
