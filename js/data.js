@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nintendo-direct-metroid-ravenous-7-enero-2027",
+ "title": "Nintendo anuncia un Direct exclusivo de Metroid Ravenous para el 7 de enero",
+ "category": "Videojuegos",
+ "hue": 15,
+ "icon": "game",
+ "date": "2026-12-16T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nintendo dedicará un Direct completo a Metroid Ravenous el jueves 7 de enero de 2027 a las 8:00 a.m. hora del centro de México, tres semanas antes de su lanzamiento en Switch 2.",
+ "lead": "🚀 Nintendo anunció un Direct exclusivo de Metroid Ravenous para el 7 de enero, tres semanas antes de su lanzamiento en Switch 2. Te dejamos hora de México y lo que se sabe.",
+ "body": [
+  "Nintendo anunció un Direct dedicado por completo a Metroid Ravenous: será el jueves 7 de enero de 2027 a las 8 de la mañana, hora del centro de México, y durará unos 15 minutos. Que un solo juego tenga su propio Direct dice mucho de la apuesta de Nintendo por este lanzamiento.",
+  "Metroid Ravenous es una nueva entrega en 2D de la saga, exclusiva de Nintendo Switch 2, y sale el 28 de enero de 2027, apenas tres semanas después de la presentación.",
+  "Nintendo todavía no adelanta qué se verá en el Direct; lo razonable es esperar gameplay extendido y detalles de modos o edición especial, pero eso es expectativa, no anuncio. Tampoco está confirmado oficialmente el estudio desarrollador, aunque la prensa apunta a MercurySteam.",
+  "Aparta la mañana del 7 de enero: Samus abre el año de Switch 2 y Social Red te contará todo lo que se anuncie."
+ ],
+ "facts": [
+  "Metroid Ravenous Direct: jueves 7 de enero de 2027, 6:00 a.m. PT / 8:00 a.m. hora del centro de México, unos 15 minutos (anuncio oficial de Nintendo, 15 dic 2026)",
+  "Metroid Ravenous es un nuevo Metroid 2D exclusivo de Nintendo Switch 2",
+  "Lanzamiento del juego: 28 de enero de 2027, tres semanas después del Direct",
+  "Nintendo aún no detalla qué mostrará en el Direct, y MercurySteam como desarrollador NO está confirmado oficialmente"
+ ],
+ "image": "assets/noticias/nintendo-direct-metroid-ravenous-7-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/",
+ "sourceName": "Nintendo (anuncio oficial)"
+},
+{
  "id": "windows-ctrl-shift-esc-administrador-tareas-consejo-dia-10",
  "title": "Consejo de Windows #10: Ctrl + Shift + Esc, el Administrador de tareas directo, sin rodeos",
  "category": "Windows",
