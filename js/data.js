@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-16-diciembre",
+ "title": "Ofertas tech del 16 de diciembre: audífonos Logitech G432 a $39.88 y router TP-Link Archer AX73 a $99.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-16T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: los audífonos Logitech G432 en negro están en $39.88 y el router TP-Link Archer AX73 WiFi 6 en $99.99. Precios revisados hoy, 16 de diciembre.",
+ "lead": "🛒 Hoy miércoles 16 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: los audífonos Logitech G432 en negro, a $39.88 dólares, y el router TP-Link Archer AX73 WiFi 6, a $99.99 dólares.",
+ "body": [
+  "El primer producto son los audífonos Logitech G432 en negro: audífonos gamer con cable, drivers de 50 mm, sonido envolvente DTS Headphone:X 2.0 por USB y micrófono abatible que se silencia al subirlo. Su precio verificado hoy, 16 de diciembre, es de $39.88 dólares en Amazon. Enlace de afiliado: https://www.amazon.com/dp/B07MRMHML9?tag=socialred01-20",
+  "El segundo producto es el router TP-Link Archer AX73 WiFi 6: router AX5400 de doble banda con seis antenas, canales de 160 MHz y HomeShield, ideal para gaming, streaming 4K y casas grandes. Su precio verificado hoy es de $99.99 dólares en Amazon. Enlace de afiliado: https://www.amazon.com/dp/B08TH4D3QV?tag=socialred01-20",
+  "¿Por qué valen la pena? Los G432 dan sonido 7.1 por menos de 40 dólares, sin depender de batería: los conectas y a jugar. El Archer AX73 es el salto a WiFi 6 para toda la casa, con velocidad de sobra para jugar, ver 4K y conectar muchos dispositivos a la vez.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 16 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. A ti te cuesta lo mismo: la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Audífonos Logitech G432 (negro) a $39.88 en Amazon, precio verificado hoy 16 de diciembre; drivers de 50 mm, DTS Headphone:X 2.0 por USB y micrófono abatible: https://www.amazon.com/dp/B07MRMHML9?tag=socialred01-20",
+  "Router TP-Link Archer AX73 WiFi 6 a $99.99 en Amazon, precio verificado hoy 16 de diciembre; AX5400 doble banda, seis antenas, canales de 160 MHz y HomeShield: https://www.amazon.com/dp/B08TH4D3QV?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Los precios de Amazon pueden cambiar en cualquier momento; conviene revisar el precio antes de comprar"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-16-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Logitech / TP-Link",
+ "sourceUrl": "https://www.amazon.com/dp/B07MRMHML9?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "galileo-app-ordenar-chats-ia-chatgpt-claude-gemini",
  "title": "Galileo: todos tus chats de ChatGPT, Claude, Gemini y Copilot ordenados en un solo lugar",
  "category": "Apps y Herramientas",
