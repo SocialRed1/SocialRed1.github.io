@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-hoy-16-diciembre-winterfest-doomsday-manana",
+ "title": "Fortnite: la tienda de hoy y mañana llegan Winterfest y Doomsday",
+ "category": "Gaming",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-16T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Champion Cate Meowdy debuta por 1,000 V-Bucks, Glimmer regresa por 2,000 y mañana 17 de diciembre arrancan Winterfest 2026 y Doomsday Island en Reload.",
+ "lead": "🎄 Tienda de Fortnite de hoy con debut y regresos… y mañana llegan Winterfest y Doomsday Island a Reload.",
+ "body": [
+  "La tienda de Fortnite de hoy trae debut y regresos: Champion Cate Meowdy llega a la sección FNCS por 1,000 V-Bucks, Glimmer vuelve con su capa por 2,000, el trío Triple Threat cuesta 1,500 cada una y Leelah está a 1,200. Varias se van el 18 de diciembre, así que no lo dejes para después.",
+  "Pero lo grande llega mañana: el 17 de diciembre arranca Winterfest 2026, el evento navideño con regalos gratuitos que dura hasta el 8 de enero.",
+  "El mismo día, Fortnite Reload recibe Doomsday Island: Avengers contra Doctor Doom en un mapa con Castle Doom, Doomstadt, The Raft y la X-Mansion. Quien capture el caldero de Doom se transforma en Ultra Doom, así que ese punto del mapa va a ser una guerra.",
+  "También mañana a las 6 de la tarde, hora de México, entran a la tienda Doctor Doom y Cyclops de Avengers: Doomsday. Epic aún no anuncia sus precios; en cuanto estén, te los contamos aquí."
+ ],
+ "facts": [
+  "Champion Cate Meowdy: 1,000 V-Bucks (lote 1,400), sección FNCS, hasta el 22 de diciembre",
+  "Glimmer: 2,000 V-Bucks con su capa (lote 2,400), hasta el 18 de diciembre; Triple Threat —Sommerset, Reddysh y Moxie— 1,500 cada una (lote 2,200), hasta el 18 de diciembre; Leelah: 1,200, hasta el 18 de diciembre",
+  "Winterfest 2026: del 17 de diciembre de 2026 al 8 de enero de 2027, con regalos",
+  "Doomsday Island llega a Reload el 17 de diciembre; Doctor Doom y Cyclops entran a la tienda el 17 de diciembre a las 18:00 hora de México; Epic aún no anuncia sus precios"
+ ],
+ "image": "assets/noticias/fortnite-tienda-hoy-16-diciembre-winterfest-doomsday-manana.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/news/doomsday-descends-into-fortnite-reload",
+ "sourceName": "Epic Games / Fortnite"
+},
+{
  "id": "cpp-vector-push-back-consejo-dia-16",
  "title": "Consejo de programación #16: C++: una lista que crece sola con vector y push_back",
  "category": "Programación",
