@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cisco-asa-firewall-falla-critica-10-explotada-actualizar",
+ "title": "Falla crítica 10.0 en firewalls Cisco ASA: explotada desde noviembre, sin workaround, solo actualizar",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-17T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Una falla CVSS 10.0 en el servidor web de VPN de Cisco Secure Firewall ASA y FTD permite ejecutar código como root sin iniciar sesión. Cisco supo en noviembre que ya era explotada; no hay workaround, solo actualizar.",
+ "lead": "🛡️ Falla crítica 10.0 en firewalls Cisco ASA explotada desde noviembre: código sin login y sin workaround, solo actualizar.",
+ "body": [
+  "Cisco encendió las alarmas el 16 de diciembre: una falla crítica en sus firewalls Secure Firewall ASA y FTD tiene la puntuación máxima de gravedad, 10.0, y ya está siendo explotada por atacantes desde noviembre.",
+  "El hueco está en el servidor web que atiende las conexiones VPN de acceso remoto. Un atacante desde internet, sin cuenta ni contraseña, puede ejecutar código con privilegios de root —control total del equipo— o hacerlo caer. La agencia de ciberseguridad de EE. UU., CISA, ya la metió en su lista de fallas explotadas y dio a las agencias federales hasta el 19 de diciembre para corregirla.",
+  "Lo más incómodo: no existe workaround. Ningún ajuste de configuración tapa el hueco; la única defensa es actualizar a una versión corregida. La corrección, de hecho, ya existía desde las versiones de septiembre, y las de diciembre suman arreglos para otras cuatro fallas de SSL VPN.",
+  "El matiz importante: no es «todo Cisco». Solo están en riesgo los equipos ASA/FTD con versión vulnerable y la VPN de acceso remoto activada y expuesta. Si administras uno y estuvo así desde noviembre, actualiza hoy y revisa si alguien ya entró: el parche cierra la puerta, pero no saca al intruso."
+ ],
+ "facts": [
+  "Falla CVE-2026-131524 con CVSS 10.0 en el servidor web de VPN de Cisco Secure Firewall ASA y FTD: código como root sin iniciar sesión",
+  "Cisco supo en noviembre de 2026 que ya era explotada; CISA la añadió el 16 de diciembre a su catálogo, con plazo del 19 de diciembre para agencias federales de EE. UU.",
+  "No hay workaround: solo actualizar; la corrección ya venía en las versiones de septiembre de 2026 y las de diciembre corrigen además otras cuatro fallas de SSL VPN",
+  "Solo afecta a equipos ASA/FTD con versión vulnerable y VPN de acceso remoto (SSL VPN o IKEv2 con servicios de cliente) activada; Secure FMC no está afectado"
+ ],
+ "image": "assets/noticias/cisco-asa-firewall-falla-critica-10-explotada-actualizar.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+ "sourceName": "Cisco (aviso cisco-sa-asaftd-vpn-rce-r4rHZ4QV)"
+},
+{
  "id": "google-gemini-live-duplex-1-ve-escucha-habla-17-diciembre",
  "title": "Gemini ya ve, escucha y habla a la vez: Google lanza Live Duplex 1",
  "category": "Google",
