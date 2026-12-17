@@ -848,6 +848,62 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-mrbeast-vuelve-918-dias-17-diciembre",
+ "title": "MrBeast vuelve a la tienda de Fortnite tras 918 días: precios y hasta cuándo estará",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "game",
+ "date": "2026-12-17T06:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite de hoy, 17 de diciembre, trae de vuelta a MrBeast con sus dos trajes y dos lotes tras 918 días sin aparecer; estará hasta el 21 de diciembre y también regresan Magnus, Jäger y Fyra.",
+ "lead": "🛒 ¡MrBeast está de vuelta en Fortnite! Después de 918 días fuera de la tienda, sus dos trajes regresaron hoy con todo y lotes.",
+ "body": [
+  "La tienda de objetos de Fortnite de hoy, jueves 17 de diciembre de 2026, trae el regreso que muchos jugadores ya daban por perdido: MrBeast volvió con sus dos trajes de la Icon Series y dos lotes, después de 918 días sin pasar por la tienda, según los rastreadores de la tienda que revisaron la rotación de esta madrugada. Su última aparición había sido el 12 de junio de 2024.",
+  "Los precios quedaron así: el traje MrBeast cuesta 1,200 paVos y MrBeast6000 cuesta 1,500 paVos e incluye la mochila de premios. Si prefieres los lotes, el Lote de MrBeast sale en 1,800 paVos en lugar de 2,800, y el Lote de MrBeast6000 en 2,200 paVos en lugar de 3,100, así que el lote conviene si quieres también los picos, el ala delta, el gesto o el envoltorio.",
+  "No vino solo: la sección Leyendas invernales suma a tres vikingos clásicos del Capítulo 1, Magnus por 2,000 paVos con su Capa resistente, y Jäger y Fyra por 1,500 paVos cada uno. Eso sí, los vikingos se van mucho antes, porque su sección está programada solo hasta el 18 de diciembre.",
+  "MrBeast, en cambio, se queda hasta el 21 de diciembre, cuando la rotación diaria de la tienda lo retire. Epic no anuncia cuándo volverá una skin, así que si lo esperabas desde 2024, esta es la ventana para conseguirlo; y ojo, que hoy también arranca Winterfest, así que la tienda va a estar movida toda la semana."
+ ],
+ "facts": [
+  "MrBeast regresó hoy 17 de diciembre a la tienda de Fortnite tras 918 días, desde el 12 de junio de 2024",
+  "Trajes sueltos: MrBeast 1,200 paVos y MrBeast6000 1,500 paVos con mochila de premios",
+  "Lotes: 1,800 paVos (antes 2,800) y 2,200 paVos (antes 3,100); se quedan hasta el 21 de diciembre",
+  "También volvieron Magnus (2,000), Jäger y Fyra (1,500 cada uno), pero solo hasta el 18 de diciembre"
+ ],
+ "image": "assets/noticias/fortnite-tienda-mrbeast-vuelve-918-dias-17-diciembre.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-17-diciembre-2026/",
+ "sourceName": "CuentaZone (rastreador de la tienda de Fortnite)"
+},
+{
+ "id": "microsoft-365-caida-tercera-vez-semana-17-diciembre",
+ "title": "Microsoft 365 se cae otra vez: Teams y OneDrive piden iniciar sesión sin parar",
+ "category": "Microsoft",
+ "hue": 210,
+ "icon": "bolt",
+ "date": "2026-12-17T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Microsoft confirmó hoy una nueva degradación de Microsoft 365: usuarios de varios países europeos no pueden entrar a apps como Teams y OneDrive, con avisos repetidos de inicio de sesión y errores 503. Es la tercera interrupción en menos de una semana.",
+ "lead": "🚨 Microsoft 365 amaneció caído otra vez: Teams y OneDrive piden iniciar sesión una y otra vez, y ya es la tercera falla en menos de una semana.",
+ "body": [
+  "Microsoft confirmó hoy, jueves 17 de diciembre de 2026, una nueva interrupción de Microsoft 365 que impide a algunos usuarios acceder o iniciar sesión en varias aplicaciones de la suite. La propia empresa lo anunció en su cuenta oficial de estado y lo está siguiendo en el centro de administración con el código de incidente MO1596765.",
+  "El síntoma es muy reconocible: la app pide iniciar sesión una y otra vez, o de plano responde con error HTTP 503, que significa que el servidor no puede atender la petición en ese momento. Microsoft nombró entre las apps afectadas a Teams y OneDrive, y aclaró que el problema no se limita a esas dos. El registro del incidente marca el inicio a las 08:18 UTC, las 02:18 de la madrugada hora del centro de México, con impacto reportado sobre todo en Europa: Reino Unido, Alemania, Países Bajos, Francia y Polonia.",
+  "Lo que más llama la atención es la racha: es la tercera interrupción de Microsoft 365 en menos de una semana, después de los errores de inicio de sesión del 12 de diciembre en las apps de escritorio y de la caída de Azure del 14 de diciembre que también tumbó servicios de la suite. Microsoft todavía no ha publicado la causa de la falla de hoy.",
+  "Hay una señal de alivio: en su actualización de las 10:00 UTC, las 04:00 hora del centro de México, Microsoft dijo que sus mecanismos automáticos de reintento funcionan como deben y que algunos usuarios afectados ya podrían no ver los avisos repetidos ni los errores 503. Pero ojo, la empresa aún no confirma la recuperación total, así que si Teams u OneDrive te sigue pidiendo la contraseña, no es tu cuenta: es la falla, y toca esperar a que Microsoft cierre el incidente."
+ ],
+ "facts": [
+  "Microsoft confirmó hoy 17 de diciembre una degradación de Microsoft 365, incidente MO1596765",
+  "Síntomas: avisos repetidos de inicio de sesión y errores HTTP 503; Teams y OneDrive entre las apps nombradas",
+  "Inicio registrado a las 08:18 UTC (02:18 hora del centro de México), con impacto sobre todo en Europa",
+  "Es la tercera interrupción en menos de una semana; hay señales de recuperación, pero Microsoft aún no confirma el restablecimiento total"
+ ],
+ "image": "assets/noticias/microsoft-365-caida-tercera-vez-semana-17-diciembre.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.moneycontrol.com/technology/microsoft-365-outage-users-hit-by-repeated-login-prompts-and-503-errors-as-microsoft-investigates-article-14106206.html",
+ "sourceName": "Moneycontrol (con el anuncio oficial de Microsoft 365 Status)"
+},
+{
  "id": "vampire-survivors-final-roadmap-expansion-terraria",
  "title": "Vampire Survivors anuncia su «Final Roadmap»: expansión de Terraria en febrero",
  "category": "Videojuegos",
