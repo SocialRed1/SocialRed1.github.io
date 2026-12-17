@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-v44-10-post-malone-jefe-doom-drop-gratis-17-diciembre",
+ "title": "Fortnite v44.10 ya está en vivo: Post Malone es jefe, Doom Drop gratis y Doomsday Island",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "game",
+ "date": "2026-12-17T15:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La actualización v44.10 de Fortnite ya está en vivo hoy 17 de diciembre: Post Malone se convierte en jefe en Barrier Bay, iniciar sesión el 17, 18 y 19 da un Doom Drop gratis cada día, llegan 4 Sprites nuevos, Infinite Showdowns y Doomsday Island en Reload.",
+ "lead": "🎸 ¡Post Malone ahora es jefe en Fortnite! La v44.10 ya está en vivo y trae Doom Drop gratis solo por entrar hoy, mañana y el sábado.",
+ "body": [
+  "La actualización v44.10 de Fortnite ya está en vivo hoy, jueves 17 de diciembre de 2026, después del mantenimiento de esta mañana, y Epic publicó sus notas oficiales de Battle Royale. Además del Festival de invierno, que ya te contamos en Social Red, el parche trae una sorpresa que no venía en los adelantos: Post Malone se subió al escenario de Barrier Bay como jefe. Epic lo dice así: mantendrá las bocinas a todo volumen hasta que alguien lo rete; aterriza, equípate, dispara primero y, si lo vences, puedes salir con botín raro.",
+  "La otra novedad que conviene no dejar pasar es el Doom Drop, un nuevo artilugio que Epic describe como una caja de suministros villana para traer el Doomsday a tus partidas, usable en Battle Royale y en Battle Royale en primera persona. Se consigue gratis solo por iniciar sesión hoy 17, mañana 18 y el sábado 19 de diciembre, un Doom Drop cada día. También puedes ganar más completando tres conjuntos de misiones semanales cada semana y alcanzando hitos de la ruta de maestría de Sprites.",
+  "El parche suma cuatro Sprites nuevos: Pepp, que te da el efecto de chile picante para esprintar más rápido; Chiri, para levantarte y revivir compañeros más rápido; Glitch, que mejora un objeto al azar de tu inventario cada vez que sube de nivel; y Snowbud, que te deja deslizarte más rápido. El 24 de diciembre llegará además la variante Frozen Sprite, que aumenta la probabilidad de botín legendario en cada cofre, y los Infinite Sprites ahora también aparecen en cofres de Battle Royale.",
+  "Infinite Royale también cambia: llegan los Infinite Showdowns, donde hasta 30 Infinites pueden caer juntos en una misma partida a pelear por seguir su racha, mientras que para el resto del lobby las invasiones se verán un poco menos seguido. Y en Reload ya está en vivo Doomsday Island, el mapa de Avengers: Doomsday con Castle Doom, Doomstadt, The Raft y la nueva X-Mansion, donde eliges bando entre los Vengadores y Doctor Doom; esta tarde a las 6:00, hora del centro de México, entran a la tienda los trajes de Doctor Doom y Cyclops, con precios que Epic aún no anunciaba al publicar las notas. Para cerrar la semana, el sábado 19 habrá día de doble XP desde las 8:00 de la mañana, hora del centro de México, en Battle Royale, primera persona y Reload. ¿Vas a retar a Post Malone o vas directo por tu Doom Drop gratis?"
+ ],
+ "facts": [
+  "Fortnite v44.10 ya está en vivo hoy 17 de diciembre de 2026, según las notas oficiales de Epic Games",
+  "Post Malone es el nuevo jefe de Barrier Bay: vencerlo puede dar botín raro (Epic Games)",
+  "Iniciar sesión el 17, 18 y 19 de diciembre da un Doom Drop gratis cada día, usable en Battle Royale y primera persona (Epic Games)",
+  "Cuatro Sprites nuevos (Pepp, Chiri, Glitch y Snowbud), Infinite Showdowns con hasta 30 Infinites y Doomsday Island ya en vivo en Reload; Doctor Doom y Cyclops llegan a la tienda hoy a las 18:00 hora del centro de México"
+ ],
+ "image": "assets/noticias/fortnite-v44-10-post-malone-jefe-doom-drop-gratis-17-diciembre.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://allpatchnotes.com/g/fortnite/v44-10-fortnite-battle-royale-update-notes",
+ "sourceName": "Epic Games (notas oficiales v44.10 de Fortnite)"
+},
+{
  "id": "google-gemini-agente-pestana-agent-gratis-paises",
  "title": "Google estrena agente de Gemini: pestaña Agent gratuita, pero aún no llega a México",
  "category": "IA",
