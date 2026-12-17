@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-gemini-live-duplex-1-ve-escucha-habla-17-diciembre",
+ "title": "Gemini ya ve, escucha y habla a la vez: Google lanza Live Duplex 1",
+ "category": "Google",
+ "hue": 265,
+ "icon": "bolt",
+ "date": "2026-12-17T09:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google presentó Gemini Live 1 y Gemini Live Duplex 1, su primer modelo capaz de procesar audio y video mientras responde hablando, sin esperar turnos. Live 1 ya llega a la app de Gemini en móvil; Duplex 1, por ahora, es para desarrolladores.",
+ "lead": "🎙️ Gemini dejó de esperar su turno: el nuevo Live Duplex 1 puede verte, escucharte y responderte al mismo tiempo.",
+ "body": [
+  "Google presentó dos modelos nuevos para conversar con inteligencia artificial en tiempo real: Gemini Live 1 y Gemini Live Duplex 1. El segundo es la estrella, porque según Google es su primer modelo «full-duplex»: puede procesar lo que escucha y lo que ve en video mientras ya está respondiendo con voz, sin el clásico turno de «tú hablas, luego yo hablo» de los asistentes de siempre.",
+  "En la práctica, eso significa que puedes pensar en voz alta, hacer una pausa a media frase o decir «ajá» mientras Gemini responde, sin que la conversación se corte. El modelo también puede dar señales verbales de que te está escuchando, interrumpir para señalar un error o aportar una idea en una discusión, y seguir mirando tu cámara o tu pantalla mientras habla: si estás dibujando algo, puede ir actualizando lo que cree que es conforme el dibujo toma forma.",
+  "Gemini Live 1, el otro modelo, es el que llega ya a la gente: impulsa la experiencia renovada de Gemini Live en la app de Gemini para Android e iOS, con soporte para más de 70 idiomas y dialectos, sin costo adicional según Google, aunque algunas funciones pueden requerir configuración extra o suscripción. Ahora Gemini puede encargarse de varias tareas que le pidas durante la conversación, trabajar en segundo plano e incluso seguir después de que cuelgues, y avisarte cómo va cuando vuelvas.",
+  "Ojo con la letra pequeña: Live Duplex 1 todavía no está en la app para el público general; por ahora vive en Google AI Studio y en la API para desarrolladores, y está optimizado principalmente para inglés. Google presume cifras de sus propias pruebas —88.4% en la prueba Full-Duplex-Bench v1.5 para Duplex 1 y 88% de tareas completadas en Tau-Bench 3.0 Voice para Live 1—, pero son mediciones de la propia empresa. Aun así, el salto es claro: hablar con la IA empieza a parecerse a hablar con una persona."
+ ],
+ "facts": [
+  "Google presentó Gemini Live 1 y Gemini Live Duplex 1 el 16 de diciembre de 2026",
+  "Live Duplex 1 ve, escucha y habla al mismo tiempo, sin esperar turnos",
+  "Live 1 ya se despliega en la app de Gemini en Android e iOS, en más de 70 idiomas",
+  "Duplex 1 por ahora es solo para desarrolladores en AI Studio y la API, optimizado para inglés"
+ ],
+ "image": "assets/noticias/google-gemini-live-duplex-1-ve-escucha-habla-17-diciembre.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.business-standard.com/technology/tech-news/google-adds-agentic-capabilities-to-gemini-live-with-new-models-what-s-new-126121700363_1.html",
+ "sourceName": "Business Standard (con el anuncio oficial de Google)"
+},
+{
  "id": "google-pagara-1000-millones-escuelas-apagar-ia-search-ftc",
  "title": "Google pagará 1,000 millones de dólares y las escuelas podrán apagar la IA en Search",
  "category": "Google",
