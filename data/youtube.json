@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:29:46.393585Z",
+  "generated_at": "2026-12-17T03:26:40.606363Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "rxlHkjiOxWM",
+      "title": "Sophie Wilson: diseñó el cerebro del procesador de tu celular",
+      "date": "2026-12-17T01:09:41Z",
+      "url": "https://www.youtube.com/shorts/rxlHkjiOxWM",
+      "thumbnail": "https://i3.ytimg.com/vi/rxlHkjiOxWM/hqdefault.jpg"
+    },
     {
       "id": "d8PNSqW2fAg",
       "title": "Python en 1 minuto: while",
@@ -699,20 +706,13 @@
       "date": "2026-11-23T15:59:51Z",
       "url": "https://www.youtube.com/shorts/1ldkoo6I3-A",
       "thumbnail": "https://i2.ytimg.com/vi/1ldkoo6I3-A/hqdefault.jpg"
-    },
-    {
-      "id": "MLveHalTcf8",
-      "title": "Android 17 llegó a Motorola y trae a Qira 🤖",
-      "date": "2026-11-23T01:04:43Z",
-      "url": "https://www.youtube.com/shorts/MLveHalTcf8",
-      "thumbnail": "https://i2.ytimg.com/vi/MLveHalTcf8/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 579,
-    "views": 109567,
-    "videos": 198,
-    "fetched_at": "2026-12-16T23:29:47.056928Z",
+    "views": 110055,
+    "videos": 199,
+    "fetched_at": "2026-12-17T03:26:41.541484Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
