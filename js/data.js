@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-gemini-agente-pestana-agent-gratis-paises",
+ "title": "Google estrena agente de Gemini: pestaña Agent gratuita, pero aún no llega a México",
+ "category": "IA",
+ "hue": 265,
+ "icon": "sparkles",
+ "date": "2026-12-17T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Gemini estrena pestaña Agent con un agente proactivo gratuito para usuarios elegibles, pero el despliegue inicial es solo en EE. UU., Canadá, Australia y Corea del Sur; México aún no está en la lista.",
+ "lead": "🤖 Google estrenó el agente de Gemini: pestaña Agent gratuita que vigila tu correo y agenda y hace encargos por ti. Pero ojo: aún no llega a México.",
+ "body": [
+  "Google dio el siguiente paso con Gemini: ya no es solo un chat que responde, ahora tiene un agente que trabaja por ti. Vive en una nueva pestaña llamada «Agent», en una sola conversación continua que recuerda dónde te quedaste entre preguntas rápidas, planes y encargos en segundo plano.",
+  "Según el anuncio, cada mañana te deja un resumen con tus prioridades, choques de agenda y correos importantes, y durante el día solo interrumpe cuando vale la pena: una factura por vencer, una doble reserva o un correo urgente. También puede investigar precios, preparar borradores y encargarse de trámites en la web, pidiendo tu aprobación antes de enviar mensajes o completar compras.",
+  "La buena noticia: es gratuito para usuarios elegibles. La mala, para nosotros: el despliegue inicial es solo en Estados Unidos, Canadá, Australia y Corea del Sur, y Google promete más países a inicios de 2027, sin decir cuáles.",
+  "En México todavía no está disponible, así que toca esperar la expansión. Cuando llegue, la promesa es clara: menos pestañas abiertas y un asistente que se adelanta en lugar de esperar órdenes."
+ ],
+ "facts": [
+  "La pestaña «Agent» reúne preguntas, planes y encargos en una sola conversación continua",
+  "Resume prioridades cada mañana y avisa de facturas, choques de agenda y correos urgentes",
+  "Pide aprobación antes de acciones importantes como enviar mensajes o completar compras",
+  "Gratuito para usuarios elegibles en EE. UU., Canadá, Australia y Corea del Sur; más países a inicios de 2027, México aún no"
+ ],
+ "image": "assets/noticias/google-gemini-agente-pestana-agent-gratis-paises.jpg",
+ "imageCredit": "Imagen generada para Social Red",
+ "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+ "sourceName": "Google (anuncio oficial, 14 dic 2026)"
+},
+{
  "id": "windows-win-r-ejecutar-consejo-dia-11",
  "title": "Consejo de Windows #11: Win + R: abre lo que quieras escribiendo su nombre",
  "category": "Windows",
