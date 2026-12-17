@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "java-equals-vs-igual-igual-consejo-dia-17",
+ "title": "Consejo de programación #17: Java: para comparar textos usa .equals(), no ==",
+ "category": "Programación",
+ "hue": 30,
+ "icon": "code",
+ "date": "2026-12-17T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoséptimo consejo diario de programación: en Java, == entre objetos compara si son el mismo objeto en memoria, no si dicen lo mismo. Para comparar textos usa .equals().",
+ "lead": "💡 ¡Consejo de programación #17! En Java, dos textos iguales comparados con == pueden dar false. Te enseñamos por qué y cuándo usar .equals().",
+ "body": [
+  "Es el error clásico de quien empieza en Java: comparas dos textos que dicen exactamente lo mismo con `==`… y el programa responde que son diferentes. No es un capricho: es que `==` y `.equals()` preguntan cosas distintas.",
+  "Con `==` entre objetos, Java pregunta «¿son el mismo objeto en memoria?». Si creas dos cadenas por separado con `new String(\"hola\")`, son dos objetos distintos aunque su contenido sea idéntico, así que la comparación da `false`.",
+  "Con `.equals()` la pregunta es «¿dicen lo mismo, letra a letra?», y ahí la respuesta es `true`. Por eso, para comparar textos en Java, la herramienta correcta es `.equals()`.",
+  "El matiz que confunde a todos: si escribes los textos como literales, Java a veces reutiliza el mismo objeto y el `==` parece funcionar… hasta que deja de hacerlo. No te arriesgues: textos, siempre con `.equals()`."
+ ],
+ "facts": [
+  "Código del ejemplo: String a = new String(\"hola\"); String b = new String(\"hola\"); System.out.println(a == b); System.out.println(a.equals(b));",
+  "Salida verificada compilando y ejecutando con OpenJDK 21: false / true",
+  "== entre objetos compara si son el mismo objeto en memoria; .equals() compara el contenido letra a letra",
+  "Con literales Java puede reutilizar el mismo objeto del pool de cadenas y == parece funcionar; si a fuera null, a.equals(b) lanzaría NullPointerException"
+ ],
+ "image": "assets/noticias/java-equals-vs-igual-igual-consejo-dia-17.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html",
+ "sourceName": "Oracle (documentación de Java)"
+},
+{
  "id": "cisco-asa-firewall-falla-critica-10-explotada-actualizar",
  "title": "Falla crítica 10.0 en firewalls Cisco ASA: explotada desde noviembre, sin workaround, solo actualizar",
  "category": "Ciberseguridad",
