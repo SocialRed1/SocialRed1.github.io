@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "steam-replay-2026-juegos-nuevos-10-porciento",
+ "title": "Steam Replay 2026: solo el 10% del tiempo jugado fue en juegos nuevos",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-16T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Steam Replay 2026 revela que solo el 10% de las horas jugadas en Steam fueron en lanzamientos de 2026, frente a 42% en juegos de 1 a 7 años y 46% en títulos de 8 años o más.",
+ "lead": "🎮 Steam Replay 2026 lo confirma: solo el 10% del tiempo jugado fue en juegos nuevos. Los clásicos mandan. ¿Tu año fue de estrenos o de siempre?",
+ "body": [
+  "Valve activó Steam Replay 2026, el resumen anual de tu año jugando, y el dato global es revelador: solo el 10% de las horas jugadas en Steam fueron en juegos lanzados en 2026.",
+  "El resto se lo reparten los clásicos: 42% en juegos de entre 1 y 7 años y 46% en títulos con 8 años o más. En 2025 los estrenos habían tenido 14%, así que la tendencia a jugar lo de siempre se acentúa.",
+  "Ojo, es porcentaje de horas, no de ventas: un solo juego de servicio en vivo puede acumular más tiempo que diez estrenos juntos. Aun así, el mensaje para la industria es claro: competir contra el catálogo histórico es cada vez más difícil.",
+  "Ya puedes ver tu propio Replay con tus juegos más jugados y logros. ¿Tu año fue de estrenos o de clásicos de siempre?"
+ ],
+ "facts": [
+  "Steam Replay 2026 de Valve se activó el 15 de diciembre de 2026, con el resumen personal de juegos más jugados, logros y comparación con años anteriores",
+  "Solo el 10% del tiempo total jugado en Steam fue en lanzamientos de 2026, frente a 42% en juegos de 1 a 7 años y 46% en juegos de 8 años o más",
+  "En 2025 los lanzamientos nuevos tuvieron 14% del tiempo jugado, así que la proporción bajó de nuevo",
+  "Es porcentaje de horas jugadas, no de ventas ni de jugadores, y las tres cifras suman 98%, sin explicación oficial del resto"
+ ],
+ "image": "assets/noticias/steam-replay-2026-juegos-nuevos-10-porciento.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
+ "sourceName": "Kotaku"
+},
+{
  "id": "new-york-times-google-acuerdo-ia-contenido",
  "title": "El New York Times firma con Google: su contenido alimentará la IA de Google",
  "category": "Inteligencia Artificial",
