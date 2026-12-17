@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-winterfest-2026-arranca-17-diciembre-regalos-8-enero",
+ "title": "Fortnite: Winterfest 2026 arranca hoy, con 14 regalos gratis hasta el 8 de enero",
+ "category": "Fortnite",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-17T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Winterfest 2026 ya está activo en Fortnite: del 17 de diciembre al 8 de enero puedes abrir 14 regalos únicos en la cabaña de Crackshot. Al abrir 4 desbloqueas a Snaffle y al abrir 8, a Tanker.",
+ "lead": "🎄 ¡Winterfest 2026 arranca hoy en Fortnite! 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero, con dos skins sin pagar: Snaffle y Tanker.",
+ "body": [
+  "¡Winterfest 2026 ya está aquí! El evento navideño de Fortnite arranca hoy, 17 de diciembre, y Epic confirmó en su anuncio oficial que los regalos se podrán abrir en la cabaña de Crackshot hasta el 8 de enero de 2027. Son 14 regalos únicos en total, uno para abrir cada día.",
+  "Los premios grandes son dos atuendos gratis diseñados en colaboración con Sony Pictures Animation: Snaffle se desbloquea al abrir 4 regalos y Tanker al abrir 8. El resto incluye a Snowbud, un Sprite de muñeco de nieve; las mochilas Winter Kit Bag y Snow Scanner; los picos Snowy Ravers y Peppermint Thumper; el ala delta Holiday Herald; la estela Wintry Roadfaller; la pista de improvisación Deck The Wall; los sprays Snaffle's Walkabout y Winter Flex, y el emoticón Deerest Holidays. Algunos regalos también traen Gizmos extra, como el Infinite Anchor.",
+  "Epic dio las fechas —del 17 de diciembre al 8 de enero— pero no publicó una hora exacta de cierre para el 8 de enero, así que lo seguro es no dejar el último regalo para el final. La buena noticia: son 14 regalos en una ventana más larga, así que no necesitas entrar diario desde hoy para completarlos; si abres uno por día desde hoy, el cuarto cae el 20 de diciembre y el octavo el 24, con las dos skins antes de Navidad.",
+  "Además de los regalos, el mapa se cubre de nieve y decoración festiva, regresa la granada Blizzard y llega una ballesta nueva, la Hailstorm. Y ojo con la tienda: Family Guy llega el 20 de diciembre, pero eso es de pago; los 14 regalos de la cabaña son gratis para todos. Entra, abre tu regalo de hoy y no pierdas el ritmo."
+ ],
+ "facts": [
+  "Winterfest 2026: del 17 de diciembre de 2026 al 8 de enero de 2027, según el anuncio oficial de Epic Games",
+  "14 regalos únicos en la cabaña de Crackshot, uno para abrir cada día",
+  "Snaffle se desbloquea al abrir 4 regalos y Tanker al abrir 8; ambos diseñados con Sony Pictures Animation",
+  "Epic no publicó hora exacta de cierre del 8 de enero; Family Guy llega a la tienda el 20 de diciembre (de pago, no es regalo)"
+ ],
+ "image": "assets/noticias/fortnite-winterfest-2026-arranca-17-diciembre-regalos-8-enero.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+ "sourceName": "Epic Games (Fortnite)"
+},
+{
  "id": "java-equals-vs-igual-igual-consejo-dia-17",
  "title": "Consejo de programación #17: Java: para comparar textos usa .equals(), no ==",
  "category": "Programación",
