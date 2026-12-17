@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-r-ejecutar-consejo-dia-11",
+ "title": "Consejo de Windows #11: Win + R: abre lo que quieras escribiendo su nombre",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-17T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Undécimo consejo diario de Windows: pulsa Win + R, escribe notepad o calc y abre programas al instante, sin buscarlos en el menú. También acepta %appdata%, pero con cuidado.",
+ "lead": "💡 ¡Consejo de Windows #11! Pulsa Win + R, escribe notepad o calc y abre programas al instante, sin buscarlos en el menú.",
+ "body": [
+  "Hay una ventana escondida en Windows que abre casi cualquier cosa escribiendo su nombre: se llama «Ejecutar» y aparece con la combinación Win + R.",
+  "Escribe `notepad` y pulsa Enter para abrir el Bloc de notas al instante, o `calc` para la Calculadora, sin pasar por el menú Inicio ni buscar iconos. Funciona con muchos programas del sistema.",
+  "También acepta carpetas especiales: si escribes `%appdata%` se abre la carpeta donde las aplicaciones guardan tus datos y configuraciones, útil cuando un programa te pide revisar o respaldar algo ahí.",
+  "Eso sí, úsalo con cabeza: Ejecutar puede lanzar comandos del sistema, así que nunca pegues comandos que te dicte un desconocido o una página sospechosa, y dentro de `%appdata%` no borres archivos que no reconozcas."
+ ],
+ "facts": [
+  "Win + R abre la ventana «Ejecutar» en Windows 10 y Windows 11",
+  "notepad abre el Bloc de notas y calc abre la Calculadora",
+  "%appdata% abre la carpeta de datos de aplicaciones de tu usuario; solo mira, no borres archivos si no sabes qué son",
+  "Nunca escribas ni pegues comandos que te pase un desconocido o una página dudosa: Ejecutar puede lanzar comandos del sistema"
+ ],
+ "image": "assets/noticias/windows-win-r-ejecutar-consejo-dia-11.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+ "sourceName": "Microsoft (atajos de teclado en Windows)"
+},
+{
  "id": "hermanos-wright-primer-vuelo-17-diciembre-1903-123-anos",
  "title": "123 años del primer vuelo: 12 segundos que cambiaron el mundo",
  "category": "Historia Tech",
