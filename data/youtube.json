@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:15:55.180119Z",
+  "generated_at": "2026-12-17T16:45:32.545058Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "QON8UP-wLTI",
+      "title": "JavaScript en 1 minuto: find()",
+      "date": "2026-12-17T16:28:15Z",
+      "url": "https://www.youtube.com/shorts/QON8UP-wLTI",
+      "thumbnail": "https://i2.ytimg.com/vi/QON8UP-wLTI/hqdefault.jpg"
+    },
     {
       "id": "rxlHkjiOxWM",
       "title": "Sophie Wilson: diseñó el cerebro del procesador de tu celular",
@@ -699,20 +706,13 @@
       "date": "2026-11-24T00:59:30Z",
       "url": "https://www.youtube.com/shorts/kLDxsT5tGL0",
       "thumbnail": "https://i4.ytimg.com/vi/kLDxsT5tGL0/hqdefault.jpg"
-    },
-    {
-      "id": "1ldkoo6I3-A",
-      "title": "¿Por qué los juegos de 8 bits se veían con píxeles? 🎮",
-      "date": "2026-11-23T15:59:51Z",
-      "url": "https://www.youtube.com/shorts/1ldkoo6I3-A",
-      "thumbnail": "https://i2.ytimg.com/vi/1ldkoo6I3-A/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 580,
-    "views": 110055,
-    "videos": 199,
-    "fetched_at": "2026-12-17T10:15:55.638821Z",
+    "views": 110346,
+    "videos": 200,
+    "fetched_at": "2026-12-17T16:45:33.145424Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
