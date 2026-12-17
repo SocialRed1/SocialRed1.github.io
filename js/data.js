@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-escanear-documentos-iphone-notas-consejo-dia-10",
+ "title": "Consejo de Apple #10: escanea documentos con tu iPhone, sin apps de terceros",
+ "category": "Apple",
+ "hue": 45,
+ "icon": "phone",
+ "date": "2026-12-16T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Tu iPhone escanea documentos desde la app Notas, detecta los bordes, corrige la perspectiva y guarda el escaneo como PDF, sin apps de terceros; con poca luz la detección puede fallar.",
+ "lead": "💡 ¡Consejo de Apple #10! ¿Necesitas escanear un documento? Tu iPhone lo hace desde Notas, sin apps de terceros, y lo guarda como PDF. Te enseñamos cómo.",
+ "body": [
+  "Para escanear un contrato o una tarea ya no necesitas una app de terceros ni una impresora: tu iPhone lo hace desde la app Notas que ya trae instalada.",
+  "Crea una nota nueva, toca el botón de adjuntar o de cámara y elige «Escanear documentos». Apunta a la hoja y el iPhone detecta los bordes, endereza la perspectiva y captura la página automáticamente; puedes seguir con más hojas del mismo documento.",
+  "Al guardar, el escaneo queda como PDF dentro de la nota, listo para compartir por mensaje o correo, y también puedes hacerlo desde la app Archivos.",
+  "Solo cuida la luz: con poca iluminación o una mesa del mismo color que el papel, la detección puede fallar y tendrás que ajustar las esquinas manualmente."
+ ],
+ "facts": [
+  "En la app Notas, crea una nota, toca el botón de adjuntar/cámara y elige «Escanear documentos»",
+  "El iPhone detecta los bordes de la hoja, corrige la perspectiva y guarda el escaneo como PDF dentro de la nota, listo para compartir",
+  "La función también está disponible desde la app Archivos",
+  "Matiz honesto: con poca luz o fondos muy parecidos al papel, la detección de bordes puede fallar y toca ajustar las esquinas a mano"
+ ],
+ "image": "assets/noticias/apple-escanear-documentos-iphone-notas-consejo-dia-10.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/guide/iphone/iph653f5b5cc/ios",
+ "sourceName": "Apple Support"
+},
+{
  "id": "apple-mac-mini-ensamblado-houston-texas",
  "title": "Apple ya envía Mac mini ensamblados en Houston, Texas",
  "category": "Apple",
