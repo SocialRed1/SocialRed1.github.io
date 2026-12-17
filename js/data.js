@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "vampire-survivors-final-roadmap-expansion-terraria",
+ "title": "Vampire Survivors anuncia su «Final Roadmap»: expansión de Terraria en febrero",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "game",
+ "date": "2026-12-16T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vampire Survivors cumple cinco años: la versión 1.17 «Biggus Discus» ya es gratis y en febrero de 2027 llega la expansión de pago con Terraria; «Final Update» no es el final, y aún no hay precio ni día exacto.",
+ "lead": "🧛 Vampire Survivors anuncia su «Final Roadmap»: actualización gratis hoy y expansión de Terraria en febrero. Y no, «Final Update» no es el final.",
+ "body": [
+  "Vampire Survivors cumple cinco años y lo celebra con su «Final Roadmap», un plan de actualizaciones que, fiel al humor del juego, no es tan final como suena.",
+  "Ya puedes descargar gratis la versión 1.17 «Biggus Discus», con nuevo escenario, el personaje Amberborne, armas, reliquias y el arranque del soporte oficial de mods en PC mediante Steam Workshop.",
+  "En febrero de 2027 llega la expansión de pago 1.18, una colaboración con Terraria que trae biomas, aldeanos jugables, jefes y armas de ese mundo. Se llama «Final Update» en broma por las incontables «actualizaciones finales» de Terraria.",
+  "Y aún faltan más entregas durante 2027. El juego que costaba unos pocos dólares sigue creciendo cinco años después, sin dejar de ser el vicio perfecto de media hora."
+ ],
+ "facts": [
+  "Ya disponible gratis la versión 1.17 «Biggus Discus»: nuevo escenario, personaje Amberborne, armas, reliquias y soporte oficial de mods en PC vía Steam Workshop",
+  "En febrero de 2027 llega la expansión de pago 1.18, colaboración con Terraria: biomas, aldeanos jugables, jefes y armas de ese mundo",
+  "«Final Update» no es la última actualización: es el nombre en broma de la expansión de Terraria, y seguirán más entregas durante 2027",
+  "Aún no hay precio ni día exacto de febrero para la expansión"
+ ],
+ "image": "assets/noticias/vampire-survivors-final-roadmap-expansion-terraria.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration",
+ "sourceName": "Gematsu"
+},
+{
  "id": "apple-escanear-documentos-iphone-notas-consejo-dia-10",
  "title": "Consejo de Apple #10: escanea documentos con tu iPhone, sin apps de terceros",
  "category": "Apple",
