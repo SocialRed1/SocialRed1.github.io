@@ -866,6 +866,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "tiktok-multa-record-ue-1910-millones-euros-diseno-adictivo-17-diciembre",
+ "title": "TikTok recibe multa récord de 1,910 millones de euros en Europa por su diseño adictivo",
+ "category": "Redes sociales",
+ "hue": 340,
+ "icon": "shield",
+ "date": "2026-12-17T12:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La Unión Europea impuso a TikTok la multa más grande bajo su Ley de Servicios Digitales: 1,910 millones de euros. Además ordenó desactivar el scroll infinito y frenar el uso nocturno de menores.",
+ "lead": "🚨 ¡Multa histórica para TikTok! Europa le impuso 1,910 millones de euros por su diseño adictivo y le ordenó cambiar el scroll infinito.",
+ "body": [
+  "La Unión Europea multó este jueves 17 de diciembre a TikTok con 1,910 millones de euros, unos 2,000 millones de dólares, por lo que la Comisión Europea llamó el impacto dañino de su diseño adictivo y por no proteger suficiente a los usuarios, especialmente a niños y adolescentes. Según Al Jazeera y Reuters, es la multa más grande impuesta hasta ahora bajo la Ley de Servicios Digitales de la UE.",
+  "Bruselas no solo pidió dinero: ordenó a TikTok desactivar funciones adictivas como el desplazamiento infinito, añadir pausas reales de tiempo de pantalla, apagar la reproducción automática por defecto e impedir que los menores usen la plataforma por la noche, o enfrentará nuevas sanciones. TikTok tiene tres meses para pagar y hasta finales de mayo de 2027 para presentar el plan de cambios.",
+  "La Comisión argumentó que TikTok captura la atención de inmediato y lleva a un uso excesivo y compulsivo: citó datos de usuarios que pueden ver más de 500 videos al día y estudios según los cuales 29% de los jóvenes de 13 a 17 años pasa en TikTok mucho más tiempo del que ellos mismos pretendían, a menudo de noche. La jefa tecnológica de la UE, Henna Virkkunen, comparó la app con una máquina tragamonedas accesible para menores las 24 horas.",
+  "TikTok respondió que está totalmente en desacuerdo y que apelará ante los tribunales europeos; aseguró que actuó de buena fe y presentó propuestas que la Comisión descartó. La decisión llega tras una investigación iniciada en febrero de 2024 y después de que en febrero de este año Bruselas ya le pidiera cambiar su diseño sin quedar satisfecha con la respuesta.",
+  "Ojo: la orden aplica en la Unión Europea, donde TikTok tiene unos 189 millones de usuarios, pero el mensaje va para toda la industria. Si el scroll infinito cambia en Europa, la presión para llevar pausas y límites nocturnos a otros países crecerá. Te contaremos si TikTok anuncia cambios fuera de Europa."
+ ],
+ "facts": [
+  "Multa: 1,910 millones de euros (unos 2,000 millones de dólares), la mayor bajo la Ley de Servicios Digitales de la UE",
+  "La UE ordenó desactivar el scroll infinito, añadir pausas de pantalla, apagar autoplay por defecto y frenar el uso nocturno de menores",
+  "TikTok debe pagar en tres meses y presentar su plan de cambios a más tardar a finales de mayo de 2027; anunció que apelará",
+  "La Comisión citó usuarios que ven más de 500 videos al día y 189 millones de usuarios de TikTok en la UE"
+ ],
+ "image": "assets/noticias/tiktok-multa-record-ue-1910-millones-euros-diseno-adictivo-17-diciembre.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+ "sourceName": "Al Jazeera"
+},
+{
  "id": "fortnite-winterfest-2026-arranca-17-diciembre-regalos-8-enero",
  "title": "Fortnite: Winterfest 2026 arranca hoy, con 14 regalos gratis hasta el 8 de enero",
  "category": "Fortnite",
