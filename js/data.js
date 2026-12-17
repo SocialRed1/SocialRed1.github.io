@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-pagara-1000-millones-escuelas-apagar-ia-search-ftc",
+ "title": "Google pagará 1,000 millones de dólares y las escuelas podrán apagar la IA en Search",
+ "category": "Google",
+ "hue": 210,
+ "icon": "search",
+ "date": "2026-12-17T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google aceptó pagar 1,000 millones de dólares para cerrar las reclamaciones de la FTC por activar Gemini a menores de 13 años sin consentimiento de los padres, y deberá dejar que escuelas y padres usen Search sin funciones de IA.",
+ "lead": "🏫 Google pagará 1,000 millones de dólares y las escuelas y padres podrán apagar la IA en Search. Así es el acuerdo con la FTC.",
+ "body": [
+  "Google pagará 1,000 millones de dólares y dejará que escuelas y padres apaguen la inteligencia artificial en su buscador. Es el acuerdo al que llegó con la FTC, el regulador de consumo de Estados Unidos, presentado el 16 de diciembre en una corte federal de California.",
+  "La FTC acusó a Google de activar Gemini para niños menores de 13 años sin pedir antes el consentimiento de los padres, como exige la ley de privacidad infantil COPPA, y de no dar forma de desactivar el modo de IA integrado en Search. La sanción es, según la agencia, la más grande obtenida hasta ahora bajo esa ley.",
+  "Con el acuerdo, los administradores escolares podrán elegir una versión de Search sin AI Overviews, sin AI Mode y sin Lens, pero con los resultados web, imágenes, videos, noticias y libros de siempre. Los padres tendrán el mismo control en las cuentas de sus hijos desde Family Link y también podrán desactivar Gemini.",
+  "Ojo con los tiempos: es un acuerdo propuesto que aún debe aprobar un juez, y Google dice que el control llegará «en los próximos meses», sin fecha exacta. Aun así, el mensaje es claro: meter IA en las aulas sin pedir permiso sale carísimo."
+ ],
+ "facts": [
+  "Google pagará 1,000 millones de dólares en un acuerdo con la FTC presentado el 16 de diciembre en una corte federal de California",
+  "La FTC lo acusó de activar Gemini para menores de 13 años sin consentimiento de los padres, en violación de COPPA; es la sanción más grande bajo esa ley",
+  "Escuelas K-12 de todo el mundo podrán elegir Search sin AI Overviews, AI Mode ni Lens, conservando Web, Imágenes, Videos, Noticias y Libros",
+  "Los padres tendrán el mismo control vía Family Link y podrán desactivar Gemini; el acuerdo aún requiere aprobación judicial y el control llegará «en los próximos meses»"
+ ],
+ "image": "assets/noticias/google-pagara-1000-millones-escuelas-apagar-ia-search-ftc.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+ "sourceName": "Reuters"
+},
+{
  "id": "fortnite-tienda-mrbeast-vuelve-918-dias-17-diciembre",
  "title": "MrBeast vuelve a la tienda de Fortnite tras 918 días: precios y hasta cuándo estará",
  "category": "Videojuegos",
