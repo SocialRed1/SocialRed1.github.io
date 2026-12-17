@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-17-diciembre",
+ "title": "Ofertas tech del 17 de diciembre: Mouse Razer Basilisk V3 a $32.99 USD y Mouse Logitech G502 LIGHTSPEED a $74.99 USD",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-17T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: el Mouse Razer Basilisk V3 (negro) está en $32.99 USD y el Mouse Logitech G502 LIGHTSPEED (negro) en $74.99 USD. Precios verificados hoy, 17 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy jueves 17 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: el Mouse Razer Basilisk V3 (negro), a $32.99 USD, y el Mouse Logitech G502 LIGHTSPEED (negro), a $74.99 USD.",
+ "body": [
+  "El primer producto es el Mouse Razer Basilisk V3 (negro): mouse gamer con cable, sensor óptico de 26,000 DPI, rueda inclinable personalizable, 11 botones y Chroma RGB. Su precio verificado hoy, 17 de diciembre, es de $32.99 USD en Amazon (-53% sobre $69.99, según TechDeals, precios revisados hoy 17 de diciembre). Enlace de afiliado: https://www.amazon.com/dp/B09C13PZX7?tag=socialred01-20",
+  "El segundo producto es el Mouse Logitech G502 LIGHTSPEED (negro): mouse gamer inalámbrico con sensor HERO 25K, 11 botones programables, pesas ajustables y hasta 60 horas de batería. Su precio verificado hoy, 17 de diciembre, es de $74.99 USD en Amazon (-38% sobre $119.99, según CheckedDeals USA, lectura de hoy 17 de diciembre). Enlace de afiliado: https://www.amazon.com/dp/B07L4BM851?tag=socialred01-20",
+  "¿Cuál te conviene? El Basilisk V3 es para quien quiere precisión y RGB sin gastar mucho y no le molesta el cable. El G502 LIGHTSPEED es para quien quiere liberarse del cable, ajustar el peso a su mano y olvidarse de cargar a cada rato.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 17 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Mouse Razer Basilisk V3 (negro) a $32.99 USD en Amazon, precio verificado hoy 17 de diciembre (-53% sobre $69.99, TechDeals); sensor óptico de 26,000 DPI, rueda inclinable personalizable, 11 botones y Chroma RGB: https://www.amazon.com/dp/B09C13PZX7?tag=socialred01-20",
+  "Mouse Logitech G502 LIGHTSPEED (negro) a $74.99 USD en Amazon, precio verificado hoy 17 de diciembre (-38% sobre $119.99, CheckedDeals USA); sensor HERO 25K, 11 botones programables, pesas ajustables y hasta 60 horas de batería: https://www.amazon.com/dp/B07L4BM851?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 17 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-17-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Razer / Logitech",
+ "sourceUrl": "https://www.amazon.com/dp/B09C13PZX7?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "instagram-editar-stories-publicadas-15-minutos",
  "title": "Instagram ya deja editar Stories publicadas, pero solo tienes 15 minutos",
  "category": "Apps y Herramientas",
