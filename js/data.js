@@ -866,6 +866,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "instagram-editar-stories-publicadas-15-minutos",
+ "title": "Instagram ya deja editar Stories publicadas, pero solo tienes 15 minutos",
+ "category": "Apps y Herramientas",
+ "hue": 320,
+ "icon": "app",
+ "date": "2026-12-17T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Instagram permite editar una Story después de publicarla sin perder vistas, me gusta ni respuestas, pero solo durante los primeros 15 minutos y con despliegue gradual.",
+ "lead": "📸 Instagram ya deja editar tus Stories después de publicarlas, sin perder vistas ni respuestas… pero solo tienes 15 minutos.",
+ "body": [
+  "¿Publicaste una Story y al segundo viste la falta de ortografía? Hasta ahora tocaba borrarla y subirla de nuevo, perdiendo vistas y respuestas. Instagram ya permite editar una historia después de publicarla, aunque con una condición estricta: solo durante los primeros 15 minutos.",
+  "En esa ventana puedes corregir el texto, cambiar la música, mover o quitar stickers y retocar los dibujos. Se hace desde el menú de tres puntos de tu propia historia, con la opción «Editar historia», y al guardar se conservan las visualizaciones, los me gusta y las respuestas que ya hubiera recibido. La historia queda marcada con la etiqueta «Editada».",
+  "La letra pequeña importa: no puedes sustituir la foto ni el video original, la opción no funciona en historias compartidas también en Facebook ni con ciertos stickers, y pasados los 15 minutos vuelve el método de siempre, borrar y republicar.",
+  "La función se anunció el 18 de noviembre y su despliegue es gradual, así que si aún no te aparece, actualiza la app y vuelve a revisar en unos días. Cuando te llegue, esos 15 minutos te van a salvar más de una vez."
+ ],
+ "facts": [
+  "Anunciado por Adam Mosseri, responsable de Instagram, el 18 de noviembre de 2026; no es un lanzamiento de hoy",
+  "Solo se puede editar durante los primeros 15 minutos tras publicar, desde el menú de tres puntos con «Editar historia»",
+  "Se pueden cambiar texto, música, stickers y dibujos sin perder visualizaciones, me gusta ni respuestas; la historia muestra la etiqueta «Editada»",
+  "No se puede sustituir la foto o el video original, ni funciona en historias compartidas también en Facebook o con ciertos stickers",
+  "El despliegue es gradual y no hay fecha concreta confirmada para México"
+ ],
+ "image": "assets/noticias/instagram-editar-stories-publicadas-15-minutos.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://fastcompany.mx/2026/12/02/editar-historias-instagram-15-minutos/",
+ "sourceName": "Fast Company México"
+},
+{
  "id": "fortnite-v44-10-post-malone-jefe-doom-drop-gratis-17-diciembre",
  "title": "Fortnite v44.10 ya está en vivo: Post Malone es jefe, Doom Drop gratis y Doomsday Island",
  "category": "Videojuegos",
