@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "hermanos-wright-primer-vuelo-17-diciembre-1903-123-anos",
+ "title": "123 años del primer vuelo: 12 segundos que cambiaron el mundo",
+ "category": "Historia Tech",
+ "hue": 200,
+ "icon": "news",
+ "date": "2026-12-17T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 17 de diciembre de 1903, Orville Wright voló 12 segundos y recorrió 120 pies en Kitty Hawk: el primer vuelo controlado con motor. Ese día hubo cuatro vuelos y detrás, años de trabajo.",
+ "lead": "✈️ Hoy hace 123 años, el primer vuelo con motor duró solo 12 segundos y recorrió 36.5 metros. Ese día hubo cuatro vuelos… y años de trabajo detrás.",
+ "body": [
+  "Hoy hace 123 años, el 17 de diciembre de 1903, una mañana fría y ventosa en Kitty Hawk, Orville Wright se acostó sobre el ala inferior de un biplano de madera y tela, soltó el cable que lo retenía y voló 12 segundos recorriendo 120 pies, unos 36.5 metros. Fue el primer vuelo controlado con motor de la historia.",
+  "El dato que casi nadie cuenta: ese mismo día los hermanos hicieron cuatro vuelos, y el último duró 59 segundos y llegó a 852 pies. El famoso vuelo de 12 segundos fue solo el primero.",
+  "Tampoco fue suerte de un día: llevaban unos cuatro años experimentando con cometas y planeadores, construyeron su propio túnel de viento en su taller de bicicletas para probar cientos de formas de ala, y como no encontraron un motor adecuado, lo fabricaron ellos mismos. Tres días antes, un intento de Wilbur había terminado en pérdida y daño al avión.",
+  "De esos 36 metros salieron los controles en tres ejes que los aviones modernos todavía usan. Cada vuelo que tomas hoy desciende de aquellos 12 segundos."
+ ],
+ "facts": [
+  "17 de diciembre de 1903, Kitty Hawk, Carolina del Norte: Orville Wright voló el Flyer 12 segundos y 120 pies (36.5 metros)",
+  "Fue el primer vuelo controlado, sostenido y con motor de una máquina más pesada que el aire",
+  "Ese día hubo cuatro vuelos; el más largo duró 59 segundos y recorrió 852 pies",
+  "Detrás hubo unos cuatro años de cometas, planeadores, un túnel de viento casero y un motor fabricado por ellos mismos"
+ ],
+ "image": "assets/noticias/hermanos-wright-primer-vuelo-17-diciembre-1903-123-anos.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.britannica.com/today-in-history/December-17-1903-Orville-and-Wilbur-Wright-Turn-Trial-and-Error-into-Flight",
+ "sourceName": "Britannica"
+},
+{
  "id": "tiktok-multa-record-ue-1910-millones-euros-diseno-adictivo-17-diciembre",
  "title": "TikTok recibe multa récord de 1,910 millones de euros en Europa por su diseño adictivo",
  "category": "Redes sociales",
