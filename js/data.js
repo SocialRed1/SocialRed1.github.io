@@ -848,6 +848,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-mac-mini-ensamblado-houston-texas",
+ "title": "Apple ya envía Mac mini ensamblados en Houston, Texas",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "chip",
+ "date": "2026-12-16T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Apple empezó a enviar Mac mini desde su planta de Houston por primera vez; es ensamblaje final con componentes de todo el mundo, no fabricación 100% estadounidense, y la producción en China y Vietnam continúa.",
+ "lead": "🍎 Apple ya envía Mac mini ensamblados en Houston, Texas, por primera vez. Te contamos qué significa y qué no: ensamblaje final, no fabricación total.",
+ "body": [
+  "Apple anunció que ya envía Mac mini ensamblados en Houston, Texas, por primera vez en la historia del producto. Las primeras unidades llegan a clientes de Estados Unidos la próxima semana.",
+  "Son los modelos actuales con chips M6 y M5 Pro, ensamblados en la planta que Apple expandió en Houston, el mismo sitio donde fabrica servidores para su infraestructura de inteligencia artificial.",
+  "El matiz importante: se trata del ensamblaje final, con componentes provenientes de todo el mundo, no de una fabricación completamente estadounidense. Apple no revela qué parte de la producción total saldrá de Texas.",
+  "Aun así, es un movimiento simbólico y práctico dentro de su compromiso de inversión de 600,000 millones de dólares en EE. UU.: diversificar dónde se arma el hardware en tiempos de aranceles e incertidumbre."
+ ],
+ "facts": [
+  "Anuncio de Apple del 15 de diciembre de 2026: empezó a enviar Mac mini desde su planta de Houston por primera vez y llegan a clientes de EE. UU. la semana siguiente",
+  "Son los modelos actuales con chips M6 y M5 Pro; la fábrica, anunciada en febrero, duplica el tamaño del sitio de Houston, que también fabrica servidores de IA",
+  "Es ensamblaje final en Houston con componentes de todo el mundo, no fabricación 100% estadounidense; Apple no dice qué porcentaje de la producción sale de ahí ni cómo identificar una unidad de Houston",
+  "La producción en China y Vietnam continúa; el movimiento forma parte del compromiso de 600,000 millones de dólares de inversión de Apple en EE. UU."
+ ],
+ "image": "assets/noticias/apple-mac-mini-ensamblado-houston-texas.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+ "sourceName": "Apple Newsroom"
+},
+{
  "id": "steam-replay-2026-juegos-nuevos-10-porciento",
  "title": "Steam Replay 2026: solo el 10% del tiempo jugado fue en juegos nuevos",
  "category": "Videojuegos",
