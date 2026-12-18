@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-18-diciembre-doom-cyclops-rayo-mcqueen",
+ "title": "Tienda de Fortnite hoy 18 de diciembre: Doctor Doom y Cyclops, el Rayo McQueen y debut navideño",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "game",
+ "date": "2026-12-18T06:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite de hoy, 18 de diciembre, estrena los trajes de Doctor Doom y Cyclops de Avengers: Doomsday por 1.500 paVos cada uno o 2.400 en lote, el coche del Rayo McQueen por 2.700 y trajes del Festival de invierno, con Arbustín vendiéndose por primera vez.",
+ "lead": "🦸 ¡Doctor Doom y Cyclops ya están en la tienda de Fortnite! Y no vienen solos: el Rayo McQueen también acelera hoy.",
+ "body": [
+  "La tienda de objetos de Fortnite de hoy, viernes 18 de diciembre de 2026, trae como plato fuerte la colaboración con Avengers: Doomsday. Doctor Doom y Cyclops cuestan 1.500 paVos cada uno, con su mochila incluida, o 2.400 paVos juntos en el lote Avengers: Doomsday, que suma además dos picos y un gesto y cuyo valor por separado sería de 4.600 paVos. Según los datos de la tienda, estarán disponibles hasta el 1 de enero, así que hay tiempo, pero no conviene dormirse.",
+  "La otra gran llegada del día es el Rayo McQueen, de Cars de Disney y Pixar, como coche de Rocket Racing: su lote cuesta 2.700 paVos e incluye la carrocería Team Lightning McQueen, calcomanías Rust-eze, Dinoco y Cruisin' y tres ruedas Lightyear, y se queda hasta el 31 de diciembre. También entró el lote del Ford Focus RS con hololive por 2.200 paVos, hasta el 27 de diciembre.",
+  "El Festival de invierno sigue sumando trajes: el lote de Tuff y Rudy cuesta 1.800 paVos (1.200 cada uno por separado, hasta el 24 de diciembre), el Árbol de NaviGuff sale en lote por 1.600 y Copito de avenieve por 1.500, ambos hasta el 20 de diciembre. La curiosidad del día es Arbustín del Festival de invierno, por 800 paVos: llevaba en los archivos del juego desde diciembre de 2023 y, según el historial de la tienda, hoy se puede comprar por primera vez. El compañero Elf on the Shelf (1.200 paVos) también volvió y se queda hasta Nochebuena.",
+  "Ojo con lo que se va: hoy es el último día de Glimmer, Magnus, Jäger, Fyra, Lupita, el lote Triple Threat y el compañero Sir Reynard, que salen con el reinicio de esta noche a las 18:00, hora del centro de México. En la tienda siguen además MrBeast hasta el 21 de diciembre, Bob Esponja y David Beckham hasta el 19, Kung Fu Panda hasta el 26 y Post Malone hasta el 27. ¿Te llevas a Doom, a Cyclops o vas directo por el Rayo McQueen?"
+ ],
+ "facts": [
+  "Doctor Doom y Cyclops (Avengers: Doomsday): 1.500 paVos cada uno o 2.400 en lote, hasta el 1 de enero",
+  "El Rayo McQueen llega como coche de Rocket Racing por 2.700 paVos, hasta el 31 de diciembre",
+  "Arbustín del Festival de invierno (800 paVos) se vende por primera vez, tras estar en los archivos desde 2023",
+  "Último día de Glimmer, Magnus, Jäger y Fyra: salen hoy a las 18:00 hora del centro de México"
+ ],
+ "image": "assets/noticias/fortnite-tienda-18-diciembre-doom-cyclops-rayo-mcqueen.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://gamecodestoday.com/fortnite-item-shop-today",
+ "sourceName": "Game Codes Today (datos de la tienda de Fortnite, revisados el 18 de diciembre de 2026)"
+},
+{
  "id": "samsung-inversion-chips-texas-133-mil-millones-2nm",
  "title": "Samsung eleva su inversión en chips en Texas a 133,000 millones de dólares: tres fábricas más de 2 nanómetros",
  "category": "Tecnología",
