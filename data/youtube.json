@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:47:44.345697Z",
+  "generated_at": "2026-12-18T17:07:47.390272Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,55 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "WnUAiTHQjJA",
+      "title": "🎨 CREA TU PROPIA IA | Cap. 6: Proyecto Final de Reconocimiento de Colores con Teachable Machine",
+      "date": "2026-12-18T16:15:08Z",
+      "url": "https://www.youtube.com/watch?v=WnUAiTHQjJA",
+      "thumbnail": "https://i4.ytimg.com/vi/WnUAiTHQjJA/hqdefault.jpg"
+    },
+    {
+      "id": "SCiQYnQ-hT8",
+      "title": "JavaScript en 1 minuto: some() ¿alguno cumple? #Shorts",
+      "date": "2026-12-18T16:10:24Z",
+      "url": "https://www.youtube.com/shorts/SCiQYnQ-hT8",
+      "thumbnail": "https://i4.ytimg.com/vi/SCiQYnQ-hT8/hqdefault.jpg"
+    },
+    {
+      "id": "YiNtc-PgvC8",
+      "title": "🚀 Lleva tu IA al Siguiente Nivel | Cap. 5: Exporta tu Modelo Teachable Machine Úsalo en tu Proyecto",
+      "date": "2026-12-18T16:00:30Z",
+      "url": "https://www.youtube.com/watch?v=YiNtc-PgvC8",
+      "thumbnail": "https://i2.ytimg.com/vi/YiNtc-PgvC8/hqdefault.jpg"
+    },
+    {
+      "id": "d9K40kj13Uw",
+      "title": "🕺 Crea una IA que Detecte Movimientos | Cap. 4: Reconocimiento de Poses con Teachable Machine",
+      "date": "2026-12-18T15:45:13Z",
+      "url": "https://www.youtube.com/watch?v=d9K40kj13Uw",
+      "thumbnail": "https://i1.ytimg.com/vi/d9K40kj13Uw/hqdefault.jpg"
+    },
+    {
+      "id": "4bK_WPrNNko",
+      "title": "🎤 Entrena tu IA para Reconocer Sonidos | Cap. 3: Clasificación de Audio con Teachable Machine",
+      "date": "2026-12-18T15:30:31Z",
+      "url": "https://www.youtube.com/watch?v=4bK_WPrNNko",
+      "thumbnail": "https://i1.ytimg.com/vi/4bK_WPrNNko/hqdefault.jpg"
+    },
+    {
+      "id": "rktRWMwQhWk",
+      "title": "📸 Crea tu Primera IA | Cap. 2: Aprende a Clasificar Imágenes con Google Teachable Machine",
+      "date": "2026-12-18T15:15:04Z",
+      "url": "https://www.youtube.com/watch?v=rktRWMwQhWk",
+      "thumbnail": "https://i3.ytimg.com/vi/rktRWMwQhWk/hqdefault.jpg"
+    },
+    {
+      "id": "oCtzAoL9as4",
+      "title": "🤖 Aprende INTELIGENCIA ARTIFICIAL desde CERO | Cap. 1: ¿Qué es Teachable Machine y Cómo Funciona?",
+      "date": "2026-12-18T15:00:21Z",
+      "url": "https://www.youtube.com/watch?v=oCtzAoL9as4",
+      "thumbnail": "https://i4.ytimg.com/vi/oCtzAoL9as4/hqdefault.jpg"
+    },
     {
       "id": "9HZOJKLt-n4",
       "title": "Guido van Rossum: creó Python en unas vacaciones de Navidad",
@@ -657,62 +706,13 @@
       "date": "2026-11-28T01:04:12Z",
       "url": "https://www.youtube.com/shorts/pTAj8P3GRwk",
       "thumbnail": "https://i1.ytimg.com/vi/pTAj8P3GRwk/hqdefault.jpg"
-    },
-    {
-      "id": "VdCMgXo7vlI",
-      "title": "¿Sabías que la primera webcam vigilaba una cafetera? ☕",
-      "date": "2026-11-27T16:16:23Z",
-      "url": "https://www.youtube.com/shorts/VdCMgXo7vlI",
-      "thumbnail": "https://i3.ytimg.com/vi/VdCMgXo7vlI/hqdefault.jpg"
-    },
-    {
-      "id": "QB1BQgHAj-s",
-      "title": "ILOVEYOU: el virus que se disfrazó de carta de amor 💌",
-      "date": "2026-11-27T00:59:54Z",
-      "url": "https://www.youtube.com/shorts/QB1BQgHAj-s",
-      "thumbnail": "https://i2.ytimg.com/vi/QB1BQgHAj-s/hqdefault.jpg"
-    },
-    {
-      "id": "d9bYYgEXQ5U",
-      "title": "¿Por qué el Bluetooth se llama así? Un rey vikingo 📶",
-      "date": "2026-11-26T16:00:50Z",
-      "url": "https://www.youtube.com/shorts/d9bYYgEXQ5U",
-      "thumbnail": "https://i1.ytimg.com/vi/d9bYYgEXQ5U/hqdefault.jpg"
-    },
-    {
-      "id": "aihJ5xWtm14",
-      "title": "La caída de Nokia: del rey de los celulares al olvido 📱",
-      "date": "2026-11-26T01:01:25Z",
-      "url": "https://www.youtube.com/shorts/aihJ5xWtm14",
-      "thumbnail": "https://i2.ytimg.com/vi/aihJ5xWtm14/hqdefault.jpg"
-    },
-    {
-      "id": "YX_Nz6wyIBU",
-      "title": "¿Por qué los códigos QR tienen tres cuadrados en las esquinas? 📱",
-      "date": "2026-11-25T16:00:18Z",
-      "url": "https://www.youtube.com/shorts/YX_Nz6wyIBU",
-      "thumbnail": "https://i2.ytimg.com/vi/YX_Nz6wyIBU/hqdefault.jpg"
-    },
-    {
-      "id": "16blXURFcFI",
-      "title": "Adiós a las apps de 32 bits: Windows Server 2028 las jubila 💻",
-      "date": "2026-11-25T01:02:14Z",
-      "url": "https://www.youtube.com/shorts/16blXURFcFI",
-      "thumbnail": "https://i2.ytimg.com/vi/16blXURFcFI/hqdefault.jpg"
-    },
-    {
-      "id": "nG8VDZophFg",
-      "title": "¿Por qué la música de 8 bits suena así? 🎮",
-      "date": "2026-11-24T16:02:00Z",
-      "url": "https://www.youtube.com/shorts/nG8VDZophFg",
-      "thumbnail": "https://i3.ytimg.com/vi/nG8VDZophFg/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 582,
-    "views": 110536,
-    "videos": 201,
-    "fetched_at": "2026-12-18T11:47:45.235296Z",
+    "views": 110805,
+    "videos": 208,
+    "fetched_at": "2026-12-18T17:07:48.233479Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
