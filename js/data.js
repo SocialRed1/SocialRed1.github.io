@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortiweb-falla-critica-cuentas-admin-persisten-parche",
+ "title": "Atacantes explotan falla crítica de FortiWeb para crear cuentas admin que sobreviven al parche",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-18T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La falla CVE-2026-142383 (CVSS 9.8) en la interfaz de administración de FortiWeb permite entrar como administrador sin contraseña. Los atacantes crean cuentas propias que siguen funcionando incluso después de actualizar.",
+ "lead": "🛡️ Ojo si administras un FortiWeb: parchear no basta. Los atacantes están creando cuentas de administrador que sobreviven a la actualización.",
+ "body": [
+  "Atacantes están explotando una falla crítica de Fortinet FortiWeb, el firewall de aplicaciones web (WAF) que protege sitios y aplicaciones internas de muchas empresas. La vulnerabilidad, registrada como CVE-2026-142383 con gravedad CVSS 9.8 de 10, está en la interfaz gráfica de administración (GUI): es un problema de recorrido de rutas (path traversal, CWE-22) que permite a un atacante remoto, sin cuenta ni contraseña, saltarse la autenticación y ejecutar peticiones como administrador, según el aviso de Fortinet publicado el 9 de diciembre.",
+  "Lo preocupante no es solo entrar: es quedarse. Investigadores de Lava Security pusieron un FortiWeb señuelo (honeypot) el 15 de diciembre y en menos de dos horas ya recibía intentos de explotación, días después de que circulara una prueba de concepto pública alrededor del 13 de diciembre. En los ataques observados, los intrusos creaban cuentas de administrador propias —con nombres como test_admin, wafadmin o sys_admin— y esas cuentas siguen funcionando aunque después instales el parche. El 16 de diciembre, un atacante usó una de esas cuentas para entrar por SSH, quedarse más de dos horas y media, descargar la configuración completa del equipo (con hashes de contraseñas, credenciales de otros servicios y claves privadas TLS) y hasta iniciar sesión en una aplicación interna protegida por el WAF usando credenciales robadas.",
+  "Las versiones afectadas son FortiWeb 8.0.2 a 8.0.5 (actualizar a 8.0.6 o posterior), 7.6.5 a 7.6.9 (a 7.6.10 o posterior), 7.4.10 a 7.4.13 (a 7.4.14 o posterior) y 7.2.12 (a 7.2.13 o posterior). La agencia de ciberseguridad de EE. UU., CISA, añadió la falla el 16 de diciembre a su catálogo de vulnerabilidades explotadas y dio a las agencias federales hasta el 19 de diciembre para corregirla. Fortinet no ofrece una solución temporal: la corrección es actualizar.",
+  "La mitigación completa tiene dos pasos. Primero, actualiza a la versión corregida y restringe el acceso a la interfaz de administración para que no quede expuesta a internet. Segundo —y esto es lo que muchos olvidan— revisa la lista de administradores del equipo y elimina cualquier cuenta que no reconozcas, porque la actualización cierra el hueco pero no borra las cuentas ya plantadas. Si encuentras evidencia de compromiso, asume que la configuración fue robada: rota las credenciales almacenadas y reemite los certificados cuyas claves privadas vivían en el equipo. ¿En tu empresa revisan las cuentas admin después de parchear, o solo actualizan y listo?"
+ ],
+ "facts": [
+  "CVE-2026-142383, CVSS 9.8: path traversal en la GUI de FortiWeb, acceso admin sin contraseña",
+  "Fortinet publicó el parche el 9 de diciembre; la explotación se observó desde el 15 de diciembre en un honeypot de Lava Security",
+  "Los atacantes crean cuentas admin (test_admin, wafadmin, sys_admin) que persisten tras actualizar",
+  "Versiones corregidas: 8.0.6, 7.6.10, 7.4.14 y 7.2.13 o posteriores, según la rama",
+  "CISA la añadió a su catálogo de fallas explotadas el 16 de diciembre, con plazo federal del 19 de diciembre",
+  "Mitigación: actualizar, restringir la GUI y borrar cuentas admin desconocidas; si hubo compromiso, rotar credenciales y reemitir certificados"
+ ],
+ "image": "assets/noticias/fortiweb-falla-critica-cuentas-admin-persisten-parche.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+ "sourceName": "BleepingComputer (16 de diciembre de 2026), con aviso de Fortinet y reporte de Lava Security"
+},
+{
  "id": "chatgpt-apple-watch-primera-app-dots",
  "title": "ChatGPT llega al Apple Watch: OpenAI lanza su primera app para el reloj, solo para cuentas de pago",
  "category": "Inteligencia Artificial",
