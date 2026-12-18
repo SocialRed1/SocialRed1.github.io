@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-micron-acuerdo-8500-millones-memoria-eeuu",
+ "title": "Apple y Micron firman un acuerdo de 8,500 millones de dólares para fabricar memoria en EE. UU.",
+ "category": "Tecnología",
+ "hue": 210,
+ "icon": "chip",
+ "date": "2026-12-18T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Apple y Micron ampliaron su colaboración con compromisos por 8,500 millones de dólares para producir en Virginia la memoria LPDDR5X que usarán los módems 5G propios de Apple, desde 2028 y más allá de 2030.",
+ "lead": "🍎 Memoria «made in USA» para el iPhone: Apple y Micron se alían con 8,500 millones de dólares para fabricar chips de memoria en suelo estadounidense.",
+ "body": [
+  "Apple y Micron anunciaron el 16 de diciembre una ampliación de su colaboración con compromisos financieros por 8,500 millones de dólares para fabricar chips de memoria en Estados Unidos, según reportó Reuters. Ambas compañías desarrollarán en conjunto la memoria que se integrará en los módems celulares 5G que Apple diseña por su cuenta, y la producción está prevista para comenzar en 2028 y continuar más allá de 2030.",
+  "La fabricación se hará en la planta de Micron en Manassas, Virginia. Como parte del acuerdo, Micron invertirá más de 1,000 millones de dólares para ampliar la capacidad de esa planta, lo que elevará su inversión total en el estado a más de 3,500 millones de dólares a lo largo de varios años. El proyecto respaldaría más de 3,100 empleos directos en manufactura y en la comunidad, de acuerdo con la compañía.",
+  "El hito técnico es importante: será la primera producción de memoria avanzada LPDDR5X en Estados Unidos, usando la tecnología de proceso 1-alfa de Micron, que agrupa las celdas de memoria para ganar capacidad, velocidad y autonomía de batería. Hasta ahora, ese tipo de memoria de bajo consumo para teléfonos se fabricaba fuera del país.",
+  "El acuerdo se enmarca en el Programa de Manufactura Estadounidense de Apple, con el que la empresa se comprometió a invertir 600,000 millones de dólares en su cadena de suministro en EE. UU., y en los planes de Micron de invertir más de 250,000 millones en fabricación e investigación de memoria en el país hasta 2035. Ojo: no cambia nada de inmediato en los iPhone actuales, porque la producción arranca en 2028 y será para los módems de Apple. ¿Crees que fabricar más chips en EE. UU. bajará los precios o solo dará más seguridad de suministro?"
+ ],
+ "facts": [
+  "Acuerdo Apple–Micron: compromisos por 8,500 millones de dólares, anunciado el 16 de diciembre",
+  "Memoria LPDDR5X para los módems 5G propios de Apple, primera producción de este tipo en EE. UU.",
+  "Planta de Micron en Manassas, Virginia: más de 1,000 MDD extra, total estatal mayor a 3,500 MDD",
+  "Producción prevista desde 2028 y más allá de 2030, con proceso 1-alfa de Micron",
+  "Parte del plan de Apple de 600,000 MDD en EE. UU. y del de Micron de 250,000 MDD hasta 2035"
+ ],
+ "image": "assets/noticias/apple-micron-acuerdo-8500-millones-memoria-eeuu.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.lanacion.com.ar/agencias/micron-y-apple-anuncian-acuerdo-de-8500-millones-de-dolares-para-fabricar-chips-de-memoria-en-eeuu-nid16122026/",
+ "sourceName": "Reuters vía La Nación (16 de diciembre de 2026), con datos de Infobae y Bloomberg Línea"
+},
+{
  "id": "ofertas-compras-tech-18-diciembre",
  "title": "Ofertas tech del 18 de diciembre: Bocina JBL Clip 5 a $49.95 USD y Teclado Logitech G915 X TKL Lightspeed a $139.99 USD",
  "category": "Compras",
