@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "meta-seguridad-adolescentes-acuerdo-18000-millones",
+ "title": "Meta pone límites a adolescentes en Instagram y Facebook tras acordar pagar hasta 18,000 millones de dólares",
+ "category": "Tecnología",
+ "hue": 220,
+ "icon": "shield",
+ "date": "2026-12-18T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Meta empezó a desplegar recordatorios de pausa cada 15 minutos y feed cronológico para adolescentes de 13 a 17 años en EE. UU., como parte del acuerdo de agosto por hasta 18,000 millones de dólares. En febrero llegará un límite diario de dos horas.",
+ "lead": "🛡️ Meta ya empezó a poner frenos al uso de Instagram y Facebook por adolescentes en Estados Unidos. Te contamos qué cambió y qué viene en febrero.",
+ "body": [
+  "Meta comenzó el miércoles 16 de diciembre a implementar nuevas funciones de seguridad para adolescentes de 13 a 17 años en Instagram y Facebook en Estados Unidos. El despliegue forma parte del acuerdo alcanzado en agosto con fiscales generales estatales, por el que la compañía se comprometió a pagar hasta 18,000 millones de dólares a lo largo de una década e imponer medidas de protección, para resolver demandas que alegaban que sus plataformas estaban diseñadas para crear adicción en niños y adolescentes.",
+  "Lo primero que ya se está activando son los recordatorios de pausa: las apps avisarán tras cada 15 minutos de uso ininterrumpido y también cuando el adolescente alcance 60 o 90 minutos de uso diario, invitándolo a tomarse un descanso. Además, los padres que usen herramientas de supervisión podrán cambiar el feed de sus hijos para que muestre en orden cronológico las publicaciones de cuentas que siguen y de sus amigos, en lugar de las recomendaciones del algoritmo. Meta prevé que estas funciones estén plenamente activas en los estados participantes a finales de diciembre; por ahora no ha anunciado su llegada a otros países.",
+  "La segunda fase llega en febrero de 2027 y es más estricta: un límite diario combinado predeterminado de dos horas entre Instagram y Facebook, que solo se podrá desactivar con permiso de los padres; un Modo Noche que bloqueará las apps entre la medianoche y las 6:00 y silenciará notificaciones de 22:00 a 7:00; y un Modo Escuela que silenciará las notificaciones de 8:00 a 15:00 en días lectivos, salvo alertas de seguridad y mensajes directos. También se ocultarán por defecto los conteos de «me gusta» y reacciones, y se ampliarán las restricciones a filtros que simulan cirugía estética o maquillaje extremo.",
+  "Un dato clave del acuerdo: 5,300 millones de los 18,000 millones dependen de que TikTok y YouTube adopten protecciones equivalentes y pagos comparables, y un auditor independiente comprobará el cumplimiento de Meta e informará a los estados. ¿Crees que estos límites ayudarán de verdad o que los adolescentes encontrarán la forma de saltárselos?"
+ ],
+ "facts": [
+  "Acuerdo de agosto: Meta pagará hasta 18,000 millones de dólares en una década",
+  "Ya activos: recordatorios de pausa cada 15 minutos y avisos a los 60 y 90 minutos diarios",
+  "Los padres podrán poner el feed en orden cronológico, sin recomendaciones del algoritmo",
+  "En febrero de 2027: límite de 2 horas diarias, Modo Noche y Modo Escuela",
+  "5,300 millones dependen de que TikTok y YouTube adopten medidas equivalentes"
+ ],
+ "image": "assets/noticias/meta-seguridad-adolescentes-acuerdo-18000-millones.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.lanacion.com.ar/agencias/meta-lanza-controles-de-seguridad-para-adolescentes-en-instagram-y-facebook-en-eeuu-nid16122026/",
+ "sourceName": "Reuters vía LA NACION y TechCrunch (16 de diciembre de 2026)"
+},
+{
  "id": "fortnite-tienda-18-diciembre-doom-cyclops-rayo-mcqueen",
  "title": "Tienda de Fortnite hoy 18 de diciembre: Doctor Doom y Cyclops, el Rayo McQueen y debut navideño",
  "category": "Videojuegos",
