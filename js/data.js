@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-palworld-depresso-cancelado-epic-reembolso",
+ "title": "Epic cancela la skin de Depresso de Palworld en Fortnite: reembolsa la compra y regala el juego",
+ "category": "Videojuegos",
+ "hue": 270,
+ "icon": "game",
+ "date": "2026-12-18T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games reconoció un error propio y canceló a última hora la colaboración de Fortnite con Palworld: el atuendo de Depresso no llegará como se prometió. A quienes compraron Palworld en la Epic Games Store les devolverá el dinero y les regalará el juego.",
+ "lead": "😿 Depresso se queda sin debut en Fortnite: Epic admitió que metió la pata, canceló la skin y compensará a los compradores con reembolso más el juego gratis.",
+ "body": [
+  "La colaboración entre Fortnite y Palworld se cayó a última hora. Epic Games anunció en la cuenta oficial de la Epic Games Store que cometió un error por su parte y que no puede entregar el atuendo de Depresso a los jugadores como había prometido, según reportan Kotaku y Dexerto este 18 de diciembre de 2026. La skin, inspirada en una de las criaturas más populares de Palworld, iba a llegar junto con el gesto Depresso's Espresso.",
+  "El plan era sencillo: Palworld debutó en la Epic Games Store el 15 de diciembre y quienes lo compraran ahí recibirían gratis el atuendo y el gesto en Fortnite, que debían desbloquearse el 17 de diciembre a las 7:00 p. m. hora del Este. Pero horas antes de ese momento el juego desapareció de la venta en la tienda, Epic aplicó una actualización de emergencia que desactivó los cosméticos y la página de preguntas frecuentes de la colaboración fue retirada, de acuerdo con Kotaku.",
+  "La compensación es poco común: Epic confirmó que a los jugadores que compraron Palworld mientras estuvo disponible en su tienda les reembolsará la compra completa y, además, les regalará el juego, que se quedará en su biblioteca sin costo. La medida solo cubre las compras hechas en la Epic Games Store durante esa breve ventana; quienes lo tienen en Steam, Xbox o PlayStation no se ven afectados, porque el regalo nunca aplicó en esas plataformas.",
+  "Epic también aseguró que Palworld volverá pronto a su tienda, aunque no dio una fecha. Lo que no prometió es el regreso de Depresso: el comunicado no menciona ninguna nueva ventana para la skin ni para el gesto, y la compañía no explicó qué salió mal exactamente. Así que, por ahora, la colaboración queda cancelada y los compradores salen con el dinero de vuelta y el juego gratis. ¿Tú habrías preferido la skin o el reembolso con juego incluido?"
+ ],
+ "facts": [
+  "Epic reconoció un error propio: no puede entregar el atuendo de Depresso como prometió",
+  "Palworld debutó en la Epic Games Store el 15 de diciembre y fue retirado de la venta el 17",
+  "La skin y el gesto Depresso's Espresso debían desbloquearse el 17 de diciembre a las 7:00 p. m. ET",
+  "Compradores en Epic: reembolso completo y el juego gratis en su biblioteca",
+  "Palworld volverá pronto a la tienda según Epic, sin fecha; no hay nueva fecha para la skin"
+ ],
+ "image": "assets/noticias/fortnite-palworld-depresso-cancelado-epic-reembolso.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
+ "sourceName": "Kotaku (18 de diciembre de 2026), con comunicado oficial de Epic Games Store"
+},
+{
  "id": "google-lyria-4-ia-canciones-edita-letra-instrumentos",
  "title": "Google presenta Lyria 4: crea canciones y edita la letra o un instrumento sin rehacer todo",
  "category": "Inteligencia Artificial",
