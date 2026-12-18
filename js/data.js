@@ -798,7 +798,20 @@ SR.ITEMS = {
   // $39.98 el 16 dic). Sin cambio: Viper V3 Pro negro sin lectura
   // de HOY para su ASIN; se mantiene $119.99.
     { id: 'razer-basilisk-v3-negro', name: 'Mouse Razer Basilisk V3 (negro)', tagline: 'Ergonómico con RGB a mitad de precio', desc: 'Mouse gamer con cable, sensor óptico de 26,000 DPI, rueda inclinable personalizable, 11 botones y Chroma RGB.', price: 32.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09C13PZX7?tag=socialred01-20', image: 'assets/compras/razer-basilisk-v3-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'mouse', 'gaming', 'rgb'] },
-    { id: 'logitech-g502-lightspeed-negro', name: 'Mouse Logitech G502 LIGHTSPEED (negro)', tagline: 'El G502 clásico, sin cable', desc: 'Mouse gamer inalámbrico con sensor HERO 25K, 11 botones programables, pesas ajustables y hasta 60 horas de batería.', price: 74.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07L4BM851?tag=socialred01-20', image: 'assets/compras/logitech-g502-lightspeed-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'inalambrico'] }
+    { id: 'logitech-g502-lightspeed-negro', name: 'Mouse Logitech G502 LIGHTSPEED (negro)', tagline: 'El G502 clásico, sin cable', desc: 'Mouse gamer inalámbrico con sensor HERO 25K, 11 botones programables, pesas ajustables y hasta 60 horas de batería.', price: 74.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07L4BM851?tag=socialred01-20', image: 'assets/compras/logitech-g502-lightspeed-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'inalambrico'] },
+  // 18 dic 2026: +2 productos. Bocina JBL Clip 5 negra $49.95, ASIN
+  // B0CTP56C5R, verificada HOY con SanePrice: precio Amazon 18 dic
+  // 1:29 AM PST, InStock, vendida por Amazon.com, oferta hasta 30 dic.
+  // Teclado Logitech G915 X TKL Lightspeed linear negro $139.99,
+  // ASIN B0DB1ZW7K3, verificado HOY con pricehistory.app: precio
+  // Amazon USA 18 dic 2026 $139.99, InStock, mínimo histórico
+  // (lista $229.99). Sin rating: el 7.4/10 del rastreador no son
+  // estrellas de Amazon. MANTENIMIENTO: DualSense blanco sigue a
+  // $74.00 hoy (BasketPrice verificado 18 dic 2:17 AM ET), sin
+  // cambio; AirPods 4 con fuentes en conflicto hoy (resale/sin
+  // stock), no se tocó.
+    { id: 'jbl-clip-5-negra', name: 'Bocina JBL Clip 5 (negra)', tagline: 'Se cuelga de tu mochila', desc: 'Bocina Bluetooth ultraportátil con mosquetón integrado, IP67 contra agua y polvo y hasta 12 horas de música.', price: 49.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0CTP56C5R?tag=socialred01-20', image: 'assets/compras/jbl-clip-5-negra.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth', 'portatil'] },
+    { id: 'logitech-g915-x-tkl-linear-negro', name: 'Teclado Logitech G915 X TKL Lightspeed (linear, negro)', tagline: 'Mecánico inalámbrico en mínimo histórico', desc: 'Teclado gamer TKL de perfil bajo con switches GL linear, conexión LIGHTSPEED, Bluetooth o USB-C y RGB.', price: 139.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DB1ZW7K3?tag=socialred01-20', image: 'assets/compras/logitech-g915-x-tkl-linear-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'inalambrico'] }
   ]
 };
 
