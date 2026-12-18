@@ -879,6 +879,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "perl-nace-18-diciembre-1987-lenguaje-web-temprana",
+ "title": "18 de diciembre de 1987: nace Perl, el lenguaje que pegó la web temprana",
+ "category": "Historia Tech",
+ "hue": 160,
+ "icon": "code",
+ "date": "2026-12-18T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Un día como hoy, 18 de diciembre de 1987, Larry Wall publicó la versión 1.0 de Perl. Nació para procesar textos y reportes en Unix, y terminó siendo el pegamento de la web temprana con los scripts CGI.",
+ "lead": "🐪 Hoy Perl cumple 39 años. Antes de que la web tuviera frameworks por todos lados, un lenguaje nacido para ordenar textos en Unix se convirtió en el pegamento que mantenía funcionando las primeras páginas dinámicas.",
+ "body": [
+  "El 18 de diciembre de 1987, el programador Larry Wall publicó la versión 1.0 de Perl. Wall trabajaba entonces en Unisys y necesitaba procesar archivos de texto y generar reportes en sistemas Unix; las herramientas de la época se le quedaban cortas, así que escribió la suya, tomando ideas de C, sed, awk y el shell.",
+  "El nombre lo dice casi todo: la documentación oficial lo presenta como Practical Extraction and Report Language, es decir, un lenguaje práctico para extraer información y hacer reportes. Su gran superpoder desde el inicio fueron las expresiones regulares, patrones para buscar y transformar texto que Perl llevó a otro nivel y que después copiaron muchos lenguajes.",
+  "El salto grande llegó en los años noventa. Perl 5, publicado en octubre de 1994, reescribió el lenguaje y añadió módulos reutilizables; un año después apareció CPAN, el archivo comunitario de módulos que se volvió legendario. Justo entonces la web despegaba, y los scripts CGI escritos en Perl fueron durante años la forma más común de hacer páginas dinámicas: formularios, contadores de visitas, libros de visitas y las primeras tiendas en línea pasaron por Perl.",
+  "Con el tiempo, PHP, Python, Ruby y JavaScript le quitaron el protagonismo en la web, y su sintaxis cargada de símbolos le ganó fama de lenguaje difícil de leer. Pero Perl nunca desapareció: sigue vivo en administración de sistemas, bioinformática, procesamiento de texto y en infraestructura que lleva décadas funcionando. Y su filosofía, resumida en el lema «hay más de una forma de hacerlo», marcó a toda una generación de programadores.",
+  "39 años después, Perl es de esos inventos silenciosos sin los cuales la web temprana simplemente no habría funcionado. ¿Alguna vez programaste en Perl o es la primera vez que escuchas de él?"
+ ],
+ "facts": [
+  "Larry Wall publicó Perl 1.0 el 18 de diciembre de 1987, trabajando en Unisys",
+  "Nació como lenguaje de scripts para Unix, pensado para procesar textos y generar reportes",
+  "Su nombre oficial: Practical Extraction and Report Language",
+  "Perl 5 llegó en octubre de 1994 con módulos; CPAN, su archivo comunitario, en octubre de 1995",
+  "En los noventa, los scripts CGI en Perl fueron la base de gran parte de la web dinámica temprana",
+  "Su lema: «hay más de una forma de hacerlo» (There's more than one way to do it)"
+ ],
+ "image": "assets/noticias/perl-nace-18-diciembre-1987-lenguaje-web-temprana.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://en.wikipedia.org/wiki/Perl_(programming_language)",
+ "sourceName": "Wikipedia, con la historia oficial de Perl (perlhist) de la documentación de perldoc.perl.org"
+},
+{
  "id": "google-gemini-helium-nuevo-modelo-reemplaza-hydrogen",
  "title": "Google lanza Gemini Helium: reemplaza a Hydrogen un mes después y ya es el modelo por defecto de su agente",
  "category": "Inteligencia Artificial",
