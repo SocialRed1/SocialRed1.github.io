@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "chatgpt-apple-watch-primera-app-dots",
+ "title": "ChatGPT llega al Apple Watch: OpenAI lanza su primera app para el reloj, solo para cuentas de pago",
+ "category": "Inteligencia Artificial",
+ "hue": 160,
+ "icon": "news",
+ "date": "2026-12-18T09:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OpenAI anunció hoy 18 de diciembre el despliegue de su primera app para Apple Watch: permite ver los mensajes de tu agente personal Dot, responderle y llamarlo desde la muñeca. Requiere watchOS 26 o posterior y una cuenta de pago de ChatGPT.",
+ "lead": "⌚ ChatGPT ya vive en tu muñeca: OpenAI lanzó su primera app para Apple Watch y trae a sus agentes Dots al reloj.",
+ "body": [
+  "OpenAI anunció este viernes 18 de diciembre de 2026 que su agente personal Dot ya funciona en el Apple Watch. Es la primera aplicación que la compañía lanza para el reloj de Apple, y el despliegue ya está en marcha, según publicó la cuenta oficial de ChatGPT y reporta Engadget. La app requiere watchOS 26 o una versión posterior.",
+  "Desde la muñeca podrás ver los mensajes de tu Dot, enviarle uno o darle una llamada, además de revisar tus conversaciones anteriores con él. En el video que OpenAI compartió se muestra cómo el agente se integra en varias carátulas del reloj y se conecta con las apps de Apple Casa, Contactos, Recordatorios y Alarmas, por lo que puede consultar tu agenda o tu información personal sin que saques el teléfono.",
+  "Los ejemplos que da Engadget son muy de la vida diaria: pedirle que busque información en tus apps, como Slack, que añada productos a tu lista del súper, que actualice un contacto, que ponga alarmas o que, a través de Casa, encienda o apague las luces de tu hogar, todo desde el reloj. Es el siguiente paso de los Dots, los agentes personales que OpenAI presentó en septiembre en su evento DevDay como un sistema de IA proactivo y siempre activo, capaz de automatizar tareas rutinarias y ayudar en proyectos largos.",
+  "Ojo con la letra pequeña: los Dots ya están disponibles en todo el mundo, pero no para usuarios gratuitos. Vienen incluidos en ChatGPT Plus, Pro y todos los planes Business, y están activados por defecto en ChatGPT Enterprise, así que para usar la app del reloj necesitas una cuenta de pago de ChatGPT. ¿Te gustaría llevar tu asistente de IA en la muñeca o prefieres seguir usando el teléfono?"
+ ],
+ "facts": [
+  "Es la primera app de OpenAI para Apple Watch y su despliegue se anunció hoy 18 de diciembre de 2026",
+  "Requiere watchOS 26 o posterior",
+  "Desde el reloj: ver mensajes de tu Dot, responderle, llamarlo y revisar chats anteriores",
+  "Se conecta con Casa, Contactos, Recordatorios y Alarmas de Apple",
+  "Solo para cuentas de pago: Plus, Pro, Business y Enterprise; el plan gratuito queda fuera"
+ ],
+ "image": "assets/noticias/chatgpt-apple-watch-primera-app-dots.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+ "sourceName": "Engadget (18 de diciembre de 2026), con anuncio oficial de ChatGPT"
+},
+{
  "id": "meta-seguridad-adolescentes-acuerdo-18000-millones",
  "title": "Meta pone límites a adolescentes en Instagram y Facebook tras acordar pagar hasta 18,000 millones de dólares",
  "category": "Tecnología",
