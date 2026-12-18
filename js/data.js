@@ -866,6 +866,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "microsoft-xbox-pc-rust-1-7-segundos-70-menos-memoria",
+ "title": "Microsoft reescribió la app de Xbox para PC en Rust: abre en 1.7 segundos y usa hasta 70% menos memoria",
+ "category": "Gaming",
+ "hue": 120,
+ "icon": "game",
+ "date": "2026-12-17T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Un equipo pequeño de Microsoft reescribió la app de Xbox para PC en Rust: en pruebas internas abre en 1.7 segundos y usa hasta 70% menos memoria. Por ahora es una vista previa solo para Xbox Insiders.",
+ "lead": "🎮 Microsoft reescribió la app de Xbox para PC en Rust: abre en 1.7 segundos y usa hasta 70% menos memoria. Por ahora, solo para Insiders.",
+ "body": [
+  "Microsoft hizo lo que muchos pedían: reescribió su app de Xbox para PC desde cero en Rust, el lenguaje de moda para programas rápidos y seguros, y el resultado impresiona. Según la propia compañía, abre en menos de dos segundos y usa hasta 70% menos memoria.",
+  "Las cifras de Xbox Labs lo ponen en contexto: en una ASUS ROG Ally X20, la app pública actual tarda 10.7 segundos en llegar a la pantalla principal, el rediseño de noviembre bajó a 4.6 y la versión en Rust lo hace en 1.7 segundos. De esperar mirando la pantalla a jugar casi al instante.",
+  "El detalle curioso es que la interfaz no usa WinUI, el framework que Microsoft promueve para Windows 11, sino GPUI, creado por la startup Zed y usado también por Discord. Ni la propia Microsoft se casa con su tecnología cuando busca velocidad.",
+  "El matiz: es una vista previa experimental solo para Xbox Insiders, con cifras de pruebas internas, y Microsoft aún no confirma si reemplazará a la app de todos. Si lo hace, ojalá el ejemplo se extienda a Teams, Outlook y Copilot."
+ ],
+ "facts": [
+  "Anuncio de la CEO de Xbox, Asha Sharma, el 14 de diciembre de 2026; cifras de Xbox Labs reportadas por Windows Latest",
+  "En una ASUS ROG Ally X20, la versión Rust llega a la pantalla principal en 1.7 segundos, frente a 4.6 del rediseño de noviembre y 10.7 de la app pública actual",
+  "Usa hasta 70% menos memoria, según las pruebas internas de Microsoft en ese equipo concreto",
+  "La interfaz se dibuja con GPUI (el framework de Zed, el mismo que usa Discord), no con WinUI ni con la antigua React Native",
+  "Es una vista previa experimental de Xbox Labs disponible solo para Xbox Insiders; Microsoft no ha dicho si reemplazará a la app regular"
+ ],
+ "image": "assets/noticias/microsoft-xbox-pc-rust-1-7-segundos-70-menos-memoria.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+ "sourceName": "Windows Latest"
+},
+{
  "id": "whatsapp-filtrar-llamadas-desconocidos-beta-android",
  "title": "WhatsApp prueba filtrar las llamadas de desconocidos: que suenen, se filtren o se silencien",
  "category": "Tech y Vida Diaria",
