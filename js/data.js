@@ -879,6 +879,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "meta-muse-video-2-image-2-video-desde-imagen",
+ "title": "Muse de Meta crea video desde una sola imagen: llegan Video 2 e Image 2",
+ "category": "Apps y Herramientas",
+ "hue": 255,
+ "icon": "sparkles",
+ "date": "2026-12-18T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Meta presentó Muse Video 2 y Muse Image 2: clips de 4 a 30 segundos con sonido sincronizado desde texto o una imagen de referencia, e imágenes más realistas en WhatsApp, Messenger e Instagram. El despliegue es gradual y Meta no publicó lista de países.",
+ "lead": "🎬 ¿Una foto quieta convertida en video con sonido? Eso es lo que promete Muse Video 2, el nuevo modelo de Meta junto a Muse Image 2.",
+ "body": [
+  "Meta presentó el 16 de diciembre Muse Video 2 y Muse Image 2, sus dos modelos nuevos para crear y editar video e imágenes con inteligencia artificial. El cambio más visible está en Muse, su agente de IA: ahora puede generar clips de 4 a 30 segundos con sonido sincronizado —diálogos, música y efectos que acompañan la acción— partiendo de una descripción en texto o de una sola imagen de referencia que marca el estilo o al personaje.",
+  "Para historias más largas, Muse encadena varias escenas a partir de un solo pedido y las une en un video continuo, intentando conservar la apariencia de los personajes y el estilo visual entre escena y escena. También puede extender un clip que ya tienes y editar un momento concreto escribiendo qué quieres cambiar, por ejemplo una luz más cálida o un plano más abierto. Según la documentación para desarrolladores, la salida es de 720p y admite formatos panorámicos y verticales, útil para redes sociales.",
+  "Muse Image 2 es el modelo de imágenes: crea y edita retratos, productos, carteles, paisajes e ilustraciones con más realismo, y mejora la creación y edición de imágenes en el chat de Meta AI dentro de WhatsApp, Messenger y los mensajes directos de Instagram. En Instagram, además, llegan efectos para convertir una foto en un video corto con estilo para las historias, y Edits suma efectos de video nuevos.",
+  "¿Y el acceso? Aquí está el detalle importante: Meta no publicó una lista de países para cada función y el despliegue empezó de forma gradual el 16 de diciembre en Muse y en la API para desarrolladores, así que no todas las cuentas lo tienen todavía. Para desarrolladores, la API cobra 0.08 dólares por segundo de video generado y 0.01 dólares por imagen; en las apps, en cambio, no ves precio por clip, aunque aplican límites de uso. Si todavía no te aparece, puede que simplemente no te haya llegado. ¿Qué foto tuya convertirías primero en video?"
+ ],
+ "facts": [
+  "Presentados el 16 de diciembre de 2026: Muse Video 2 y Muse Image 2",
+  "Video 2: clips de 4 a 30 segundos a 720p con sonido sincronizado, desde texto o imagen de referencia",
+  "Puede encadenar varias escenas en un video más largo y editar un clip con instrucciones en texto",
+  "Image 2 mejora crear y editar imágenes en Meta AI de WhatsApp, Messenger e Instagram Direct",
+  "Instagram suma efectos para convertir una foto en video corto para historias",
+  "Despliegue gradual en Muse y la API; Meta no publicó lista de países",
+  "API para desarrolladores: 0.08 dólares por segundo de video y 0.01 por imagen"
+ ],
+ "image": "assets/noticias/meta-muse-video-2-image-2-video-desde-imagen.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://lodehoy.com.mx/tecnologia/2026/12/18/39939/meta-lanza-muse-que-crea-videos-de-30-segundos-con-dialogos-y-sonido",
+ "sourceName": "Lo de Hoy (18 de diciembre de 2026), con el anuncio de Meta del 16 de diciembre"
+},
+{
  "id": "fortnite-palworld-depresso-cancelado-epic-reembolso",
  "title": "Epic cancela la skin de Depresso de Palworld en Fortnite: reembolsa la compra y regala el juego",
  "category": "Videojuegos",
