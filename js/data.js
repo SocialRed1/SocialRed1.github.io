@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ps6-sin-prisa-sony-ps5-vende-muy-bien-100-millones",
+ "title": "PS6 sin prisa: Sony dice que PS5 sigue vendiendo muy bien, con más de 100 millones",
+ "category": "Videojuegos",
+ "hue": 230,
+ "icon": "game",
+ "date": "2026-12-18T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Hiroki Totoki, presidente y CEO de Sony, afirmó que PS5 va «muy bien» y que la compañía no necesita impulsar agresivamente un cambio de generación. La consola ya superó los 100 millones de unidades vendidas y no hay fecha oficial para PS6.",
+ "lead": "🎮 ¿Esperando la PS6? Sony acaba de bajarle el ritmo a la expectativa: la PS5 sigue vendiendo muy bien y no hay prisa por cambiar de generación.",
+ "body": [
+  "Sony no tiene prisa por lanzar la sucesora de PlayStation 5. Así lo dejó claro Hiroki Totoki, presidente y CEO de Sony, en una entrevista con Yasuo Nakane, analista de Mizuho Securities, grabada el 26 de noviembre y publicada el 17 de diciembre en el sitio de relaciones con inversionistas de la compañía.",
+  "«A PS5 le está yendo muy bien actualmente. Los clientes han seguido comprándola incluso después de las subidas de precio anteriores. Tendremos que vigilar de cerca si ese impulso continúa. Hemos vendido 100 millones de unidades hasta la fecha y la actividad en la plataforma es muy alta», dijo Totoki, según la traducción de la entrevista recogida por GameSpot y Kotaku.",
+  "Sobre el salto generacional, el directivo fue directo: «No estamos en una situación en la que realmente necesitemos impulsar una transición generacional de forma agresiva ni perseguir la penetración de hardware. Nos gustaría tener en cuenta los comentarios de los jugadores al considerar qué hacer». La prioridad ahora, explicó, es hacer crecer poco a poco las ventas de consolas manteniendo ese alto nivel de actividad de quienes ya tienen una PS5.",
+  "Eso no significa que la próxima consola esté cancelada. La directora financiera de Sony, Lin Tao, había dicho recientemente que el desarrollo de la siguiente generación avanza «según lo programado» y con «progresos sólidos». Lo que no existe, y Totoki no anunció, es una fecha oficial de lanzamiento para PS6: cualquier año que circule por ahora es rumor, no confirmación de Sony.",
+  "En resumen: con más de 100 millones de PS5 vendidas pese a las subidas de precio y una base de jugadores muy activa, Sony prefiere exprimir esta generación antes que forzar la siguiente. ¿Tú ya tienes tu PS5 o estabas esperando la PS6 para dar el salto?"
+ ],
+ "facts": [
+  "Hiroki Totoki, presidente y CEO de Sony, en entrevista con Mizuho Securities grabada el 26 de noviembre y publicada el 17 de diciembre de 2026",
+  "PS5 va «muy bien»: la gente sigue comprándola pese a las subidas de precio",
+  "Más de 100 millones de unidades vendidas y actividad de jugadores «muy alta» en la plataforma",
+  "«No necesitamos impulsar una transición generacional de forma agresiva», dijo Totoki",
+  "El desarrollo de la próxima generación avanza «según lo programado» (Lin Tao, directora financiera), pero Sony no ha anunciado fecha oficial para PS6"
+ ],
+ "image": "assets/noticias/ps6-sin-prisa-sony-ps5-vende-muy-bien-100-millones.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+ "sourceName": "GameSpot (17 de diciembre de 2026), con la entrevista de Sony a Mizuho Securities; confirmado también por Kotaku"
+},
+{
  "id": "python-sorted-ordena-sin-tocar-lista-consejo-dia-18",
  "title": "Consejo de programación #18: Python: sorted() ordena sin tocar la lista original",
  "category": "Programación",
