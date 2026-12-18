@@ -866,6 +866,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-retrasa-siri-recap-live-rewind-watchos-27-3",
+ "title": "Apple retrasa Siri Recap y Live Rewind del Watch: fuera de watchOS 27.3 y sin nueva fecha",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "app",
+ "date": "2026-12-17T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Apple confirmó el retraso de Siri Recap y Live Rewind, las funciones del Watch que escuchan conversaciones: quedan fuera de watchOS 27.3, siguen en beta y no hay nueva fecha.",
+ "lead": "⌚ Apple retrasa Siri Recap y Live Rewind: las funciones del Watch que escuchan tus conversaciones quedan fuera de watchOS 27.3 y sin nueva fecha.",
+ "body": [
+  "Apple frenó dos de las funciones de inteligencia artificial más llamativas de su reloj: Siri Recap y Live Rewind no llegaron con watchOS 27.3, como estaba previsto, y la compañía no ha dado una nueva fecha de lanzamiento.",
+  "Siri Recap escucha tus conversaciones durante el día y toma notas para crear resúmenes automáticos, mientras que Live Rewind guarda los últimos 15 segundos de conversación para mostrarte un fragmento en la pantalla del reloj. Ambas se presentaron en septiembre y estaban destinadas a los modelos más recientes, el Apple Watch Series 12 y el Ultra 4.",
+  "Apple confirmó el retraso en una declaración a la prensa: dice que seguirá refinando las funciones y atendiendo los comentarios de clientes y de la comunidad, y que mientras tanto permanecerán en las versiones beta. El contexto, según Bloomberg, es la polémica por la privacidad: expertos legales advierten que un reloj que escucha conversaciones podría poner a prueba las leyes sobre grabaciones.",
+  "Es el dilema de la IA que escucha: puede ser muy útil para no olvidar nada, pero también incomoda. Por ahora, estas dos funciones se quedan en beta y sin fecha, y Apple tendrá que convencer no solo de que funcionan, sino de que respetan tu privacidad y la de quienes te rodean."
+ ],
+ "facts": [
+  "Apple confirmó el retraso en una declaración a USA TODAY y otros medios el 14 de diciembre de 2026; no confirmó ninguna nueva fecha",
+  "Siri Recap escucha conversaciones durante el día y crea resúmenes con IA; Live Rewind guarda los últimos 15 segundos de conversación",
+  "Iban a llegar con watchOS 27.3 el 14 de diciembre y seguirán en las betas para desarrolladores y públicas",
+  "Estaban previstas solo para Apple Watch Series 12 y Ultra 4, con iPhone 11 o posterior, o iPhone SE, con iOS 27",
+  "La polémica de privacidad y el posible choque con leyes de escucha/grabación los reportó Bloomberg citando a expertos legales; Apple no atribuyó el retraso a ese motivo"
+ ],
+ "image": "assets/noticias/apple-retrasa-siri-recap-live-rewind-watchos-27-3.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.usatoday.com/story/tech/news/2026/12/14/apple-watch-ai-features-delayed/93234335007/",
+ "sourceName": "USA TODAY"
+},
+{
  "id": "ofertas-compras-tech-17-diciembre",
  "title": "Ofertas tech del 17 de diciembre: Mouse Razer Basilisk V3 a $32.99 USD y Mouse Logitech G502 LIGHTSPEED a $74.99 USD",
  "category": "Compras",
