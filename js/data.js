@@ -879,6 +879,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-sorted-ordena-sin-tocar-lista-consejo-dia-18",
+ "title": "Consejo de programación #18: Python: sorted() ordena sin tocar la lista original",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-18T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoctavo consejo diario de programación: en Python, sorted() devuelve una lista nueva ordenada y deja la original intacta. Ideal cuando necesitas el orden sin perder cómo estaba.",
+ "lead": "💡 ¡Consejo de programación #18! En Python puedes ordenar una lista sin destruir el orden original: para eso está sorted().",
+ "body": [
+  "A veces necesitas ver tus datos ordenados, pero también conservar la lista tal como estaba: el orden en que llegaron, por ejemplo. En Python, la herramienta para eso es `sorted()`.",
+  "`sorted()` toma tu lista, crea una nueva ya ordenada y te la devuelve. La lista original no se toca: sigue exactamente igual que antes.",
+  "En el ejemplo, `numeros` vale [5, 2, 8, 1]. Al aplicar `sorted(numeros)` obtienes [1, 2, 5, 8] en una lista nueva, y al imprimir `numeros` sigue siendo [5, 2, 8, 1]. Lo verificamos ejecutando el código con Python: la salida es justo esa.",
+  "¿Y si sí quieres ordenar la lista en el sitio, sin crear otra? Para eso está el método `.sort()`, que modifica la lista original y no devuelve una nueva. Regla rápida: ¿necesitas conservar el original? sorted(). ¿Te da igual? .sort(). ¿Tú cuál usas más?"
+ ],
+ "facts": [
+  "Código del ejemplo: numeros = [5, 2, 8, 1]; ordenados = sorted(numeros); print(ordenados); print(numeros)",
+  "Salida verificada ejecutando con python3: [1, 2, 5, 8] y luego [5, 2, 8, 1]",
+  "sorted() devuelve una lista nueva ordenada y no modifica la original",
+  "En contraste, lista.sort() ordena la lista en el sitio y devuelve None"
+ ],
+ "image": "assets/noticias/python-sorted-ordena-sin-tocar-lista-consejo-dia-18.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://docs.python.org/3/library/functions.html#sorted",
+ "sourceName": "Python (documentación oficial)"
+},
+{
  "id": "fortiweb-falla-critica-cuentas-admin-persisten-parche",
  "title": "Atacantes explotan falla crítica de FortiWeb para crear cuentas admin que sobreviven al parche",
  "category": "Ciberseguridad",
