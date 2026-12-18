@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-shift-flecha-mover-ventana-monitor-consejo-dia-12",
+ "title": "Consejo de Windows #12: Win + Shift + flecha mueve la ventana a otro monitor",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-18T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Duodécimo consejo diario de Windows: si usas dos monitores, Win + Shift + flecha izquierda o derecha manda la ventana activa al monitor de ese lado, sin arrastrarla con el ratón.",
+ "lead": "💡 ¡Consejo de Windows #12! ¿Dos monitores y arrastrando ventanas todo el día? Win + Shift + flecha las manda al otro monitor al instante.",
+ "body": [
+  "Si trabajas con dos monitores, seguro conoces la rutina: agarrar la ventana con el ratón, arrastrarla hasta el borde, soltarla en la otra pantalla y acomodarla. Windows tiene un atajo que hace todo eso de un golpe.",
+  "Selecciona la ventana que quieres mover y pulsa Win + Shift + flecha derecha para mandarla al monitor de la derecha, o Win + Shift + flecha izquierda para el de la izquierda. La ventana salta completa a la otra pantalla, sin arrastrar nada.",
+  "La clave está en el Shift: sin él, Win + flecha solo acopla la ventana a la mitad de la misma pantalla. Con Shift, el salto es entre monitores. Microsoft lo documenta así en su lista oficial de atajos: la tecla Windows + Mayús + flecha izquierda mueve la ventana activa al monitor de la izquierda, y con la flecha derecha, al de la derecha.",
+  "Eso sí, el atajo sigue la posición que Windows tiene configurada para tus pantallas: si tu segundo monitor está físicamente a la derecha pero en Configuración > Sistema > Pantalla aparece a la izquierda, la flecha que necesitas es la contraria. Acomoda ahí los rectángulos de tus monitores tal como están en tu escritorio y el atajo se vuelve natural. ¿Tú ya lo usabas o seguías arrastrando ventanas?"
+ ],
+ "facts": [
+  "Win + Shift + flecha izquierda mueve la ventana activa al monitor de la izquierda",
+  "Win + Shift + flecha derecha la mueve al monitor de la derecha",
+  "Sin Shift, Win + flecha solo acopla la ventana a la mitad de la misma pantalla",
+  "La dirección sigue el orden de pantallas en Configuración > Sistema > Pantalla; acomódalo como tu escritorio real",
+  "Verificado en la lista oficial de atajos de teclado de Microsoft"
+ ],
+ "image": "assets/noticias/windows-win-shift-flecha-mover-ventana-monitor-consejo-dia-12.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+ "sourceName": "Microsoft (atajos de teclado en Windows)"
+},
+{
  "id": "perl-nace-18-diciembre-1987-lenguaje-web-temprana",
  "title": "18 de diciembre de 1987: nace Perl, el lenguaje que pegó la web temprana",
  "category": "Historia Tech",
