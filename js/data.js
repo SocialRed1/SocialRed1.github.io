@@ -879,6 +879,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-18-diciembre",
+ "title": "Ofertas tech del 18 de diciembre: Bocina JBL Clip 5 a $49.95 USD y Teclado Logitech G915 X TKL Lightspeed a $139.99 USD",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-18T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: la Bocina JBL Clip 5 (negra) está en $49.95 USD y el Teclado Logitech G915 X TKL Lightspeed (linear, negro) en $139.99 USD, su mínimo histórico. Precios verificados hoy, 18 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy viernes 18 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: la Bocina JBL Clip 5 (negra), a $49.95 USD, y el Teclado Logitech G915 X TKL Lightspeed (linear, negro), a $139.99 USD.",
+ "body": [
+  "El primer producto es la Bocina JBL Clip 5 (negra): bocina Bluetooth ultraportátil con mosquetón integrado para colgarla de tu mochila, certificación IP67 contra agua y polvo y hasta 12 horas de música. Su precio verificado hoy, 18 de diciembre, es de $49.95 USD en Amazon (precio del 18 de diciembre a la 1:29 a. m. PST según SanePrice, en stock, vendida por Amazon.com, con oferta hasta el 30 de diciembre). Enlace de afiliado: https://www.amazon.com/dp/B0CTP56C5R?tag=socialred01-20",
+  "El segundo producto es el Teclado Logitech G915 X TKL Lightspeed (linear, negro): teclado gamer TKL de perfil bajo con switches GL linear, conexión LIGHTSPEED, Bluetooth o USB-C y RGB. Su precio verificado hoy, 18 de diciembre, es de $139.99 USD en Amazon USA (en stock y en su mínimo histórico según pricehistory.app, frente a un precio de lista de $229.99). Enlace de afiliado: https://www.amazon.com/dp/B0DB1ZW7K3?tag=socialred01-20",
+  "¿Cuál te conviene? La Clip 5 es para llevar tu música a todos lados sin preocuparte por el agua ni el polvo. El G915 X TKL es para quien juega o trabaja muchas horas y quiere un teclado mecánico inalámbrico, delgado y sin teclado numérico para ganar espacio en el escritorio.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 18 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Bocina JBL Clip 5 (negra) a $49.95 USD en Amazon, precio verificado hoy 18 de diciembre (SanePrice, en stock, vendida por Amazon.com, oferta hasta el 30 de diciembre); mosquetón integrado, IP67 y hasta 12 horas de música: https://www.amazon.com/dp/B0CTP56C5R?tag=socialred01-20",
+  "Teclado Logitech G915 X TKL Lightspeed (linear, negro) a $139.99 USD en Amazon USA, precio verificado hoy 18 de diciembre (pricehistory.app, en stock, mínimo histórico frente a $229.99 de lista); switches GL linear, LIGHTSPEED, Bluetooth o USB-C y RGB: https://www.amazon.com/dp/B0DB1ZW7K3?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 18 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-18-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: JBL / Logitech",
+ "sourceUrl": "https://www.amazon.com/dp/B0CTP56C5R?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "meta-muse-video-2-image-2-video-desde-imagen",
  "title": "Muse de Meta crea video desde una sola imagen: llegan Video 2 e Image 2",
  "category": "Apps y Herramientas",
