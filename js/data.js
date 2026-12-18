@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-filtrar-llamadas-desconocidos-beta-android",
+ "title": "WhatsApp prueba filtrar las llamadas de desconocidos: que suenen, se filtren o se silencien",
+ "category": "Tech y Vida Diaria",
+ "hue": 145,
+ "icon": "app",
+ "date": "2026-12-17T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "WhatsApp estaría probando en su beta de Android una función para elegir qué pasa con las llamadas de números desconocidos: que suenen, se filtren o se silencien. Aún sin anuncio oficial ni fecha.",
+ "lead": "📞 WhatsApp prueba filtrar las llamadas de desconocidos: que suenen, se filtren o se silencien, tú eliges. Ojo, por ahora solo en beta de Android.",
+ "body": [
+  "Las llamadas de números desconocidos son la plaga de todos los días: spam, estafas y ventas que nadie pidió. WhatsApp estaría probando en su beta de Android una función para que tú decidas qué pasa cuando llama un desconocido.",
+  "Según el reporte, habrá tres opciones: que la llamada suene normalmente, que se filtre para identificar quién llama antes de contestar, o que se silencie directamente. Así, el spam dejaría de interrumpirte en plena comida o en el trabajo.",
+  "El matiz importante: por ahora es solo una prueba en la beta de Android, sin anuncio oficial de WhatsApp ni fecha de llegada a la versión estable. Como toda función en beta, puede cambiar de forma o quedarse en el camino.",
+  "Si llega a todos, será un alivio enorme para quien recibe llamadas de spam a diario. En Social Red te avisaremos en cuanto salga de la beta."
+ ],
+ "facts": [
+  "Función reportada en la beta de Android 2.26.49.7 de WhatsApp, según Gadgets 360 reportando a WABetaInfo el 15 de diciembre de 2026",
+  "Tres opciones para llamadas de números desconocidos: que suenen normalmente, que se filtren (screening) o que se silencien",
+  "Es una prueba en beta, no un lanzamiento general: WhatsApp no la ha anunciado oficialmente",
+  "No hay fecha para la versión estable; como toda función en beta, puede cambiar o no llegar nunca"
+ ],
+ "image": "assets/noticias/whatsapp-filtrar-llamadas-desconocidos-beta-android.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://turbo.gadgets360.com/en/apps/whatsapp-for-android-filter-options-media-files-stickers-chats-wabetainfo-report-news-9502320",
+ "sourceName": "Gadgets 360 (reportando a WABetaInfo)"
+},
+{
  "id": "apple-retrasa-siri-recap-live-rewind-watchos-27-3",
  "title": "Apple retrasa Siri Recap y Live Rewind del Watch: fuera de watchOS 27.3 y sin nueva fecha",
  "category": "Apple",
