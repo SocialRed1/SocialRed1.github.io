@@ -879,6 +879,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-lyria-4-ia-canciones-edita-letra-instrumentos",
+ "title": "Google presenta Lyria 4: crea canciones y edita la letra o un instrumento sin rehacer todo",
+ "category": "Inteligencia Artificial",
+ "hue": 275,
+ "icon": "sparkles",
+ "date": "2026-12-18T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Lyria 4, el nuevo modelo musical de Google, genera canciones de 45 segundos a cinco minutos y permite corregir una sección, cambiar un instrumento o pasar el tema a otro género sin empezar de cero.",
+ "lead": "🎵 ¿Y si la IA no solo hiciera la canción, sino que te dejara corregirla por partes? Eso promete Lyria 4, el nuevo modelo musical de Google.",
+ "body": [
+  "Google presentó Lyria 4, su nuevo modelo de inteligencia artificial para crear música. La diferencia frente a los generadores anteriores está en el control: en lugar de entregar un clip cerrado y obligarte a repetir todo si algo no gusta, Lyria 4 permite editar la canción por partes. Puedes cambiar la letra de una sección, reemplazar un instrumento o convertir todo el tema a otro género conservando lo que ya funciona.",
+  "Para lograrlo, el modelo primero arma un plan estructurado de la canción antes de generar el audio: define introducción, estrofa, estribillo, puente y cierre, además del tempo, los instrumentos y la letra de cada tramo. Ese esquema con marcas de tiempo es lo que permite retocar un pasaje sin alterar el resto. Las canciones van de 45 segundos a cinco minutos.",
+  "También puedes partir de tu propia idea: subir un ritmo de batería, un riff de guitarra o una melodía tarareada y pedir que el modelo construya el resto alrededor. Y puede traducir letras entre inglés, español, francés, italiano, portugués y japonés conservando el timbre de la voz y la melodía, algo muy útil para versiones en otro idioma.",
+  "¿Dónde se puede usar? La disponibilidad es desigual. Flow Music, el estudio de creación de Google, ya lo ofrece con un nivel gratuito con créditos diarios. Los desarrolladores acceden por la API de Gemini y Google AI Studio, donde según VentureBeat la API cobra 0.10 dólares por canción y cada edición cuenta como una solicitud aparte, sin nivel gratuito en ese acceso. En la app de Gemini, la vista previa llega solo a suscriptores de Google AI Ultra y la edición se sumará en los próximos meses. YouTube lo incorporó a Dream Track para bandas sonoras, primero en Shorts.",
+  "Hay límites importantes: quien sube audio debe confirmar que tiene los derechos, la API no admite grabaciones con voz por ahora y cada pista lleva SynthID, una marca de agua inaudible para identificar que fue generada con IA. Google afirma que entrenó el modelo con materiales que tiene derecho a usar y que no reclama la propiedad de lo generado. Aun así, reconoce que los retoques muy breves en mezclas densas y la pronunciación en algunos idiomas siguen en mejora. ¿Te gustaría probar Lyria 4 para crear tu propia canción?"
+ ],
+ "facts": [
+  "Lyria 4 genera canciones de entre 45 segundos y cinco minutos",
+  "Permite editar una sección, cambiar la letra o reemplazar un instrumento sin rehacer todo el tema",
+  "Puedes subir una grabación propia, como batería, guitarra o una melodía tarareada, y construir alrededor",
+  "Traduce letras entre inglés, español, francés, italiano, portugués y japonés conservando voz y melodía",
+  "Flow Music lo ofrece con nivel gratuito con créditos diarios; en la app Gemini la vista previa es solo para Google AI Ultra",
+  "Desarrolladores: API de Gemini y Google AI Studio; la API no admite grabaciones con voz por ahora",
+  "Cada pista lleva marca de agua inaudible SynthID"
+ ],
+ "image": "assets/noticias/google-lyria-4-ia-canciones-edita-letra-instrumentos.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/16/google-lanzo-lyria-4-una-ia-que-crea-canciones-y-edita-letras-o-instrumentos-por-partes/",
+ "sourceName": "Infobae, con información del blog oficial de Google"
+},
+{
  "id": "windows-win-shift-flecha-mover-ventana-monitor-consejo-dia-12",
  "title": "Consejo de Windows #12: Win + Shift + flecha mueve la ventana a otro monitor",
  "category": "Windows",
