@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:02:29.111328Z",
+  "generated_at": "2026-12-18T05:42:01.989321Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "9HZOJKLt-n4",
+      "title": "Guido van Rossum: creó Python en unas vacaciones de Navidad",
+      "date": "2026-12-18T01:18:37Z",
+      "url": "https://www.youtube.com/shorts/9HZOJKLt-n4",
+      "thumbnail": "https://i2.ytimg.com/vi/9HZOJKLt-n4/hqdefault.jpg"
+    },
     {
       "id": "QON8UP-wLTI",
       "title": "JavaScript en 1 minuto: find()",
@@ -699,20 +706,13 @@
       "date": "2026-11-24T16:02:00Z",
       "url": "https://www.youtube.com/shorts/nG8VDZophFg",
       "thumbnail": "https://i3.ytimg.com/vi/nG8VDZophFg/hqdefault.jpg"
-    },
-    {
-      "id": "kLDxsT5tGL0",
-      "title": "La caída de Atari y el crash de los videojuegos de 1983 🎮",
-      "date": "2026-11-24T00:59:30Z",
-      "url": "https://www.youtube.com/shorts/kLDxsT5tGL0",
-      "thumbnail": "https://i4.ytimg.com/vi/kLDxsT5tGL0/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 582,
-    "views": 110346,
-    "videos": 200,
-    "fetched_at": "2026-12-18T00:02:30.086715Z",
+    "views": 110536,
+    "videos": 201,
+    "fetched_at": "2026-12-18T05:42:02.483784Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
