@@ -866,6 +866,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "samsung-inversion-chips-texas-133-mil-millones-2nm",
+ "title": "Samsung eleva su inversión en chips en Texas a 133,000 millones de dólares: tres fábricas más de 2 nanómetros",
+ "category": "Tecnología",
+ "hue": 220,
+ "icon": "cpu",
+ "date": "2026-12-17T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Samsung anunció 96,000 millones de dólares adicionales en Texas, con lo que su inversión total en EE. UU. llega a 133,000 millones y cinco instalaciones avanzadas. El anuncio no da plazos ni detalles de incentivos.",
+ "lead": "🏭 Samsung eleva su inversión en chips en Texas a 133,000 millones de dólares, con tres fábricas más de 2 nanómetros. Te contamos qué incluye y qué aún no se sabe.",
+ "body": [
+  "Samsung dio un salto enorme en la carrera de los chips: anunció 96,000 millones de dólares adicionales de inversión en Texas, con lo que su apuesta total en Estados Unidos llega a 133,000 millones y cinco instalaciones avanzadas de semiconductores.",
+  "De ese dinero nuevo, 75,000 millones irán a tres fábricas completamente nuevas de lógica de 2 nanómetros y menos, la tecnología más avanzada, incluyendo componentes clave para la memoria HBM que usan los aceleradores de inteligencia artificial, además de empaquetado avanzado.",
+  "Esto se suma a los más de 37,000 millones que Samsung ya había comprometido para dos instalaciones texanas. El resto de la inversión adicional reforzará la infraestructura de sus plantas en el país.",
+  "El matiz importante: el anuncio no incluye plazos de construcción ni detalles de incentivos, y una inversión anunciada no es una fábrica funcionando. Aun así, la señal es clara: la producción de chips de punta se está mudando a Texas a lo grande."
+ ],
+ "facts": [
+  "Comunicado del Departamento de Comercio de EE. UU., 16 de diciembre de 2026",
+  "Inversión adicional de 96,000 millones de dólares en Texas; total de Samsung en EE. UU.: 133,000 millones y 5 instalaciones avanzadas",
+  "75,000 millones van a tres fábricas nuevas (greenfield) de lógica de 2 nanómetros y menos, para componentes como los base dies de la memoria HBM, con soporte de empaquetado avanzado",
+  "Antes ya había comprometido más de 37,000 millones, principalmente para dos instalaciones en Texas",
+  "Matiz honesto: el comunicado no da plazos de construcción ni de producción, ni detalla incentivos o subsidios asociados; es inversión anunciada, no fábricas ya operando"
+ ],
+ "image": "assets/noticias/samsung-inversion-chips-texas-133-mil-millones-2nm.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor",
+ "sourceName": "Departamento de Comercio de EE. UU."
+},
+{
  "id": "apple-compartir-contrasena-wifi-iphone-consejo-dia-11",
  "title": "Consejo de Apple #11: comparte la contraseña del Wi-Fi sin decirla en voz alta",
  "category": "Apple",
