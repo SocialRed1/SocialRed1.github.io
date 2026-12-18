@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-gemini-helium-nuevo-modelo-reemplaza-hydrogen",
+ "title": "Google lanza Gemini Helium: reemplaza a Hydrogen un mes después y ya es el modelo por defecto de su agente",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "sparkles",
+ "date": "2026-12-18T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google anunció hoy Gemini Helium, su nuevo modelo rápido y eficiente: iguala la mejor puntuación de Hydrogen usando más de 40% menos tokens de salida, llega a la app de Gemini y se convierte en el modelo por defecto del agente Gemini.",
+ "lead": "🚀 Google cambió su modelo principal otra vez: Gemini Helium llega apenas un mes después de Hydrogen, más rápido y gastando menos. Te contamos qué cambia para ti.",
+ "body": [
+  "Google anunció hoy, 18 de diciembre de 2026, Gemini Helium, su nuevo modelo de inteligencia artificial pensado para tareas de alto volumen, subagentes en paralelo y trabajo cotidiano complejo. Helium reemplaza a Gemini Hydrogen, lanzado hace poco más de un mes, y de paso Google elimina el número de generación del nombre como parte de un esquema de nombres más simple para sus modelos actuales, según reportó 9to5Google.",
+  "La promesa central es eficiencia sin perder inteligencia. En su configuración de pensamiento por defecto, Helium iguala la mejor puntuación de inteligencia de Hydrogen usando más de 40% menos tokens de salida, afirma Google. En pruebas internas de programación en vivo, la compañía estima costos entre 20% y 30% menores en nivel de pensamiento medio, y turnos de código hasta dos veces más rápidos en el nivel máximo (xhigh). En el índice Artificial Analysis Intelligence Index v5.1, Helium marca 55 en xhigh frente a 50 de Hydrogen. Son cifras de Google y de las evaluaciones citadas; conviene esperar pruebas independientes.",
+  "Para el usuario común, el cambio llega solo. Helium se está desplegando a nivel global en la app de Gemini para suscriptores AI Pro y AI Ultra, y los usuarios gratuitos pueden acceder a él mediante la selección automática de modelo. Además, ya es el modelo por defecto del agente Gemini, y llegará también al Modo IA de Google Search y a las apps de Google Workspace para suscriptores AI Pro y AI Ultra. En la app, Google promete respuestas más rápidas y mejor fundamentadas, con desgloses más claros ante preguntas complejas.",
+  "Para desarrolladores, Helium está disponible en la API de Gemini, Google Antigravity y AI Studio, en niveles gratuito y de pago. Mantiene la ventana de contexto de un millón de tokens y el mismo precio que Hydrogen: 1.50 dólares por millón de tokens de entrada y 7.50 por millón de salida. Google también regresa el nivel de pensamiento «minimal» para tareas sensibles a la latencia, que se suma a low, medium, high (por defecto) y xhigh. ¿Ya te apareció Helium en tu app de Gemini o sigues con Hydrogen?"
+ ],
+ "facts": [
+  "Google anunció Gemini Helium hoy 18 de diciembre de 2026; reemplaza a Hydrogen, lanzado hace poco más de un mes",
+  "Iguala la mejor puntuación de Hydrogen usando más de 40% menos tokens de salida, según Google",
+  "En Artificial Analysis Intelligence Index v5.1 marca 55 en xhigh, frente a 50 de Hydrogen",
+  "Despliegue global en la app de Gemini: AI Pro y AI Ultra directo, gratis vía selección automática; es el modelo por defecto del agente Gemini",
+  "Llegará al Modo IA de Search y a Workspace para AI Pro y AI Ultra",
+  "API, Antigravity y AI Studio: contexto de 1 millón de tokens, 1.50 dólares por millón de entrada y 7.50 por millón de salida, igual que Hydrogen"
+ ],
+ "image": "assets/noticias/google-gemini-helium-nuevo-modelo-reemplaza-hydrogen.jpg",
+ "imageCredit": "Google, vía 9to5Google",
+ "sourceUrl": "https://9to5google.com/2026/12/18/gemini-helium/",
+ "sourceName": "9to5Google (18 de diciembre de 2026), con anuncio oficial de Google"
+},
+{
  "id": "ps6-sin-prisa-sony-ps5-vende-muy-bien-100-millones",
  "title": "PS6 sin prisa: Sony dice que PS5 sigue vendiendo muy bien, con más de 100 millones",
  "category": "Videojuegos",
