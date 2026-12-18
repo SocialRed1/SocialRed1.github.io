@@ -866,6 +866,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-compartir-contrasena-wifi-iphone-consejo-dia-11",
+ "title": "Consejo de Apple #11: comparte la contraseña del Wi-Fi sin decirla en voz alta",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-17T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Si ambos tienen iPhone, puedes compartir la contraseña de tu Wi-Fi tocando «Compartir contraseña» en el aviso que aparece en tu teléfono, sin dictarla ni escribirla; solo necesitan tenerse en contactos y estar cerca.",
+ "lead": "💡 ¡Consejo de Apple #11! ¿Visita en casa? Comparte la contraseña del Wi-Fi de iPhone a iPhone sin decirla en voz alta. Te enseñamos cómo.",
+ "body": [
+  "Llega visita a casa y empieza el ritual: «¿cuál es la clave del Wi-Fi?», dictarla letra por letra, corregirla dos veces. Si ambos tienen iPhone, hay una forma de compartirla sin decirla en voz alta.",
+  "Cuando tu visita elige tu red en su iPhone y está cerca de ti, tu iPhone desbloqueado muestra un aviso para compartir la contraseña. Tocas «Compartir contraseña» y listo: su teléfono se conecta sin que nadie escriba ni vea la clave.",
+  "Para que funcione, ambos deben tenerse guardados en contactos con su Apple ID, con Wi-Fi y Bluetooth encendidos, y tu iPhone ya conectado a esa red.",
+  "Si el aviso no aparece, revisa esos requisitos: contacto guardado, Bluetooth activo y cercanía. Es el truco perfecto para visitas, familia y la oficina, sin pegar la clave en un papelito."
+ ],
+ "facts": [
+  "Cuando un contacto cercano elige tu red Wi-Fi en su iPhone, tu iPhone desbloqueado muestra el aviso «Compartir contraseña» y la clave se envía de forma segura sin dictarla ni escribirla",
+  "Requisitos: ambos deben tenerse guardados en contactos con su Apple ID, con Wi-Fi y Bluetooth encendidos y estar cerca uno del otro",
+  "Tu dispositivo ya debe estar conectado a esa red Wi-Fi para poder compartirla",
+  "Matiz honesto: si el aviso no aparece, casi siempre falta algún requisito —contacto no guardado, Bluetooth apagado o el Apple ID no está en la ficha— y en ese caso toca dictar la contraseña como siempre"
+ ],
+ "image": "assets/noticias/apple-compartir-contrasena-wifi-iphone-consejo-dia-11.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://support.apple.com/es-lamr/102635",
+ "sourceName": "Apple Support"
+},
+{
  "id": "microsoft-xbox-pc-rust-1-7-segundos-70-menos-memoria",
  "title": "Microsoft reescribió la app de Xbox para PC en Rust: abre en 1.7 segundos y usa hasta 70% menos memoria",
  "category": "Gaming",
