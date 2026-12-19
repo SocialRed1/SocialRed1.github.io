@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-hoy-19-diciembre-doble-xp-infinite-hours-snow-miku",
+ "title": "Fortnite hoy 19 de diciembre: doble XP desde las 8:00 a. m., último Doom Drop gratis y Snow Miku en la tienda",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-19T06:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Hoy sábado 19 de diciembre Fortnite activa Infinite Hours con doble XP durante 24 horas desde las 8:00 a. m. (centro de México), dos ventanas con más Sprites Infinite, el último día para reclamar el Doom Drop gratis por iniciar sesión y el regreso de Snow Miku a la tienda.",
+ "lead": "⚡🎮 ¡Hoy se sube de nivel el doble de rápido en Fortnite! Y ojo: es el último día para llevarte el Doom Drop gratis solo por entrar.",
+ "body": [
+  "Hoy sábado 19 de diciembre de 2026 es día de Infinite Hours en Fortnite: el doble XP arranca a las 9:00 a. m. hora del Este, es decir, a las 8:00 a. m. en el centro de México, y dura 24 horas, hasta el domingo 20 a la misma hora, según el anuncio oficial de Epic Games recogido por Sportskeeda y Times of India. El bono duplica el XP de acciones dentro de la partida, como eliminaciones, asistencias y contenedores abiertos, en Battle Royale, Battle Royale en primera persona y Reload. Epic no confirmó que las misiones dupliquen su recompensa, así que no guardes misiones esperando ese extra.",
+  "Además hay dos ventanas Infinite Hours de dos horas cada una con más aparición de Sprites Infinite en Battle Royale y Battle Royale en primera persona: la primera de 1:00 a 3:00 p. m. y la segunda de 8:00 a 10:00 p. m., hora del centro de México. Reload recibe el doble XP, pero no el aumento de Sprites, así que si solo tienes un rato para jugar hoy, la mejor jugada es entrar a Battle Royale durante una de esas ventanas y abrir cofres: ahí se juntan los dos bonos.",
+  "Hoy también es el último día del Doom Drop gratis: Epic regala este artilugio a quienes inicien sesión el 17, 18 y 19 de diciembre, usable en Battle Royale y en primera persona, según las notas oficiales de la actualización v44.10. Si no has entrado en estos días, entra hoy aunque sea un momento para reclamarlo y de paso abrir tu regalo diario de la cabaña de Winterfest, que sigue activa hasta el 8 de enero de 2027.",
+  "Y en la tienda de hoy regresa Snow Miku tras unos cinco meses fuera: cuesta 1,500 paVos con la mochila Coneja Yukine, o 2,200 paVos en su lote completo (antes 3,300), disponible hasta el 23 de diciembre, según los datos de la tienda de este 19 de diciembre. El Festival de invierno también suma a Perrete y Domo de nieve por 1,500 paVos cada uno hasta el 21. ¿Vas a aprovechar el doble XP o vas directo por Snow Miku?"
+ ],
+ "facts": [
+  "Doble XP hoy 19 de diciembre desde las 8:00 a. m. (centro de México), durante 24 horas",
+  "Aplica a eliminaciones, asistencias y contenedores en Battle Royale, primera persona y Reload; misiones no confirmadas",
+  "Ventanas con más Sprites Infinite: 1:00–3:00 p. m. y 8:00–10:00 p. m. (centro de México), solo Battle Royale y primera persona",
+  "Hoy es el último día para reclamar el Doom Drop gratis por iniciar sesión (17, 18 y 19 de diciembre)",
+  "Snow Miku regresa a la tienda: 1,500 paVos o lote de 2,200, hasta el 23 de diciembre",
+  "Perrete y Domo de nieve del Festival de invierno: 1,500 paVos cada uno, hasta el 21 de diciembre"
+ ],
+ "image": "assets/noticias/fortnite-hoy-19-diciembre-doble-xp-infinite-hours-snow-miku.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.sportskeeda.com/fortnite/fortnite-double-xp-day-infinite-hours-dec-19-start-times-regions",
+ "sourceName": "Sportskeeda (18 de diciembre de 2026) y Times of India, sobre el anuncio oficial de Epic Games; precios de la tienda de Fortnite del 19 de diciembre"
+},
+{
  "id": "science-ia-matematicas-avance-cientifico-2026",
  "title": "Science elige la IA en matemáticas como el avance científico de 2026",
  "category": "Ciencia",
