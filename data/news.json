@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:30:40.023301Z",
+  "generated_at": "2026-12-19T22:39:39.014131Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-ty84tk",
+      "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-19T20:01:10Z",
+      "author": "Isra Fdez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números, que equivalen a 205 millones de décimos, a 20 euros cada uno, y una emisión máxima de 4.100 millones de euros. La previsión es vender unos 183 millones de décimos y alcanzar una facturación de 3.660 millones de euros, frente a los 3.554,45 millones de 2025, según datos de SELAE y ANAPAL . Pero, ¿qué pasa si hay un décimo que se ha quedado escondido y tiene a todo un pueblo loco por el pensamiento mágico? Una figura de la Virgen se cayó y escondido en su interior se encontró un décimo de 1960. Ahora el pueblo entero está buscando el mismo número . La caída. Ocurrió durante las fiestas de octubre de El Real de Gandía, un pequeño municipio de la Safor (Valencia) de unos 2.750 habitantes . En plena misa, cuando los cofrades de la Verge d",
+      "lead": "Que levante la mano quien lleve encima un décimo de lotería. La Lotería de Navidad prevé batir su récord de ventas este 2026: 205 series de 100.000 números, que equivalen a 205 millones de décimos, a 20 euros cada uno, y una emisión máxima de 4.100 millones de euros. La previsión es vender unos 183 millones de décimos y alcanzar una facturación de 3.660 millones de euros, frente a los 3.554,45 millones de 2025, según datos de SELAE y ANAPAL . Pero, ¿qué pasa si hay un décimo que se ha quedado escondido y tiene a todo un pueblo loco por el pensamiento mágico? Una figura de la Virgen se cayó y escondido en su interior se encontró un décimo de 1960. Ahora el pueblo entero está buscando el mismo número . La caída. Ocurrió durante las fiestas de octubre de El Real de Gandía, un pequeño municipio de la Safor (Valencia) de unos 2.750 habitantes . En plena misa, cuando los cofrades de la Verge d",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/4c6d2c/billete/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-10fc47y",
       "title": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/e10cc7/gemini_generated_image_be123f40fb28e883/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-bkvqyn",
-      "title": "La bestial subida de los precios en la cesta de la compra tras la pandemia, en un mapa",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-19T09:01:09Z",
-      "author": "Eva R. de Luis",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/magnet/bestial-subida-precios-cesta-compra-pandemia-mapa",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "No son imaginaciones tuyas: llenar el carrito de la compra hoy es más caro que hace unos años. De hecho, la comida cuesta hoy de media casi un 40% más en la Europa que antes de la pandemia. Pero detrás de ese valor promedio hay una enorme variación en los países del continente. Y ojo porque podría ser peor: los alimentos han subido poco comparados con la energía. Este mapa de Europa recoge lo que ha subido el precio de los alimentos en los diferentes estados miembros y es obra de Datadicto a partir de datos de Eurostat . Concretamente, usa el IPCA o índice armonizado de precios mensual (que se rige por el Reglamento UE 2016/792 ), en la categoría alimentos, que incluye los productos comprados para consumir en casa y excluye aquellos para hotels, restaurantes, bares y similares. Los precios de referencia de partida son los de diciembre de 2019 y los finales, octubre de este año. El mapa a",
-      "lead": "No son imaginaciones tuyas: llenar el carrito de la compra hoy es más caro que hace unos años. De hecho, la comida cuesta hoy de media casi un 40% más en la Europa que antes de la pandemia. Pero detrás de ese valor promedio hay una enorme variación en los países del continente. Y ojo porque podría ser peor: los alimentos han subido poco comparados con la energía. Este mapa de Europa recoge lo que ha subido el precio de los alimentos en los diferentes estados miembros y es obra de Datadicto a partir de datos de Eurostat . Concretamente, usa el IPCA o índice armonizado de precios mensual (que se rige por el Reglamento UE 2016/792 ), en la categoría alimentos, que incluye los productos comprados para consumir en casa y excluye aquellos para hotels, restaurantes, bares y similares. Los precios de referencia de partida son los de diciembre de 2019 y los finales, octubre de este año. El mapa a",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/5f8737/mapa-europeo-de-variacion-porcentual/1024_2000.jpeg",
       "video": "",
       "external": true
     },
