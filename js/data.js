@@ -879,6 +879,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-dune-part-three-paul-chani-tienda-18-diciembre",
+ "title": "Dune: Part Three llega a Fortnite: Paul y Chani ya están en la tienda con lote de 2,400 paVos",
+ "category": "Videojuegos",
+ "hue": 32,
+ "icon": "game",
+ "date": "2026-12-18T18:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La segunda colaboración de Fortnite con Dune ya está en la tienda de objetos: Paul Atreides (Cloaked) y Chani (Dune 3) cuestan 1,500 paVos cada uno y el lote completo sale en 2,400, según la tienda de esta noche.",
+ "lead": "🏜️ Arrakis volvió a Fortnite: Paul y Chani estrenan atuendos de Dune: Part Three y el lote completo cuesta menos que las dos skins por separado.",
+ "body": [
+  "La colaboración de Fortnite con Dune: Part Three ya está disponible en la tienda de objetos desde el reinicio de esta noche, 18 de diciembre de 2026 a las 7:00 p. m. hora del Este (6:00 p. m. en el centro de México), según reporta esports.gg y confirma la tienda de esta noche. Epic Games había adelantado el regreso con el mensaje «Emperor. Atreides.» y el anuncio de que Paul y Chani volvían con nuevos looks inspirados en la tercera película.",
+  "Los dos atuendos nuevos son Paul Atreides (Cloaked), con estilos de respirador, capucha y traje destilador con y sin casco, y Chani (Dune 3), con estilos de máscara y respirador. Cada uno cuesta 1,500 paVos por separado, de acuerdo con los precios que muestra la tienda de esta noche.",
+  "El lote Dune: Part Three cuesta 2,400 paVos (antes 4,300 por separado) e incluye los dos atuendos, los picos Imperial Guard Sword y Chani's Crysknife, las mochilas Portable Sandworm y Thumper, el gesto Fremen War Chant y el envoltorio Atreides. Por separado, los picos cuestan 500 paVos cada uno, las mochilas y el envoltorio 300, y el gesto 400.",
+  "Es la segunda colaboración de Fortnite con Dune: la primera llegó en 2021 con las versiones originales de Paul y Chani, y Epic se saltó una colaboración para la segunda película, según esports.gg. La tienda marca que los objetos de Dune: Part Three se quedan 14 días, así que hay tiempo hasta principios de enero para decidir. ¿Vas por Paul, por Chani o por el lote completo?"
+ ],
+ "facts": [
+  "Dune: Part Three entró a la tienda de Fortnite el 18 de diciembre a las 7:00 p. m. ET",
+  "Paul Atreides (Cloaked) y Chani (Dune 3): 1,500 paVos cada uno",
+  "Lote completo: 2,400 paVos (antes 4,300), con 2 picos, 2 mochilas, gesto y envoltorio",
+  "Picos 500 paVos, mochilas y envoltorio 300, gesto Fremen War Chant 400",
+  "La tienda marca 14 días de permanencia para la colección"
+ ],
+ "image": "assets/noticias/fortnite-dune-part-three-paul-chani-tienda-18-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://esports.gg/news/fortnite/new-dune-fortnite-skins/",
+ "sourceName": "esports.gg (18 de diciembre de 2026), con precios de la tienda de Fortnite de esta noche"
+},
+{
  "id": "apple-micron-acuerdo-8500-millones-memoria-eeuu",
  "title": "Apple y Micron firman un acuerdo de 8,500 millones de dólares para fabricar memoria en EE. UU.",
  "category": "Tecnología",
