@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:58:24.428471Z",
+  "generated_at": "2026-12-19T19:30:40.875242Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "WweTajMOQDY",
+      "title": "JavaScript en 1 minuto: every() ¿todos cumplen?",
+      "date": "2026-12-19T16:17:19Z",
+      "url": "https://www.youtube.com/shorts/WweTajMOQDY",
+      "thumbnail": "https://i4.ytimg.com/vi/WweTajMOQDY/hqdefault.jpg"
+    },
     {
       "id": "syRUuYFha9s",
       "title": "Yukihiro Matsumoto creó Ruby para que programar se sintiera humano",
@@ -699,20 +706,13 @@
       "date": "2026-11-29T00:27:33Z",
       "url": "https://www.youtube.com/watch?v=rMAMYeoCCBc",
       "thumbnail": "https://i3.ytimg.com/vi/rMAMYeoCCBc/hqdefault.jpg"
-    },
-    {
-      "id": "A1PgECJENoU",
-      "title": "¿Sabías que el primer \"bug\" informático fue una polilla de verdad? 🐛",
-      "date": "2026-11-28T16:01:01Z",
-      "url": "https://www.youtube.com/shorts/A1PgECJENoU",
-      "thumbnail": "https://i2.ytimg.com/vi/A1PgECJENoU/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 586,
     "views": 111265,
-    "videos": 209,
-    "fetched_at": "2026-12-19T15:58:25.363696Z",
+    "videos": 210,
+    "fetched_at": "2026-12-19T19:30:41.608839Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
