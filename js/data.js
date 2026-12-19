@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "konami-brecha-224-millones-cuentas-konami-style",
+ "title": "Hackean a Konami: hasta 2.24 millones de cuentas de su tienda pudieron filtrarse, con datos desde 2003",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-19T12:33:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Konami confirmó un acceso no autorizado a Konami Style, su tienda oficial en Japón: hasta 2.24 millones de registros de clientes y 6 millones de envíos pudieron quedar expuestos. No se filtraron contraseñas ni tarjetas, según la empresa.",
+ "lead": "🚨🎮 ¡Golpe fuerte para los gamers! La tienda de Konami fue atacada y los datos en riesgo vienen desde 2003.",
+ "body": [
+  "Konami, la gigante japonesa detrás de Metal Gear Solid, Silent Hill, Castlevania, eFootball y Yu-Gi-Oh!, confirmó que un atacante entró a los sistemas de Konami Style, su tienda oficial en línea en Japón. Según el aviso de la empresa, reportado hoy por BleepingComputer, pudieron filtrarse hasta 2.24 millones de registros de clientes y hasta 6 millones de registros de envíos.",
+  "Lo más llamativo es la antigüedad de los datos: los registros expuestos van del 24 de julio de 2003 al 16 de diciembre de 2026, más de 23 años de clientes. Entre lo que pudo salir están nombre, fecha de nacimiento, teléfono, dirección, correo, historial de compras y el ID de inicio de sesión. Los 6 millones de registros de envío incluyen nombre, teléfono y dirección. Konami aclara dos cosas importantes: las contraseñas no estaban en los datos expuestos y tampoco se filtró información de tarjetas de crédito.",
+  "También pudieron filtrarse códigos digitales de juegos y contenido descargable, incluso códigos que ya habían sido vendidos, según la empresa. Al detectar el acceso no autorizado, Konami bloqueó la entrada desde fuera, suspendió el servicio afectado e inició mantenimiento de emergencia. Además reportó el caso a la Comisión de Protección de Información Personal de Japón y sigue investigando cómo entró el atacante; hasta ahora ningún grupo de ransomware se ha atribuido el ataque.",
+  "Konami dice que avisará por correo a los clientes afectados y pide mucha cautela con mensajes, llamadas o correos que se hagan pasar por Konami o Konami Style: no entres a enlaces que te manden, no respondas ni entregues datos personales. Es el tercer golpe grande a una empresa japonesa de videojuegos en pocos meses, después de la brecha de CAPCOM ID en octubre y la de SEGA en noviembre, según BleepingComputer. ¿Alguna vez compraste en una tienda oficial de un juego y dejaste tus datos guardados por años?"
+ ],
+ "facts": [
+  "Hasta 2.24 millones de registros de clientes de Konami Style pudieron filtrarse, con datos desde 2003",
+  "También hasta 6 millones de registros de envío con nombre, teléfono y dirección",
+  "Konami dice que no se filtraron contraseñas ni datos de tarjetas de crédito",
+  "Cuidado con correos o mensajes falsos que se hagan pasar por Konami: no entres a enlaces ni des datos"
+ ],
+ "image": "assets/noticias/konami-brecha-224-millones-cuentas-konami-style.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+ "sourceName": "BleepingComputer"
+},
+{
  "id": "nvidia-suspende-envios-china-chips-ia",
  "title": "NVIDIA suspende envíos a China de chips de IA que sí cumplen las normas de EE. UU.",
  "category": "Inteligencia Artificial",
