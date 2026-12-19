@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-e-explorador-archivos-consejo-dia-13",
+ "title": "Consejo de Windows #13: Win + E abre el Explorador de archivos al instante",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-19T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimotercer consejo diario de Windows: pulsa la tecla Windows + E y el Explorador de archivos se abre al instante, sin buscar su icono en la barra de tareas.",
+ "lead": "💡 ¡Consejo de Windows #13! ¿Buscando el icono de la carpeta amarilla? Win + E abre el Explorador de archivos al instante.",
+ "body": [
+  "El Explorador de archivos es probablemente la ventana que más abres en Windows: ahí viven tus documentos, tus descargas y tus imágenes. Y aun así, mucha gente sigue buscándolo con el ratón en la barra de tareas o en el menú Inicio, perdiendo segundos cada vez.",
+  "El atajo es de los más simples que existen: pulsa la tecla Windows + E y el Explorador se abre de inmediato, estés en la aplicación que estés. No necesitas minimizar nada ni soltar el teclado. Microsoft lo incluye en su lista oficial de atajos habituales de Windows: «Tecla Windows + E: abre el Explorador de archivos».",
+  "Un truco extra: si ya tienes una ventana del Explorador abierta y pulsas Win + E otra vez, Windows abre una ventana nueva. Eso viene perfecto para arrastrar archivos entre dos carpetas sin estar navegando de ida y vuelta en la misma ventana: abres dos, las acomodas lado a lado y mueves lo que necesites.",
+  "Es un atajo viejo y confiable: funciona igual en Windows 10 y en Windows 11, y no requiere configurar nada. La próxima vez que necesites una carpeta, prueba Win + E antes de mover el ratón; en una semana ya lo harás sin pensar. ¿Ya lo usabas o eras de los que buscan el icono amarillo?"
+ ],
+ "facts": [
+  "Win + E abre el Explorador de archivos al instante, desde cualquier aplicación",
+  "Pulsarlo otra vez abre una ventana nueva del Explorador, ideal para arrastrar archivos entre carpetas",
+  "Funciona en Windows 10 y Windows 11 sin configurar nada",
+  "Verificado en la lista oficial de atajos de teclado de Microsoft"
+ ],
+ "image": "assets/noticias/windows-win-e-explorador-archivos-consejo-dia-13.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/hardware/input-devices/windows-keyboard-tips-and-tricks",
+ "sourceName": "Microsoft (sugerencias y trucos de teclado de Windows)"
+},
+{
  "id": "altair-8800-19-diciembre-1974-computadora-personal",
  "title": "Altair 8800: el 19 de diciembre de 1974 nació la chispa de la computadora personal",
  "category": "Historia Tech",
