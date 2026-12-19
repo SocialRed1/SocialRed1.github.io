@@ -899,6 +899,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apps-falsas-muse-app-store-roban-facebook-2fa",
+ "title": "Apps falsas de Muse en la App Store robaban cuentas de Facebook aunque tuvieras verificación en dos pasos",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-19T09:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Cinco apps que se hacían pasar por Muse, el agente de IA de Meta, pasaron la revisión de Apple y luego activaban un inicio de sesión real de Facebook dentro de la app para quedarse con la sesión. Ya fueron retiradas de la App Store, según The Hacker News.",
+ "lead": "🚨📱 ¡Ojo con lo que descargas! Ni la verificación en dos pasos te salvaba de estas apps falsas.",
+ "body": [
+  "Cinco aplicaciones falsas que se hacían pasar por Muse, el agente de inteligencia artificial de Meta, lograron entrar a la App Store de Apple y se usaban para robar cuentas de Facebook, según reportó hoy The Hacker News con base en la investigación del investigador de seguridad Hussein Saleh. Las cinco ya fueron retiradas de la tienda al momento de publicarse el reporte, pero si alguien las descargó, borrarlas sigue siendo urgente: que ya no estén en la tienda no las quita del teléfono.",
+  "El truco era muy bien pensado. Cada app pasaba la revisión de Apple disfrazada de una herramienta de IA inofensiva y, ya instalada, un servidor externo la transformaba a distancia en una pantalla de inicio de sesión de Meta. Al tocar el botón, se abría el inicio de sesión real de Facebook dentro de un navegador interno de la propia app: la contraseña funcionaba, el código de verificación en dos pasos también, porque era Facebook de verdad. El problema es que, al estar dentro de la app, la sesión ya iniciada quedaba capturada y se enviaba al servidor del atacante.",
+  "Por eso la verificación en dos pasos no detenía el robo, explica Saleh: el código se gasta antes de que se tome la sesión, así que el atacante entra ya con la sesión viva, sin tu contraseña y sin que se le pida otro código. Desde ahí podía llegar a lo que controla la cuenta: páginas, cuentas publicitarias y su presupuesto, e Instagram y WhatsApp vinculados en el Centro de cuentas. Cambiar solo la contraseña podría no bastar si la sesión robada sigue abierta.",
+  "Las apps identificadas fueron Muse Agent - Advertisers, Agen AI – Profit Tracker, Business Manager Pilot AI, Muse: AI Agent - AI Assistant y Muse Ai Prompt Helper: Agent. Según la investigación, todas funcionaban desde el mismo servidor y formaban parte de un servicio de phishing organizado, con panel de control para activar cada app a distancia. También aparecían como resultado pagado al buscar «Muse», «Facebook» o «ads manager» en la App Store, con el logo real de Muse pero publicadas por alguien que no es Meta.",
+  "Si descargaste alguna, la recomendación es clara: desinstálala de inmediato, cierra las demás sesiones de Facebook desde un dispositivo de confianza (Configuración y privacidad, Contraseña y seguridad, Dónde iniciaste sesión) y cambia tu contraseña. Y para la próxima: antes de iniciar sesión en cualquier app con marca de Meta o Facebook, revisa el nombre del desarrollador en la ficha; las apps reales de Meta las publica Meta Platforms, Inc. ¿Revisas quién publica una app antes de descargarla?"
+ ],
+ "facts": [
+  "Cinco apps falsas de Muse en la App Store robaban sesiones de Facebook; ya fueron retiradas",
+  "Pasaban la revisión de Apple como herramientas de IA y luego un servidor las convertía en login de Meta",
+  "La sesión se capturaba después del inicio real, por eso la verificación en dos pasos no lo detenía",
+  "Si la descargaste: desinstálala, cierra las demás sesiones y cambia tu contraseña; las apps reales son de Meta Platforms, Inc."
+ ],
+ "image": "assets/noticias/apps-falsas-muse-app-store-roban-facebook-2fa.jpg",
+ "imageCredit": "The Hacker News",
+ "sourceUrl": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+ "sourceName": "The Hacker News"
+},
+{
  "id": "openai-gpt-live-1-2-chatgpt-escucha-habla-ve-video",
  "title": "OpenAI lanza GPT-Live-1.2: ChatGPT ahora escucha, habla y ve video en vivo al mismo tiempo",
  "category": "Inteligencia Artificial",
