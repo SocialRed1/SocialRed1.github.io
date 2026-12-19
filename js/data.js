@@ -562,7 +562,7 @@ SR.ITEMS = {
   // Switch 2 $499.00 (sin lectura de HOY del listado base; la oferta
   // del bundle a $499.99 terminó el 5 dic).
     { id: 'logitech-g203-lightsync-negro', name: 'Mouse Logitech G203 LIGHTSYNC (negro)', tagline: 'El mouse gamer por menos de $18', desc: 'Mouse gamer con cable, sensor de 8,000 DPI, RGB LIGHTSYNC, 6 botones programables y memoria integrada para tus perfiles.', price: 17.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07YN82X3B?tag=socialred01-20', image: 'assets/compras/logitech-g203-lightsync-negro.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'rgb'], rating: 4.6 },
-    { id: 'logitech-g413-se', name: 'Teclado Logitech G413 SE', tagline: 'Teclado mecánico por menos de $50', desc: 'Teclado mecánico de tamaño completo con switches táctiles GX Brown, teclas PBT de doble inyección y placa superior de aluminio cepillado.', price: 49.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B08Z6X4NK3?tag=socialred01-20', image: 'assets/compras/logitech-g413-se.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'gaming', 'mecanico'], rating: 4.5 },
+    { id: 'logitech-g413-se', name: 'Teclado Logitech G413 SE', tagline: 'Teclado mecánico por menos de $50', desc: 'Teclado mecánico de tamaño completo con switches táctiles GX Brown, teclas PBT de doble inyección y placa superior de aluminio cepillado.', price: 49.98, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B08Z6X4NK3?tag=socialred01-20', image: 'assets/compras/logitech-g413-se.jpg', hue: 210, icon: 'bolt', tags: ['logitech', 'teclado', 'gaming', 'mecanico'], rating: 4.5 },
   // 8 dic 2026: +2 productos (Mouse Logitech MX Anywhere 3S grafito
   // $69.99, ASIN B0BPY4ZQXG, verificado HOY con eyeontheprice:
   // lectura 8 dic 6:07 AM ET, $69.99, vendido por Amazon.com, 22%
@@ -811,7 +811,27 @@ SR.ITEMS = {
   // cambio; AirPods 4 con fuentes en conflicto hoy (resale/sin
   // stock), no se tocó.
     { id: 'jbl-clip-5-negra', name: 'Bocina JBL Clip 5 (negra)', tagline: 'Se cuelga de tu mochila', desc: 'Bocina Bluetooth ultraportátil con mosquetón integrado, IP67 contra agua y polvo y hasta 12 horas de música.', price: 49.95, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0CTP56C5R?tag=socialred01-20', image: 'assets/compras/jbl-clip-5-negra.jpg', hue: 25, icon: 'play', tags: ['jbl', 'bocina', 'bluetooth', 'portatil'] },
-    { id: 'logitech-g915-x-tkl-linear-negro', name: 'Teclado Logitech G915 X TKL Lightspeed (linear, negro)', tagline: 'Mecánico inalámbrico en mínimo histórico', desc: 'Teclado gamer TKL de perfil bajo con switches GL linear, conexión LIGHTSPEED, Bluetooth o USB-C y RGB.', price: 139.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DB1ZW7K3?tag=socialred01-20', image: 'assets/compras/logitech-g915-x-tkl-linear-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'inalambrico'] }
+    { id: 'logitech-g915-x-tkl-linear-negro', name: 'Teclado Logitech G915 X TKL Lightspeed (linear, negro)', tagline: 'Mecánico inalámbrico en mínimo histórico', desc: 'Teclado gamer TKL de perfil bajo con switches GL linear, conexión LIGHTSPEED, Bluetooth o USB-C y RGB.', price: 139.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DB1ZW7K3?tag=socialred01-20', image: 'assets/compras/logitech-g915-x-tkl-linear-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'inalambrico'] },
+  // 19 dic 2026: +2 productos. Audífonos Logitech G522 LIGHTSPEED
+  // blancos $119.99, ASIN B0FFM7RJFY, verificados HOY con
+  // BasketPrice (verificado 19 dic 6:48 AM ET, InStock, vendido
+  // por Amazon.com, -25% sobre lista $159.99) y smartvaluelab.co
+  // (lectura 19 dic 2:02 AM UTC, InStock, mínimo en 83 días);
+  // rating 4.3 real (477 reseñas). Es el que quedó fuera el 17 dic
+  // por color/ASIN sin cerrar: hoy la variante blanca quedó
+  // confirmada y la imagen local es la foto oficial blanca de
+  // Amazon. Teclado Logitech G213 Prodigy negro $39.99, ASIN
+  // B07QGHK6Q8, verificado HOY con smartvaluelab.co (lectura
+  // 19 dic 2:02 AM UTC, InStock, mínimo en 89 días); corroborado
+  // por SanePrice $39.99 el 18 dic 11:22 PM PST; rating 4.2 real.
+  // MANTENIMIENTO: Logitech G413 SE $49.99 -> $49.98
+  // (smartvaluelab.co HOY 19 dic 3:02 AM UTC). Sin cambio: Sony
+  // WH-1000XM6 negro se mantiene en $338.00 (publicado el 14 dic,
+  // menos de 7 días; hoy hay fuentes en conflicto $338/$348 según
+  // color) y DualSense blanco en $74.00 (sin lectura única de
+  // rastreador de HOY para su ASIN: $74.99-$84.00 según la fuente).
+    { id: 'logitech-g522-lightspeed-blanco', name: 'Audífonos Logitech G522 LIGHTSPEED (blanco)', tagline: 'Inalámbrico con RGB en mínimo histórico', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, Bluetooth o USB-C, micrófono desmontable Blue VO!CE, RGB y hasta 60 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0FFM7RJFY?tag=socialred01-20', image: 'assets/compras/logitech-g522-lightspeed-blanco.jpg', hue: 170, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico'], rating: 4.3 },
+    { id: 'logitech-g213-prodigy-negro', name: 'Teclado Logitech G213 Prodigy (negro)', tagline: 'RGB resistente a salpicaduras por $40', desc: 'Teclado gamer de tamaño completo con teclas Mech-Dome, RGB LIGHTSYNC de 5 zonas, controles multimedia y reposamuñecas integrado.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07QGHK6Q8?tag=socialred01-20', image: 'assets/compras/logitech-g213-prodigy-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'rgb'], rating: 4.2 }
   ]
 };
 
