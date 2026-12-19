@@ -879,6 +879,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-arrastrar-foto-entre-apps-iphone-consejo-dia-12",
+ "title": "Consejo de Apple #12: arrastra una foto entre apps sin soltarla en tu iPhone",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-18T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Mantén presionada una foto hasta que se eleve, sin soltarla cambia de app con otro dedo y suéltala en Notas, Mensajes o Mail. Sin copiar, sin pegar y sin pasar por Compartir.",
+ "lead": "💡 ¡Consejo de Apple #12! ¿Quieres pasar una foto a otra app sin copiar y pegar? Arrástrala sin soltarla, como en la compu. Te enseñamos cómo.",
+ "body": [
+  "En el iPhone no siempre necesitas el botón Compartir ni copiar y pegar para mover una foto de una app a otra. Con el gesto de arrastrar y soltar, la foto viaja pegada a tu dedo mientras cambias de app.",
+  "Así se hace: abre Fotos (o Safari) y mantén presionada la foto hasta que se eleve y quede flotando bajo tu dedo. Sin soltarla, con otro dedo desliza desde abajo para ir a la pantalla de inicio o cambiar a la otra app —por ejemplo Notas, Mensajes o Mail— y abre el lugar exacto donde la quieres. Cuando estés ahí, suelta el dedo y la foto se pega en ese sitio.",
+  "El truco extra: si mantienes presionada la primera foto, la mueves un poquito y sigues sosteniéndola, puedes tocar otras fotos con otro dedo para llevar varias de una sola vez; un contador te muestra cuántas llevas.",
+  "Matiz honesto, como aclara Apple: no todas las apps de terceros son compatibles con arrastrar y soltar. Si al soltar no pasa nada, esa app no lo acepta y toca usar Compartir como siempre. En las apps de Apple —Fotos, Notas, Mensajes, Mail, Archivos— funciona de maravilla. ¿Ya lo habías probado o seguías copiando y pegando?"
+ ],
+ "facts": [
+  "Mantén presionada la foto hasta que se eleve; sin soltarla, cambia de app con otro dedo y suéltala donde la quieres",
+  "Sirve para pasar fotos de Fotos o Safari a Notas, Mensajes, Mail y otras apps compatibles, sin copiar y pegar",
+  "Puedes llevar varias: sostén la primera, muévela un poco y toca las demás con otro dedo; un contador indica cuántas llevas",
+  "Matiz honesto de Apple: no todas las apps de terceros admiten arrastrar y soltar; si no funciona, usa Compartir"
+ ],
+ "image": "assets/noticias/apple-arrastrar-foto-entre-apps-iphone-consejo-dia-12.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://support.apple.com/es-lamr/guide/ipad/ipadaa83b207/ipados",
+ "sourceName": "Apple Support — arrastrar y soltar"
+},
+{
  "id": "gta-vi-mayor-estreno-historia-eeuu-circana",
  "title": "GTA VI logra el mayor estreno de la historia en EE. UU. en ventas en dólares, según Circana",
  "category": "Videojuegos",
