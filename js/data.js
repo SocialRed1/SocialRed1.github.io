@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-19-diciembre",
+ "title": "Ofertas tech del 19 de diciembre: Audífonos Logitech G522 LIGHTSPEED a $119.99 USD y Teclado Logitech G213 Prodigy a $39.99 USD",
+ "category": "Compras",
+ "hue": 170,
+ "icon": "cart",
+ "date": "2026-12-19T17:26:40-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: los Audífonos Logitech G522 LIGHTSPEED (blanco) están en $119.99 USD, su mínimo en 83 días, y el Teclado Logitech G213 Prodigy (negro) en $39.99 USD, su mínimo en 89 días. Precios verificados hoy, 19 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy sábado 19 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: los Audífonos Logitech G522 LIGHTSPEED (blanco), a $119.99 USD, y el Teclado Logitech G213 Prodigy (negro), a $39.99 USD.",
+ "body": [
+  "El primer producto son los Audífonos Logitech G522 LIGHTSPEED (blanco): audífonos gamer inalámbricos con LIGHTSPEED, Bluetooth o USB-C, micrófono desmontable Blue VO!CE, RGB y hasta 60 horas de batería, con rating de 4.3. Su precio verificado hoy, 19 de diciembre, es de $119.99 USD en Amazon, un 25% menos que su precio de lista de $159.99 y su mínimo en 83 días (BasketPrice lo verificó hoy 19 de diciembre a las 6:48 a. m. ET, en stock, y smartvaluelab lo registró hoy a las 2:02 a. m. UTC). Enlace de afiliado: https://www.amazon.com/dp/B0FFM7RJFY?tag=socialred01-20",
+  "El segundo producto es el Teclado Logitech G213 Prodigy (negro): teclado gamer de tamaño completo con teclas Mech-Dome, RGB LIGHTSYNC de 5 zonas, controles multimedia y reposamuñecas integrado, con rating de 4.2. Su precio verificado hoy, 19 de diciembre, es de $39.99 USD en Amazon, su mínimo en 89 días (smartvaluelab lo registró hoy 19 de diciembre a las 2:02 a. m. UTC, en stock). Enlace de afiliado: https://www.amazon.com/dp/B07QGHK6Q8?tag=socialred01-20",
+  "¿Cuál te conviene? Los G522 son para quien quiere jugar sin cables, con buen micrófono para el chat de voz y batería para varios días. El G213 Prodigy es para quien busca un teclado completo con RGB y reposamuñecas sin gastar mucho, ideal para renovar el escritorio este fin de semana.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 19 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Audífonos Logitech G522 LIGHTSPEED (blanco) a $119.99 USD en Amazon, precio verificado hoy 19 de diciembre (BasketPrice 6:48 a. m. ET y smartvaluelab 2:02 a. m. UTC, en stock, -25% sobre lista $159.99, mínimo en 83 días, rating 4.3); LIGHTSPEED, Bluetooth o USB-C, micrófono Blue VO!CE, RGB y hasta 60 horas: https://www.amazon.com/dp/B0FFM7RJFY?tag=socialred01-20",
+  "Teclado Logitech G213 Prodigy (negro) a $39.99 USD en Amazon, precio verificado hoy 19 de diciembre (smartvaluelab 2:02 a. m. UTC, en stock, mínimo en 89 días, rating 4.2); teclas Mech-Dome, RGB LIGHTSYNC de 5 zonas y reposamuñecas: https://www.amazon.com/dp/B07QGHK6Q8?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 19 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-19-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Logitech",
+ "sourceUrl": "https://www.amazon.com/dp/B0FFM7RJFY?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "whatsapp-mensajes-programados-stickers-sonido",
  "title": "WhatsApp estrena mensajes programados y stickers con sonido",
  "category": "Apps y Herramientas",
