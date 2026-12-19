@@ -899,6 +899,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "iis2bleed-falla-windows-roba-claves-servidores",
+ "title": "IIS2Bleed: la falla de Windows que ya explotan para robar claves de servidores, y hoy vence el plazo para parchear",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-19T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Microsoft confirmó el 16 de diciembre que atacantes ya explotan IIS2Bleed (CVE-2026-145705), una falla en HTTP.sys que permite leer memoria de servidores IIS sin credenciales y filtrar claves y contraseñas. CISA fijó hoy, 19 de diciembre, como plazo federal para aplicar el parche del 8 de diciembre.",
+ "lead": "🔐⚠️ ¡Si administras un servidor Windows, esto es para hoy! La falla ya se está explotando y el parche solo no basta.",
+ "body": [
+  "Microsoft confirmó el 16 de diciembre que tiene «pruebas fiables» de que atacantes ya explotan IIS2Bleed, una vulnerabilidad de Windows identificada como CVE-2026-145705, con gravedad de 7.5 sobre 10. La falla está en HTTP.sys, el componente de Windows que atiende las solicitudes web de los servidores que usan Internet Information Services (IIS), el programa de Microsoft para publicar sitios y aplicaciones. Ese mismo 16 de diciembre, la agencia de ciberseguridad de Estados Unidos (CISA) la incorporó a su catálogo de fallas explotadas y fijó hoy, 19 de diciembre, como plazo para que las agencias federales apliquen la corrección. La obligación alcanza solo a organismos del gobierno estadounidense, pero CISA recomienda a cualquier organización usar ese catálogo para decidir qué parchear primero.",
+  "En términos simples, la falla permite que un atacante sin credenciales lea una porción de la memoria del servidor que no debería ver. Según CERT-EU, el equipo de respuesta a incidentes de las instituciones europeas, el error está en el manejo de solicitudes de rango en HTTP/2 y HTTP/3, y permite leer más allá del final de los archivos guardados en la memoria caché de IIS. De ahí pueden filtrarse el archivo web.config, las claves de máquina de ASP.NET y contraseñas de conexión a bases de datos; y una clave robada puede encadenarse con otro mecanismo de ASP.NET para ejecutar código en el servidor. Para que el ataque funcione deben cumplirse condiciones como tener activado HTTP/2 o HTTP/3 y una clave de máquina configurada de forma explícita.",
+  "¿A quién afecta? A quienes administran servidores, no a quienes navegan. Según CERT-EU, la falla alcanza a Windows 10 (versiones 1809, 21H2 y 22H2), Windows 11 (24H2, 25H2, 26H1 y 26H2) y Windows Server 2019, 2022 y 2025. Si tu computadora personal está actualizada, no hay nada especial que hacer; el riesgo está en los servidores web expuestos a internet que aún no aplican las actualizaciones de diciembre.",
+  "La medida principal es instalar las actualizaciones de seguridad de Windows publicadas el 8 de diciembre y reiniciar los servidores. Quien no pueda hacerlo de inmediato puede desactivar HTTP/2 y HTTP/3 en HTTP.sys como solución temporal, según SecurityWeek, aunque eso puede afectar a las aplicaciones que dependen de esos protocolos. Y ojo con el detalle clave: el parche no basta si el servidor ya estuvo expuesto, porque una clave filtrada sigue siendo válida hasta que se reemplaza. CERT-EU recomienda rotar las claves de máquina de ASP.NET y cambiar las contraseñas de conexión y otros secretos guardados en web.config; para Exchange Server, Microsoft publicó el script Reset-ExchangeAspNetKeys.ps1 que automatiza el cambio de claves. ¿Tu servidor ya tiene el parche de diciembre y las claves rotadas?"
+ ],
+ "facts": [
+  "IIS2Bleed (CVE-2026-145705), gravedad 7.5/10, está en HTTP.sys, el componente que atiende la web en servidores IIS",
+  "Microsoft confirmó el 16 de diciembre explotación activa; CISA fijó hoy 19 de diciembre como plazo federal para parchear",
+  "Un atacante sin credenciales puede leer memoria y filtrar web.config, claves ASP.NET y contraseñas de bases de datos",
+  "Afecta a Windows Server 2019, 2022 y 2025, Windows 10 (1809, 21H2, 22H2) y Windows 11 (24H2 a 26H2)",
+  "Mitigación: instalar el parche del 8 de diciembre, reiniciar y rotar claves y secretos; temporal: desactivar HTTP/2 y HTTP/3"
+ ],
+ "image": "assets/noticias/iis2bleed-falla-windows-roba-claves-servidores.jpg",
+ "imageCredit": "Ilustración de Social Red",
+ "sourceUrl": "https://www.Infobae.com/tecno/2026/12/18/microsoft-confirmo-que-atacan-servidores-con-una-falla-de-windows-que-filtra-claves-y-contrasenas/",
+ "sourceName": "Infobae (18 de diciembre de 2026), con datos de Microsoft, CISA y CERT-EU"
+},
+{
  "id": "apps-falsas-muse-app-store-roban-facebook-2fa",
  "title": "Apps falsas de Muse en la App Store robaban cuentas de Facebook aunque tuvieras verificación en dos pasos",
  "category": "Ciberseguridad",
