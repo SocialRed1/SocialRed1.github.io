@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-join-une-palabras-frase-consejo-dia-19",
+ "title": "Consejo de programación #19: Python: \" \".join() une una lista de palabras en una frase sin bucles",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-19T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimonoveno consejo diario de programación: en Python, \" \".join(lista) pega las palabras de una lista con espacios y te devuelve la frase completa, sin escribir ningún bucle.",
+ "lead": "💡 ¡Consejo de programación #19! En Python puedes convertir una lista de palabras en una frase con una sola línea: \" \".join().",
+ "body": [
+  "Imagina que tienes las palabras sueltas en una lista y quieres la frase completa. Lo primero que se le ocurre a mucha gente es un bucle que vaya pegando palabra por palabra. Funciona, pero Python ya trae la herramienta exacta para eso: el método `join()`.",
+  "La clave está en el orden, y al principio confunde: el separador va primero. Escribes `\" \".join(palabras)`, donde el espacio entre comillas es lo que quieres entre cada palabra, y dentro de los paréntesis va la lista. Python pega todo y te devuelve un solo texto.",
+  "En el ejemplo, `palabras` vale [\"La\", \"tecnología\", \"sin\", \"rollo\"]. Al aplicar `\" \".join(palabras)` obtienes \"La tecnología sin rollo\". Lo verificamos ejecutando el código con Python: la salida es justo esa. Y el separador lo eliges tú: con `\"-\".join([\"Social\", \"Red\"])` obtienes \"Social-Red\", ideal para armar enlaces o nombres de archivo.",
+  "Un detalle importante: todos los elementos de la lista deben ser texto. Si hay números, primero conviértelos con `str()`. Regla rápida para recordarlo: separador primero, lista después. ¿Tú ya usabas join() o todavía pegabas con bucles?"
+ ],
+ "facts": [
+  "Código del ejemplo: palabras = [\"La\", \"tecnología\", \"sin\", \"rollo\"]; frase = \" \".join(palabras); print(frase)",
+  "Salida verificada ejecutando con python3: La tecnología sin rollo",
+  "\" \".join(lista) une los textos de la lista usando el espacio como separador, sin bucles",
+  "Cambiando el separador cambia el resultado: \"-\".join([\"Social\", \"Red\"]) devuelve \"Social-Red\""
+ ],
+ "image": "assets/noticias/python-join-une-palabras-frase-consejo-dia-19.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://docs.python.org/3/library/stdtypes.html#str.join",
+ "sourceName": "Python (documentación oficial)"
+},
+{
  "id": "iis2bleed-falla-windows-roba-claves-servidores",
  "title": "IIS2Bleed: la falla de Windows que ya explotan para robar claves de servidores, y hoy vence el plazo para parchear",
  "category": "Ciberseguridad",
