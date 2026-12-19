@@ -879,6 +879,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cloudflare-radar-2026-bots-60-peticiones-html",
+ "title": "Los bots ya hacen el 60% de las peticiones de páginas web, según Cloudflare Radar 2026",
+ "category": "Tecnología",
+ "hue": 28,
+ "icon": "cloud",
+ "date": "2026-12-18T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En 2026, el 60% de las solicitudes de contenido HTML en la red de Cloudflare vino de bots. No es que la gente dejara internet: el tráfico humano creció 27%, pero el automatizado se disparó 94%.",
+ "lead": "🤖 Tres de cada cinco peticiones de páginas web ya las hace un bot, no una persona. Y no, no abandonamos internet: simplemente llegaron muchos más robots.",
+ "body": [
+  "El balance anual Cloudflare Radar 2026, publicado el 16 de diciembre, deja una cifra que resume el año: durante 2026, el 60% de las solicitudes de contenido HTML en la red de Cloudflare provino de bots. Dicho en simple, tres de cada cinco veces que se pidió una página web en esa red, quien la pidió fue un programa automatizado y no una persona navegando.",
+  "Ojo con el alcance exacto del dato: mide peticiones de páginas HTML dentro de la red de Cloudflare, no personas únicas ni todo el tráfico de internet (imágenes, video y otros archivos cuentan aparte). Aun así, es una de las miradas más amplias que existen sobre cómo se mueve la web, porque Cloudflare está entre millones de sitios y sus visitantes.",
+  "¿Significa que los humanos nos fuimos de internet? Para nada. En los sitios con tráfico estable, las solicitudes humanas de todo tipo de contenido crecieron 27% durante el año. El problema —o el cambio— es la velocidad del otro lado: las solicitudes automatizadas crecieron 94% en esa misma medición. Los bots no reemplazaron a la gente; simplemente llegaron muchos más y piden páginas sin parar.",
+  "¿Quiénes son esos bots? Entre los bots verificados —los que se identifican—, los rastreadores de buscadores representaron cerca del 19% de las solicitudes en noviembre, tras triplicar su participación en el año, y los rastreadores que recopilan material para entrenar IA les pisaron los talones con cerca del 18%. A eso se suman agentes de IA que navegan en nombre de personas. Para tu vida diaria esto importa: cada vez más, lo que lees, compras o comparas en la web pasa antes por un programa que lo leyó por ti. ¿Te gusta que un agente navegue por ti o prefieres seguir haciendo clic tú mismo?"
+ ],
+ "facts": [
+  "Cloudflare Radar 2026 (16 de diciembre): 60% de las solicitudes HTML en su red vinieron de bots",
+  "El dato cuenta peticiones de páginas HTML, no personas únicas ni todo el tráfico de internet",
+  "En sitios con tráfico estable: solicitudes humanas +27% y automatizadas +94% en el año",
+  "Noviembre, bots verificados: rastreadores de buscadores ~19% y de entrenamiento de IA ~18%"
+ ],
+ "image": "assets/noticias/cloudflare-radar-2026-bots-60-peticiones-html.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://technode.global/2026/12/17/bots-sent-60-of-html-requests-on-cloudflare-in-2026/",
+ "sourceName": "Cloudflare Radar Year in Review 2026 (16 de diciembre), vía TNGlobal y Qore"
+},
+{
  "id": "fortnite-dune-part-three-paul-chani-tienda-18-diciembre",
  "title": "Dune: Part Three llega a Fortnite: Paul y Chani ya están en la tienda con lote de 2,400 paVos",
  "category": "Videojuegos",
