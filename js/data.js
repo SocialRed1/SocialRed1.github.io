@@ -899,6 +899,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "openai-gpt-live-1-2-chatgpt-escucha-habla-ve-video",
+ "title": "OpenAI lanza GPT-Live-1.2: ChatGPT ahora escucha, habla y ve video en vivo al mismo tiempo",
+ "category": "Inteligencia Artificial",
+ "hue": 175,
+ "icon": "brain",
+ "date": "2026-12-19T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "GPT-Live-1.2 ya es el modelo de voz predeterminado en Plus, Pro, Business y Enterprise, con video en vivo y pantalla compartida en iOS y Android. Free y Go reciben la variante Quip, sin video en vivo. Hay 15 voces nuevas, incluida una en español de España.",
+ "lead": "👀🎙️ ¡ChatGPT ya no solo te escucha: ahora también ve lo que le muestras y te responde en vivo, sin esperar a que termines de hablar!",
+ "body": [
+  "OpenAI presentó GPT-Live-1.2, su modelo de voz más inteligente y natural hasta la fecha, con video full-duplex nativo. En palabras simples: ChatGPT puede escuchar, hablar y ver al mismo tiempo, con la misma fluidez de las conversaciones de voz anteriores. Puedes apuntar la cámara a un mueble que estás armando y recibir indicaciones paso a paso, pedir comentarios sobre lo que muestras o traducir letreros y menús cuando viajas, todo en tiempo real.",
+  "También puedes compartir la pantalla de tu teléfono y conversar sobre lo que aparece: un formulario que estás llenando o una app nueva que no entiendes. Para usarlo, inicia una conversación de voz en la app de ChatGPT y toca el ícono de video en la esquina superior derecha; para compartir pantalla, abre el menú + y elige «Compartir pantalla». La cámara solo está activa cuando tú enciendes el video en vivo: no hay captura pasiva en segundo plano.",
+  "¿Quién lo recibe? GPT-Live-1.2 ya es el modelo de voz predeterminado en ChatGPT y Codex para Plus, Pro, Business y Enterprise, y el video en vivo con pantalla compartida está disponible en iOS y Android para esos planes. Los planes Free y Go reciben GPT-Live-1.2 Quip como modelo de voz predeterminado, una variante más ligera sin el video en vivo anunciado para los planes de pago. Los desarrolladores también pueden usar GPT-Live-1.2 en la API de OpenAI, con sus funciones de video full-duplex.",
+  "Hay 15 voces nuevas en ChatGPT, con acentos más naturales en inglés (Reino Unido, India, Australia e Irlanda), árabe egipcio, chino mandarín, español (España) y turco. Ojo con el matiz: OpenAI anuncia español de España, no una voz específica de Latinoamérica, así que la conversación en español funciona, pero el acento nuevo puede sonar peninsular. Y como toda función en vivo, puede cometer errores: pasar por alto movimientos rápidos, leer mal textos pequeños o dar por completado un paso que omitiste. Úsalo como guía, no como garantía. ¿Lo probarías para armar algo en casa o para traducir en un viaje?"
+ ],
+ "facts": [
+  "GPT-Live-1.2 escucha, habla y ve video en vivo al mismo tiempo (full-duplex)",
+  "Predeterminado en Plus, Pro, Business y Enterprise; video y pantalla compartida en iOS y Android para esos planes",
+  "Free y Go reciben GPT-Live-1.2 Quip, sin video en vivo anunciado",
+  "15 voces nuevas, incluida español (España); no se anunció voz latinoamericana específica",
+  "La cámara solo se activa cuando enciendes el video en vivo",
+  "También disponible para desarrolladores en la API de OpenAI",
+  "Puede fallar con movimientos rápidos o textos pequeños: úsalo como guía"
+ ],
+ "image": "assets/noticias/openai-gpt-live-1-2-chatgpt-escucha-habla-ve-video.jpg",
+ "imageCredit": "Ilustración de Social Red",
+ "sourceUrl": "https://openai.com/es-419/index/introducing-gpt-live-1-2/",
+ "sourceName": "OpenAI (18 de diciembre de 2026)"
+},
+{
  "id": "fortnite-hoy-19-diciembre-doble-xp-infinite-hours-snow-miku",
  "title": "Fortnite hoy 19 de diciembre: doble XP desde las 8:00 a. m., último Doom Drop gratis y Snow Miku en la tienda",
  "category": "Videojuegos",
