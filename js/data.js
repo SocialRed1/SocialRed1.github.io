@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "science-ia-matematicas-avance-cientifico-2026",
+ "title": "Science elige la IA en matemáticas como el avance científico de 2026",
+ "category": "Ciencia",
+ "hue": 265,
+ "icon": "brain",
+ "date": "2026-12-18T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La revista Science nombró la irrupción de la inteligencia artificial en las matemáticas como su Avance del Año 2026. El matiz clave: muchas demostraciones aún no tienen revisión por pares y falta traducirlas a ideas que un humano entienda.",
+ "lead": "🏆🧮 La IA ya no solo ayuda con la tarea: Science la eligió como el avance científico de 2026 por lo que está logrando en matemáticas. Pero ojo, no todo está confirmado.",
+ "body": [
+  "La revista Science eligió el impacto transformador de la inteligencia artificial en las matemáticas como su Avance del Año 2026, según anunciaron la propia revista y medios como El País, Infobae y Excélsior el 17 y 18 de diciembre. No se trata de una sola herramienta ni de un único teorema: Science resume un año en el que los modelos de las grandes tecnológicas pasaron de ayudar con ejercicios a aportar resultados en la frontera de la investigación matemática profesional.",
+  "Los ejemplos que cita la revista impresionan. En septiembre, OpenAI afirmó haber resuelto el problema de Navier-Stokes, sobre el movimiento de fluidos, y después publicó 722 manuscritos matemáticos generados con IA en una sola noche. OpenAI y Anthropic también reportaron por separado una refutación de la hipótesis del tiempo exponencial, un pilar de la informática teórica con 27 años de antigüedad. Y el 20 de noviembre, Levent Alpöge, matemático de Anthropic, anunció una propuesta de demostración de la hipótesis de Riemann, el enigma sobre la distribución de los números primos abierto desde hace 167 años.",
+  "Aquí viene el matiz que no hay que perder: anunciado no significa confirmado. Science advierte que muchas de estas demostraciones son estructuras de razonamiento difíciles de leer y no han pasado revisión independiente por pares. La propuesta sobre Riemann quedó expresada en 17 millones de líneas de Lean, un lenguaje que verifica cada paso lógico; un grupo de expertos las redujo a unas 300 mil, pero convertirlas en ideas que un humano comprenda llevará mucho más tiempo. El Instituto Clay, que ofrece el premio de un millón de dólares por Riemann, no ha reconocido una solución, y OpenAI incluso retiró tres de sus manuscritos.",
+  "El editor jefe de Science, H. Holden Thorp, lo resume así: los resultados de la IA solo se convierten en ciencia cuando entran en una conversación humana de comprensión compartida. En la misma edición, la matemática Melanie Wood, de Harvard, celebra el comienzo de una increíble transformación de la investigación matemática. La IA llegó a la frontera, pero los matemáticos siguen siendo quienes deben revisar, interpretar y explicar. ¿Te emociona o te preocupa que una máquina proponga lo que nadie puede leer todavía?"
+ ],
+ "facts": [
+  "Science nombró la IA en matemáticas como su Avance del Año 2026 (anuncio del 17 de diciembre)",
+  "No es un solo teorema: es la llegada de la IA a la frontera de la investigación matemática profesional",
+  "Septiembre: OpenAI afirmó resolver Navier-Stokes y publicó 722 manuscritos generados con IA en una noche",
+  "20 de noviembre: propuesta de demostración de la hipótesis de Riemann (167 años abierta), aún sin reconocer por el Instituto Clay",
+  "Matiz clave: muchas demostraciones no tienen revisión por pares; la de Riemann son 17 millones de líneas de Lean, reducidas a unas 300 mil",
+  "OpenAI retiró tres de sus manuscritos; falta traducir los resultados a ideas que un humano entienda"
+ ],
+ "image": "assets/noticias/science-ia-matematicas-avance-cientifico-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+ "sourceName": "El País (17 de diciembre de 2026) e Infobae, sobre el Avance del Año de Science"
+},
+{
  "id": "apple-arrastrar-foto-entre-apps-iphone-consejo-dia-12",
  "title": "Consejo de Apple #12: arrastra una foto entre apps sin soltarla en tu iPhone",
  "category": "Apple",
