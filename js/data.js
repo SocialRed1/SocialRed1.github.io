@@ -879,6 +879,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "gta-vi-mayor-estreno-historia-eeuu-circana",
+ "title": "GTA VI logra el mayor estreno de la historia en EE. UU. en ventas en dólares, según Circana",
+ "category": "Videojuegos",
+ "hue": 320,
+ "icon": "game",
+ "date": "2026-12-18T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con solo sus días de noviembre de 2026, GTA VI ya es el mayor estreno de un videojuego en la historia de Estados Unidos en ventas en dólares, según Circana. Ojo: la firma no publicó la cifra de ventas del juego en ese país.",
+ "lead": "🌴🚗 Récord histórico: GTA VI tuvo el mayor estreno de un videojuego en Estados Unidos en ventas en dólares, y lo logró solo con sus días de noviembre.",
+ "body": [
+  "Grand Theft Auto VI logró el mayor estreno de un videojuego en la historia de Estados Unidos en términos de ventas en dólares, según el reporte mensual de noviembre de 2026 de la firma de análisis Circana, citado el 17 de diciembre por GamesIndustry.biz, IGN, The Verge y Eurogamer. El alcance exacto importa: es un récord solo de Estados Unidos, medido en dólares y no en unidades vendidas.",
+  "El dato es todavía más fuerte por el calendario. GTA VI salió el 19 de noviembre de 2026 para PS5 y Xbox Series X|S, y el corte de Circana cubre del 1 al 28 de noviembre. Es decir, con apenas sus primeros días a la venta dentro de ese mes, el juego de Rockstar ya superó a cualquier otro estreno registrado en el país. Con solo noviembre, además, ya era el juego más vendido histórico en PS5 y en Xbox Series X|S en Estados Unidos en ventas en dólares, y el número uno tanto de noviembre como del acumulado de 2026.",
+  "¿Y cuántos millones vendió en Estados Unidos? Esa cifra no existe públicamente: Circana no publicó ni el monto en dólares ni las unidades de GTA VI en ese país, como aclara IGN. Las cifras que sí se conocen son del mercado completo: el gasto total en videojuegos en Estados Unidos llegó a 7,140 millones de dólares en noviembre, 31% más que el año anterior y récord para un noviembre, superando los 6,970 millones de noviembre de 2020. Esa cifra es de todo el mercado, no de GTA VI solo.",
+  "El impulso también se vio en el formato digital: el gasto proyectado en descargas digitales premium de consola creció unos 1,500 millones de dólares frente a noviembre del año anterior, impulsado por GTA VI junto con The Legend of Zelda: Ocarina of Time, mientras el software físico nuevo subió 87% interanual. En resumen: el estreno más grande en la historia de Estados Unidos, medido en dólares, y sin necesidad de un mes completo. ¿Ya lo estás jugando o esperas la versión de PC?"
+ ],
+ "facts": [
+  "Circana: GTA VI, mayor estreno de un videojuego en la historia de EE. UU. en ventas en dólares (reporte de noviembre 2026)",
+  "Alcance: solo EE. UU., en dólares, no en unidades; corte del 1 al 28 de noviembre de 2026",
+  "GTA VI salió el 19 de noviembre de 2026 en PS5 y Xbox Series X|S: el récord llegó solo con sus días de noviembre",
+  "Circana no publicó la cifra de ventas de GTA VI en EE. UU., ni en dólares ni en unidades",
+  "Mercado total EE. UU. en noviembre: 7,140 MDD (+31% interanual), récord para un noviembre; no es solo GTA VI",
+  "Con solo noviembre ya era el más vendido histórico en PS5 y Xbox Series X|S en EE. UU. en dólares"
+ ],
+ "image": "assets/noticias/gta-vi-mayor-estreno-historia-eeuu-circana.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+ "sourceName": "GamesIndustry.biz (17 de diciembre de 2026) e IGN, con datos de Circana"
+},
+{
  "id": "cloudflare-radar-2026-bots-60-peticiones-html",
  "title": "Los bots ya hacen el 60% de las peticiones de páginas web, según Cloudflare Radar 2026",
  "category": "Tecnología",
