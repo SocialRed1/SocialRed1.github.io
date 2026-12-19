@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ios-27-3-siri-ai-actua-dentro-apps",
+ "title": "iOS 27.3: Siri AI ya actúa dentro de tus apps",
+ "category": "Apple",
+ "hue": 265,
+ "icon": "apple",
+ "date": "2026-12-19T15:05:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Con iOS 27.3, Siri AI (en beta) ya no solo responde: actúa dentro de las apps de Apple y puede trabajar con hasta 1,000 correos, mensajes, fotos o archivos por petición.",
+ "lead": "📱 Siri dejó de ser solo una voz que responde: con iOS 27.3, Siri AI actúa dentro de tus apps.",
+ "body": [
+  "Apple lanzó iOS 27.3 el 14 de diciembre y su novedad estrella es Siri AI en versión beta: el asistente ahora puede actuar dentro de las aplicaciones de Apple, como Calendario, Mensajes, Mail, Safari, Fotos, Notas, Mapas, Clima y Salud, en lugar de limitarse a contestar preguntas.",
+  "Según Apple, una sola petición puede trabajar con hasta 1,000 elementos, ya sean correos, mensajes, fotos o archivos. La idea es pedir cosas completas, como revisar tu correo y agendar lo importante, sin ir app por app haciendo cada paso a mano.",
+  "La actualización también rediseña la app Salud, con secciones como Detalles, Para ti, Longevidad y Edad Biológica, y le da a Safari un aspecto oscuro que se adapta al contenido. iOS 27.3 llega desde el iPhone 11, pero Siri AI y la Salud rediseñada requieren iPhone 15 Pro, 15 Pro Max o iPhone 16 en adelante.",
+  "El español sí está entre los idiomas de Siri AI, aunque Apple no confirmó en su nota la disponibilidad específica en México, y la función no está disponible en iOS en la Unión Europea ni en China continental. Además, las funciones con modelos en servidor están sujetas a límites diarios variables, con acceso ampliado en algunos mercados para ciertos planes de iCloud+. ¿Le confiarías a Siri que actúe dentro de tus apps?"
+ ],
+ "facts": [
+  "Siri AI (beta) actúa dentro de apps de Apple: Calendario, Mensajes, Mail, Safari, Fotos, Notas, Mapas, Clima y Salud",
+  "Hasta 1,000 correos, mensajes, fotos o archivos por petición",
+  "iOS 27.3 desde iPhone 11; Siri AI y Salud rediseñada desde iPhone 15 Pro / 16",
+  "Español sí; no disponible en iOS en la UE ni China continental; límites diarios variables en funciones con servidor"
+ ],
+ "image": "assets/noticias/ios-27-3-siri-ai-actua-dentro-apps.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.apple.com/in/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+ "sourceName": "Apple (sala de prensa oficial)"
+},
+{
  "id": "windows-win-e-explorador-archivos-consejo-dia-13",
  "title": "Consejo de Windows #13: Win + E abre el Explorador de archivos al instante",
  "category": "Windows",
