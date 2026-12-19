@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-babymetal-metal-nite-concierto-gratis-19-diciembre",
+ "title": "BABYMETAL ya toca en Fortnite: concierto gratis METAL NITE, código de isla",
+ "category": "Videojuegos",
+ "hue": 350,
+ "icon": "game",
+ "date": "2026-12-19T15:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "BABYMETAL: METAL NITE ya está abierto en Fortnite: concierto virtual gratis y rejugable, con código de isla 0696-5726-5958 y un remix en vivo de «Gimme Chocolate!!».",
+ "lead": "🎸 ¡BABYMETAL ya está en Fortnite! Su concierto METAL NITE es gratis, se puede repetir y entras con un código de isla.",
+ "body": [
+  "BABYMETAL llegó hoy sábado 19 de diciembre a Fortnite con METAL NITE, un concierto virtual interactivo dentro de una isla creada con Unreal Editor for Fortnite (UEFN) por el estudio Alche. La isla abrió a las 05:00 de la Ciudad de México (06:00 ET / 11:00 UTC) y, a diferencia de los eventos únicos de Battle Royale, no tiene una hora fija de inicio: entras cuando quieras y puedes repetir el show cuantas veces quieras mientras la isla siga disponible. No se ha anunciado fecha de cierre.",
+  "Para entrar, busca en Fortnite el código de isla 0696-5726-5958 y elige BABYMETAL: METAL NITE. La entrada y el concierto son gratis, sin boleto ni pase de batalla, y pueden entrar grupos de hasta 16 jugadores. Funciona en PlayStation, Xbox, Nintendo Switch y Switch 2, PC, iPhone y Android.",
+  "Antes de que suene la música hay que jugar: la experiencia tiene cuatro fases —cruzar una puerta sellada, derrotar oleadas de enemigos para cargar poder, hacer un ritual en una torre para invocar a BABYMETAL y, por fin, entrar a la arena del concierto—. El plato fuerte es una nueva versión en vivo de «Gimme Chocolate!!», remezclada para la ocasión. Ojo: el show tiene luces brillantes e intermitentes.",
+  "Aclaración importante: METAL NITE es una experiencia creada por Alche y Kulture para la banda, no un evento oficial organizado por Epic Games, aunque la cuenta oficial de Fortnite lo anunció hoy. Aparte, la tienda del juego tiene la pista de improvisación «Gimme Chocolate!!» por 500 paVos hasta el 24 de diciembre por la tarde (hora del centro de México), pero no necesitas comprarla para ver el concierto completo. ¿Vas a entrar hoy al ritual o lo dejas para el fin de semana?"
+ ],
+ "facts": [
+  "Código de isla: 0696-5726-5958 — búscalo en Descubrir dentro de Fortnite",
+  "Gratis y rejugable, sin hora fija: abrió hoy 19 dic a las 05:00 CDMX y no hay fecha de cierre anunciada",
+  "Primero peleas y haces el ritual; luego el concierto con remix en vivo de «Gimme Chocolate!!» (luces intermitentes)",
+  "Grupos de hasta 16; es una isla de Alche/Kulture, no un evento oficial de Epic; la pista en tienda cuesta 500 paVos y es opcional"
+ ],
+ "image": "assets/noticias/fortnite-babymetal-metal-nite-concierto-gratis-19-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://indiehoy.com/noticias/babymetal-llega-a-fortnite-con-un-concierto-virtual/",
+ "sourceName": "Indie Hoy"
+},
+{
  "id": "ios-27-3-siri-ai-actua-dentro-apps",
  "title": "iOS 27.3: Siri AI ya actúa dentro de tus apps",
  "category": "Apple",
