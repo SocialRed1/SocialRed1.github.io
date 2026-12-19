@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-mensajes-programados-stickers-sonido",
+ "title": "WhatsApp estrena mensajes programados y stickers con sonido",
+ "category": "Apps y Herramientas",
+ "hue": 145,
+ "icon": "chat",
+ "date": "2026-12-19T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "WhatsApp ya permite programar mensajes de 10 minutos a 14 días, aunque el teléfono esté apagado, y suma stickers con sonido que suenan al tocarlos. Ambas funciones llegan poco a poco a Android y iPhone.",
+ "lead": "💬 WhatsApp por fin deja programar mensajes… y de paso, sus stickers ya suenan.",
+ "body": [
+  "WhatsApp anunció el 25 de noviembre sus mensajes programados, una de las funciones más pedidas por los usuarios, y en diciembre el despliegue ya está llegando a más cuentas de Android y iPhone, también en México según reportes de medios mexicanos. La idea es simple: escribes ahora y el mensaje se envía solo a la hora que elijas.",
+  "Puedes programar el envío desde 10 minutos hasta 14 días después, en chats individuales y en grupos, con texto, fotos y videos. Para hacerlo, escribe el mensaje y mantén presionado el botón de enviar en lugar de tocarlo: ahí eliges la fecha y la hora. Y lo mejor: el mensaje sale aunque tu teléfono esté apagado, sin batería o sin conexión en ese momento, manteniendo el cifrado de extremo a extremo.",
+  "La segunda novedad son los stickers con sonido: stickers animados que reproducen un audio corto cuando los tocas, con un pequeño icono de altavoz en la esquina. Llegan silenciados para no interrumpir, y puedes crear los tuyos desde el teclado de stickers a partir de un video, conservando su audio original, importando un archivo, grabando tu voz o eligiendo un efecto predefinido.",
+  "Ojo con la disponibilidad: ambas funciones se están activando por etapas, así que puede que aún no aparezcan en tu cuenta aunque tengas la app actualizada. Los stickers con sonido todavía no llegan a todo el mundo, y la opción de crear los tuyos tampoco está en todas las cuentas. Actualiza WhatsApp desde Play Store o App Store y vuelve a revisar en unos días. ¿Qué mensaje dejarías programado para Navidad o Año Nuevo?"
+ ],
+ "facts": [
+  "Mensajes programados: de 10 minutos a 14 días, en chats y grupos, con texto, fotos y videos",
+  "Se envían aunque el teléfono esté apagado o sin conexión, con cifrado de extremo a extremo",
+  "Cómo: escribe el mensaje y mantén presionado el botón de enviar para elegir fecha y hora",
+  "Stickers con sonido: suenan al tocarlos y puedes crear los tuyos; despliegue gradual en Android y iPhone, aún no para todos"
+ ],
+ "image": "assets/noticias/whatsapp-mensajes-programados-stickers-sonido.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://planetaandroid.net/novedades-whatsapp-diciembre-2026/",
+ "sourceName": "PlanetaAndroid / WABetaInfo"
+},
+{
  "id": "fortnite-babymetal-metal-nite-concierto-gratis-19-diciembre",
  "title": "BABYMETAL ya toca en Fortnite: concierto gratis METAL NITE, código de isla",
  "category": "Videojuegos",
