@@ -899,6 +899,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nvidia-suspende-envios-china-chips-ia",
+ "title": "NVIDIA suspende envíos a China de chips de IA que sí cumplen las normas de EE. UU.",
+ "category": "Inteligencia Artificial",
+ "hue": 120,
+ "icon": "chip",
+ "date": "2026-12-19T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Según Reuters, NVIDIA pausó los envíos a China de cuatro chips de IA permitidos por las normas de exportación de EE. UU., entre ellos la L20 y las RTX Pro 5000 y 6000D. NVIDIA no lo ha confirmado oficialmente.",
+ "lead": "Giro inesperado: los chips que sí se podían vender a China también quedan en pausa, según Reuters. Y hay pedidos por más de 35,000 millones de dólares en el aire.",
+ "body": [
+  "NVIDIA comunicó a sus clientes chinos que suspende los envíos de varios chips de inteligencia artificial que cumplen con los controles de exportación de Estados Unidos, según informó Reuters el 15 de diciembre a partir de dos personas familiarizadas con el asunto. Ojo: es información de Reuters con fuentes anónimas; NVIDIA no lo ha confirmado oficialmente y no respondió de inmediato a la petición de comentarios de la agencia.",
+  "La suspensión alcanza a cuatro productos. Reuters nombra tres: la L20, la RTX Pro 5000 y la RTX Pro 6000D; el cuarto no fue identificado. Son chips de menor rendimiento, pensados más para estaciones de trabajo de gama alta y para ejecutar modelos de IA que para grandes clústeres de centros de datos, y China los usa ante la escasez de hardware más avanzado por las restricciones estadounidenses.",
+  "Además, según las mismas fuentes, NVIDIA canceló los envíos a pequeña escala previstos para diciembre de su recién desarrollada RTX Pro 5500, cuyas entregas comerciales se esperaban para el primer trimestre de 2027. Eso deja en el aire un pedido enorme: ByteDance, Alibaba y Tencent habían encargado más de 3 millones de tarjetas RTX Pro 5500, con un precio de lista conjunto superior a 35,000 millones de dólares, según había informado Reuters en octubre. Ese monto es valor a precio de lista, no ventas confirmadas.",
+  "Lo que todavía no se sabe es clave: las fuentes no explicaron el motivo de la pausa ni cuánto durará. Por eso conviene leer esta noticia como un reporte de Reuters pendiente de confirmación oficial, no como un anuncio de NVIDIA. Si la pausa se mantiene, las tecnológicas chinas tendrán que buscar alternativas o esperar, y el mapa de la IA se sigue moviendo. ¿Crees que es una pausa temporal o un cambio de estrategia?"
+ ],
+ "facts": [
+  "Reuters (15 de diciembre de 2026), con dos fuentes anónimas: NVIDIA suspende envíos a China de cuatro chips de IA que cumplen las normas de exportación de EE. UU.",
+  "Productos nombrados: L20, RTX Pro 5000 y RTX Pro 6000D; el cuarto no fue identificado",
+  "También se cancelaron los pequeños envíos de diciembre de la RTX Pro 5500, esperada comercialmente en el primer trimestre de 2027",
+  "ByteDance, Alibaba y Tencent pidieron más de 3 millones de RTX Pro 5500 por más de 35,000 millones de dólares a precio de lista (Reuters, octubre)",
+  "Sin confirmar oficialmente: NVIDIA no respondió a Reuters; motivo y duración de la pausa, desconocidos"
+ ],
+ "image": "assets/noticias/nvidia-suspende-envios-china-chips-ia.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/15/nvidia-suspende-envios-de-chips-de-ia-a-china-pese-a-que-no-estan-restringidos-por-ee-uu/",
+ "sourceName": "Infobae / Reuters"
+},
+{
  "id": "python-join-une-palabras-frase-consejo-dia-19",
  "title": "Consejo de programación #19: Python: \" \".join() une una lista de palabras en una frase sin bucles",
  "category": "Programación",
