@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:50:31.027200Z",
+  "generated_at": "2026-12-19T11:14:57.558554Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "syRUuYFha9s",
+      "title": "Yukihiro Matsumoto creó Ruby para que programar se sintiera humano",
+      "date": "2026-12-19T01:19:00Z",
+      "url": "https://www.youtube.com/shorts/syRUuYFha9s",
+      "thumbnail": "https://i4.ytimg.com/vi/syRUuYFha9s/hqdefault.jpg"
+    },
     {
       "id": "WnUAiTHQjJA",
       "title": "🎨 CREA TU PROPIA IA | Cap. 6: Proyecto Final de Reconocimiento de Colores con Teachable Machine",
@@ -699,20 +706,13 @@
       "date": "2026-11-28T16:01:01Z",
       "url": "https://www.youtube.com/shorts/A1PgECJENoU",
       "thumbnail": "https://i2.ytimg.com/vi/A1PgECJENoU/hqdefault.jpg"
-    },
-    {
-      "id": "pTAj8P3GRwk",
-      "title": "El gusano Morris: el experimento que tumbó el 10% de internet 🐛",
-      "date": "2026-11-28T01:04:12Z",
-      "url": "https://www.youtube.com/shorts/pTAj8P3GRwk",
-      "thumbnail": "https://i1.ytimg.com/vi/pTAj8P3GRwk/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 585,
-    "views": 110805,
+    "subscribers": 586,
+    "views": 111027,
     "videos": 209,
-    "fetched_at": "2026-12-19T05:50:31.552239Z",
+    "fetched_at": "2026-12-19T11:14:58.189703Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
