@@ -899,6 +899,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "altair-8800-19-diciembre-1974-computadora-personal",
+ "title": "Altair 8800: el 19 de diciembre de 1974 nació la chispa de la computadora personal",
+ "category": "Historia Tech",
+ "hue": 200,
+ "icon": "chip",
+ "date": "2026-12-19T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "El número de enero de 1975 de Popular Electronics llegó a los quioscos el 19 de diciembre de 1974 con el Altair 8800 en portada: un kit de MITS con Intel 8080 y solo 256 bytes de memoria que encendió la era de la computadora personal.",
+ "lead": "Sin teclado, sin pantalla y con apenas 256 bytes de memoria. Así, con una caja de interruptores y luces rojas, empezó todo.",
+ "body": [
+  "Un día como hoy, 19 de diciembre, pero de 1974, el número de enero de 1975 de la revista Popular Electronics llegó a los quioscos con una portada que haría historia: el Altair 8800, un kit para armar tu propia computadora en casa, creado por la pequeña empresa MITS (Micro Instrumentation and Telemetry Systems) de Albuquerque, Nuevo México, encabezada por H. Edward Roberts.",
+  "La máquina era mínima: un procesador Intel 8080 de 8 bits, solo 256 bytes de memoria (sí, bytes, no kilobytes) expandible hasta 64 KB, y un panel frontal lleno de interruptores y luces. No traía teclado, ni pantalla, ni sistema operativo: se programaba moviendo interruptores y leyendo las luces. El Computer History Museum registra el precio del kit en 397 dólares, y su bus abierto de 100 líneas se convertiría en el estándar S-100 de las computadoras de aficionados.",
+  "La respuesta fue una avalancha. En pocas semanas, MITS quedó inundada de pedidos; el Smithsonian cuenta que en tres meses la lista de espera ya era de 4,000 órdenes. El Altair no fue la primera computadora pequeña que existió, pero sí la primera que se vendió en grandes cantidades, y por eso se le reconoce como la chispa que inauguró la era de la computadora personal.",
+  "Entre quienes vieron esa portada estaban dos jóvenes: Paul Allen y Bill Gates. Escribieron un intérprete del lenguaje BASIC para el Altair, se lo licenciaron a MITS como el lenguaje principal de la máquina y, de ese trabajo, nació Microsoft. Medio siglo después, cada computadora y cada teléfono que usamos desciende, en espíritu, de aquella caja de interruptores. ¿Te imaginas programar moviendo interruptores, sin pantalla?"
+ ],
+ "facts": [
+  "19 de diciembre de 1974: llega a quioscos el número de enero de 1975 de Popular Electronics con el Altair 8800 en portada",
+  "Creado por MITS, de Albuquerque, Nuevo México, encabezada por H. Edward Roberts",
+  "Intel 8080 de 8 bits, 256 bytes de memoria expandible a 64 KB, sin teclado ni pantalla",
+  "Kit de 397 dólares según el Computer History Museum; su bus abierto evolucionó al estándar S-100",
+  "En tres meses, la lista de espera llegó a 4,000 pedidos (Smithsonian)",
+  "Bill Gates y Paul Allen crearon el Altair BASIC, el trabajo del que nació Microsoft"
+ ],
+ "image": "assets/noticias/altair-8800-19-diciembre-1974-computadora-personal.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.computerhistory.org/timeline/1975/",
+ "sourceName": "Computer History Museum / Smithsonian"
+},
+{
  "id": "konami-brecha-224-millones-cuentas-konami-style",
  "title": "Hackean a Konami: hasta 2.24 millones de cuentas de su tienda pudieron filtrarse, con datos desde 2003",
  "category": "Ciberseguridad",
