@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "openai-resuelve-birch-swinnerton-dyer-problema-millon-ia",
+ "title": "La IA de OpenAI resolvió un problema matemático de un millón de dólares: Birch y Swinnerton-Dyer",
+ "category": "Inteligencia Artificial",
+ "hue": 265,
+ "icon": "cpu",
+ "date": "2026-12-20T12:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Scientific American reporta hoy que OpenAI resolvió la versión «del millón de dólares» de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio del Instituto Clay. La prueba, de casi 1,000 páginas con código en Lean, fue confirmada de forma independiente por Andrew Sutherland, del MIT. Ojo: no prueba la fórmula completa.",
+ "lead": "🚨🧮 ¡Esto es histórico! Una IA acaba de tumbar uno de los problemas matemáticos más famosos del planeta.",
+ "body": [
+  "OpenAI resolvió la versión «del millón de dólares» de la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio del Instituto Clay, usando inteligencia artificial. Así lo reporta hoy, 20 de diciembre, Scientific American, que marca la nota como noticia de última hora en desarrollo. Cada uno de esos siete problemas lleva un premio de un millón de dólares, y antes de este año solo uno había sido resuelto: el de Grigori Perelman en 2006. Según la revista, desde septiembre la IA ya resolvió tres de estos problemas y avanzó de forma importante en un cuarto.",
+  "El trabajo se publicó el sábado por la noche en GitHub: un documento de casi 1,000 páginas junto a una demostración escrita en Lean, el lenguaje que los matemáticos usan para verificar por computadora que cada paso lógico de una prueba es correcto. Andrew Sutherland, matemático del MIT, terminó cerca de la 1:00 a. m. hora del Este de este domingo de confirmar de forma independiente que la prueba en Lean es correcta. «La conjetura de Birch y Swinnerton-Dyer ha sido la luz que guía mi carrera», declaró Sutherland a Scientific American.",
+  "¿De qué trata el problema? De las curvas elípticas, objetos descritos por ecuaciones simples como y² = x³ − x, cuyas soluciones siguen un patrón riquísimo que los matemáticos estudian desde hace milenios. En los años sesenta, Bryan Birch y Peter Swinnerton-Dyer usaron una computadora de la Universidad de Cambridge para calcular soluciones de muchas de estas curvas, detectaron ese patrón y escribieron una fórmula que creían que todas debían seguir, sin poder demostrarla. El matiz clave, según Scientific American: el resultado de OpenAI NO prueba esa fórmula completa, pero sí resuelve el problema del Instituto Clay tal como está planteado, lo que valida buena parte del fenómeno y es un paso enorme hacia la conjetura total.",
+  "La noticia también toca la seguridad digital: la estructura de las curvas elípticas es la base de la criptografía de curva elíptica que sostiene a Bitcoin y a otros sistemas importantes. Scientific American aclara que este resultado no tiene implicaciones inmediatas conocidas para esa criptografía y que la mayoría de los matemáticos ya asumía que la conjetura era cierta; lo que sí podría cambiar el panorama son las herramientas nuevas que la IA armó o inventó para lograrlo, derivadas de la llamada «geometría tensorial aritmética». Queda por ver el escrutinio completo de la comunidad matemática, pero el mensaje es claro: la IA ya no solo ayuda a hacer cuentas, está resolviendo problemas que llevaban décadas abiertos."
+ ],
+ "facts": [
+  "OpenAI resolvió la versión «del millón de dólares» de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio del Instituto Clay (Scientific American, 20 de diciembre)",
+  "La prueba es un documento de casi 1,000 páginas publicado en GitHub el sábado por la noche, con demostración verificable en Lean",
+  "Andrew Sutherland, del MIT, confirmó de forma independiente que la prueba en Lean es correcta, cerca de la 1:00 a. m. ET de este domingo",
+  "Matiz: no prueba la fórmula completa de Birch y Swinnerton-Dyer, pero sí resuelve el problema Clay tal como está planteado; sin implicaciones inmediatas conocidas para la criptografía"
+ ],
+ "image": "assets/noticias/openai-resuelve-birch-swinnerton-dyer-problema-millon-ia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+ "sourceName": "Scientific American"
+},
+{
  "id": "meta-muse-glimmer-1-5-ia-abierta-corre-en-tu-computadora-sin-nube",
  "title": "Meta suelta Muse Glimmer 1.5: IA abierta que corre en tu computadora, sin nube",
  "category": "Inteligencia Artificial",
