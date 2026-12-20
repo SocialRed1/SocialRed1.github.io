@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "claude-quick-write-dictado-cualquier-app",
+ "title": "Claude Quick Write: dictas en voz alta y el texto aparece en cualquier app donde esté tu cursor",
+ "category": "Tech y Vida Diaria",
+ "hue": 28,
+ "icon": "mic",
+ "date": "2026-12-19T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Anthropic lanzó en beta Quick Write: mantienes una tecla, hablas y Claude escribe limpio donde tengas el cursor, en un correo, un chat o un documento. Está en los planes Free, Pro, Max y Ultra, y el dictado ya cubre 60 idiomas.",
+ "lead": "🎙️ ¿Cansado de teclear mensajes largos? Claude ahora escribe por ti fuera de su propia ventana: dictas en voz alta y el texto aparece en casi cualquier aplicación de tu computadora.",
+ "body": [
+  "Anthropic presentó el 17 de diciembre Quick Write («escritura rápida»), una función en beta dentro de la aplicación de escritorio de Claude para Mac, Windows y Linux. La idea es simple y muy práctica para el día a día: haces clic donde quieres escribir —un correo, un chat, un documento o un formulario del navegador—, mantienes presionada una tecla, hablas, y tus palabras aparecen justo donde está el cursor, ya limpias. Incluso corrige sobre la marcha: si dices «quedemos a las 3, mejor a las 4», el texto final queda «quedemos a las 4», según reportó Infobae.",
+  "Para activarla hay que actualizar la app de escritorio de Claude y encender «Dictate anywhere» (dictar en cualquier lugar) en Ajustes, en la sección de aplicación de escritorio. La tecla que se mantiene presionada es Control derecha en Windows y Linux, y Comando derecha en Mac. Hay dos límites claros: no funciona en terminales ni en campos de contraseña, una protección sensata para una herramienta que inserta texto por ti.",
+  "¿Quién puede usarla? Quick Write está en beta para los planes Free, Pro, Max y Ultra, así que incluso la cuenta gratuita puede probarla; todavía no llega a los planes Team ni Enterprise. Como es un despliegue gradual, la opción puede tardar en aparecerle a algunos usuarios. Junto con el lanzamiento, Anthropic amplió los idiomas: el dictado pasó de 23 a 60 idiomas y el modo de voz de 15 a 50, en todos los planes, aunque los idiomas distintos del inglés siguen en beta y pueden tener errores, así que conviene revisar el texto antes de enviarlo.",
+  "En privacidad, Anthropic asegura que Quick Write solo escucha mientras mantienes presionada la tecla, que no toma capturas de pantalla y que el audio no se almacena ni se usa para entrenar sus modelos; eso sí, las peticiones y los dictados ya corregidos se guardan como texto. La misma actualización sumó traducción en vivo en el celular (beta en iPhone y Android, solo Pro, Max y Ultra), donde dos personas comparten un teléfono y Claude traduce en voz alta entre ellas. ¿Te animarías a dictarle tus correos y mensajes a Claude en lugar de teclearlos?"
+ ],
+ "facts": [
+  "Quick Write llegó en beta el 17 de diciembre a la app de escritorio de Claude en Mac, Windows y Linux",
+  "Mantienes Control derecha (Windows/Linux) o Comando derecha (Mac), hablas y el texto aparece donde esté el cursor",
+  "Disponible en planes Free, Pro, Max y Ultra; todavía no en Team ni Enterprise; no funciona en terminales ni campos de contraseña",
+  "El dictado pasó de 23 a 60 idiomas y el modo de voz de 15 a 50; los idiomas distintos del inglés siguen en beta"
+ ],
+ "image": "assets/noticias/claude-quick-write-dictado-cualquier-app.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/18/ahora-podras-hablarle-a-claude-para-dictar-textos-en-cualquier-app-y-delegar-tareas-en-50-idiomas/",
+ "sourceName": "Infobae"
+},
+{
  "id": "fortnite-tfue-icon-series-tienda-seafue-drops-gratis",
  "title": "Tfue ya está en Fortnite: su skin Icon Series llegó hoy a la tienda con Seafue, lote de 2,400 paVos y regalos gratis en Twitch",
  "category": "Videojuegos",
