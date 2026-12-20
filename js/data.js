@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-enviar-mas-tarde-mensaje-programado-iphone-consejo-dia-13",
+ "title": "Consejo de Apple #13: programa un mensaje en tu iPhone para que se envíe solo a la hora que quieras",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-19T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con «Enviar más tarde» en Mensajes puedes escribir hoy y que tu iPhone lo mande mañana a las 9:00, o hasta 14 días después. Funciona con iMessage desde iOS 18 y se entrega aunque tus dispositivos estén desconectados.",
+ "lead": "💡 ¡Consejo de Apple #13! ¿Se te ocurre un mensaje a medianoche pero no quieres despertar a nadie? Escríbelo ahora y programa tu iPhone para que lo envíe solo a la hora que quieras.",
+ "body": [
+  "A todos nos pasa: recuerdas algo importante muy tarde en la noche, o quieres felicitar a alguien temprano sin estar despierto a esa hora. En el iPhone no necesitas esperar ni poner una alarma para ti: la app Mensajes puede guardar tu mensaje y enviarlo sola en el momento que elijas, con la función «Enviar más tarde».",
+  "Así se hace, paso a paso: abre Mensajes y entra a la conversación (o empieza una nueva). Toca el botón + junto al campo de texto y elige «Enviar más tarde». Toca la hora que aparece para abrir el programador y elige el día y la hora de envío; el borde del campo se vuelve una línea discontinua. Escribe tu mensaje y toca Enviar. La burbuja quedará con borde discontinuo hasta que llegue su hora, y Apple confirma que se entrega aunque todos tus dispositivos estén desconectados.",
+  "¿Hasta cuándo puedes programarlo? Hasta 14 días en el futuro, según el manual oficial del iPhone. Y si cambias de opinión, antes de la hora elegida puedes editar el texto manteniendo presionada la burbuja, cambiar el horario tocando Editar junto a la fecha, enviarlo de inmediato o eliminarlo para cancelarlo; para esos cambios sí necesitas estar conectado. La otra persona no sabrá que el mensaje estaba programado.",
+  "El requisito importante: debes estar usando iMessage, así que la función está disponible desde iOS 18 en conversaciones de iMessage; Apple aclara que la persona que lo recibe puede usar cualquier dispositivo. El mensaje programado viaja cifrado y se guarda en los servidores de Apple solo hasta que se envía. Perfecto para felicitaciones, recordatorios y mensajes de madrugada que pueden esperar a una hora decente. ¿A quién le programarías tu primer mensaje?"
+ ],
+ "facts": [
+  "Mensajes > botón + > «Enviar más tarde»: eliges día y hora, escribes y tocas Enviar",
+  "Puedes programar el mensaje hasta 14 días en el futuro; la burbuja se ve con borde discontinuo hasta enviarse",
+  "Se entrega aunque tus dispositivos estén desconectados; para editar, reprogramar o cancelar necesitas conexión",
+  "Requiere iMessage (desde iOS 18); quien lo recibe puede usar cualquier dispositivo y no sabrá que estaba programado"
+ ],
+ "image": "assets/noticias/apple-enviar-mas-tarde-mensaje-programado-iphone-consejo-dia-13.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.apple.com/guide/iphone/send-later-iph5ae9a7be6/ios/",
+ "sourceName": "Apple (manual del iPhone: programar un mensaje)"
+},
+{
  "id": "rayman-legends-retold-cooperativo-cuatro-amigos",
  "title": "Rayman Legends Retold: el plan de fin de semana para jugar con hasta 3 amigos ya está en PS5, Xbox, Switch 2 y PC",
  "category": "Videojuegos",
