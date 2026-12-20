@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tfue-icon-series-tienda-seafue-drops-gratis",
+ "title": "Tfue ya está en Fortnite: su skin Icon Series llegó hoy a la tienda con Seafue, lote de 2,400 paVos y regalos gratis en Twitch",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-19T18:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La leyenda de Fortnite por fin tiene su propia skin: Tfue llegó hoy 19 de diciembre a las 18:00 hora CDMX a la tienda, acompañado de Seafue. El lote completo cuesta 2,400 paVos y hay dos recompensas gratis en Twitch hasta el 29 de diciembre.",
+ "lead": "🚨🎮 ¡De skin por defecto a Icono! Tfue ya está en la tienda de Fortnite y no llegó solo: trae a Seafue y regalos gratis.",
+ "body": [
+  "Ya es oficial y ya está en la tienda: Tfue, una de las leyendas originales de Fortnite, recibió hoy su skin de la Serie de Íconos. Epic lo anunció este sábado 19 de diciembre con el mensaje «From Default to an Icon. Tfue is coming to Fortnite later tonight» («De por defecto a Ícono»), jugando con el chiste de años de que el personaje por defecto del juego se parecía a él. El set entró a la tienda hoy a las 18:00 hora de la Ciudad de México (19:00 ET) y, según los datos de la tienda, estará disponible hasta el 29 de diciembre.",
+  "La sorpresa es que no es una sola skin, son dos: Tfue, con su estilo Dark Mode, chaleco café roto, pañuelo verde y guantes sin dedos, y Seafue, una versión playera de cuerpo azul acuático con efecto de reactividad que se puede encender o apagar. El lote Tfue completo cuesta 2,400 paVos en lugar de 4,700 e incluye los dos trajes, las mochilas Neon Tfue y Seafue Skimboard, los picos The Crosshair y Seafue Slicer y el gesto The Win-dow, referencia a su famoso salto por la ventana. Los precios fueron verificados en los datos en vivo de la tienda al momento del cambio de hoy.",
+  "Y hay parte gratis: los Twitch Drops de Tfue están activos desde hoy 19 de diciembre y hasta el 29 de diciembre a las 22:59 hora CDMX. Viendo su canal de Twitch, 30 minutos desbloquean el grafiti Caught By Tfue y 45 minutos el emoticono Winkfue, según reportó The Fortnite Post. Solo necesitas tener enlazadas tus cuentas de Twitch y Epic y reclamar las recompensas en tu inventario de Drops para que caigan en tu casillero.",
+  "La celebración sigue mañana: Fortnite y Tfue organizan un torneo de 100,000 dólares este domingo 20 de diciembre a las 11:00 hora CDMX (12:00 ET), reportado por esports.gg y The Fortnite Post, aunque el formato y los participantes aún no se han detallado. Todo esto en pleno Winterfest, con el doble XP de hoy todavía activo. ¿Vas por el lote completo de 2,400 paVos o te quedas solo con los regalos gratis de Twitch?"
+ ],
+ "facts": [
+  "Tfue llegó hoy 19 de diciembre a las 18:00 CDMX a la tienda de Fortnite como Serie de Íconos",
+  "Son dos trajes: Tfue (con estilo Dark Mode) y Seafue, su versión acuática reactiva",
+  "Lote completo: 2,400 paVos en lugar de 4,700, hasta el 29 de diciembre",
+  "Gratis en Twitch hasta el 29 de diciembre: grafiti a los 30 min y emoticono a los 45 min; mañana torneo de $100,000"
+ ],
+ "image": "assets/noticias/fortnite-tfue-icon-series-tienda-seafue-drops-gratis.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://fortnitepost.com/article/272027159",
+ "sourceName": "The Fortnite Post"
+},
+{
  "id": "google-litert-gemma-4-ia-sin-nube-apple-nvidia-intel",
  "title": "Google se alía con Apple, NVIDIA e Intel para que la IA corra en tu computadora, sin nube",
  "category": "Inteligencia Artificial",
