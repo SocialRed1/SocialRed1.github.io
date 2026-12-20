@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:39:39.014131Z",
+  "generated_at": "2026-12-20T01:33:54.200585Z",
   "sources": [
     {
       "name": "Xataka",
@@ -22,11 +22,31 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "page": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "feed-oyqa09",
+      "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-20T00:42:12Z",
+      "author": "No indicado por la fuente",
+      "sourceName": "BBC Mundo",
+      "sourceUrl": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
+      "sourcePage": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
+      "read": 2,
+      "excerpt": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.",
+      "lead": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.",
+      "body": [],
+      "facts": [],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f190/live/c2feee90-fc01-11f1-83aa-1be806eb3ef7.jpg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-ty84tk",
       "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",

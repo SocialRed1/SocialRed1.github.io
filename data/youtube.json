@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:39:39.851823Z",
+  "generated_at": "2026-12-20T01:33:55.100694Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "BMiOv5Uzp-I",
+      "title": "James Gosling creó Java: escribe una vez, corre en todas partes ☕",
+      "date": "2026-12-20T01:13:07Z",
+      "url": "https://www.youtube.com/shorts/BMiOv5Uzp-I",
+      "thumbnail": "https://i3.ytimg.com/vi/BMiOv5Uzp-I/hqdefault.jpg"
+    },
     {
       "id": "WweTajMOQDY",
       "title": "JavaScript en 1 minuto: every() ¿todos cumplen?",
@@ -699,20 +706,13 @@
       "date": "2026-11-29T01:02:06Z",
       "url": "https://www.youtube.com/shorts/IYgh5LO6LtM",
       "thumbnail": "https://i2.ytimg.com/vi/IYgh5LO6LtM/hqdefault.jpg"
-    },
-    {
-      "id": "rMAMYeoCCBc",
-      "title": "🌐 ¿Qué es BIG DATA? El poder de los datos explicado fácilmente",
-      "date": "2026-11-29T00:27:33Z",
-      "url": "https://www.youtube.com/watch?v=rMAMYeoCCBc",
-      "thumbnail": "https://i3.ytimg.com/vi/rMAMYeoCCBc/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 585,
+    "subscribers": 586,
     "views": 111265,
-    "videos": 210,
-    "fetched_at": "2026-12-19T22:39:40.407075Z",
+    "videos": 211,
+    "fetched_at": "2026-12-20T01:33:55.828930Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
