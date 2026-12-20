@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-20-diciembre",
+ "title": "Ofertas tech del 20 de diciembre: Audífonos Logitech G335 a $39.99 USD y Audífonos JBL Quantum 100M2 a $24.95 USD",
+ "category": "Compras",
+ "hue": 170,
+ "icon": "cart",
+ "date": "2026-12-20T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: los Audífonos Logitech G335 (blanco) están en $39.99 USD y los Audífonos JBL Quantum 100M2 (negro) en $24.95 USD, su mínimo en 90 días. Precios verificados hoy, 20 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy domingo 20 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: los Audífonos Logitech G335 (blanco), a $39.99 USD, y los Audífonos JBL Quantum 100M2 (negro), a $24.95 USD.",
+ "body": [
+  "El primer producto son los Audífonos Logitech G335 (blanco): audífonos gamer con cable de 3.5 mm, solo 240 g, diadema de suspensión, almohadillas de espuma viscoelástica y micrófono que se silencia al levantarlo, con rating de 4.3. Su precio verificado hoy, 20 de diciembre, es de $39.99 USD en Amazon (smartvaluelab lo registró hoy 20 de diciembre a las 8:02 a. m. UTC, en stock). Enlace de afiliado: https://www.amazon.com/dp/B08KKZ8S36?tag=socialred01-20",
+  "El segundo producto son los Audífonos JBL Quantum 100M2 (negro): audífonos gamer con cable de 3.5 mm, micrófono desmontable y almohadillas de espuma viscoelástica para PC, PlayStation, Xbox y Switch, con rating de 4.1. Su precio verificado hoy, 20 de diciembre, es de $24.95 USD en Amazon, su mínimo en 90 días (smartvaluelab lo registró hoy 20 de diciembre a las 3:02 a. m. UTC, en stock). Enlace de afiliado: https://www.amazon.com/dp/B0DRM949PC?tag=socialred01-20",
+  "¿Cuál te conviene? Los G335 son para quien quiere unos audífonos ligeros y cómodos para jugar varias horas, con el micrófono listo para silenciarse al levantarlo. Los JBL Quantum 100M2 son para quien busca gastar lo menos posible sin renunciar al micrófono desmontable, y sirven igual en PC que en consola.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 20 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Audífonos Logitech G335 (blanco) a $39.99 USD en Amazon, precio verificado hoy 20 de diciembre (smartvaluelab 8:02 a. m. UTC, en stock, rating 4.3); cable de 3.5 mm, 240 g, diadema de suspensión y micrófono que se silencia al levantarlo: https://www.amazon.com/dp/B08KKZ8S36?tag=socialred01-20",
+  "Audífonos JBL Quantum 100M2 (negro) a $24.95 USD en Amazon, precio verificado hoy 20 de diciembre (smartvaluelab 3:02 a. m. UTC, en stock, mínimo en 90 días, rating 4.1); cable de 3.5 mm, micrófono desmontable, para PC, PlayStation, Xbox y Switch: https://www.amazon.com/dp/B0DRM949PC?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 20 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-20-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Logitech / JBL",
+ "sourceUrl": "https://www.amazon.com/dp/B08KKZ8S36?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "lovable-crea-apps-iphone-android-desde-chat-sin-programar",
  "title": "Lovable ya crea apps de iPhone y Android desde el chat, sin programar: ojo con lo que cuesta publicar",
  "category": "Apps y Herramientas",
