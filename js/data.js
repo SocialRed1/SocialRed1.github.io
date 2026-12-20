@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-starship-vuelo-16-cancelado-fuga-propelente-20-diciembre",
+ "title": "SpaceX cancela el vuelo 16 de Starship de hoy por una fuga de propelente en tierra: el nuevo intento podría ser mañana",
+ "category": "Espacio",
+ "hue": 220,
+ "icon": "rocket",
+ "date": "2026-12-20T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "SpaceX canceló este domingo el vuelo 16 de Starship desde Texas por un problema técnico en la plataforma: una fuga en el sistema terrestre de carga de propelente, con clima nublado. El cohete no despegó; los días de respaldo son el 21 y 22 de diciembre.",
+ "lead": "🚀❌ No hubo despegue: una fuga en tierra dejó a Starship en la plataforma este domingo.",
+ "body": [
+  "SpaceX canceló este domingo 20 de diciembre el lanzamiento del vuelo 16 de Starship desde Starbase, en Texas. Según Reuters, la empresa detuvo el intento por un problema técnico en su plataforma de lanzamiento y en medio de clima nublado. La ventana de 75 minutos abría a las 15:00, hora del centro de México, y el objetivo era intentar por primera vez atrapar tanto el propulsor Super Heavy como la nave Starship con los brazos de la torre.",
+  "El motivo concreto, reportado desde la transmisión de SpaceX, fue una fuga en el sistema terrestre de propelente, es decir, en el equipo de tierra que carga el combustible, no una falla anunciada del cohete en sí. La cancelación llegó en la recta final de la cuenta regresiva y SpaceX comenzó a descargar el propelente del vehículo.",
+  "El plan del vuelo sigue siendo el mismo cuando despegue: desplegar 24 satélites Starlink V3, orbitar durante unas 22 horas y media y volver para que la torre atrape la nave, mientras el propulsor intentaría su propia captura minutos después del despegue. En el vuelo 15 SpaceX ya atrapó la nave por primera vez, pero el propulsor terminó en el agua; por eso esta doble captura es el gran examen pendiente.",
+  "¿Y ahora qué? Los días de respaldo ya previstos son mañana lunes 21 y el martes 22 de diciembre; si tampoco se puede en esas fechas, el siguiente intento quedaría para el 4 de enero de 2027. SpaceX todavía debe confirmar la hora exacta del nuevo intento en sus canales oficiales, así que toca estar pendientes. ¿Crees que mañana sí lo logren o el clima volverá a mandar?"
+ ],
+ "facts": [
+  "SpaceX canceló el vuelo 16 de Starship de hoy domingo 20 de diciembre desde Texas (Reuters)",
+  "La causa: una fuga en el sistema terrestre de carga de propelente, con clima nublado; no despegó",
+  "El objetivo sigue siendo la primera doble captura: propulsor Super Heavy y nave Starship, con 24 Starlink V3 a bordo",
+  "Días de respaldo: 21 y 22 de diciembre; si no, el siguiente intento sería el 4 de enero de 2027"
+ ],
+ "image": "assets/noticias/spacex-starship-vuelo-16-cancelado-fuga-propelente-20-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/",
+ "sourceName": "Reuters"
+},
+{
  "id": "anthropic-rattle-lenguaje-prueba-matematicas-codigo-ia",
  "title": "Anthropic publica Rattle: el lenguaje que prueba con matemáticas que el código de la IA hace lo que promete",
  "category": "Inteligencia Artificial",
