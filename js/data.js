@@ -920,7 +920,7 @@ SR.NEWS = [
  "title": "SpaceX cancela el vuelo 16 de Starship de hoy por una fuga de propelente en tierra: el nuevo intento podría ser mañana",
  "category": "Espacio",
  "hue": 220,
- "icon": "rocket",
+ "icon": "news",
  "date": "2026-12-20T15:35:00-06:00",
  "author": "Redacción Social Red",
  "read": 3,
