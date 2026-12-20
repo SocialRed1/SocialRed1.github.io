@@ -916,6 +916,29 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "claude-conjectures-anthropic-100-millones-comprobar-biologia",
+ "title": "Claude propone cientos de conjeturas de biología y Anthropic ofrece hasta 100 millones de dólares para comprobarlas",
+ "category": "Inteligencia Artificial",
+ "hue": 28,
+ "icon": "spark",
+ "date": "2026-12-20T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Anthropic publicó Claude Conjectures, un catálogo abierto con cientos de hipótesis de biología generadas por agentes de Claude, y ofrece hasta 100 millones de dólares para que laboratorios académicos y sin fines de lucro las pongan a prueba. Ojo: no son descubrimientos confirmados.",
+ "lead": "🧬 ¿Y si la IA propone y la ciencia comprueba? Anthropic anunció el 17 de diciembre Claude Conjectures: un catálogo abierto con varios cientos de conjeturas de biología generadas por agentes de Claude, y hasta 100 millones de dólares en apoyos para que laboratorios externos las verifiquen con experimentos.",
+ "body": [
+  "El equipo de biología molecular de Anthropic trabajó durante dos meses con equipos de agentes de Claude analizando datos públicos de genomas y estructuras de proteínas. De decenas de miles de ideas candidatas, la empresa curó varios cientos —algunas notas hablan de 270— y las publicó como conjeturas: afirmaciones concretas con la evidencia que las respalda, por qué podrían importar y cómo ponerlas a prueba. Abarcan bacterias, arqueas, virus, hongos, plantas y animales, desde posibles códigos genéticos inusuales hasta receptores de olfato en tiburones.",
+  "Lo importante: NO son descubrimientos confirmados. La propia Anthropic advierte que algunas conjeturas resultarán falsas y otras podrían ya ser conocidas por la comunidad científica. Solo 4 cuentan con evidencia preliminar de laboratorio de la propia empresa —entre ellas FRIDGE, una posible familia nueva de enzimas guiadas por ARN que cortan ADN— y esos resultados están en un informe técnico preliminar, sin revisión por pares y sin confirmación en organismos vivos.",
+  "Para comprobarlas, Anthropic ofrece hasta 100 millones de dólares en total. Cada proyecto aceptado recibe 120,000 dólares en efectivo —incluidos hasta 20,000 dólares para costos indirectos— más 100,000 dólares en créditos de Claude a través de su programa AI for Science. Hay una beca por conjetura y quienes compartan resultados públicos en seis meses, incluidos los negativos, podrán pedir financiamiento adicional.",
+  "Pueden postular investigadores de instituciones académicas o sin fines de lucro, con aprobación de su institución y acceso a los planes Team o Enterprise de Claude. No hay fecha límite fija y la revisión de las primeras solicitudes empieza la primera semana de enero de 2027.",
+  "La idea de fondo es interesante: en lugar de quedarse con las hipótesis, Anthropic las abre y paga para que otros laboratorios digan si son verdad o no. Si aunque sea unas cuantas se confirman, sería una señal fuerte de que la IA ya no solo resume ciencia: también puede proponer preguntas nuevas que valen la pena comprobar en el laboratorio."
+ ],
+ "image": "assets/noticias/claude-conjectures-anthropic-100-millones-biologia.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.infobae.com/tecno/2026/12/18/anthropic-ofrece-hasta-usd-100-millones-para-que-laboratorios-prueben-ideas-biologicas-halladas-por-claude/?outputType=amp-type",
+ "sourceName": "Infobae / Anthropic"
+},
+{
  "id": "ofertas-compras-tech-20-diciembre",
  "title": "Ofertas tech del 20 de diciembre: Audífonos Logitech G335 a $39.99 USD y Audífonos JBL Quantum 100M2 a $24.95 USD",
  "category": "Compras",
