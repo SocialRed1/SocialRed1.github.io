@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "gitlab-foto-manipulada-ejecutar-codigo-exiftool-cve-2026-151084",
+ "title": "Una foto manipulada podía ejecutar código en tu servidor GitLab: ya hay parche crítico",
+ "category": "Ciberseguridad",
+ "hue": 15,
+ "icon": "shield",
+ "date": "2026-12-20T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "GitLab publicó el 15 de diciembre un parche crítico por CVE-2026-151084: el ExifTool integrado (13.20 a 13.67) interpretaba metadatos JSON de una imagen como código Perl. GitLab.com ya está corregido; las instalaciones propias deben actualizar a 19.6.4, 19.5.11 o 19.4.13. El aviso no confirma explotación activa.",
+ "lead": "📸🛡️ No era un archivo ejecutable: era una foto. Y aun así podía terminar corriendo código en el servidor.",
+ "body": [
+  "GitLab publicó el 15 de diciembre de 2026 un parche crítico extraordinario para corregir CVE-2026-151084, una vulnerabilidad calificada como crítica en ExifTool, la herramienta que GitLab lleva integrada para limpiar los metadatos de las imágenes que suben los usuarios.",
+  "El problema estaba en las versiones 13.20 a 13.67 de ExifTool: al copiar etiquetas, un objeto JSON escondido en los metadatos de una imagen manipulada podía interpretarse como código Perl y ejecutarse. En GitLab, bajo ciertas condiciones, eso podía acabar en ejecución de código en el servidor donde un equipo guarda su trabajo.",
+  "Están afectadas las ediciones Community y Enterprise desde la 18.7.0 hasta antes de la 19.4.13, la rama 19.5 antes de la 19.5.11 y la rama 19.6 antes de la 19.6.4. La solución es actualizar a 19.6.4, 19.5.11 o 19.4.13 según tu rama; si compilaste GitLab por tu cuenta, asegúrate también de usar ExifTool 13.68 o posterior.",
+  "La buena noticia: GitLab.com ya funciona con la versión corregida y los clientes de GitLab Dedicated no tienen que hacer nada. El trabajo es para quienes alojan su propio servidor GitLab, que deben actualizar cuanto antes.",
+  "Ojo con el matiz importante: el aviso de GitLab no confirma explotación activa de esta falla, y al 16 de diciembre no aparecía en el catálogo de vulnerabilidades explotadas de CISA. GitLab publicará los detalles técnicos completos 90 días después del parche, como es su práctica habitual. ¿Tu equipo usa GitLab propio o en la nube?"
+ ],
+ "facts": [
+  "CVE-2026-151084, crítica: ExifTool 13.20-13.67 ejecutaba código Perl escondido en metadatos JSON de una imagen",
+  "GitLab parcheó el 15 dic: actualiza a 19.6.4, 19.5.11 o 19.4.13 según tu rama (afectadas desde 18.7.0)",
+  "GitLab.com ya está corregido; toca actualizar las instalaciones propias (ExifTool 13.68+ si compilas tú)",
+  "Sin explotación activa confirmada en el aviso de GitLab"
+ ],
+ "image": "assets/noticias/gitlab-foto-manipulada-ejecutar-codigo-exiftool-cve-2026-151084.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.codigovigia.com/blog/ciberseguridad-2/vulnerabilidad-gitlab-exiftool-1124",
+ "sourceName": "GitLab (aviso oficial) vía Código Vigía"
+},
+{
  "id": "spacex-starship-vuelo-16-hoy-doble-captura-20-diciembre",
  "title": "HOY: SpaceX intenta atrapar las DOS etapas de Starship en un mismo vuelo por primera vez",
  "category": "Espacio",
