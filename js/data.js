@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "lovable-crea-apps-iphone-android-desde-chat-sin-programar",
+ "title": "Lovable ya crea apps de iPhone y Android desde el chat, sin programar: ojo con lo que cuesta publicar",
+ "category": "Apps y Herramientas",
+ "hue": 320,
+ "icon": "app",
+ "date": "2026-12-20T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Lovable anunció el 17 de diciembre, en beta y en todos los planes, que ya crea apps nativas de iPhone y Android desde el chat con un solo código Expo/React Native. Construir usa créditos normales; publicar en tiendas cuesta aparte y la aprobación no está garantizada.",
+ "lead": "📱✨ Describes tu app en un chat y Lovable la construye para iPhone y Android. Suena a magia, pero tiene letra chica.",
+ "body": [
+  "Lovable, la plataforma que crea webs y aplicaciones a partir de lo que le escribes en un chat, dio el salto al móvil: desde el 17 de diciembre de 2026 también crea apps nativas para iPhone y Android, en beta y disponible en todos los planes, también el gratuito con sus créditos limitados. Puedes empezar desde cero o añadir la app móvil a un proyecto web que ya tengas, compartiendo el mismo backend y el mismo inicio de sesión.",
+  "Por dentro, Lovable escribe un solo código con Expo y React Native que genera las dos versiones, con componentes nativos de cada teléfono. La pruebas primero en una vista previa en el navegador, luego en un móvil simulado en la nube —cada espacio de trabajo recibe 10 créditos semanales gratuitos de vista previa en dispositivo, unas dos horas— y también en tu propio teléfono: en Android con un código QR sin cuenta de desarrollador, y en iPhone vía TestFlight, que sí exige cuenta de pago de Apple. Construir consume los créditos normales, igual que en la web, y hasta el 31 de diciembre añadir tu primera app móvil es gratis hasta 20 créditos, una vez por cuenta (planes Enterprise excluidos).",
+  "Lovable además prepara gran parte del envío a tiendas: compila y firma la app en sus máquinas —no necesitas una Mac—, prepara icono, descripción, palabras clave, capturas y hasta una cuenta de prueba para el revisor. Pero publicar sí cuesta aparte: la cuenta de desarrollador de Apple cuesta 99 dólares al año y la de Google Play, 25 dólares una sola vez. Y ojo: que Lovable prepare el envío no garantiza que Apple o Google aprueben tu app; la revisión sigue decidiendo, y en Google Play las cuentas personales nuevas necesitan una prueba cerrada con al menos 12 probadores durante 14 días seguidos antes de publicar.",
+  "También hay límites claros en esta beta: una app móvil por proyecto y todavía sin widgets de pantalla de inicio, sin Live Activities, sin apps para el reloj, sin extensiones para compartir y sin acciones de Siri, Atajos o Spotlight. Sí incluye cámara, micrófono, ubicación y notificaciones. En resumen: crear tu primera app ya no exige saber programar, pero sí paciencia con las tiendas y sus reglas. ¿Qué app harías tú si solo tuvieras que describirla en un chat?"
+ ],
+ "facts": [
+  "Anunciado el 17 de diciembre de 2026, en beta y en todos los planes, también el gratuito con créditos limitados",
+  "Un solo código Expo/React Native para iPhone y Android; prueba en móvil simulado en la nube (10 créditos semanales gratis por espacio, unas 2 horas)",
+  "Construir usa créditos normales; hasta el 31 de diciembre la primera app móvil es gratis hasta 20 créditos, una vez por cuenta",
+  "Publicar cuesta aparte: Apple 99 USD al año, Google Play 25 USD una sola vez; la aprobación de las tiendas no está garantizada",
+  "Límites de la beta: sin widgets, Live Activities, apps de reloj ni acciones de Siri/Atajos"
+ ],
+ "image": "assets/noticias/lovable-crea-apps-iphone-android-desde-chat-sin-programar.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+ "sourceName": "TechCrunch / Lovable"
+},
+{
  "id": "spacex-starship-vuelo-16-cancelado-fuga-propelente-20-diciembre",
  "title": "SpaceX cancela el vuelo 16 de Starship de hoy por una fuga de propelente en tierra: el nuevo intento podría ser mañana",
  "category": "Espacio",
