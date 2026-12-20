@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-starship-vuelo-16-hoy-doble-captura-20-diciembre",
+ "title": "HOY: SpaceX intenta atrapar las DOS etapas de Starship en un mismo vuelo por primera vez",
+ "category": "Espacio",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-20T09:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El vuelo 16 de Starship despega hoy domingo 20 de diciembre con ventana de 15:00 a 16:15 hora del centro de México desde Starbase, Texas. La meta: que la torre atrape el propulsor Super Heavy unos 6 minutos y medio tras el despegue y la nave Ship 43 unas 22 horas y media después. Sería la primera recuperación completa de un cohete orbital.",
+ "lead": "🚨🚀 Hoy puede caer un récord espacial: atrapar un cohete entero, en dos pedazos, con la misma torre.",
+ "body": [
+  "SpaceX tiene programado para hoy, domingo 20 de diciembre, el vuelo 16 de Starship desde la Plataforma 2 de Starbase, en Texas, con una ventana de lanzamiento de 75 minutos que abre a las 15:00 hora del centro de México (16:15 es el cierre). Lo reportan NASASpaceFlight y Spaceflight Now con la línea de tiempo oficial de SpaceX. Ojo: es un vuelo de prueba y el horario puede moverse por clima o revisiones de último minuto; hay fechas de respaldo el 21 y 22 de diciembre, y si no sale, el siguiente intento sería hasta el 4 de enero.",
+  "La misión es histórica por una razón: SpaceX intentará recuperar las dos etapas del cohete en un mismo vuelo. Primero, el propulsor Super Heavy Booster 23 regresaría a la torre unos 6 minutos y 29 segundos después del despegue para que los brazos mecánicos, los famosos «palillos», lo atrapen en el aire. Después, la nave Ship 43 seguiría a órbita, desplegaría 24 satélites Starlink V3 y, tras unas 22 horas y media y más de 14 vueltas a la Tierra, volvería para una segunda captura en la misma torre, mañana lunes alrededor de las 13:32 hora del centro si el despegue es al abrir la ventana.",
+  "Si lo logra, según Spaceflight Now sería la primera recuperación completa de un cohete de clase orbital y también la primera captura de un propulsor Super Heavy de tercera generación. El antecedente es el vuelo 15, el 13 de noviembre: la nave Ship 42 sí fue atrapada al volver de órbita, algo nunca visto, pero el propulsor se quedó sin combustible de reserva, no pudo regresar a la torre y terminó en el golfo de México.",
+  "Para que esta vez no pase lo mismo, SpaceX ajustó dos cosas: los motores del propulsor se apagarán un segundo antes en el ascenso y la nave lleva 24 satélites Starlink V3 en vez de 26, para dejar más combustible de reserva al propulsor. Tres de esos satélites llevan cámaras para inspeccionar el escudo térmico de la Ship 43 en órbita, un chequeo clave antes de autorizar su regreso sobre tierra. Si algo se ve mal en cualquiera de los puntos de control, SpaceX puede desviar la nave a un amerizaje en el océano: la captura no está garantizada.",
+  "¿Por qué importa? Porque reutilizar el cohete completo es la apuesta central de Starship para bajar el costo de ir al espacio, y SpaceX necesita dominarla para misiones como el alunizaje de Artemis de la NASA. La transmisión oficial suele empezar unos 30 minutos antes del despegue. ¿Crees que hoy sí atrapan las dos etapas o se les escapa una otra vez?"
+ ],
+ "facts": [
+  "Vuelo 16 de Starship hoy 20 de diciembre: ventana 15:00–16:15 hora del centro de México, desde Starbase, Texas",
+  "Meta: atrapar el propulsor Booster 23 a los ~6:29 minutos y la nave Ship 43 unas 22.5 horas después, en la misma torre",
+  "Sería la primera recuperación completa de un cohete orbital; en el vuelo 15 (13 nov) solo se atrapó la nave y el propulsor cayó al golfo",
+  "Lleva 24 satélites Starlink V3 (3 con cámaras para revisar el escudo térmico); respaldos 21 y 22 dic, luego 4 de enero"
+ ],
+ "image": "assets/noticias/spacex-starship-vuelo-16-hoy-doble-captura-20-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+ "sourceName": "Spaceflight Now y NASASpaceFlight"
+},
+{
  "id": "neel-nanda-renuncia-google-deepmind-chernobil-ia",
  "title": "«Un Chernóbil de la IA»: renuncia el jefe de interpretabilidad de Google DeepMind y pide frenar el ritmo",
  "category": "Inteligencia Artificial",
