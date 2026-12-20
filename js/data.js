@@ -899,6 +899,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-litert-gemma-4-ia-sin-nube-apple-nvidia-intel",
+ "title": "Google se alía con Apple, NVIDIA e Intel para que la IA corra en tu computadora, sin nube",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "chip",
+ "date": "2026-12-19T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "LiteRT, el motor de Google para correr IA en el dispositivo, suma aceleradores hechos con NVIDIA, Apple e Intel: Gemma 4 corre hasta 1.6 veces más rápido en una RTX y con 13.2 veces menos energía en el Neural Engine de una Mac.",
+ "lead": "🤖 Google quiere que la inteligencia artificial viva en tu computadora y no en un servidor lejano: su motor LiteRT ahora aprovecha el hardware de NVIDIA, Apple e Intel para correr Gemma 4 en local, sin nube.",
+ "body": [
+  "El 17 de diciembre, Google anunció tres nuevos aceleradores para LiteRT, su motor de inferencia en el dispositivo (el sucesor de TensorFlow Lite), construidos junto a NVIDIA, Apple e Intel. La idea es que los desarrolladores usen una misma API portable y LiteRT elija por detrás la ruta más rápida según la máquina, sin reescribir la app para cada fabricante. LiteRT ya corría Gemma 4 en Windows, macOS y Linux; lo nuevo es que ahora usa el hardware especializado de cada plataforma.",
+  "En una Mac con chip Apple silicon, el acelerador Core AI lleva el modelo Gemma 4 E2B al Neural Engine. En la prueba de Google, con una MacBook Pro con M4 Pro, resumir un documento largo (16,000 tokens de entrada, unos 128 de salida) terminó 1.5 veces más rápido y consumió 13.2 veces menos energía que usando la GPU de la misma máquina, dejando la gráfica libre para la interfaz y las videollamadas.",
+  "En PC con tarjeta NVIDIA, el backend TensorRT RTX acelera el modelo grande Gemma 4 26B-A4B, pensado para generar código con contexto largo. En una GeForce RTX 5080 con 64,000 tokens de contexto, Google midió una lectura inicial (prefill) 1.6 veces más rápida y una generación 1.4 veces más rápida que con llama.cpp, con soporte de contextos de hasta 256,000 tokens. Esta ruta corre en Windows y Linux y, para ese modelo, pide una RTX serie 30 o posterior con al menos 16 GB de memoria gráfica.",
+  "En laptops con Intel Core Ultra Serie 3, el backend OpenVINO corre Gemma 4 12B en la NPU: en un Core Ultra 9 386H, la generación fue unas 1.3 veces más rápida y usó aproximadamente la mitad de energía por token que la GPU integrada. Ojo con la letra chica: todas las cifras son benchmarks internos de Google de diciembre de 2026, sin medición independiente todavía, y los tres aceleradores se ofrecen por ahora en paquetes nightly (versiones de prueba para desarrolladores), no como una función lista para el usuario final. Aun así, el mensaje es claro: la IA local, privada y sin conexión viene en serio. ¿Preferirías una IA que corra en tu computadora aunque sea un poco menos potente que la de la nube?"
+ ],
+ "facts": [
+  "LiteRT suma tres aceleradores hechos con NVIDIA (TensorRT RTX), Apple (Core AI / Neural Engine) e Intel (OpenVINO / NPU), con una misma API para desarrolladores",
+  "MacBook Pro M4 Pro: Gemma 4 E2B en el Neural Engine resumió 1.5 veces más rápido con 13.2 veces menos energía que la GPU (prueba interna de Google)",
+  "RTX 5080: Gemma 4 26B-A4B, prefill 1.6 veces y generación 1.4 veces más rápidos que llama.cpp a 64,000 tokens de contexto; hasta 256,000 tokens",
+  "Intel Core Ultra Serie 3: Gemma 4 12B en la NPU, ~1.3 veces más rápido y mitad de energía por token que la GPU integrada",
+  "Disponibilidad: paquetes nightly para desarrolladores por ahora; cifras de benchmarks internos de Google (17 dic 2026), sin verificación independiente aún"
+ ],
+ "image": "assets/noticias/google-litert-gemma-4-ia-sin-nube-apple-nvidia-intel.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+ "sourceName": "Google Developers Blog / Dataconomy"
+},
+{
  "id": "ofertas-compras-tech-19-diciembre",
  "title": "Ofertas tech del 19 de diciembre: Audífonos Logitech G522 LIGHTSPEED a $119.99 USD y Teclado Logitech G213 Prodigy a $39.99 USD",
  "category": "Compras",
