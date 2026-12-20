@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "css-has-pinta-tarjeta-solo-si-tiene-imagen-consejo-dia-20",
+ "title": "Consejo de programación #20: CSS :has() pinta la tarjeta solo si tiene imagen, sin JavaScript",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-20T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo consejo diario de programación: con .tarjeta:has(img) en CSS le das borde y fondo solo a las tarjetas que contienen una imagen. Las que no tienen imagen quedan como están, sin escribir JavaScript.",
+ "lead": "💡 ¡Consejo de programación #20! CSS ya puede mirar hacia adentro: :has() pinta un elemento según lo que lleva dentro.",
+ "body": [
+  "Durante años, en CSS podías pintar un hijo según su padre, pero no al revés. Si una tarjeta tenía imagen y querías destacarla, tocaba agregar una clase extra a mano o usar JavaScript para revisar cada tarjeta. Eso cambió con :has(), el selector que mira hacia adentro.",
+  "La idea se lee casi como español: .tarjeta:has(img) significa «toda tarjeta que tenga una imagen adentro». A esas tarjetas, y solo a esas, les aplicas el estilo. En el ejemplo les ponemos un borde naranja de 3 píxeles y un fondo crema: .tarjeta:has(img) { border: 3px solid orange; background: #fff7e6; }",
+  "¿Y las tarjetas sin imagen? Simplemente no coinciden con el selector, así que no reciben el borde ni el fondo. No necesitas una clase «con-imagen» ni un script que recorra la página: el navegador hace la revisión solo, y si mañana agregas o quitas una imagen, el estilo se actualiza al instante.",
+  "¿Ya se puede usar? Sí: :has() funciona en Chrome y Edge desde la versión 105, en Safari desde la 15.4 y en Firefox desde la 121, según los datos de compatibilidad de MDN que resume Can I Use. En la práctica, todos los navegadores actuales lo soportan; solo navegadores muy viejos lo ignorarían, y en ese caso la tarjeta simplemente se vería sin el borde extra.",
+  "Regla rápida para recordarlo: .padre:has(hijo). Sirve para tarjetas con imagen, formularios con un campo marcado, listas con un elemento activo y mucho más. ¿Tú ya usabas :has() o seguías agregando clases a mano?"
+ ],
+ "facts": [
+  "Código del ejemplo: .tarjeta:has(img) { border: 3px solid orange; background: #fff7e6; }",
+  ".tarjeta:has(img) selecciona solo las tarjetas que contienen una imagen; sin imagen, sin borde",
+  "Sin JavaScript y sin clase extra: el navegador revisa el contenido y actualiza el estilo solo",
+  "Soporte: Chrome/Edge 105+, Safari 15.4+, Firefox 121+ (datos MDN vía Can I Use)"
+ ],
+ "image": "assets/noticias/css-has-pinta-tarjeta-solo-si-tiene-imagen-consejo-dia-20.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://caniuse.com/css-has",
+ "sourceName": "Can I Use / MDN (compatibilidad de :has())"
+},
+{
  "id": "gitlab-foto-manipulada-ejecutar-codigo-exiftool-cve-2026-151084",
  "title": "Una foto manipulada podía ejecutar código en tu servidor GitLab: ya hay parche crítico",
  "category": "Ciberseguridad",
