@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-padre-familia-hoy-20-diciembre-peter-clasico-quagmire",
+ "title": "Padre de familia llega HOY a Fortnite: Peter clásico con estilo Santa, Quagmire, y Stewie y Brian como compañeros",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-20T06:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic lo confirmó en su anuncio oficial de Winterfest 2026: hoy 20 de diciembre Padre de familia entra a la tienda de Fortnite. Peter Griffin clásico trae estilo Santa, Glenn Quagmire es traje jugable y Stewie y Brian llegan como Sidekicks. Epic aún no publicó precios ni hora exacta.",
+ "lead": "🚨🎄 ¡Peter por fin se ve como Peter! Padre de familia entra hoy a la tienda de Fortnite y no viene solo.",
+ "body": [
+  "Hoy es el día: Epic Games confirmó en su anuncio oficial de Winterfest 2026, publicado el 17 de diciembre en fortnite.com, que Padre de familia (Family Guy) estará en la tienda de objetos este domingo 20 de diciembre. La frase oficial es directa: «Family Guy is in the Shop on December 20». Es la segunda ola de la colaboración, después de la versión musculosa de Peter Griffin que llegó en diciembre de 2023 y que la comunidad convirtió en meme.",
+  "Lo que llega hoy, según Epic, son cuatro personajes: Peter Griffin clásico como traje jugable, con un estilo extra de Santa Peter para la temporada; Glenn Quagmire también como traje jugable; y Stewie Griffin y Brian Griffin como Sidekicks, los compañeros que te siguen durante la partida, con Brian luciendo su suéter navideño. Ojo con la diferencia: Stewie y Brian no son skins para jugar como ellos, son acompañantes.",
+  "Lo que Epic todavía NO ha publicado es la hora exacta ni los precios en paVos. Su anuncio solo da la fecha, 20 de diciembre, así que cualquier precio que veas circulando antes de que abra la tienda es una estimación sin confirmar, no un dato oficial. La tienda de Fortnite cambia a diario por la tarde-noche hora de México, así que si entras en la mañana y aún no los ves, revisa de nuevo tras el cambio de tienda de hoy. Tampoco son parte de los regalos gratis de la cabaña de Crackshot: son objetos de tienda, se pagan con paVos.",
+  "Todo esto ocurre en pleno Winterfest 2026, el evento de temporada que va del 17 de diciembre al 8 de enero con 14 regalos en la cabaña de Crackshot: al abrir 4 desbloqueas a Snaffle y al abrir 8, a Tanker, según el mismo anuncio oficial de Epic. ¿Vas por Peter clásico con su estilo Santa, por Quagmire, o te llevas a Stewie y Brian de compañeros?"
+ ],
+ "facts": [
+  "Hoy 20 de diciembre Padre de familia entra a la tienda de Fortnite, confirmado por Epic en su anuncio oficial de Winterfest 2026",
+  "Peter Griffin clásico es traje jugable e incluye el estilo Santa Peter; Glenn Quagmire también es traje",
+  "Stewie y Brian Griffin llegan como Sidekicks (compañeros), Brian con suéter navideño; no son skins jugables",
+  "Epic no publicó hora exacta ni precios en paVos: son objetos de tienda, no regalos gratis de Winterfest (17 dic–8 ene)"
+ ],
+ "image": "assets/noticias/fortnite-padre-familia-hoy-20-diciembre-peter-clasico-quagmire.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+ "sourceName": "Epic Games (Fortnite)"
+},
+{
  "id": "mistral-5-nano-flash-modelos-abiertos-nvidia",
  "title": "Mistral 5 Nano y Flash: dos modelos de IA con pesos abiertos que cualquiera puede descargar",
  "category": "Inteligencia Artificial",
