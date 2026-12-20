@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "rayman-legends-retold-cooperativo-cuatro-amigos",
+ "title": "Rayman Legends Retold: el plan de fin de semana para jugar con hasta 3 amigos ya está en PS5, Xbox, Switch 2 y PC",
+ "category": "Videojuegos",
+ "hue": 95,
+ "icon": "game",
+ "date": "2026-12-19T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ubisoft lanzó el 3 de diciembre Rayman Legends Retold, la reinvención en 3D del plataformas de 2013: cooperativo local para 4, un sexto mundo, paseos en dragón y 4 niveles musicales nuevos. En México cuesta 799 pesos la edición estándar.",
+ "lead": "🎮 Plan de sábado: Rayman volvió y no viene solo. Rayman Legends Retold ya se puede jugar con hasta 3 amigos en el mismo sillón.",
+ "body": [
+  "Ubisoft lanzó el 3 de diciembre de 2026 Rayman Legends Retold en PlayStation 5, Xbox Series X|S, Nintendo Switch 2 y PC (Steam, Ubisoft Store y Epic Games Store), y también está disponible con suscripción a Ubisoft+. Es la reinvención completa del plataformas Rayman Legends de 2013, desarrollada por Ubisoft Montpellier y Ubisoft Milán: los niveles se reconstruyeron en 3D con nueva iluminación, materiales y animaciones, pero el juego sigue siendo el plataformas 2D rápido y cooperativo que hizo famoso al original.",
+  "Lo mejor para el fin de semana es que toda la aventura se puede jugar en cooperativo local para hasta 4 jugadores, es decir, tú y hasta 3 amigos en la misma consola. En PC, Steam suma compatibilidad con Remote Play Together, que permite invitar a amigos por internet a una partida cooperativa local. Y regresa el minijuego Kung Foot, ahora con controles mejorados, potenciadores y reglas personalizables, perfecto para las retas entre amigos.",
+  "No es un simple remaster: Retold añade una historia con villano nuevo, la misteriosa figura que extiende una corrupción por el Claro de los Sueños, con 22 minutos de cinemáticas con voces. También suma un sexto mundo, el Land of the Livid Dead, paseos en dragón entre mundos lanzando bolas de fuego, 4 niveles musicales nuevos —uno con un luchador gigante que baila la Macarena— y un nuevo poder de luz, Fairy Radiance, para crear plataformas y abrir caminos. Vuelven Rayman, Globox, Barbara y Grand Minimus, regresa el hada Betilla y llegan dos personajes nuevos.",
+  "¿Cuánto cuesta? En México, la edición estándar cuesta 799 pesos en Steam, Nintendo eShop y Xbox (en PlayStation Store se muestra antes de IVA y el total con impuesto es 799 pesos), e incluye Rayman Origins: Enhanced Edition según la ficha de Steam. La edición Deluxe cuesta 999 pesos y añade el Retro Pack con 4 trajes inspirados en el Rayman de 1995 y una galería de arte dentro del juego. En Estados Unidos los precios son 39.99 y 49.99 dólares. Si tienes Ubisoft+, puedes jugarlo sin comprarlo. ¿Con quién armarías tu equipo de 4 este fin de semana?"
+ ],
+ "facts": [
+  "Rayman Legends Retold salió el 3 de diciembre de 2026 en PS5, Xbox Series X|S, Nintendo Switch 2 y PC; también está en Ubisoft+",
+  "Cooperativo local para hasta 4 jugadores en toda la aventura; en PC, Remote Play Together en Steam",
+  "Novedades: villano nuevo con historia y cinemáticas con voces, sexto mundo (Land of the Livid Dead), paseos en dragón y 4 niveles musicales nuevos",
+  "Precio en México: 799 pesos la estándar (incluye Rayman Origins: Enhanced Edition en Steam) y 999 pesos la Deluxe"
+ ],
+ "image": "assets/noticias/rayman-legends-retold-cooperativo-cuatro-amigos.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://kuliz.com/es/news/rayman-legends-retold-is-out-price-platforms-and-whats-new",
+ "sourceName": "Kuliz / Ubisoft"
+},
+{
  "id": "claude-quick-write-dictado-cualquier-app",
  "title": "Claude Quick Write: dictas en voz alta y el texto aparece en cualquier app donde esté tu cursor",
  "category": "Tech y Vida Diaria",
