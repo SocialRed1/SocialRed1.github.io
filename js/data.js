@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "anthropic-rattle-lenguaje-prueba-matematicas-codigo-ia",
+ "title": "Anthropic publica Rattle: el lenguaje que prueba con matemáticas que el código de la IA hace lo que promete",
+ "category": "Inteligencia Artificial",
+ "hue": 28,
+ "icon": "cpu",
+ "date": "2026-12-20T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Anthropic publicó en GitHub el 17 de diciembre Rattle, un lenguaje con sintaxis tipo Rust cuyos contratos se prueban formalmente hasta el código máquina de Linux x86-64. Ojo: es vista previa de investigación, sin mantenimiento ni auditoría, no es para producción y Anthropic no dijo que «Rust ha muerto».",
+ "lead": "🧮💻 ¿Y si el código no solo se probara, sino que se demostrara matemáticamente? Eso explora Rattle.",
+ "body": [
+  "Anthropic publicó el 17 de diciembre en GitHub Rattle, un lenguaje de programación de código abierto bajo licencia Apache 2.0, con sintaxis parecida a Rust. Su idea central: si una inteligencia artificial va a escribir gran parte del código del futuro, no basta con que el programa «parezca» correcto; hay que poder demostrarlo. Por eso las funciones de Rattle llevan contratos —qué exigen al entrar y qué garantizan al salir— que se comprueban con pruebas matemáticas formales.",
+  "El repositorio trae tres piezas: el lenguaje y su compilador, AnTT, un asistente de pruebas, y un modelo formal de un procesador x86-64 corriendo Linux. La meta es que la demostración no se quede en el código fuente, sino que acompañe al programa hasta los bytes del ejecutable final. Es un experimento ambicioso sobre cómo verificar software escrito por IA de principio a fin.",
+  "Ahora, los límites, porque en redes se volvió viral el titular «Rust ha muerto» y eso NO es lo que dice Anthropic. La propia Anthropic marca Rattle como vista previa de investigación: no tiene mantenimiento, no acepta contribuciones, no pasó auditoría de seguridad y tanto Rattle como AnTT tienen huecos conocidos. Su aviso es directo: no usarlo en producción ni para verificar código no confiable.",
+  "Además, hoy solo apunta a Linux x86-64, sin glibc, y compilarlo desde el código fuente exige una máquina potente y varias horas. En resumen: Rattle no reemplaza a Rust ni está listo para tu próximo proyecto; es una ventana a cómo podría verificarse el código que escriban las IA. ¿Te gustaría que tu código viniera con demostración matemática incluida?"
+ ],
+ "facts": [
+  "Rattle se publicó en GitHub el 17 de diciembre de 2026, con licencia Apache 2.0 y sintaxis tipo Rust",
+  "Sus contratos se prueban formalmente con AnTT hasta el ejecutable de Linux x86-64",
+  "Es vista previa de investigación: sin mantenimiento ni auditoría, con huecos conocidos, NO para producción",
+  "Anthropic no dijo que «Rust ha muerto»: ese titular viral no es su mensaje",
+  "Hoy solo soporta Linux x86-64, sin glibc"
+ ],
+ "image": "assets/noticias/anthropic-rattle-lenguaje-prueba-matematicas-codigo-ia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://github.com/anthropics/rattle",
+ "sourceName": "Anthropic (repositorio anthropics/rattle en GitHub)"
+},
+{
  "id": "windows-win-a-ajustes-rapidos-consejo-dia-14",
  "title": "Consejo de Windows #14: Win + A abre los ajustes rápidos sin entrar a Configuración",
  "category": "Windows",
