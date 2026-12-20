@@ -441,7 +441,7 @@ SR.ITEMS = {
   // lectura de HOY del listado base (las fuentes de hoy citan el
   // bundle con Mario Kart a $499); se mantiene $499.00. Sin lectura
   // de HOY para el resto de precios con más de 7 días, se mantienen.
-    { id: 'sony-wh-ch520-negro', name: 'Audífonos Sony WH-CH520 (negro)', tagline: '50 horas de batería por menos de $45', desc: 'Audífonos inalámbricos de Sony con hasta 50 horas de batería, carga rápida, conexión a dos dispositivos a la vez y micrófono para llamadas.', price: 44.99, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BS1PRC4L?tag=socialred01-20', image: 'assets/compras/sony-wh-ch520-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'bluetooth'], rating: 4.4 },
+    { id: 'sony-wh-ch520-negro', name: 'Audífonos Sony WH-CH520 (negro)', tagline: '50 horas de batería por menos de $30', desc: 'Audífonos inalámbricos de Sony con hasta 50 horas de batería, carga rápida, conexión a dos dispositivos a la vez y micrófono para llamadas.', price: 28.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0BS1PRC4L?tag=socialred01-20', image: 'assets/compras/sony-wh-ch520-negro.jpg', hue: 220, icon: 'play', tags: ['sony', 'audifonos', 'bluetooth'], rating: 4.4 },
     { id: 'logitech-g733-negro', name: 'Audífonos Logitech G733 LIGHTSPEED (negro)', tagline: 'Inalámbrico gamer con RGB y 29 horas', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, diadema de suspensión, RGB LIGHTSYNC, micrófono Blue VO!CE y hasta 29 horas de batería.', price: 79.96, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B081415GCS?tag=socialred01-20', image: 'assets/compras/logitech-g733-negro.jpg', hue: 250, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'rgb'], rating: 4.4 },
   // 4 dic 2026: +2 productos (Audífonos Soundcore Life Q30 negro $67.99,
   // ASIN B08HMWZBXC, verificado HOY con smartvaluelab: lectura 4 dic
@@ -831,7 +831,24 @@ SR.ITEMS = {
   // color) y DualSense blanco en $74.00 (sin lectura única de
   // rastreador de HOY para su ASIN: $74.99-$84.00 según la fuente).
     { id: 'logitech-g522-lightspeed-blanco', name: 'Audífonos Logitech G522 LIGHTSPEED (blanco)', tagline: 'Inalámbrico con RGB en mínimo histórico', desc: 'Audífonos gamer inalámbricos con LIGHTSPEED, Bluetooth o USB-C, micrófono desmontable Blue VO!CE, RGB y hasta 60 horas de batería.', price: 119.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0FFM7RJFY?tag=socialred01-20', image: 'assets/compras/logitech-g522-lightspeed-blanco.jpg', hue: 170, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico'], rating: 4.3 },
-    { id: 'logitech-g213-prodigy-negro', name: 'Teclado Logitech G213 Prodigy (negro)', tagline: 'RGB resistente a salpicaduras por $40', desc: 'Teclado gamer de tamaño completo con teclas Mech-Dome, RGB LIGHTSYNC de 5 zonas, controles multimedia y reposamuñecas integrado.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07QGHK6Q8?tag=socialred01-20', image: 'assets/compras/logitech-g213-prodigy-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'rgb'], rating: 4.2 }
+    { id: 'logitech-g213-prodigy-negro', name: 'Teclado Logitech G213 Prodigy (negro)', tagline: 'RGB resistente a salpicaduras por $40', desc: 'Teclado gamer de tamaño completo con teclas Mech-Dome, RGB LIGHTSYNC de 5 zonas, controles multimedia y reposamuñecas integrado.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07QGHK6Q8?tag=socialred01-20', image: 'assets/compras/logitech-g213-prodigy-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'teclado', 'gaming', 'rgb'], rating: 4.2 },
+  // 20 dic 2026: +2 productos. Audífonos Logitech G335 blancos
+  // $39.99, ASIN B08KKZ8S36, verificados HOY con smartvaluelab.co
+  // (lectura 20 dic 8:02 AM UTC, InStock; rating 4.3 real, 7,517
+  // reseñas; la foto del rastreador es la variante blanca/azul).
+  // Audífonos JBL Quantum 100M2 negros $24.95, ASIN B0DRM949PC,
+  // verificados HOY con smartvaluelab.co (lectura 20 dic 3:02 AM
+  // UTC, InStock, mínimo en 90 días; rating 4.1 real) y pickoryx
+  // ($24.95, revisado 19 dic 11:25 PM PST). Imágenes locales:
+  // fotos oficiales de Amazon (m.media-amazon.com).
+  // MANTENIMIENTO: Sony WH-CH520 negro $44.99 -> $28.00
+  // (CheckedDeals USA HOY 20 dic 1:20 AM EST para la variante
+  // capuchino del mismo modelo; compare.deals actualizado HOY
+  // lista el negro a $28.00 y Mashable lo reporta a $28 en la
+  // venta Super Sunday del 20 dic). DualSense blanco sin tocar:
+  // fuentes de hoy en conflicto ($74.00 publicado vs $84.00).
+    { id: 'logitech-g335-blanco', name: 'Audífonos Logitech G335 (blanco)', tagline: 'Ligeros y cómodos para jugar', desc: 'Audífonos gamer con cable de 3.5 mm, solo 240 g, diadema de suspensión, almohadillas de espuma viscoelástica y micrófono que se silencia al levantarlo.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B08KKZ8S36?tag=socialred01-20', image: 'assets/compras/logitech-g335-blanco.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming'], rating: 4.3 },
+    { id: 'jbl-quantum-100m2-negro', name: 'Audífonos JBL Quantum 100M2 (negro)', tagline: 'Gaming JBL por menos de $25', desc: 'Audífonos gamer con cable de 3.5 mm, micrófono desmontable y almohadillas de espuma viscoelástica para PC, PlayStation, Xbox y Switch.', price: 24.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DRM949PC?tag=socialred01-20', image: 'assets/compras/jbl-quantum-100m2-negro.jpg', hue: 25, icon: 'game', tags: ['jbl', 'audifonos', 'gaming'], rating: 4.1 }
   ]
 };
 
