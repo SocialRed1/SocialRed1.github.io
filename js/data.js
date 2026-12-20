@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "meta-muse-glimmer-1-5-ia-abierta-corre-en-tu-computadora-sin-nube",
+ "title": "Meta suelta Muse Glimmer 1.5: IA abierta que corre en tu computadora, sin nube",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "cpu",
+ "date": "2026-12-20T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Meta publicó el 18 de diciembre Muse Glimmer 1.5, un modelo abierto de unos 29,600 millones de parámetros bajo licencia Apache 2.0 que se descarga y corre en tu propio equipo, sin depender de la nube. Acepta texto, imagen y video, pero no audio. Ojo con el hardware: pide una gráfica de 24 GB o un Mac con 32 GB de memoria.",
+ "lead": "🤖💻 No es otra IA en la nube: esta se descarga y trabaja en tu computadora.",
+ "body": [
+  "Meta publicó el 18 de diciembre de 2026 Muse Glimmer 1.5, la nueva versión de su modelo abierto pensado para correr en local. Son unos 29,600 millones de parámetros (se anuncia como 30B), con licencia Apache 2.0 en Hugging Face y en el portal de desarrolladores de Meta, así que se puede descargar, usar comercialmente, modificar y ajustar. Junto al modelo, Meta liberó muse-inference, su motor abierto para ejecutarlo en tu propio equipo.",
+  "¿Qué acepta? Texto, imágenes y video como entrada, y responde en texto. Está pensado para programar y para tareas de agente, es decir, encadenar pasos y usar herramientas. El límite claro: no acepta audio, ni de entrada ni de salida, según su ficha técnica. Tampoco es una app de chat lista para usar: es un modelo para instalar con herramientas como muse-inference, llama.cpp o vLLM.",
+  "Ahora, los requisitos reales, porque «corre en tu computadora» no significa cualquier computadora. La vía práctica son las versiones comprimidas a 4 bits (INT4 y NVFP4). Con una tarjeta gráfica de 24 GB de memoria, como una RTX 4090 o una RX 7900 XTX, el contexto llega a 512,000 tokens. Con 32 GB de memoria —un Mac con chip M4 o M5, o una gráfica de 32 GB como la RTX 5090— alcanza el millón de tokens de contexto completo. Hay que sumar además entre 2.5 y 3.5 GB de memoria de trabajo. Traducido: una laptop normal de oficina con 8 o 16 GB y sin gráfica dedicada no lo mueve, y la versión completa sin comprimir pesa unos 59 GB solo en pesos.",
+  "¿Y qué tan bueno es? Meta lo presenta como el mejor de su clase en tareas de agente y programación en un Mac o una PC con una sola gráfica de consumo. Pero ojo: esas cifras de rendimiento y comparaciones son benchmarks publicados por la propia Meta, contra rivales elegidos por Meta; todavía no son una verificación independiente. Su conocimiento llega hasta el 28 de febrero de 2026.",
+  "La ventaja de fondo sí es real: al correr en tu equipo, tus datos no tienen que viajar a un servidor ajeno y no pagas por cada uso. La contrapartida es el costo del hardware capaz de moverlo. ¿Preferirías una IA potente en tu computadora aunque pida una gráfica cara, o seguir usando la de la nube?"
+ ],
+ "facts": [
+  "Muse Glimmer 1.5 salió el 18 de diciembre: ~29,600 millones de parámetros, licencia Apache 2.0 en Hugging Face",
+  "Acepta texto, imagen y video y responde en texto; NO acepta audio",
+  "Hardware real: gráfica de 24 GB = 512,000 tokens de contexto; 32 GB (Mac M4/M5 o RTX 5090) = 1 millón de tokens",
+  "Los benchmarks de «mejor de su clase» son cifras de la propia Meta, aún sin verificación independiente"
+ ],
+ "image": "assets/noticias/meta-muse-glimmer-1-5-ia-abierta-corre-en-tu-computadora-sin-nube.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B",
+ "sourceName": "Meta Superintelligence Labs (ficha del modelo en Hugging Face) vía prensa tech"
+},
+{
  "id": "css-has-pinta-tarjeta-solo-si-tiene-imagen-consejo-dia-20",
  "title": "Consejo de programación #20: CSS :has() pinta la tarjeta solo si tiene imagen, sin JavaScript",
  "category": "Programación",
