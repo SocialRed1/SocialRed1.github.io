@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-a-ajustes-rapidos-consejo-dia-14",
+ "title": "Consejo de Windows #14: Win + A abre los ajustes rápidos sin entrar a Configuración",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-20T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimocuarto consejo diario de Windows: en Windows 11, pulsa Win + A y se abre el panel de Configuración rápida con Wi-Fi, Bluetooth, brillo y modo avión, sin pasear por la app Configuración.",
+ "lead": "💡 ¡Consejo de Windows #14! ¿Solo quieres bajar el brillo o apagar el Bluetooth? Win + A abre los ajustes rápidos al instante.",
+ "body": [
+  "Para cosas pequeñas —subir el brillo, conectar unos audífonos Bluetooth, activar el modo avión— mucha gente abre la app Configuración y navega por sus menús. Windows 11 tiene un panel pensado justo para eso: la Configuración rápida, la misma que aparece al hacer clic en los iconos de Wi-Fi, volumen y batería de la barra de tareas.",
+  "El atajo es Win + A: pulsa la tecla Windows junto con la A y el panel se abre de inmediato, estés en la aplicación que estés. Ahí puedes encender o apagar Wi-Fi, Bluetooth y modo avión con un clic, y mover los controles deslizantes de brillo y volumen. Microsoft lo documenta en su lista oficial de atajos: «Tecla Windows + A: abre la configuración rápida».",
+  "Un detalle útil: algunos botones tienen una flecha a la derecha. En Wi-Fi, por ejemplo, esa flecha abre la lista de redes disponibles para cambiar de red sin entrar a Configuración. Y si necesitas el ajuste completo, el panel también trae el acceso directo a la app Configuración.",
+  "Ojo con la versión: este comportamiento es de Windows 11. En Windows 10, Win + A abre el Centro de actividades, que combina notificaciones y botones de acción rápida parecidos, pero no es el mismo panel. ¿Tú ya usabas Win + A o seguías entrando a Configuración para todo?"
+ ],
+ "facts": [
+  "Win + A abre el panel de Configuración rápida en Windows 11, desde cualquier aplicación",
+  "Ahí ajustas Wi-Fi, Bluetooth, modo avión, brillo y volumen sin abrir la app Configuración",
+  "La flecha junto a Wi-Fi abre la lista de redes para cambiar de conexión al momento",
+  "En Windows 10, Win + A abre el Centro de actividades, no este panel",
+  "Verificado en la documentación oficial de Microsoft"
+ ],
+ "image": "assets/noticias/windows-win-a-ajustes-rapidos-consejo-dia-14.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/help/13810/windows-keyboard-shortcuts-accessibility",
+ "sourceName": "Microsoft (métodos abreviados de teclado de Windows)"
+},
+{
  "id": "primer-navegador-web-worldwideweb-tim-berners-lee-cern-1990-36-anos",
  "title": "Hace 36 años nació el primer navegador web: WorldWideWeb, en una NeXTcube del CERN",
  "category": "Cultura Digital e Historia Tech",
