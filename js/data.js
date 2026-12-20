@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "primer-navegador-web-worldwideweb-tim-berners-lee-cern-1990-36-anos",
+ "title": "Hace 36 años nació el primer navegador web: WorldWideWeb, en una NeXTcube del CERN",
+ "category": "Cultura Digital e Historia Tech",
+ "hue": 210,
+ "icon": "globe",
+ "date": "2026-12-20T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En diciembre de 1990, Tim Berners-Lee culminó en el CERN WorldWideWeb, el primer navegador web: también era editor, corría en una NeXTcube y la primera página explicaba qué era la web. El anuncio público llegó en agosto de 1991 y el CERN puso la tecnología en dominio público el 30 de abril de 1993. Ojo: la web no es internet.",
+ "lead": "🌐🖥️ Antes de Chrome, Firefox o Safari, hubo un navegador que también te dejaba editar la web.",
+ "body": [
+  "Hace 36 años, en diciembre de 1990, Tim Berners-Lee culminó en el CERN, en Ginebra, el primer navegador web de la historia. Se llamaba WorldWideWeb —así, todo junto— y no era solo un navegador: también era un editor. Podías leer una página y modificarla desde el mismo programa, algo que los navegadores actuales, pensados sobre todo para consumir, ya no hacen de forma nativa.",
+  "Todo corría en una NeXTcube, la computadora cúbica y negra de la empresa NeXT. Según el CERN, para Navidad de 1990 Berners-Lee ya había definido los conceptos básicos de la web —HTML para las páginas, HTTP para pedirlas y URL para sus direcciones— y había escrito el primer navegador/editor y el primer servidor. Esa misma NeXTcube fue el primer servidor web, con la dirección info.cern.ch, y la primera página explicaba qué era el proyecto World Wide Web. La fecha que se cita para la publicación de ese primer sitio es el 20 de diciembre de 1990.",
+  "Aquí va el matiz que suele confundirse: diciembre de 1990 no fue el lanzamiento público para todo el mundo. Al principio fue un proyecto dentro del CERN. El anuncio abierto llegó en agosto de 1991, cuando Berners-Lee publicó en grupos de noticias de internet que el software estaba disponible y cómo obtenerlo. Y el salto definitivo fue el 30 de abril de 1993, cuando el CERN puso la tecnología de la web en dominio público: cualquiera podía usarla, copiarla y crear navegadores y servidores sin pagar regalías. Ahí sí despegó todo.",
+  "Y otro matiz importante: no nació internet. Internet, la red que conecta computadoras, ya existía; la web es uno de los servicios que viajan sobre ella, el de las páginas enlazadas que abres en un navegador. Sin esa decisión de 1993 de liberarla gratis, hoy quizá cada página se abriría con un programa distinto y de pago. ¿Te imaginas navegar así?"
+ ],
+ "facts": [
+  "Diciembre de 1990: WorldWideWeb, el primer navegador web, también era editor y corría en una NeXTcube del CERN (CERN)",
+  "La primera página, en info.cern.ch, explicaba qué era la web; su publicación se fecha el 20 de diciembre de 1990",
+  "Agosto de 1991: anuncio público del software en internet; 30 de abril de 1993: el CERN pone la web en dominio público",
+  "La web no es internet: internet es la red; la web es el servicio de páginas enlazadas que viaja sobre ella"
+ ],
+ "image": "assets/noticias/primer-navegador-web-worldwideweb-tim-berners-lee-cern-1990-36-anos.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://web30.web.cern.ch/web-history.html",
+ "sourceName": "CERN (Web at 30) y W3C, A Little History of the World Wide Web"
+},
+{
  "id": "openai-resuelve-birch-swinnerton-dyer-problema-millon-ia",
  "title": "La IA de OpenAI resolvió un problema matemático de un millón de dólares: Birch y Swinnerton-Dyer",
  "category": "Inteligencia Artificial",
