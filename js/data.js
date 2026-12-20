@@ -899,6 +899,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "mistral-5-nano-flash-modelos-abiertos-nvidia",
+ "title": "Mistral 5 Nano y Flash: dos modelos de IA con pesos abiertos que cualquiera puede descargar",
+ "category": "Inteligencia Artificial",
+ "hue": 28,
+ "icon": "bolt",
+ "date": "2026-12-19T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Mistral lanzó el 17 de diciembre, junto a NVIDIA, Mistral 5 Nano (95.2 mil millones de parámetros, 6.7 activos) y Flash (422.1 mil millones, 24.1 activos): pesos abiertos descargables desde Hugging Face bajo una licencia MIT modificada.",
+ "lead": "🌬️ Mistral sopló fuerte: sus nuevos modelos de IA no viven solo en la nube de la empresa, cualquiera puede descargar sus pesos y correrlos en sus propios servidores.",
+ "body": [
+  "La empresa francesa Mistral lanzó el jueves 17 de diciembre de 2026 dos modelos de pesos abiertos, Mistral 5 Nano y Mistral 5 Flash, desarrollados junto a NVIDIA (el preentrenamiento fue conjunto con el equipo Nemotron de NVIDIA y el postentrenamiento lo hizo Mistral). Son versiones preliminares, en vista previa pública, y los primeros de la familia Mistral 5, apodada «NemoChonks». La idea: competir con los laboratorios chinos en el terreno de los modelos que cualquiera puede descargar y ejecutar en sus propios servidores, sin depender de la nube de nadie.",
+  "Nano es el «pequeño»: 95.2 mil millones de parámetros totales, pero como es un modelo de mezcla de expertos (MoE) solo activa 6.7 mil millones por token, y según Mistral cabe en una sola tarjeta gráfica NVIDIA Hopper (una H100 o H200). Flash es el grande: 422.1 mil millones de parámetros con 24.1 mil millones activos por token, y para servirlo hacen falta ocho H100, cuatro H200 o dos B200/B300, un equipo fuera del alcance de usuarios particulares. Ambos aceptan texto e imagen, ofrecen una ventana de contexto de 1 millón de tokens y tres niveles de esfuerzo de razonamiento.",
+  "¿Dónde se descargan? Los pesos están en Hugging Face como mistralai/NemoChonk-Nano-95B-A7B-Preview y mistralai/NemoChonk-Flash-422B-A24B-Preview. La licencia es la Mistral Ecosystem Open-Weight 5, una variante modificada de la MIT: uso gratuito para casi todos, incluso comercial, pero quien ofrezca el modelo como servicio a terceros o facture más de 1,000 millones de dólares al año necesita un acuerdo aparte con Mistral. Ojo: pesos abiertos no es lo mismo que código abierto estricto.",
+  "Si no tienes servidores, también se pueden usar por API: Nano cuesta 0.105 dólares por millón de tokens de entrada y 0.30 de salida; Flash, el doble (0.21 y 0.60). También están en OpenRouter y para usuarios de pago de Mistral Vibe. En el índice de inteligencia de Artificial Analysis, Flash marca 40.4 y Nano 35.6, aunque casi todas las comparaciones que los favorecen las firma la propia empresa y las pruebas independientes aún escasean. ¿Descargarías un modelo así para correrlo en tu propio equipo?"
+ ],
+ "facts": [
+  "Mistral 5 Nano: 95.2 mil millones de parámetros, 6.7 activos por token; corre en una sola GPU NVIDIA H100 o H200",
+  "Mistral 5 Flash: 422.1 mil millones de parámetros, 24.1 activos; necesita ocho H100, cuatro H200 o dos B200/B300",
+  "Pesos descargables en Hugging Face (NemoChonk-Nano-95B-A7B-Preview y NemoChonk-Flash-422B-A24B-Preview) bajo licencia Mistral Ecosystem Open-Weight 5, una MIT modificada",
+  "API: Nano 0.105/0.30 dólares por millón de tokens de entrada/salida; Flash 0.21/0.60; son versiones preliminares en vista previa"
+ ],
+ "image": "assets/noticias/mistral-5-nano-flash-modelos-abiertos-nvidia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.Infobae.com/tecno/2026/12/18/mistral-lanzo-dos-modelos-de-ia-abiertos-para-competir-con-los-chinos/",
+ "sourceName": "Infobae / Mistral"
+},
+{
  "id": "apple-enviar-mas-tarde-mensaje-programado-iphone-consejo-dia-13",
  "title": "Consejo de Apple #13: programa un mensaje en tu iPhone para que se envíe solo a la hora que quieras",
  "category": "Apple",
