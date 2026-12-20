@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:37:15.813762Z",
+  "generated_at": "2026-12-20T18:04:38.642484Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "0dOHbrfhxoU",
+      "title": "JavaScript Set: elimina duplicados en una línea 🚀 #Shorts",
+      "date": "2026-12-20T16:17:57Z",
+      "url": "https://www.youtube.com/shorts/0dOHbrfhxoU",
+      "thumbnail": "https://i1.ytimg.com/vi/0dOHbrfhxoU/hqdefault.jpg"
+    },
     {
       "id": "BMiOv5Uzp-I",
       "title": "James Gosling creó Java: escribe una vez, corre en todas partes ☕",
@@ -699,20 +706,13 @@
       "date": "2026-11-29T16:03:38Z",
       "url": "https://www.youtube.com/shorts/Hgd3SXX53qQ",
       "thumbnail": "https://i1.ytimg.com/vi/Hgd3SXX53qQ/hqdefault.jpg"
-    },
-    {
-      "id": "IYgh5LO6LtM",
-      "title": "El error del año 2000: el bug que pudo parar el mundo 🌍",
-      "date": "2026-11-29T01:02:06Z",
-      "url": "https://www.youtube.com/shorts/IYgh5LO6LtM",
-      "thumbnail": "https://i2.ytimg.com/vi/IYgh5LO6LtM/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 587,
-    "views": 111423,
-    "videos": 211,
-    "fetched_at": "2026-12-20T13:37:16.472852Z",
+    "views": 111704,
+    "videos": 212,
+    "fetched_at": "2026-12-20T18:04:39.369233Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
