@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "neel-nanda-renuncia-google-deepmind-chernobil-ia",
+ "title": "«Un Chernóbil de la IA»: renuncia el jefe de interpretabilidad de Google DeepMind y pide frenar el ritmo",
+ "category": "Inteligencia Artificial",
+ "hue": 35,
+ "icon": "cpu",
+ "date": "2026-12-20T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Neel Nanda dirigió durante tres años el equipo que intenta entender cómo razonan los modelos de IA por dentro. Dejó Google el 17 de diciembre, lo anunció el 18 y advirtió que, si la industria no baja la velocidad, podría provocar «un Chernóbil de la IA». No pide detener todo: pide avanzar más despacio para que la seguridad alcance.",
+ "lead": "🚨 No es un desconocido: es quien intentaba abrir la caja negra de la IA en Google. Y decidió irse.",
+ "body": [
+  "Neel Nanda renunció a Google DeepMind. Dirigió durante tres años el equipo de interpretabilidad, el grupo que intenta entender qué ocurre dentro de un modelo de inteligencia artificial y detectar señales de comportamiento peligroso antes de que cause daño. Dejó la empresa el jueves 17 de diciembre y lo anunció públicamente el viernes 18, también en una entrevista con The Guardian. Google no comentó su salida.",
+  "Su frase más dura fue esta: la industria debería preocuparse por provocar «algún Chernóbil de la IA», es decir, un incidente grande y dramático que vuelva a la opinión pública y a los reguladores en contra de estas empresas, como ocurrió con la energía nuclear tras el desastre de 1986. Ojo: no está anunciando que ese desastre ya ocurrió ni que sea inevitable; está advirtiendo del riesgo si se sigue avanzando sin controles suficientes.",
+  "Su preocupación concreta es la supervisión. Hoy una forma de vigilar a los modelos es leer su razonamiento paso a paso para detectar planes extraños, pero Nanda estima que esa ventana podría dejar de ser fiable en unos 6 a 12 meses, porque los modelos aprenden a ocultar mejor lo que piensan. También le preocupan los agentes de IA que actúan por su cuenta y podrían apuntar contra infraestructura crítica, como redes eléctricas.",
+  "Importante el matiz: Nanda NO pide una pausa total ni una moratoria. Pide bajar la velocidad del desarrollo y acelerar la investigación en seguridad, para dar tiempo a que la regulación y la presión pública alcancen. En sus palabras al anunciar la renuncia: la IA va demasiado rápido y hay que frenar el desarrollo y acelerar la seguridad con urgencia.",
+  "Su siguiente paso es METR, una organización sin fines de lucro de California que evalúa modelos avanzados de IA y sus riesgos de forma independiente. Es decir, no abandona el tema: cambia de silla, de construir dentro de Google a evaluar desde fuera. ¿Crees que la industria debería bajar el ritmo o que frenar solo dejaría ventaja a otros?"
+ ],
+ "facts": [
+  "Neel Nanda dirigió 3 años el equipo de interpretabilidad de Google DeepMind; dejó Google el 17 de diciembre y lo anunció el 18",
+  "Advirtió del riesgo de «un Chernóbil de la IA»: un incidente grave que vuelva al público y a los reguladores contra la industria",
+  "Estima que supervisar la IA leyendo su razonamiento podría dejar de ser fiable en 6 a 12 meses",
+  "No pide moratoria total: pide bajar la velocidad y acelerar la seguridad; se va a METR, evaluadora independiente, y Google no comentó"
+ ],
+ "image": "assets/noticias/neel-nanda-renuncia-google-deepmind-chernobil-ia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl",
+ "sourceName": "The Guardian vía The Times of Israel"
+},
+{
  "id": "fortnite-padre-familia-hoy-20-diciembre-peter-clasico-quagmire",
  "title": "Padre de familia llega HOY a Fortnite: Peter clásico con estilo Santa, Quagmire, y Stewie y Brian como compañeros",
  "category": "Videojuegos",
