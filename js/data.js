@@ -934,6 +934,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "csharp-foreach-recorre-lista-sin-contar-consejo-dia-21",
+ "title": "Consejo de programación #21: en C#, foreach recorre tu lista sin contar posiciones",
+ "category": "Programación",
+ "hue": 265,
+ "icon": "code",
+ "date": "2026-12-21T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo primer consejo diario de programación: en C#, foreach (string dia in dias) visita cada elemento de la lista uno por uno, sin índice ni contador. Tú solo dices qué hacer con cada uno.",
+ "lead": "💡 ¡Consejo de programación #21! En C#, para recorrer una lista no necesitas contar posiciones: foreach lo hace por ti.",
+ "body": [
+  "Cuando empiezas a programar, recorrer una lista suele verse así: un for con un contador i, la condición i < dias.Length y dias[i] en cada vuelta. Funciona, pero es fácil equivocarse por una posición y terminar fuera de la lista. C# tiene una instrucción hecha justo para esto: foreach.",
+  "Se lee casi como español: foreach (string dia in dias) Console.WriteLine(dia); significa «para cada dia en dias, imprímelo». Si dias es { \"Lunes\", \"Martes\", \"Miércoles\" }, la salida es Lunes, Martes y Miércoles, cada uno en su línea. No hay contador, no hay índice y no hay condición de parada que escribir: foreach enumera los elementos de la colección y ejecuta el cuerpo una vez por cada elemento, como explica Microsoft Learn.",
+  "Funciona con arreglos, listas List<T> y cualquier colección que implemente IEnumerable o IEnumerable<T>. También puedes dejar que el compilador deduzca el tipo con var: foreach (var dia in dias). Y si la colección está vacía, el cuerpo simplemente no se ejecuta ni una vez, sin errores.",
+  "¿Cuándo sí usar for? Cuando necesitas la posición (por ejemplo, imprimir «1. Lunes») o cuando quieres modificar los elementos por su índice. La variable de foreach es de solo lectura: sirve para leer cada elemento, no para reemplazarlo. Regla rápida: si solo vas a visitar cada elemento, foreach; si necesitas el número de posición, for.",
+  "¿Tú todavía recorres tus listas contando posiciones con for, o ya te pasaste a foreach?"
+ ],
+ "facts": [
+  "Código del ejemplo: foreach (string dia in dias) Console.WriteLine(dia); → Lunes / Martes / Miércoles",
+  "foreach enumera la colección y ejecuta el cuerpo una vez por elemento, sin índice ni contador (Microsoft Learn)",
+  "Funciona con arreglos, List<T> y colecciones IEnumerable/IEnumerable<T>; también puedes usar var",
+  "Si necesitas la posición o modificar por índice, usa for; la variable de foreach es de solo lectura"
+ ],
+ "image": "assets/noticias/csharp-foreach-recorre-lista-sin-contar-consejo-dia-21.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/statements/iteration-statements",
+ "sourceName": "Microsoft Learn (referencia de C#: instrucciones de iteración)"
+},
+{
  "id": "estafa-whatsapp-hotel-reserva-datos-reales",
  "title": "Te escriben por WhatsApp con tu nombre, tu hotel y tus fechas exactas… y aun así es estafa",
  "category": "Ciberseguridad",
