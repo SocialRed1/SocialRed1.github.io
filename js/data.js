@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-alt-tab-salta-entre-ventanas-consejo-dia-15",
+ "title": "Consejo de Windows #15: Alt+Tab salta entre ventanas sin tocar el mouse",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-21T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoquinto consejo diario de Windows: mantén Alt, pulsa Tab para avanzar entre las ventanas abiertas y suelta Alt para entrar a la elegida. Sin buscar nada en la barra de tareas.",
+ "lead": "💡 ¡Consejo de Windows #15! ¿Diez ventanas abiertas y el mouse de caza en la barra de tareas? Alt+Tab te mueve entre ellas en un segundo.",
+ "body": [
+  "Cuando trabajas con el navegador, un documento, el chat y la música a la vez, cambiar de ventana con el mouse se vuelve una cacería de miniaturas en la barra de tareas. Windows tiene un atajo clásico para eso: Alt+Tab, el selector de tareas.",
+  "Así funciona, según Microsoft Support: mantén presionada la tecla Alt y pulsa Tab. Aparece una fila con las miniaturas de todas las aplicaciones abiertas en tu escritorio. Sin soltar Alt, cada pulsación extra de Tab avanza la selección a la siguiente ventana. Cuando la resaltada sea la que quieres, suelta Alt y esa aplicación pasa al frente. Si solo quieres volver a la ventana anterior, un Alt+Tab rápido y soltar basta: es el ir y venir más veloz de Windows.",
+  "Dos trucos extra: si te pasaste de la ventana buena, Shift+Alt+Tab recorre la lista hacia atrás. Y con Alt sostenido también puedes moverte con las flechas del teclado para elegir con calma, o hacer clic en una miniatura si prefieres. Ojo, no confundirlo con Win+Tab, que abre la Vista de tareas con los escritorios virtuales: Alt+Tab es solo para saltar entre ventanas abiertas, rápido y directo.",
+  "En Configuración → Sistema → Multitarea puedes ajustar si Alt+Tab muestra también las pestañas recientes de Microsoft Edge o solo las ventanas. Pruébalo hoy: abre tres programas y salta entre ellos sin tocar el mouse. ¿Ya lo usabas o eres del equipo barra de tareas?"
+ ],
+ "facts": [
+  "Alt+Tab: mantén Alt, pulsa Tab para avanzar entre ventanas y suelta Alt para entrar a la elegida (Microsoft Support)",
+  "Un Alt+Tab rápido alterna entre las dos ventanas que más usas",
+  "Shift+Alt+Tab recorre la lista hacia atrás; con Alt sostenido, las flechas también eligen",
+  "No es Win+Tab: ese abre la Vista de tareas y los escritorios virtuales"
+ ],
+ "image": "assets/noticias/windows-alt-tab-salta-entre-ventanas-consejo-dia-15.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/en-us/topic/b4fa0333-98f8-ef43-e25c-06d4fb1d6960",
+ "sourceName": "Microsoft Support (multitarea en Windows: cambiar de tarea con Alt+Tab)"
+},
+{
  "id": "larry-roberts-arpanet-nacio-21-diciembre-1937",
  "title": "Un 21 de diciembre nació Larry Roberts, el hombre que dirigió ARPANET, la red que antecedió a internet",
  "category": "Cultura Digital e Historia Tech",
