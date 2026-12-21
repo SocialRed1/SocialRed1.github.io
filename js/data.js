@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-starship-vuelo-16-despego-super-heavy-atrapado",
+ "title": "¡Despegó Starship y atraparon el propulsor! Falta la nave para la doble captura histórica",
+ "category": "Ciencia y Espacio",
+ "hue": 220,
+ "icon": "rocket",
+ "date": "2026-12-21T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Starship despegó este lunes a las 3:14 p.m. centro de México desde Starbase, Texas, y unos siete minutos después SpaceX anunció que Mechazilla atrapó el propulsor Super Heavy. La nave sigue en vuelo: su captura, tras unas 22.5 horas y 14 órbitas, decidirá si es la primera doble captura de un cohete orbital.",
+ "lead": "🚀 ¡Ya voló! Y la primera mitad de la hazaña ya está en casa.",
+ "body": [
+  "SpaceX lanzó este lunes 21 de diciembre el vuelo 16 de Starship desde Starbase, en el sur de Texas. El despegue ocurrió a las 3:14 p.m. tiempo del centro de México (4:14 p.m. hora del este de EE. UU.), tras una breve pausa en la cuenta regresiva, según la cobertura en vivo de Florida Today y Reuters. Un día antes, el intento del domingo se había cancelado por una fuga importante en el sistema terrestre de propelente durante la carga.",
+  "Unos siete minutos después del despegue llegó el primer gran momento: SpaceX anunció que el propulsor Super Heavy fue atrapado por Mechazilla, los brazos mecánicos gigantes de la torre de lanzamiento. Es la primera captura de un Super Heavy de la versión V3, según Florida Today; las tres capturas anteriores del propulsor, la última en marzo de 2025 según Reuters, fueron de versiones anteriores. En el vuelo 15, en noviembre, el propulsor se quedó corto de combustible, abortó el regreso y terminó en el golfo de México: esta vez la reserva extra funcionó.",
+  "Ojo: todavía NO es la doble captura completa. La etapa superior, la nave Ship, continuó su vuelo y el plan es que despliegue 24 satélites Starlink V3 —tres con cámaras para inspeccionar su escudo térmico— y que regrese a Starbase unas 22.5 horas después del despegue, tras unas 14 órbitas alrededor de la Tierra, para intentar ser atrapada por la misma torre este martes. SpaceX solo la traerá de vuelta a la torre si los sistemas de reentrada y aterrizaje se ven sanos; si no, puede amerizar de forma segura.",
+  "Si la nave también es atrapada, será la primera vez en la historia que se recuperan las dos etapas de un cohete orbital en una misma misión, el paso clave hacia el cohete totalmente reutilizable que persigue SpaceX y que la NASA necesita para su programa lunar Artemis. Mañana sabremos si la hazaña se completa; en Social Red te contaremos el resultado en cuanto ocurra."
+ ],
+ "facts": [
+  "Despegue hoy 3:14 p.m. centro de México desde Starbase, Texas, tras la cancelación del domingo por una fuga en tierra",
+  "SpaceX anunció que Mechazilla atrapó el Super Heavy unos 7 minutos después: primera captura de un propulsor V3",
+  "La nave sigue en vuelo: soltará 24 satélites Starlink V3 y volverá en unas 22.5 horas, tras ~14 órbitas",
+  "Si mañana también atrapan la nave, será la primera doble captura de un cohete orbital en una misma misión"
+ ],
+ "image": "assets/noticias/spacex-starship-vuelo-16-despego-super-heavy-atrapado.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+ "sourceName": "Reuters y Florida Today (cobertura en vivo), con anuncio de SpaceX"
+},
+{
  "id": "openai-investigadores-no-saben-que-decidio-codex-estudio",
  "title": "Ni los investigadores de OpenAI saben qué decidió su IA: acertaron 51% en lo más importante",
  "category": "Inteligencia Artificial",
