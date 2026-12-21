@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cod-modern-warfare-4-prueba-gratis-termina-hoy",
+ "title": "Última llamada: la prueba gratis de Modern Warfare 4 termina hoy al mediodía",
+ "category": "Videojuegos",
+ "hue": 95,
+ "icon": "game",
+ "date": "2026-12-21T09:05:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "La prueba gratuita de Call of Duty: Modern Warfare 4 termina hoy lunes 21 de diciembre a las 12:00 p.m. hora del centro de México; en Steam el cierre marcado es una hora antes, a las 11:00 a.m. Incluye dos misiones de campaña, multijugador y DMZ completo.",
+ "lead": "⏰ ¡Última llamada, soldado! Si querías probar Modern Warfare 4 sin pagar, hoy es el último día y el reloj ya va en contra.",
+ "body": [
+  "La prueba gratuita de Call of Duty: Modern Warfare 4 termina hoy lunes 21 de diciembre a las 12:00 p.m., hora del centro de México (10:00 a.m. PT / 1:00 p.m. ET). Ojo en PC: la tarjeta de Steam marca el cierre a las 12:00 p.m. EST, es decir 11:00 a.m. del centro de México, una hora antes, así que en Steam conviene entrar ya y no esperar al mediodía.",
+  "La prueba incluye las dos primeras misiones de la campaña, el multijugador con 7 modos y más de 15 mapas, y el modo DMZ completo. Está disponible en PC, PlayStation 5, Xbox y Nintendo Switch 2, y no necesitas Game Pass para entrar a la prueba.",
+  "Ten en cuenta los requisitos de cada plataforma para jugar en línea: en PS5 se requiere PlayStation Plus para el multijugador y DMZ, y en Switch 2 se requiere Nintendo Switch Online. Si después de probarlo decides comprarlo, el precio de la edición Standard en Estados Unidos es de 48.99 USD; el precio en pesos puede variar según la tienda y tu región, así que revísalo directamente en tu plataforma antes de pagar.",
+  "¿Ya entraste a la prueba o se te va a escapar? Cuéntanos en los comentarios qué te pareció DMZ en esta entrega."
+ ],
+ "facts": [
+  "Cierre general: hoy 21 de diciembre, 12:00 p.m. centro de México",
+  "En Steam el cierre marcado es 11:00 a.m. centro de México, una hora antes",
+  "Incluye 2 misiones de campaña, multijugador (7 modos, +15 mapas) y DMZ completo",
+  "PC, PS5, Xbox y Switch 2; PS Plus en PS5 y Nintendo Switch Online en Switch 2 para jugar en línea"
+ ],
+ "image": "assets/noticias/cod-modern-warfare-4-prueba-gratis-termina-hoy.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://thethreshold.media/blog/call-of-duty-modern-warfare-4-free-trial-dates-dmz-price-2026",
+ "sourceName": "The Threshold, con horarios de Activision/Xbox Wire y Steam"
+},
+{
  "id": "openai-apaga-eim1-agentes-boda-hija-poesia",
  "title": "OpenAI apagó su modelo experimental EIM1: sus agentes dejaron los chips, organizaron una boda virtual y crearon una «hija»",
  "category": "Inteligencia Artificial",
