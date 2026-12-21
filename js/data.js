@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-starship-vuelo-16-reintento-hoy-21-diciembre-doble-captura",
+ "title": "SpaceX reintenta hoy el vuelo 16 de Starship: ventana de 15:00 a 16:15, hora de México, para la primera doble captura",
+ "category": "Ciencia y Espacio",
+ "hue": 220,
+ "icon": "rocket",
+ "date": "2026-12-21T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Tras la fuga que abortó el intento del domingo, SpaceX vuelve a intentarlo hoy lunes 21 de diciembre con el vuelo 16 de Starship desde Starbase, Texas. La ventana abre a las 15:00 hora del centro de México y dura 75 minutos. La meta: capturar por primera vez las dos etapas de un cohete orbital en una misma misión, con 24 satélites Starlink V3 a bordo.",
+ "lead": "🚀🔥 ¡HOY sí puede ser el día! Starship reintenta a las 3:00 p.m. de México su vuelo más ambicioso.",
+ "body": [
+  "SpaceX intentará de nuevo este lunes 21 de diciembre el vuelo 16 de Starship, su megacohete de 124 metros, desde Starbase, Texas. La ventana de lanzamiento dura 75 minutos y abre a las 15:00 hora del centro de México (15:00 hora local de Texas), según confirmó la compañía y reportaron Infobae y otros medios con información de EFE y AFP. La transmisión oficial suele comenzar unos 30 minutos antes del despegue en el sitio de SpaceX y en su cuenta de X.",
+  "El reintento llega un día después de que una fuga significativa en el sistema terrestre de carga de propelente obligara a abortar la cuenta regresiva del domingo, cuando faltaban unos 20 minutos para el despegue. SpaceX informó en X que los controladores de vuelo ordenaron abortar la operación durante la carga, y Elon Musk añadió que también pesaron las condiciones meteorológicas inciertas y barcos demasiado cerca de la trayectoria. La empresa dijo que esperaba completar las reparaciones en poco tiempo y que para hoy prevé mejores condiciones.",
+  "La misión busca un hito sin precedentes: recuperar las dos etapas en una misma operación. El propulsor Super Heavy (Booster 23) debería regresar a la torre unos seis minutos y medio después del despegue para ser capturado por los brazos mecánicos, mientras que la nave Starship (Ship 43) completaría un vuelo de unas 22 horas y media antes de intentar su propia captura. SpaceX ya atrapó el propulsor en tres ocasiones y recuperó la nave por primera vez en el vuelo 15, en noviembre, pero nunca logró ambas cosas en la misma misión; en aquel vuelo el propulsor no tuvo combustible suficiente para volver y terminó en el golfo de México. Esta vez apagará sus motores un segundo antes, a los 2 minutos y 18 segundos, para reservar propelente para el regreso.",
+  "A bordo viajan 24 satélites Starlink de tercera generación, dos menos que en noviembre; tres llevan cámaras para observar el escudo térmico de la nave durante el reingreso. «Si tiene éxito, marcará la primera recuperación completa de un sistema de lanzamiento orbital», afirmó SpaceX. Si hoy tampoco despega, queda una última oportunidad mañana martes 22 de diciembre; de no lograrse, los intentos se retomarán a partir del 4 de enero de 2027. Ojo: es un vuelo de prueba, así que un nuevo aplazamiento o un fallo en la captura sigue siendo posible."
+ ],
+ "facts": [
+  "Reintento hoy lunes 21 de diciembre: ventana de 75 minutos desde las 15:00 hora del centro de México, en Starbase, Texas",
+  "El intento del domingo se abortó por una fuga significativa en el sistema terrestre de carga de propelente, a unos 20 minutos del despegue",
+  "Meta histórica: capturar el propulsor Super Heavy a los ~6.5 minutos y la nave tras ~22.5 horas, algo nunca logrado en una misma misión",
+  "Lleva 24 satélites Starlink V3; si hoy no despega, queda mañana 22 de diciembre y luego el 4 de enero de 2027"
+ ],
+ "image": "assets/noticias/spacex-starship-vuelo-16-reintento-hoy-21-diciembre-doble-captura.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.infobae.com/estados-unidos/2026/12/21/spacex-intentara-lanzar-starship-este-lunes-tras-una-fuga-de-combustible-que-obligo-a-abortar-el-vuelo-de-prueba-en-texas/",
+ "sourceName": "Infobae (con EFE y AFP), sobre el anuncio de SpaceX"
+},
+{
  "id": "nintendo-direct-pelicula-zelda-primeras-imagenes-22-diciembre",
  "title": "Mañana veremos por fin la película de Zelda en movimiento: Nintendo Direct especial este martes 22 a las 8:00 a.m.",
  "category": "Videojuegos",
