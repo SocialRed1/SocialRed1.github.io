@@ -848,7 +848,25 @@ SR.ITEMS = {
   // venta Super Sunday del 20 dic). DualSense blanco sin tocar:
   // fuentes de hoy en conflicto ($74.00 publicado vs $84.00).
     { id: 'logitech-g335-blanco', name: 'Audífonos Logitech G335 (blanco)', tagline: 'Ligeros y cómodos para jugar', desc: 'Audífonos gamer con cable de 3.5 mm, solo 240 g, diadema de suspensión, almohadillas de espuma viscoelástica y micrófono que se silencia al levantarlo.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B08KKZ8S36?tag=socialred01-20', image: 'assets/compras/logitech-g335-blanco.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming'], rating: 4.3 },
-    { id: 'jbl-quantum-100m2-negro', name: 'Audífonos JBL Quantum 100M2 (negro)', tagline: 'Gaming JBL por menos de $25', desc: 'Audífonos gamer con cable de 3.5 mm, micrófono desmontable y almohadillas de espuma viscoelástica para PC, PlayStation, Xbox y Switch.', price: 24.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DRM949PC?tag=socialred01-20', image: 'assets/compras/jbl-quantum-100m2-negro.jpg', hue: 25, icon: 'game', tags: ['jbl', 'audifonos', 'gaming'], rating: 4.1 }
+    { id: 'jbl-quantum-100m2-negro', name: 'Audífonos JBL Quantum 100M2 (negro)', tagline: 'Gaming JBL por menos de $25', desc: 'Audífonos gamer con cable de 3.5 mm, micrófono desmontable y almohadillas de espuma viscoelástica para PC, PlayStation, Xbox y Switch.', price: 24.95, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DRM949PC?tag=socialred01-20', image: 'assets/compras/jbl-quantum-100m2-negro.jpg', hue: 25, icon: 'game', tags: ['jbl', 'audifonos', 'gaming'], rating: 4.1 },
+  // 21 dic 2026: +2 productos. Audífonos HyperX Cloud Flight 2
+  // inalámbricos $69.99, ASIN B0FP1YT84W, verificados HOY con
+  // CheckedDeals USA (lectura 21 dic 4:39 AM EST, InStock, vendido
+  // y enviado por Amazon.com, -46% sobre lista $129.99). Sin rating:
+  // el rastreador no publica estrellas de Amazon para este listado.
+  // Control 8BitDo Ultimate 2C Wireless negro transparente $23.99,
+  // ASIN B0FX3TJ5RX, verificado HOY con CheckedDeals USA (lectura
+  // 21 dic 12:56 AM EST, InStock, vendido y enviado por Amazon.com,
+  // -20% sobre lista $29.99). Es para PC Windows y Android. Sin
+  // rating por la misma razón. Imágenes locales: fotos oficiales
+  // de Amazon (m.media-amazon.com, variante _AC_SL1000_).
+  // MANTENIMIENTO: sin cambios — no hubo lectura única de HOY para
+  // precios con más de 7 días que difiera del publicado (DualSense
+  // blanco sigue en conflicto $74.00 publicado vs $84.00 en fuentes
+  // recientes sin ASIN cerrado hoy; G213 $39.99 y G413 SE $49.98
+  // confirmados HOY por smartvaluelab.co, sin cambio).
+    { id: 'hyperx-cloud-flight-2', name: 'Audífonos HyperX Cloud Flight 2 inalámbricos', tagline: 'Hasta 100 horas de batería', desc: 'Audífonos gamer inalámbricos multiplataforma con RGB, micrófono desmontable y hasta 100 horas por 2.4 GHz o 150 por Bluetooth con la iluminación apagada.', price: 69.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0FP1YT84W?tag=socialred01-20', image: 'assets/compras/hyperx-cloud-flight-2.jpg', hue: 355, icon: 'game', tags: ['hyperx', 'audifonos', 'gaming', 'inalambrico'] },
+    { id: '8bitdo-ultimate-2c-transparente-negro', name: 'Control 8BitDo Ultimate 2C Wireless (negro transparente)', tagline: 'Hall Effect por menos de $24', desc: 'Control inalámbrico para PC Windows y Android con joysticks y gatillos Hall Effect anti-drift, polling de 1000 Hz y botones traseros L4/R4 remapeables.', price: 23.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0FX3TJ5RX?tag=socialred01-20', image: 'assets/compras/8bitdo-ultimate-2c-transparente-negro.jpg', hue: 140, icon: 'game', tags: ['8bitdo', 'control', 'gaming', 'pc'] }
   ]
 };
 
