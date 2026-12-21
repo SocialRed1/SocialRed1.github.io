@@ -934,6 +934,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nintendo-direct-pelicula-zelda-primeras-imagenes-22-diciembre",
+ "title": "Mañana veremos por fin la película de Zelda en movimiento: Nintendo Direct especial este martes 22 a las 8:00 a.m.",
+ "category": "Videojuegos",
+ "hue": 140,
+ "icon": "gamepad",
+ "date": "2026-12-21T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nintendo mostrará mañana martes 22 de diciembre a las 8:00 a.m. centro de México las primeras imágenes en movimiento de la película live-action de The Legend of Zelda. Ojo: no habrá información de videojuegos ni de Switch 2.",
+ "lead": "🎬 ¡Mañana es el día! Nintendo mostrará las primeras imágenes en movimiento de la película live-action de The Legend of Zelda.",
+ "body": [
+  "El propio Shigeru Miyamoto, creador de la saga y productor de la película, anunció el pasado 18 de diciembre una transmisión especial: un Nintendo Direct dedicado por completo al filme. La cita es mañana martes 22 de diciembre a las 8:00 a.m. tiempo del centro de México (6:00 a.m. hora del Pacífico), y podrá seguirse en los canales oficiales de YouTube de Nintendo, en Nintendo.com y desde la aplicación Nintendo Today! en los lugares donde está disponible.",
+  "Será la primera vez que veamos este mundo en acción real y en movimiento: hasta ahora solo se habían compartido unas pocas imágenes oficiales de los protagonistas caracterizados. Benjamin Evan Ainsworth interpreta a Link y Bo Bragason a la princesa Zelda, bajo la dirección de Wes Ball. La película llegará a los cines el 30 de abril de 2027.",
+  "Eso sí, ajusta las expectativas: Nintendo precisó desde el anuncio que en esta presentación NO habrá información sobre videojuegos. Nada de un nuevo Zelda jugable ni novedades de Switch 2: es un Direct de cine, centrado únicamente en la película.",
+  "¿Te levantarás a verlo en vivo mañana a las 8:00 a.m., o esperarás a que quede grabado?"
+ ],
+ "facts": [
+  "Cuándo: martes 22 de diciembre de 2026, 8:00 a.m. centro de México (6:00 a.m. PT)",
+  "Dónde: YouTube oficial de Nintendo, Nintendo.com y la app Nintendo Today!",
+  "Qué se verá: primeras imágenes en movimiento de la película live-action de The Legend of Zelda",
+  "Link: Benjamin Evan Ainsworth; Zelda: Bo Bragason; director: Wes Ball; estreno en cines: 30 de abril de 2027",
+  "Importante: Nintendo aclaró que no habrá información de videojuegos ni de Switch 2 en esta presentación"
+ ],
+ "image": "assets/noticias/nintendo-direct-pelicula-zelda-primeras-imagenes-22-diciembre.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/18/nintendo-direct-de-la-pelicula-de-the-legend-of-zelda-fecha-hora-donde-ver-y-lo-que-debes-saber/",
+ "sourceName": "El Financiero (18 dic 2026), con el anuncio de Nintendo"
+},
+{
  "id": "csharp-foreach-recorre-lista-sin-contar-consejo-dia-21",
  "title": "Consejo de programación #21: en C#, foreach recorre tu lista sin contar posiciones",
  "category": "Programación",
