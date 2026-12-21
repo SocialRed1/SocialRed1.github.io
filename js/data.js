@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-21-diciembre",
+ "title": "Ofertas tech del 21 de diciembre: Audífonos HyperX Cloud Flight 2 a $69.99 USD y Control 8BitDo Ultimate 2C Wireless a $23.99 USD",
+ "category": "Compras",
+ "hue": 170,
+ "icon": "cart",
+ "date": "2026-12-21T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: los Audífonos HyperX Cloud Flight 2 inalámbricos están en $69.99 USD (-46% sobre lista $129.99) y el Control 8BitDo Ultimate 2C Wireless (negro transparente) en $23.99 USD (-20% sobre lista $29.99). Precios verificados hoy, 21 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy lunes 21 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: los Audífonos HyperX Cloud Flight 2 inalámbricos, a $69.99 USD, y el Control 8BitDo Ultimate 2C Wireless (negro transparente), a $23.99 USD.",
+ "body": [
+  "El primer producto son los Audífonos HyperX Cloud Flight 2 inalámbricos: audífonos gamer inalámbricos multiplataforma con RGB, micrófono desmontable y hasta 100 horas de batería por 2.4 GHz o 150 por Bluetooth con la iluminación apagada. Su precio verificado hoy, 21 de diciembre, es de $69.99 USD en Amazon, un -46% sobre su precio de lista de $129.99 (CheckedDeals USA lo registró hoy 21 de diciembre a las 4:39 a. m. EST, en stock, vendido por Amazon.com). Enlace de afiliado: https://www.amazon.com/dp/B0FP1YT84W?tag=socialred01-20",
+  "El segundo producto es el Control 8BitDo Ultimate 2C Wireless (negro transparente): control inalámbrico para PC Windows y Android con joysticks y gatillos Hall Effect anti-drift, polling de 1000 Hz y botones traseros L4/R4 remapeables. Su precio verificado hoy, 21 de diciembre, es de $23.99 USD en Amazon, un -20% sobre su precio de lista de $29.99 (CheckedDeals USA lo registró hoy 21 de diciembre a las 12:56 a. m. EST, en stock, vendido por Amazon.com). Enlace de afiliado: https://www.amazon.com/dp/B0FX3TJ5RX?tag=socialred01-20",
+  "¿Cuál te conviene? Los HyperX Cloud Flight 2 son para quien quiere jugar sin cables y olvidarse de cargar los audífonos por días, con micrófono desmontable para cuando no lo necesitas. El 8BitDo Ultimate 2C es para quien juega en PC o Android y quiere un control con Hall Effect anti-drift sin gastar mucho.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 21 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Audífonos HyperX Cloud Flight 2 inalámbricos a $69.99 USD en Amazon, -46% sobre lista $129.99, precio verificado hoy 21 de diciembre (CheckedDeals USA 4:39 a. m. EST, en stock, vendido por Amazon.com); hasta 100 horas por 2.4 GHz o 150 por Bluetooth sin RGB y micrófono desmontable: https://www.amazon.com/dp/B0FP1YT84W?tag=socialred01-20",
+  "Control 8BitDo Ultimate 2C Wireless (negro transparente) a $23.99 USD en Amazon, -20% sobre lista $29.99, precio verificado hoy 21 de diciembre (CheckedDeals USA 12:56 a. m. EST, en stock, vendido por Amazon.com); PC Windows/Android, Hall Effect anti-drift, polling de 1000 Hz y botones L4/R4: https://www.amazon.com/dp/B0FX3TJ5RX?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 21 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-21-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: HyperX / 8BitDo",
+ "sourceUrl": "https://www.amazon.com/dp/B0FP1YT84W?tag=socialred01-20",
+ "sourceName": "Amazon"
+},
+{
  "id": "paperpop-animacion-2d-mano-navegador-sin-ia-generativa",
  "title": "PaperPop: animación 2D a mano en tu navegador, gratis y sin IA generativa",
  "category": "Apps y Herramientas",
