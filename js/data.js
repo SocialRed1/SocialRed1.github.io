@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cast-n-chill-llega-ps5-xbox-series-pescar-sin-prisa-cooperativo",
+ "title": "Cast n Chill: pescar sin prisa, en cooperativo local para 2, llega mañana 21 de diciembre a PS5 y Xbox Series X|S",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-20T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El juego de pesca relajado de Wombat Brawler llega este lunes 21 de diciembre a PS5 y Xbox Series X|S: cooperativo local para dos en el mismo sofá, un modo automático que sigue pescando solo y un perro que te acompaña si juegas en solitario.",
+ "lead": "🎣 Plan tranquilo para cerrar el domingo y empezar la semana: Cast n Chill, el juego de pescar sin prisa del estudio Wombat Brawler, llega mañana lunes 21 de diciembre a PS5 y Xbox Series X|S.",
+ "body": [
+  "La fecha quedó confirmada por los dos lados: Wombat Brawler la anunció el 15 de diciembre en el blog oficial de PlayStation para PS5, y Xbox Wire incluyó el juego el 18 de diciembre en su lista de lanzamientos del 21 al 25 de diciembre para Xbox Series X|S. No es un estreno absoluto: Cast n Chill ya se podía jugar en computadora y en consolas de Nintendo, y ahora completa su llegada a las consolas de Sony y Microsoft justo antes de Navidad.",
+  "La propuesta va a contracorriente de casi todo el catálogo: aquí no hay temporizadores ni enemigos. Sales en una barca por lagos, ríos y mar en paisajes ficticios inspirados en el interior de Canadá y Alaska, lanzas la línea y esperas a que el pez decida picar, con arte de píxeles y música tranquila. Lo que pescas se vende para mejorar tu equipo y, ahorrando, hasta puedes comprar y reparar poco a poco una cabaña de pesca, Old Moose Cabin, con su propio muelle.",
+  "Su función más distinta es el modo automático (Idle Mode): el juego lanza y recoge la línea por su cuenta mientras miras la pantalla, haces otra cosa o te echas una siesta, y recuperas el control en cuanto tocas el mando. Y si prefieres compañía, trae cooperativo local para dos personas en la misma consola: pescar codo a codo en el mismo sofá, comparar capturas o juntar lo ganado para la próxima mejora. Ojo: lo anunciado es cooperativo local, no juego en línea. Si juegas en solitario, te acompaña un perro que ladra cuando un pez grande anda cerca de la línea.",
+  "Sobre el precio en México, mejor esperar a ver la ficha de cada tienda al momento del lanzamiento, porque los anuncios oficiales no lo fijaron. Lo que sí está claro es el plan: una sesión corta o una tarde entera sin mirar el reloj, solo o con alguien al lado. ¿Lo jugarías en cooperativo de sofá o dejarías que el modo automático pesque por ti?"
+ ],
+ "facts": [
+  "Cast n Chill llega el lunes 21 de diciembre de 2026 a PS5 y Xbox Series X|S, según PlayStation Blog (15 dic) y Xbox Wire (18 dic)",
+  "Cooperativo local para 2 personas en la misma consola; no se anunció juego en línea",
+  "Modo automático (Idle Mode): el juego sigue pescando solo y recuperas el control al tocar el mando",
+  "En solitario te acompaña un perro que ladra cuando un pez grande anda cerca; ya estaba en computadora y consolas de Nintendo"
+ ],
+ "image": "assets/noticias/cast-n-chill-llega-ps5-xbox-series-pescar-sin-prisa-cooperativo.jpg",
+ "imageCredit": "Wombat Brawler",
+ "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+ "sourceName": "Xbox Wire / PlayStation Blog"
+},
+{
  "id": "just-the-links-eff-quita-resumenes-ia-google-bing",
  "title": "Just the Links: la extensión gratis de la EFF que quita los resúmenes de IA de Google y Bing y te devuelve los enlaces de siempre",
  "category": "Tech y Vida Diaria",
