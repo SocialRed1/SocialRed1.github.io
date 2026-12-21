@@ -916,6 +916,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "android-7-novedades-diciembre-compartir-tocando-telefonos-mexico",
+ "title": "Android se pone más simple: 7 novedades de diciembre para compartir fotos tocando teléfonos, crear videos sin saber editar y consultar el correo por voz en el auto",
+ "category": "Android",
+ "hue": 140,
+ "icon": "phone",
+ "date": "2026-12-20T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Google anunció el 1 de diciembre siete funciones nuevas de Android con despliegue gradual. Esto es lo que hace cada una, en qué modelos funciona y qué parte todavía no llega a México o en español.",
+ "lead": "📱 Android cierra diciembre con siete novedades pensadas para quitarte pasos: compartir una foto juntando dos teléfonos, que Google Fotos edite tu video solo y pedirle a Gemini que revise tu correo mientras manejas. Ojo: no todo llegó a todos los modelos ni a México, y aquí te decimos qué sí y qué todavía no.",
+ "body": [
+  "1) Compartir tocando teléfonos. «Tocar para compartir» ya no es solo de Pixel: abres una foto en Google Fotos, acercas tu teléfono al de la otra persona y se envía en segundos, sin buscar contactos ni abrir chats; también sirve para videos, enlaces y datos de contacto. La lista oficial incluye Pixel 6 y posteriores, Xiaomi 17 y 17 Ultra, Xiaomi 18 Pro y Pro Max, Oppo Find X10 y X10 Pro y Motorola Signature 27. Samsung llegará «más adelante», según Google. Ambos equipos deben estar desbloqueados y ser compatibles, con NFC activado; si tu modelo no está en la lista, Quick Share sigue funcionando en Android 6 o posterior.",
+  "2) Videos sin saber editar. El editor de video de Google Fotos elige tus momentos favoritos, les pone plantilla y música, y sincroniza cada corte con el ritmo. Google dice que ya está disponible en todo el mundo. Es ideal para un video rápido de la cena o el viaje, aunque si necesitas conservar un diálogo completo o una duración exacta, conviene revisar el resultado antes de compartirlo.",
+  "3) Correo por voz en Android Auto. Con Gemini en el auto puedes pedir por voz que revise tu bandeja, resuma correos largos, marque los importantes para después y hasta reprograme un evento del calendario si un correo cambió la cita, sin tocar el teléfono. Requiere Android 11 o posterior, Gemini como asistente, vehículo compatible y que Android Auto y Gemini estén disponibles en tu país e idioma. Y lo de siempre: si hay que confirmar algo con detalle, con el carro estacionado.",
+  "4) Family Hub y 5) Ask Family Link. Family Hub junta en los ajustes de Android tu grupo familiar: ubicación compartida, suscripciones, almacenamiento de Google One y accesos a YouTube, Calendario y contraseñas; su despliegue global empezó el 1 de diciembre y es gradual. En cambio Ask Family Link, el asistente que ayuda a mamás y papás a configurar controles parentales conversando, empezó solo en Estados Unidos y en inglés: Google no anunció fecha para México, así que todavía no cuentes con él aquí.",
+  "6) Señas a texto y 7) emojis 3D. Gboard puede transcribir a texto la lengua de señas estadounidense (ASL) y el deletreo con una o dos manos frente a la cámara, en determinados Motorola, Samsung y Pixel con Android 17 y Gemini Intelligence. Importante para México: el anuncio no incluye la Lengua de Señas Mexicana (LSM), que es un idioma distinto, así que no es una solución universal de accesibilidad aquí. Y cientos de emojis se rediseñaron con volumen 3D en teléfonos compatibles con Android 17; quien reciba tu mensaje puede verlos distinto según su equipo.",
+  "¿Cómo saber si ya te llegaron? Revisa actualizaciones en Configuración > Sistema y actualiza Google Fotos y Gboard en Play Store. Si una función no aparece, puede ser tu modelo, tu versión de Android o que el despliegue gradual aún no llega a tu región. ¿Cuál probarías primero: compartir tocando teléfonos o el video que se edita solo?"
+ ],
+ "facts": [
+  "Google anunció las 7 novedades el 1 de diciembre de 2026, con despliegue gradual durante diciembre",
+  "Tocar para compartir: Pixel 6+, Xiaomi 17/18 Pro, Oppo Find X10 y Motorola Signature 27; Samsung «más adelante»; ambos desbloqueados y con NFC",
+  "Editor de video de Google Fotos disponible en todo el mundo; Gemini en Android Auto requiere Android 11+ y país/idioma compatibles",
+  "Ask Family Link solo en EE. UU. en inglés por ahora; señas a texto solo ASL, sin LSM; emojis 3D en Android 17 compatible"
+ ],
+ "image": "assets/noticias/android-7-novedades-diciembre-compartir-tocando-telefonos-mexico.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://blog.google/intl/es-419/actualizaciones-de-producto/android-chrome-play/android-drop-december-2026/",
+ "sourceName": "Google / Fast Company México"
+},
+{
  "id": "apple-modo-concentracion-enfoque-iphone-consejo-dia-14",
  "title": "Consejo Apple del día 14: modo Concentración (Enfoque) en iPhone, silencia todo menos a quien tú elijas",
  "category": "Consejos Apple",
