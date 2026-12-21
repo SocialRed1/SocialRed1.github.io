@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "larry-roberts-arpanet-nacio-21-diciembre-1937",
+ "title": "Un 21 de diciembre nació Larry Roberts, el hombre que dirigió ARPANET, la red que antecedió a internet",
+ "category": "Cultura Digital e Historia Tech",
+ "hue": 210,
+ "icon": "globe",
+ "date": "2026-12-21T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Lawrence «Larry» Roberts nació el 21 de diciembre de 1937 en Westport, Connecticut; hoy cumpliría 89 años. En ARPA dirigió ARPANET, la primera red amplia de conmutación de paquetes, y después fundó Telenet, la primera red pública de datos de Norteamérica.",
+ "lead": "🌐📅 Un día como hoy, 21 de diciembre de 1937, nació Larry Roberts: sin su trabajo en ARPANET, internet no sería lo que es.",
+ "body": [
+  "Lawrence Gilman Roberts, conocido como Larry Roberts, nació el 21 de diciembre de 1937 en Westport, Connecticut, Estados Unidos, así que hoy cumpliría 89 años (falleció el 26 de diciembre de 2018, a los 81). Estudió ingeniería eléctrica en el MIT, donde obtuvo licenciatura, maestría y doctorado, y a finales de 1966 fue reclutado por la agencia ARPA para dirigir el proyecto que cambiaría la historia: ARPANET.",
+  "ARPANET fue la primera red de área amplia que implementó la conmutación de paquetes: en vez de enviar un mensaje completo por una sola línea, los datos se dividen en paquetes pequeños que viajan por rutas distintas y se reensamblan al llegar. El 29 de octubre de 1969 se envió el primer mensaje entre dos computadoras de la red, y para fin de ese año ya funcionaban los cuatro nodos originales. Esa idea sigue siendo la base de cómo viaja la información en internet hoy.",
+  "Ojo con el mito del inventor único: Roberts no creó internet él solo ni inventó la conmutación de paquetes. Esa técnica la desarrollaron Donald Davies en Reino Unido y Paul Baran en Estados Unidos; Bob Kahn fue el diseñador principal de ARPANET y la empresa BBN construyó los procesadores de mensajes de interfaz (IMP) que conectaban las computadoras. El mérito de Roberts fue dirigir el proyecto, tomar las decisiones técnicas clave —como adoptar la conmutación de paquetes— y hacerlo realidad.",
+  "Tras dejar ARPA en 1973, Roberts fundó Telenet, la primera red pública de datos por conmutación de paquetes en Norteamérica, que llevó esa tecnología fuera del mundo militar y universitario hacia las empresas. En 2012 fue incluido en el Salón de la Fama de Internet. Cada vez que mandas un mensaje y llega en pedacitos invisibles que se reordenan solos, estás usando la red que Roberts ayudó a poner en marcha. ¿Ya conocías su nombre?"
+ ],
+ "facts": [
+  "Larry Roberts nació el 21 de diciembre de 1937 en Westport, Connecticut; hoy cumpliría 89 años (murió en 2018, a los 81)",
+  "En ARPA dirigió ARPANET, la primera red de área amplia con conmutación de paquetes; el primer mensaje se envió el 29 de octubre de 1969",
+  "No fue el único inventor: Donald Davies y Paul Baran crearon la conmutación de paquetes; Bob Kahn y BBN fueron clave en ARPANET",
+  "En 1973 fundó Telenet, primera red pública de datos por conmutación de paquetes en Norteamérica"
+ ],
+ "image": "assets/noticias/larry-roberts-arpanet-nacio-21-diciembre-1937.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://en.wikipedia.org/wiki/Lawrence_Roberts_(scientist)",
+ "sourceName": "Britannica y Wikipedia, biografía de Lawrence Roberts"
+},
+{
  "id": "spacex-starship-vuelo-16-reintento-hoy-21-diciembre-doble-captura",
  "title": "SpaceX reintenta hoy el vuelo 16 de Starship: ventana de 15:00 a 16:15, hora de México, para la primera doble captura",
  "category": "Ciencia y Espacio",
