@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "paperpop-animacion-2d-mano-navegador-sin-ia-generativa",
+ "title": "PaperPop: animación 2D a mano en tu navegador, gratis y sin IA generativa",
+ "category": "Apps y Herramientas",
+ "hue": 28,
+ "icon": "app",
+ "date": "2026-12-21T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "PaperPop lanzó mundialmente el 17 de diciembre: un estudio de animación 2D cuadro por cuadro que corre en el navegador, sin instalar nada. La versión gratis no pide cuenta ni tiene límite de tiempo, según Creature Art Teacher; Pro cuesta 25 USD en pago único.",
+ "lead": "✏️🎬 Animación a mano, como antes, pero en una pestaña del navegador: así es PaperPop.",
+ "body": [
+  "Creature Art Teacher, la escuela de arte independiente fundada por el animador Aaron Blaise —codirector de Tierra de osos— junto al productor Nick Burch, lanzó mundialmente PaperPop el 17 de diciembre. Es un estudio de animación 2D tradicional que funciona en un navegador web compatible de computadora, tableta o celular: no hay nada que instalar y no es una app nativa.",
+  "La propuesta es volver al dibujo a mano: animas cuadro por cuadro, coloreas, revisas el ritmo con piel de cebolla (onion skinning) y una hoja de exposición tradicional, y hasta puedes usar la cámara para capturar pruebas a lápiz en papel o hacer stop motion. Para empezar, la biblioteca de aprendizaje incluye dos lecciones gratis para principiantes: la clásica pelota que rebota y el saco de harina.",
+  "Lo mejor: la versión gratis, según la empresa, no requiere compra, cuenta ni suscripción, no tiene límite de tiempo y permite hacer y exportar una escena completa en HD. PaperPop Pro cuesta 25 USD en pago único de lanzamiento, sin suscripción —e incluido sin costo extra para miembros de Creature Art Teacher— y desbloquea capas ilimitadas, lienzos y exportación hasta 4K, audio en la línea de tiempo, cámara plana y multiplano, y más lecciones.",
+  "Dos afirmaciones conviene atribuirlas a la empresa: Creature Art Teacher asegura que PaperPop no tiene herramientas de IA generativa de ningún tipo y que tu arte se queda en tu dispositivo, sin subirse ni sincronizarse. Si quieres probar la animación clásica sin pagar ni crear cuenta, entra a creatureartteacher.com/PaperPop y dibuja tu primer cuadro. ¿Te animas a revivir el 2D a mano?"
+ ],
+ "facts": [
+  "PaperPop lanzó mundialmente el 17 de diciembre, de Creature Art Teacher (Aaron Blaise y Nick Burch)",
+  "Corre en el navegador de compu, tableta o celular, sin instalar; es web, no app nativa",
+  "Gratis sin cuenta, sin suscripción y sin límite de tiempo, con 2 lecciones para principiantes, según la empresa",
+  "Pro: 25 USD pago único, capas ilimitadas, hasta 4K y audio; la empresa afirma que no usa IA generativa y que tu arte queda en tu dispositivo"
+ ],
+ "image": "assets/noticias/paperpop-animacion-2d-mano-navegador-sin-ia-generativa.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.animationmagazine.net/2026/12/aaron-blaise-brings-hand-drawn-animation-to-browsers-with-paperpop-app/",
+ "sourceName": "Animation Magazine, sobre el lanzamiento de Creature Art Teacher; precios y funciones verificados en el sitio oficial de PaperPop"
+},
+{
  "id": "spacex-starship-vuelo-16-despego-super-heavy-atrapado",
  "title": "¡Despegó Starship y atraparon el propulsor! Falta la nave para la doble captura histórica",
  "category": "Ciencia y Espacio",
