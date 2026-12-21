@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-modo-concentracion-enfoque-iphone-consejo-dia-14",
+ "title": "Consejo Apple del día 14: modo Concentración (Enfoque) en iPhone, silencia todo menos a quien tú elijas",
+ "category": "Consejos Apple",
+ "hue": 265,
+ "icon": "moon",
+ "date": "2026-12-20T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Configura un modo Concentración en tu iPhone para descansar el domingo: se activa solo por horario, silencia notificaciones y deja pasar únicamente a las personas y apps que tú elijas.",
+ "lead": "🌙 Consejo Apple del día 14: tu iPhone puede callar casi todo sin dejarte incomunicado. Con el modo Concentración —en México aparece como Enfoque— decides quién sí puede interrumpirte y a qué hora empieza el silencio.",
+ "body": [
+  "No es lo mismo que apagar el teléfono ni que el silencio total. Apple lo explica así: un modo de concentración puede silenciar temporalmente todas las notificaciones o permitir solo algunas concretas, y además avisa a otras personas y apps que no estás disponible. La gracia está en la lista de excepciones: tu familia pasa, el grupo de trabajo espera.",
+  "Así se configura, según la guía oficial de Apple para iPhone: abre Configuración (Ajustes), toca Enfoque (Concentración) y elige un modo, por ejemplo Personal, Trabajo o No molestar; también puedes crear uno propio. Dentro, toca Personas para elegir de quiénes sí quieres recibir notificaciones durante ese modo, y toca Apps para hacer lo mismo con las aplicaciones. Todo lo que no esté en esas listas queda en silencio mientras el modo esté activo.",
+  "El truco para no acordarte cada vez es el horario: dentro del modo, toca Agregar horario (Añadir horario) y elige una hora —por ejemplo, domingo de 9:00 p. m. a 7:00 a. m.—, una ubicación o incluso una app que lo active al abrirla. Así el descanso empieza solo, sin que tengas que tocar nada cada noche.",
+  "Un detalle honesto: las notificaciones silenciadas no se pierden, quedan esperando para cuando revises el teléfono; lo que cambia es que dejan de interrumpirte en el momento. Y si esperas algo urgente de alguien, basta con agregarlo a Personas antes de que empiece el horario. ¿Ya usas Enfoque o tu iPhone todavía suena por todo?"
+ ],
+ "facts": [
+  "Configuración > Enfoque (Concentración) > elige un modo como Personal, Trabajo o No molestar, o crea uno propio",
+  "En Personas y Apps eliges quiénes y qué apps sí pueden notificarte; el resto queda en silencio",
+  "Agregar horario activa el modo solo a una hora, en una ubicación o al usar una app determinada",
+  "Verificado con la guía oficial de Apple Support para iPhone; en México la función se llama Enfoque"
+ ],
+ "image": "assets/noticias/apple-modo-concentracion-enfoque-iphone-consejo-dia-14.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-us/guide/iphone/iphd6288a67f/27/ios/27",
+ "sourceName": "Apple Support"
+},
+{
  "id": "cast-n-chill-llega-ps5-xbox-series-pescar-sin-prisa-cooperativo",
  "title": "Cast n Chill: pescar sin prisa, en cooperativo local para 2, llega mañana 21 de diciembre a PS5 y Xbox Series X|S",
  "category": "Videojuegos",
