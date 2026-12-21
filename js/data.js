@@ -916,6 +916,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "just-the-links-eff-quita-resumenes-ia-google-bing",
+ "title": "Just the Links: la extensión gratis de la EFF que quita los resúmenes de IA de Google y Bing y te devuelve los enlaces de siempre",
+ "category": "Tech y Vida Diaria",
+ "hue": 210,
+ "icon": "globe",
+ "date": "2026-12-20T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La EFF lanzó Just the Links, una extensión gratuita y de código abierto que bloquea los resúmenes de IA (AI Overviews) en Google y Bing sin cambiar el resto de tus resultados. Funciona en Chrome, Firefox y Safari en macOS e iOS, con un interruptor para volver a mostrarlos cuando quieras.",
+ "lead": "🔗 ¿Extrañas buscar y ver solo enlaces? Just the Links, la nueva extensión gratuita de la Electronic Frontier Foundation (EFF), quita los resúmenes de IA que Google y Bing ponen arriba de los resultados y te devuelve la lista de siempre.",
+ "body": [
+  "La EFF presentó Just the Links en diciembre de 2026 —la prensa tech lo fechó el 14 de diciembre— como una forma simple de recuperar el control de tus búsquedas. No es un buscador nuevo ni te obliga a cambiar de servicio: es una extensión que, al buscar, modifica la dirección de Google o Bing para que la página de resultados llegue sin el resumen de IA (el AI Overview), sin alterar el resto de la experiencia. Así conservas funciones útiles como las vistas previas de imágenes o mapas, que otros trucos sí eliminan.",
+  "Es gratuita y de código abierto, y según la EFF funciona en los navegadores principales: Chrome, Firefox y Safari tanto en macOS como en iOS. Una vez instalada, buscar sin resúmenes de IA queda como tu opción por defecto, y puedes encenderlos o apagarlos cuando quieras desde el interruptor «Block AI Search Summaries» en el menú de la extensión; la página se recarga sola para mostrar u ocultar el resumen.",
+  "En privacidad, la EFF afirma que Just the Links no recopila ni comparte información sobre ti ni sobre tus búsquedas, y que todo el bloqueo ocurre en tu dispositivo. El navegador sí te pedirá permiso para acceder a google.com y bing.com, porque la extensión necesita modificar esas direcciones de búsqueda; la EFF dice que no recoge datos de esos sitios.",
+  "Ojo con lo que NO hace: solo oculta el resumen de IA que aparece arriba de la lista tradicional de enlaces. Los resultados en sí pueden seguir siendo contenido generado por IA y pueden aparecer otros usos de IA en otras partes de la página, así que no es un filtro total contra la IA ni un bloqueador de anuncios. En Safari, además, después de instalarla desde la App Store hay que activarla en los ajustes de extensiones y darle permiso para Google y Bing. Y si buscas en una ventana privada o un perfil nuevo sin iniciar sesión en Google, al principio podrían aparecer CAPTCHAs y resultados limitados, según advierte la propia EFF.",
+  "¿Para quién es? Para quien prefiere ir directo a las fuentes, comparar varios sitios y no quedarse con una sola respuesta automática que a veces trae errores sutiles o enlaces maliciosos, como advierte la EFF. La idea de fondo es sencilla: que seas tú quien decida si quiere ver resúmenes de IA, y no que te los impongan. ¿La probarías o ya te acostumbraste al resumen de arriba?"
+ ],
+ "facts": [
+  "Just the Links es una extensión gratuita y de código abierto de la EFF que bloquea los resúmenes de IA (AI Overviews) en Google y Bing",
+  "Funciona en Chrome, Firefox y Safari en macOS e iOS, con interruptor para volver a mostrar los resúmenes",
+  "Según la EFF, no recopila ni comparte información sobre ti ni sobre tus búsquedas",
+  "Solo quita el resumen de arriba: otro contenido de IA puede seguir apareciendo en los resultados"
+ ],
+ "image": "assets/noticias/just-the-links-eff-quita-resumenes-ia-google-bing.jpg",
+ "imageCredit": "Electronic Frontier Foundation (EFF)",
+ "sourceUrl": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+ "sourceName": "Electronic Frontier Foundation (EFF)"
+},
+{
  "id": "fortnite-padre-familia-ya-en-tienda-precios-peter-quagmire-20-diciembre",
  "title": "Padre de familia ya está en la tienda de Fortnite: Peter clásico, Quagmire, Stewie y Brian con precios en paVos",
  "category": "Videojuegos",
