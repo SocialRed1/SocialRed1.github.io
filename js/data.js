@@ -916,6 +916,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-padre-familia-ya-en-tienda-precios-peter-quagmire-20-diciembre",
+ "title": "Padre de familia ya está en la tienda de Fortnite: Peter clásico, Quagmire, Stewie y Brian con precios en paVos",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2026-12-20T18:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ya entró a la tienda en la rotación de las 18:00 hora del centro de México: Peter Griffin clásico y Glenn Quagmire cuestan 1,500 paVos cada uno, Stewie y Brian como Sidekicks también 1,500 cada uno, y el lote completo de 10 objetos cuesta 3,800 paVos en lugar de 7,900.",
+ "lead": "🚨🎄 ¡Ya están dentro! Padre de familia entró esta tarde a la tienda de Fortnite y por fin hay precios oficiales en paVos.",
+ "body": [
+  "Lo anunciado por Epic Games en su anuncio oficial de Winterfest 2026 ya se cumplió: Padre de familia (Family Guy) entró a la tienda de objetos de Fortnite en la rotación de este domingo 20 de diciembre a las 18:00 hora del centro de México (00:00 UTC del 21 de diciembre). En la mañana todavía no había precios publicados por Epic; ahora los datos en vivo de la tienda ya muestran la colección completa a la venta.",
+  "Los precios son estos: Peter Griffin clásico, el traje jugable con su estilo extra Santa Peter, cuesta 1,500 paVos, y Glenn Quagmire, también traje jugable, cuesta otros 1,500 paVos. Stewie Griffin y Brian Griffin llegan como Sidekicks, los compañeros que te siguen en la partida —Brian con su suéter navideño—, y cuestan 1,500 paVos cada uno. Ojo: Stewie y Brian no son skins para jugar como ellos, son acompañantes.",
+  "La colección trae además objetos sueltos: el gesto Hurt Knee, el clásico meme de Peter agarrándose la rodilla, por 300 paVos; el gesto Giggity-Giggity-Goo! de Quagmire por 300; las mochilas Chip Griffin y Principessa Plushie por 400 cada una; el pico The Ostrich por 800; y el pico Quagmire's Fuzzy Dice por 500. El lote completo de Padre de familia junta 10 objetos por 3,800 paVos en lugar de 7,900, un ahorro de 4,100 paVos según los datos de la tienda.",
+  "Recuerda que no son regalos gratis: los 14 regalos de la cabaña de Crackshot de Winterfest 2026, que va del 17 de diciembre al 8 de enero, son otra cosa —al abrir 4 desbloqueas a Snaffle y al abrir 8, a Tanker, según Epic—. Peter, Quagmire, Stewie y Brian se pagan con paVos en la tienda, y Epic no ha anunciado fecha de salida de la colección. ¿Te llevas el lote completo por 3,800 o solo a Peter clásico con su estilo Santa?"
+ ],
+ "facts": [
+  "Padre de familia ya entró a la tienda de Fortnite hoy 20 de diciembre a las 18:00 hora del centro de México",
+  "Peter Griffin clásico (con estilo Santa) y Glenn Quagmire: 1,500 paVos cada uno",
+  "Stewie y Brian Griffin como Sidekicks (compañeros): 1,500 paVos cada uno; Brian trae suéter navideño",
+  "Lote completo de 10 objetos: 3,800 paVos en lugar de 7,900; gesto Hurt Knee de Peter por 300 paVos"
+ ],
+ "image": "assets/noticias/fortnite-padre-familia-ya-en-tienda-precios-peter-quagmire-20-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://9ntyapi.com/news/fortnite-item-shop-today-21st-december-2026-62-new-or-returning-offers-12-never",
+ "sourceName": "Datos en vivo de la tienda de Fortnite (9NTY) y anuncio oficial de Winterfest 2026 de Epic Games"
+},
+{
  "id": "claude-conjectures-anthropic-100-millones-comprobar-biologia",
  "title": "Claude propone cientos de conjeturas de biología y Anthropic ofrece hasta 100 millones de dólares para comprobarlas",
  "category": "Inteligencia Artificial",
