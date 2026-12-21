@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "estafa-whatsapp-hotel-reserva-datos-reales",
+ "title": "Te escriben por WhatsApp con tu nombre, tu hotel y tus fechas exactas… y aun así es estafa",
+ "category": "Ciberseguridad",
+ "hue": 275,
+ "icon": "shield",
+ "date": "2026-12-21T10:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "ESET documentó una estafa por WhatsApp que suplanta al hotel con datos reales de la reserva y amenaza con cancelar en 24 horas para llevarte a una página falsa de Booking que pide tu tarjeta. Booking nunca pide datos de tarjeta por WhatsApp ni por enlaces externos.",
+ "lead": "🏨⚠️ El mensaje trae tu nombre, tu hotel y tus fechas exactas. Suena legítimo… y es justo así como te atrapan.",
+ "body": [
+  "Una estafa documentada por ESET el 10 de diciembre, y alertada también por el INCIBE el 18 de diciembre, está llegando por WhatsApp a viajeros con reserva de hotel. El mensaje suplanta al hotel e incluye datos reales: nombre del huésped, teléfono, hotel y fechas exactas de la estancia. Con esa información en mano, cualquiera pensaría que el mensaje es verdadero.",
+  "El gancho es la urgencia: el mensaje amenaza con cancelar automáticamente la reserva en 24 horas si falta información o si no se confirma el pago. El enlace incluido lleva a una copia falsa de la página de pago de Booking, donde piden los datos completos de la tarjeta como una supuesta retención temporal que, prometen, se devuelve en minutos. Ese dinero, por supuesto, va directo a los estafadores.",
+  "¿De dónde salieron los datos reales? Según el análisis de ESET, la cuenta del hotel en Booking fue comprometida; el propio hotel admitió un incidente y otros huéspedes recibieron mensajes parecidos por SMS y correo. ESET no identificó públicamente el hotel, el país ni el número de víctimas, y no hay evidencia de que este caso específico pertenezca a una banda en concreto, así que conviene no dar por hecho ningún culpable.",
+  "La defensa es simple y funciona siempre: Booking nunca pide datos de tarjeta por WhatsApp ni a través de enlaces externos. Si te llega un mensaje así, no uses su enlace: abre tú mismo la app o el sitio oficial de Booking, entra a tu reserva y verifica ahí si realmente falta algo. Y si ya metiste tu tarjeta en una página sospechosa, llama de inmediato a tu banco para bloquearla."
+ ],
+ "facts": [
+  "El WhatsApp trae nombre, hotel y fechas reales: según ESET, salieron de la cuenta comprometida del hotel",
+  "Amenaza con cancelar la reserva en 24 horas y enlaza a una página falsa de Booking que pide la tarjeta",
+  "Booking nunca pide datos de tarjeta por WhatsApp ni por enlaces externos",
+  "Verifica siempre dentro de la app o el sitio oficial, nunca desde el enlace del mensaje"
+ ],
+ "image": "assets/noticias/estafa-whatsapp-hotel-reserva-datos-reales.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://arepatecnologica.com/estafa-booking-whatsapp-datos-reales-eset/",
+ "sourceName": "Arepa Tecnológica y El Mundo CR, sobre el análisis de ESET y la alerta del INCIBE"
+},
+{
  "id": "openai-voyager-gpt-ada-modelo-interno-solo-invitados",
  "title": "OpenAI abre Voyager y estrena GPT-Ada, su modelo interno más potente, solo para un puñado de empresas invitadas",
  "category": "Inteligencia Artificial",
