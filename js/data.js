@@ -945,6 +945,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "eeuu-aprueba-bloqueo-chips-ia-nvidia-blackwell-china-331-0",
+ "title": "EE. UU. aprueba 331-0 bloquear los chips de IA más potentes de NVIDIA a China y las acciones se desploman",
+ "category": "Inteligencia Artificial",
+ "hue": 150,
+ "icon": "chip",
+ "date": "2026-12-22T12:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El Congreso de Estados Unidos aprobó sin un solo voto en contra el paquete de controles de exportación más duro hasta ahora: prohibiría vender a China los chips Blackwell de NVIDIA, obligaría a rastrear la ubicación de los chips avanzados exportados y endurecería las ventas de equipos para fabricarlos. Hoy martes, NVIDIA caía 4% y el índice de semiconductores 6.2%, según Reuters. Falta la firma de Trump: aún no es ley.",
+ "lead": "🚨🧠 ¡Votación unánime y golpe a la IA! Washington quiere cerrar la puerta a los chips más potentes… y Wall Street ya reaccionó.",
+ "body": [
+  "El Congreso de Estados Unidos aprobó el paquete de controles de exportación de chips de inteligencia artificial más duro hasta la fecha. La Cámara de Representantes lo avaló el lunes 21 de diciembre por 331 votos a 0, un día después de que el Senado lo aprobara también por unanimidad, según reportaron AP, Reuters y WIRED. El texto, conocido como Export Controls Modernization Act, ya va camino al escritorio del presidente Donald Trump. Ojo: todavía NO es ley, porque falta su firma y la Casa Blanca aún no ha dicho si la promulgará.",
+  "¿Qué cambiaría si se firma? Lo más fuerte: se prohibiría vender a China los chips Blackwell de NVIDIA, los más avanzados de la compañía, y el gobierno tendría que avisar al Congreso cada vez que autorice vender ciertos chips a ese país, de acuerdo con AP y WIRED. Además, los chips avanzados que se exporten tendrían que llevar tecnología de verificación de ubicación u otro mecanismo para evitar que se desvíen a destinos prohibidos, y Estados Unidos presionaría a sus aliados para restringir también la venta a China de los equipos con los que se fabrican los semiconductores.",
+  "El paquete también sube el castigo por saltarse las reglas: WIRED reporta que la multa civil máxima base se cuadruplicaría, de 300,000 a 1.2 millones de dólares por infracción, y el plazo para perseguir violaciones se duplicaría a 10 años. La medida llega tras semanas de audiencias e investigación en el Congreso sobre cómo chips avanzados de NVIDIA habrían terminado en China pese a las restricciones ya vigentes, según AP. China, por su parte, acusó al Congreso de extralimitarse y advirtió el lunes que podría responder si la ley se aprueba, de acuerdo con WIRED.",
+  "El mercado no esperó a la firma: este martes 22 de diciembre las acciones de semiconductores se desplomaron. A las 16:00 GMT, NVIDIA perdía 4%, AMD 8% y Broadcom 5.2%, mientras el índice general de chips (SOX) caía 6.2%, en camino a su mayor descenso diario desde el 4 de diciembre, según Reuters; el Nasdaq bajaba 1.37%. Si Trump firma, la guerra tecnológica por la IA entra en una fase nueva, con chips rastreados y ventas bloqueadas por ley. ¿Crees que esto frene a China o acelere que fabrique los suyos?"
+ ],
+ "facts": [
+  "La Cámara aprobó el paquete 331-0 el lunes 21 de diciembre, tras el aval unánime del Senado; falta la firma de Trump, aún no es ley",
+  "Prohibiría vender a China los chips Blackwell de NVIDIA y obligaría a avisar al Congreso de ciertas ventas autorizadas",
+  "Los chips avanzados exportados llevarían verificación de ubicación y los aliados deberían restringir equipos de fabricación a China",
+  "Hoy martes NVIDIA caía 4%, AMD 8% y el índice de chips 6.2%, su peor día desde el 4 de diciembre, según Reuters"
+ ],
+ "image": "assets/noticias/eeuu-aprueba-bloqueo-chips-ia-nvidia-blackwell-china-331-0.jpg",
+ "imageCredit": "Ilustración generada por Social Red",
+ "sourceUrl": "https://www.reuters.com/es/economia/I5WU6W5M3BM6HFIEYXNLH72VNA-2026-12-22/",
+ "sourceName": "Reuters, AP y WIRED"
+},
+{
  "id": "claude-opus-5-6-sonnet-5-6-anthropic-21-diciembre",
  "title": "Claude Opus 5.6 y Sonnet 5.6 ya están aquí, al mismo precio que la generación anterior",
  "category": "Inteligencia Artificial",
