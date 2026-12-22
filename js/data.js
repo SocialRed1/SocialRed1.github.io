@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "microsoft-adelanta-cifrado-postcuantico-finales-2027-ia",
+ "title": "Microsoft adelanta a finales de 2027 su cifrado postcuántico por el avance de la IA",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2026-12-21T20:05:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Microsoft adelantó dos años su plan: sus productos y servicios críticos pasarán a criptografía híbrida postcuántica a finales de 2027, en vez de 2029, porque la IA acelera la investigación sobre las matemáticas del cifrado actual. No se anunció que ningún algoritmo actual haya sido roto.",
+ "lead": "🔐 Microsoft pisó el acelerador de su seguridad. Y el motivo tiene nombre: inteligencia artificial.",
+ "body": [
+  "Microsoft anunció el 18 de diciembre que adelantará dos años su plan de seguridad: sus productos y servicios críticos pasarán a criptografía híbrida postcuántica a finales de 2027, en lugar de la meta anterior de 2029. La criptografía híbrida combina un algoritmo clásico con uno postcuántico, de modo que si uno de los dos se debilita, el otro sigue protegiendo los datos.",
+  "¿Por qué la prisa? Según Microsoft, hallazgos recientes de laboratorios de IA de frontera muestran que la inteligencia artificial está acelerando la investigación sobre las matemáticas en las que se basa el cifrado actual, y eso podría revelar debilidades antes de lo previsto. La empresa anima a las organizaciones a empezar a planear desde ya: saber dónde usan criptografía, modernizar sus sistemas y prepararse para los nuevos estándares.",
+  "Ojo con los límites del anuncio, porque son importantes: no se anunció que ningún algoritmo actual haya sido roto públicamente, y el cambio cubre los productos y servicios críticos de Microsoft, no todo su catálogo ni automáticamente los sistemas de sus clientes. Es un movimiento preventivo, no una respuesta a una brecha confirmada.",
+  "Microsoft prometió una hoja de ruta detallada a finales de enero de 2027. Para el resto de empresas, el mensaje es claro: la migración al cifrado postcuántico dejó de ser un tema de la próxima década y se convirtió en tarea de los próximos dos años."
+ ],
+ "facts": [
+  "Productos y servicios críticos de Microsoft: criptografía híbrida postcuántica a finales de 2027, antes la meta era 2029",
+  "Motivo: la IA acelera la investigación sobre las matemáticas del cifrado actual",
+  "No se anunció que ningún algoritmo actual haya sido roto públicamente",
+  "Hoja de ruta detallada a finales de enero de 2027; no cubre todo el catálogo ni a clientes automáticamente"
+ ],
+ "image": "assets/noticias/microsoft-adelanta-cifrado-postcuantico-finales-2027-ia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/",
+ "sourceName": "Microsoft News (anuncio oficial)"
+},
+{
  "id": "spotify-local-files-audio-propio-todos-dispositivos",
  "title": "Spotify ya deja que tu propio audio te siga entre celular, compu y tele",
  "category": "Apps y Herramientas",
