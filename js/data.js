@@ -945,6 +945,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-22-diciembre",
+ "title": "Ofertas tech del 22 de diciembre: Batería Anker Zolo 20,000 mAh 45W a $37.99 USD y Amazon Echo Pop a $39.99 USD",
+ "category": "Compras",
+ "hue": 200,
+ "icon": "cart",
+ "date": "2026-12-22T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: la Batería Anker Zolo 20,000 mAh 45W (azul) está en $37.99 USD y el Amazon Echo Pop (lavanda) en $39.99 USD. Precios verificados hoy, 22 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy martes 22 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: la Batería Anker Zolo 20,000 mAh 45W (azul), a $37.99 USD, y el Amazon Echo Pop (lavanda), a $39.99 USD.",
+ "body": [
+  "El primer producto es la Batería Anker Zolo 20,000 mAh 45W (azul): una batería portátil de 20,000 mAh con carga rápida de 45W, dos cables USB-C integrados y puertos para cargar hasta 4 dispositivos a la vez. Su precio verificado hoy, 22 de diciembre, es de $37.99 USD en Amazon.com (EE. UU.), en stock según pricehistory.app. Enlace de afiliado: https://www.amazon.com/dp/B0DT12DNVF?tag=socialred01-20",
+  "El segundo producto es el Amazon Echo Pop (lavanda): una bocina inteligente compacta con Alexa para música, temporizadores y controlar luces y enchufes compatibles con la voz. Su precio verificado hoy, 22 de diciembre, es de $39.99 USD en Amazon.com (EE. UU.), en stock según pricehistory.app. Enlace de afiliado: https://www.amazon.com/dp/B09ZXJDSL5?tag=socialred01-20",
+  "¿Cuál te conviene? La Anker Zolo es para quien vive sin enchufe cerca: 20,000 mAh, cables integrados para no cargar con extras y carga rápida de 45W para el celular y más. El Echo Pop es para quien quiere Alexa en un cuarto sin gastar mucho: música, alarmas y control de la casa inteligente en un tamaño compacto.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 22 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Batería Anker Zolo 20,000 mAh 45W (azul) a $37.99 USD en Amazon, precio verificado hoy 22 de diciembre (pricehistory.app, Amazon.com EE. UU., en stock); dos cables USB-C integrados, carga rápida 45W y hasta 4 dispositivos a la vez: https://www.amazon.com/dp/B0DT12DNVF?tag=socialred01-20",
+  "Amazon Echo Pop (lavanda) a $39.99 USD en Amazon, precio verificado hoy 22 de diciembre (pricehistory.app, Amazon.com EE. UU., en stock); bocina inteligente compacta con Alexa: https://www.amazon.com/dp/B09ZXJDSL5?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 22 de diciembre, y pueden cambiar; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-22-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Anker / Amazon",
+ "sourceUrl": "https://www.amazon.com/dp/B0DT12DNVF?tag=socialred01-20",
+ "sourceName": "Amazon (precios verificados hoy en pricehistory.app, Amazon.com EE. UU.)"
+},
+{
  "id": "whatsapp-scam-alert-alerta-estafa-desconocidos-sin-fecha-mexico",
  "title": "WhatsApp te avisará si un desconocido te quiere estafar… pero aún no en México",
  "category": "Apps y Herramientas",
