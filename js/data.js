@@ -945,6 +945,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "srinivasa-ramanujan-nacio-22-diciembre-1887",
+ "title": "Un día como hoy nació Srinivasa Ramanujan, el autodidacta que asombró a Cambridge",
+ "category": "Cultura Digital e Historia Tech",
+ "hue": 45,
+ "icon": "book",
+ "date": "2026-12-22T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Srinivasa Ramanujan nació el 22 de diciembre de 1887 en Erode, India. Aprendió matemáticas en gran parte por su cuenta, en 1913 escribió a G. H. Hardy y en 1914 llegó a Cambridge. Murió en 1920, a los 32 años, dejando miles de resultados que aún se estudian.",
+ "lead": "🧮✨ Nació un 22 de diciembre, aprendió casi solo… y una carta suya cambió la historia de las matemáticas.",
+ "body": [
+  "Un día como hoy, el 22 de diciembre de 1887, nació en Erode, India, Srinivasa Ramanujan, uno de los matemáticos más extraordinarios de la historia. Su formación fue muy distinta a la de los grandes nombres de su época: estudió matemáticas en gran parte por su cuenta, con libros, y desarrolló sus propios métodos para llegar a resultados que otros ni siquiera habían imaginado.",
+  "El giro llegó en 1913, cuando Ramanujan comenzó a cartearse con G. H. Hardy, un reconocido matemático de la Universidad de Cambridge. Al principio Hardy desconfió de aquellos métodos poco ortodoxos y sin demostraciones formales, pero al revisar los teoremas reconoció la profundidad del trabajo y consiguió apoyo para llevarlo a Inglaterra. En 1914 Ramanujan se trasladó a Cambridge, al Trinity College, donde trabajó junto a Hardy.",
+  "Su obra abarca las series infinitas, la teoría de números y las propiedades de la función de partición, entre muchos otros temas. Dejó miles de resultados —muchos anotados en sus cuadernos sin demostración completa— que los matemáticos siguieron estudiando y demostrando durante décadas, y que todavía hoy inspiran investigaciones nuevas.",
+  "La historia también es breve y triste: tras una dura batalla contra la enfermedad, Ramanujan regresó a India y murió el 26 de abril de 1920, a los 32 años, según Britannica. En apenas unos años de trabajo dejó una herencia que sigue viva más de un siglo después de su nacimiento.",
+  "¿Conocías la historia del genio autodidacta que conquistó Cambridge con una carta?"
+ ],
+ "facts": [
+  "Srinivasa Ramanujan nació el 22 de diciembre de 1887 en Erode, India",
+  "Aprendió matemáticas en gran parte por su cuenta, con libros; no fue un camino universitario tradicional",
+  "En 1913 escribió a G. H. Hardy y en 1914 llegó al Trinity College de Cambridge",
+  "Sus aportes abarcan series infinitas, teoría de números y la función de partición; dejó miles de resultados que aún se estudian",
+  "Murió el 26 de abril de 1920, a los 32 años"
+ ],
+ "image": "assets/noticias/srinivasa-ramanujan-nacio-22-diciembre-1887.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.britannica.com/biography/Srinivasa-Ramanujan",
+ "sourceName": "Encyclopaedia Britannica"
+},
+{
  "id": "eeuu-aprueba-bloqueo-chips-ia-nvidia-blackwell-china-331-0",
  "title": "EE. UU. aprueba 331-0 bloquear los chips de IA más potentes de NVIDIA a China y las acciones se desploman",
  "category": "Inteligencia Artificial",
