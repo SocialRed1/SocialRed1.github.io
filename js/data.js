@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-zip-recorre-dos-listas-a-la-par-consejo-dia-22",
+ "title": "Consejo de programación #22: en Python, zip() recorre dos listas a la par",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-22T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo segundo consejo diario de programación: en Python, for nombre, nota in zip(nombres, notas) empareja los elementos de dos listas posición a posición, sin índices ni contadores.",
+ "lead": "💡 ¡Consejo de programación #22! En Python, para recorrer dos listas a la par no necesitas índices: zip() empareja cada elemento con su pareja.",
+ "body": [
+  "Imagina que tienes los nombres en una lista y sus notas en otra: nombres = [\"Ana\", \"Luis\", \"Marta\"] y notas = [9, 8, 10]. La forma clásica de recorrerlas juntas es un for con range(len(nombres)) y luego nombres[i] y notas[i] en cada vuelta. Funciona, pero el índice i es ruido: solo está ahí para emparejar, y es fácil equivocarse con él.",
+  "Python tiene una función hecha justo para esto: zip(). Se escribe for nombre, nota in zip(nombres, notas): print(nombre, nota) y la salida es Ana 9, Luis 8 y Marta 10, cada pareja en su línea. Como explica la documentación oficial de Python, zip() itera sobre varios iterables en paralelo, generando tuplas con un elemento de cada uno; al desempaquetarlas en nombre y nota, cada vuelta te da directamente la pareja que necesitas.",
+  "No solo sirve para dos listas: puedes pasarle tres o más iterables, por ejemplo zip(nombres, notas, grupos), y también funciona con tuplas o cadenas. Eso sí, ojo con un detalle importante: zip() se detiene cuando se acaba el iterable más corto. Si nombres tiene 3 elementos y notas solo 2, la tercera pareja simplemente no aparece, sin error. Si quieres que Python te avise cuando las longitudes no coinciden, desde Python 3.10 puedes usar zip(nombres, notas, strict=True), que lanza un error en ese caso.",
+  "Regla rápida: si dos o más listas van de la mano, posición a posición, zip() es la forma limpia de recorrerlas. Deja range(len(...)) solo para cuando de verdad necesites el número de posición.",
+  "¿Tú todavía emparejas listas con índices, o ya usas zip()?"
+ ],
+ "facts": [
+  "Código del ejemplo: for nombre, nota in zip(nombres, notas): print(nombre, nota) → Ana 9 / Luis 8 / Marta 10",
+  "zip() itera sobre varios iterables en paralelo, generando tuplas con un elemento de cada uno (docs.python.org)",
+  "Se detiene cuando se acaba el iterable más corto; con strict=True (Python 3.10+) avisa si las longitudes no coinciden",
+  "Acepta dos o más iterables: listas, tuplas o cadenas"
+ ],
+ "image": "assets/noticias/python-zip-recorre-dos-listas-a-la-par-consejo-dia-22.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://docs.python.org/es/3.11/library/functions.html",
+ "sourceName": "Documentación oficial de Python (funciones incorporadas: zip)"
+},
+{
  "id": "ios-27-3-1-parche-urgente-seguridad-iphone-21-diciembre",
  "title": "Actualiza tu iPhone ya: iOS 27.3.1 corrige una falla que pudo usarse en ataques dirigidos",
  "category": "Ciberseguridad",
