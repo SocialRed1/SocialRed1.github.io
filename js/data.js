@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-kim-kardashian-skin-navidena-hoy-tienda-winterfest",
+ "title": "Kim Kardashian vuelve a Fortnite hoy con skin navideña: ya llegó a la tienda de Winterfest",
+ "category": "Videojuegos",
+ "hue": 320,
+ "icon": "game",
+ "date": "2026-12-21T18:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games presentó por sorpresa un especial navideño de Kim Kardashian en Fortnite y su nuevo atuendo de Winterfest llega hoy lunes 21 de diciembre a la tienda de objetos, desde las 18:00 hora del centro de México. No es gratis: se compra con paVos, a diferencia de los regalos de la cabaña.",
+ "lead": "🎄👑 ¡Kim volvió a la isla, pero en pijama navideña! Su skin de Winterfest ya está en la tienda.",
+ "body": [
+  "Fortnite suma otra colaboración grande a su Winterfest 2026: Kim Kardashian regresa hoy lunes 21 de diciembre con un atuendo navideño nuevo. Epic Games lo presentó con un tráiler promocional narrado por la propia Kardashian, en el que su personaje prepara regalos de Navidad, según reportó Milenio. El anuncio oficial en las cuentas de Fortnite lo resumió así: «A holiday special. Starring Kim Kardashian. Tonight in Fortnite».",
+  "El conjunto llega a la tienda de objetos con la actualización diaria de hoy, que en México ocurre a las 18:00 hora del centro, de acuerdo con el horario publicado por Milenio y la prensa especializada. Ojo con esto: no forma parte de los regalos gratis de la cabaña de Crackshot. Es un cosmético de pago con paVos, así que no lo confundas con Snaffle y Tanker, los trajes gratuitos de Winterfest.",
+  "En el tráiler se ven varias versiones del atuendo: pijamas navideñas de pantalón largo y de shorts, con distintos motivos y combinaciones de colores, además de opciones de personalización. Según los adelantos publicados, el paquete incluiría el atuendo, un accesorio para la espalda, un pico y un gesto especial; los nombres reportados por mineros de datos son Holiday Kim K, Snowflake, Kim's Cozy Tote y Selfie Control, pero esa lista exacta viene de filtraciones y Epic no la había confirmado nombre por nombre antes de que abriera la tienda, así que verifica el contenido final dentro del juego.",
+  "Tampoco había precio oficial confirmado al momento del anuncio: Milenio señaló que Epic no había publicado el costo del paquete ni de cada artículo, por lo que el precio válido es el que veas hoy en tu tienda. No es la primera vez de Kardashian en el juego: ya tenía atuendos de la Serie de Ídolos desde diciembre de 2025. Winterfest 2026 sigue activo hasta el 8 de enero de 2027, con 14 regalos en la cabaña, así que todavía estás a tiempo de completar los gratuitos aunque no compres esta skin."
+ ],
+ "facts": [
+  "Kim Kardashian regresa hoy 21 de diciembre a Fortnite con una skin navideña de Winterfest, presentada por Epic con tráiler narrado por ella",
+  "Llega a la tienda de objetos desde las 18:00 hora del centro de México y es de pago con paVos, no es un regalo gratis de la cabaña",
+  "Se vieron pijamas navideñas con varias opciones de personalización; el paquete reportado incluye atuendo, mochila, pico y gesto (nombres filtrados, por confirmar en tienda)",
+  "Epic no había confirmado el precio antes del lanzamiento; Winterfest sigue hasta el 8 de enero de 2027 con 14 regalos gratis"
+ ],
+ "image": "assets/noticias/fortnite-kim-kardashian-skin-navidena-hoy-tienda-winterfest.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.milenio.com/videojuegos/kim-kardashian-regresa-con-nuevos-aspectos-en-fortnite",
+ "sourceName": "Milenio, sobre el tráiler oficial de Epic Games"
+},
+{
  "id": "honor-x9e-pro-11000-mah-808-mm-vietnam",
  "title": "Honor X9e Pro: 11,000 mAh en un teléfono de solo 8.08 mm",
  "category": "Celulares",
