@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "primer-trailer-pelicula-zelda-live-action-22-diciembre",
+ "title": "¡Ya está aquí el primer tráiler de la película de Zelda! Link, la princesa y Ganondorf en acción real",
+ "category": "Videojuegos",
+ "hue": 140,
+ "icon": "gamepad",
+ "date": "2026-12-22T09:05:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nintendo estrenó hoy en un Direct especial el primer tráiler de la película live-action de The Legend of Zelda: Hyrule en acción real con el castillo, el Gran Árbol Deku, goron, zora, Zelda con arco y Link con espada y escudo. Miyamoto confirmó que está en la fase final de montaje. Estreno: 30 de abril de 2027.",
+ "lead": "🎬⚔️ ¡Por fin! Hyrule cobró vida: Nintendo mostró el primer tráiler de la película de Zelda.",
+ "body": [
+  "Se acabó la espera: este martes 22 de diciembre, en un Nintendo Direct especial dedicado solo al cine, Nintendo y Sony Pictures estrenaron el primer tráiler de The Legend of Zelda, la película live-action de la saga. Es la primera vez que vemos a Link, la princesa Zelda y Ganondorf en movimiento, después de meses de solo unas pocas fotos oficiales.",
+  "El avance es un desfile de guiños para fans: el castillo de Hyrule, el Gran Árbol Deku con los kolog cerca, una luna roja, goron, un orni, la ciudad acuática de los zora, un templo del agua, una ocarina, bestias gigantes y hasta un vistazo a la Espada Maestra. Zelda (Bo Bragason) aparece apuntando con su arco y Link (Benjamin Evan Ainsworth) con espada y escudo, mientras una voz advierte que un gran mal surge de las profundidades.",
+  "Shigeru Miyamoto explicó que la película cuenta el despertar de los tres portadores de la Trifuerza: Zelda representa la sabiduría, Ganondorf el poder y Link el valor. También confirmó que el filme ya está en la fase final de montaje. El director Wes Ball anunció más reparto: Uli Latukefu es Ganondorf, Dichen Lachman es Impa, Simon Helberg es el mercader Terry (Beedle) y el fallecido Sam Neill interpreta al rey Rhoam en su último papel en cine.",
+  "La película llega a los cines el 30 de abril de 2027, en unos cuatro meses. Ojo: como Nintendo había advertido, el Direct no incluyó información de videojuegos ni de Switch 2; todo fue cine. ¿Qué te pareció Hyrule en acción real: te convence o esperabas otra cosa?"
+ ],
+ "facts": [
+  "Primer tráiler estrenado hoy 22 de diciembre en el Nintendo Direct especial de la película",
+  "Se ven el castillo de Hyrule, el Gran Árbol Deku, kologs, luna roja, goron, orni, ciudad zora, templo del agua, ocarina y la Espada Maestra",
+  "Miyamoto: fase final de montaje; historia del despertar de Zelda (sabiduría), Ganondorf (poder) y Link (valor)",
+  "Reparto: Benjamin Evan Ainsworth, Bo Bragason, Uli Latukefu, Dichen Lachman, Sam Neill (rey Rhoam) y Simon Helberg (Terry); director Wes Ball",
+  "Estreno en cines: 30 de abril de 2027; sin anuncios de videojuegos en el Direct"
+ ],
+ "image": "assets/noticias/primer-trailer-pelicula-zelda-live-action-22-diciembre.jpg",
+ "imageCredit": "Nintendo / Sony Pictures (fotograma del tráiler oficial)",
+ "sourceUrl": "https://www.polygon.com/legend-of-zelda-movie-first-trailer-nintendo/",
+ "sourceName": "Polygon y Engadget (22 dic 2026), sobre el Nintendo Direct"
+},
+{
  "id": "fortnite-smiling-friends-hoy-22-diciembre-tienda-charlie-allan",
  "title": "Smiling Friends llega HOY a Fortnite: Charlie y Allan como skins, Pim de compañero y Glep que baila",
  "category": "Videojuegos",
