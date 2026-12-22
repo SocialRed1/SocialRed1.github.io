@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-ocultar-fotos-album-ocultas-iphone-consejo-dia-15",
+ "title": "Consejo Apple del día 15: oculta fotos sensibles en el álbum Ocultas de tu iPhone",
+ "category": "Consejos Apple",
+ "hue": 265,
+ "icon": "lock",
+ "date": "2026-12-21T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "¿Prestas tu iPhone para enseñar una foto y temes que sigan deslizando? Oculta las imágenes sensibles en el álbum Ocultas: desaparecen de tu biblioteca y, desde iOS 16, ese álbum está bloqueado por defecto con Face ID, Touch ID o tu código.",
+ "lead": "🙈 Consejo Apple del día 15: hay fotos que no quieres borrar, pero tampoco quieres que aparezcan cuando prestas tu iPhone. Para eso existe el álbum Ocultas.",
+ "body": [
+  "Al ocultar una foto o un video, Apple lo traslada al álbum Ocultas y deja de aparecer en el resto de Fotos: ni en la Biblioteca, ni en otros álbumes, ni en el widget de Fotos de la pantalla de inicio. No se borra ni ocupa otro lugar: solo sale de la vista normal. Y si usas Fotos en iCloud, lo que ocultes en un dispositivo también se ocultará en los demás.",
+  "Así se hace, según Apple Support: abre Fotos, mantén presionada la foto o el video que quieras ocultar, toca Ocultar y confirma. También funciona desde la foto abierta: toca el botón de más opciones (···) y elige Ocultar. Si son varias, selecciónalas primero y aplica la misma opción a todas de una vez.",
+  "Para volver a verlas, entra a Fotos, toca Colecciones (en versiones anteriores, la pestaña Álbumes), baja hasta Utilidades y toca Ocultas. Desde iOS 16 ese álbum está bloqueado de forma predeterminada: tendrás que tocar Ver álbum y desbloquearlo con Face ID o Touch ID, así que nadie puede curiosearlo solo con tener tu iPhone desbloqueado en la mano. Para regresarla a tu biblioteca, mantén presionada la foto dentro de Ocultas y toca Mostrar.",
+  "Un nivel extra de discreción: desde iOS 14 puedes hacer que ni siquiera se vea el álbum Ocultas en Fotos. Ve a Configuración > Apps > Fotos y desactiva Mostrar álbum Ocultas; tus fotos seguirán guardadas ahí y el álbum reaparece reactivando el mismo interruptor. Ojo honesto: el bloqueo usa tu Face ID, Touch ID o código, así que quien conozca tu código podría abrirlo. ¿Ya sabías de este álbum o tus fotos sensibles siguen a la vista?"
+ ],
+ "facts": [
+  "Fotos > mantén presionada la foto (o ábrela y toca ···) > Ocultar > confirmar",
+  "Lo oculto desaparece de la Biblioteca, de otros álbumes y del widget de Fotos; con iCloud se oculta en todos tus dispositivos",
+  "Para verlo: Fotos > Colecciones (o Álbumes) > Utilidades > Ocultas > Ver álbum; desde iOS 16 está bloqueado por defecto con Face ID o Touch ID",
+  "Extra: Configuración > Apps > Fotos > desactiva Mostrar álbum Ocultas para que ni el álbum se vea (iOS 14 o posterior)"
+ ],
+ "image": "assets/noticias/apple-ocultar-fotos-album-ocultas-iphone-consejo-dia-15.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-es/104987",
+ "sourceName": "Apple Support"
+},
+{
  "id": "microsoft-adelanta-cifrado-postcuantico-finales-2027-ia",
  "title": "Microsoft adelanta a finales de 2027 su cifrado postcuántico por el avance de la IA",
  "category": "Ciberseguridad",
