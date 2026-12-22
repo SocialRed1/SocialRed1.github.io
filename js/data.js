@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-smiling-friends-hoy-22-diciembre-tienda-charlie-allan",
+ "title": "Smiling Friends llega HOY a Fortnite: Charlie y Allan como skins, Pim de compañero y Glep que baila",
+ "category": "Videojuegos",
+ "hue": 55,
+ "icon": "game",
+ "date": "2026-12-22T06:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games confirmó con un teaser oficial que Smiling Friends entra hoy martes 22 de diciembre a la tienda de Fortnite, con cambio esperado a las 18:00 hora del centro de México. Según filtraciones de ShiinaBR, Charlie y Allan serán skins, Pim un compañero Sidekick con 2 estilos y Glep una mochila que escupe y baila con tus eliminaciones. Epic aún no confirma precios.",
+ "lead": "😁🎮 ¡A hacer sonreír a la isla! Smiling Friends entra hoy a Fortnite y el lote viene rarísimo, como debe ser.",
+ "body": [
+  "Ya es oficial: la colaboración de Fortnite con Smiling Friends llega hoy martes 22 de diciembre. Epic Games la confirmó con un teaser publicado el domingo 20 de diciembre en la cuenta oficial de Fortnite, con el mensaje «We've got a new job for you!» («¡Tenemos un trabajo nuevo para ustedes!»). En el video, Mr. Boss llama al equipo —Charlie, Pim, Allan y Glep— y les encarga hacer sonreír al mundo de Fortnite, según reportó The Fortnite Post.",
+  "¿A qué hora? Epic no publicó la hora exacta, pero la prensa especializada estima el cambio habitual de la tienda: hoy a las 18:00 hora del centro de México (19:00 ET / 00:00 UTC del 23 de diciembre), de acuerdo con Insider Gaming. Si entras en la mañana y aún no los ves, no es un error: vuelve tras el cambio de tienda de esta tarde y busca la sección de Smiling Friends entre los destacados.",
+  "El contenido exacto todavía viene de filtraciones, no de Epic, así que tómalo como no confirmado hasta verlo en tienda. Según el desglose de ShiinaBR recogido por The Fortnite Post e Insider Gaming, el lote traería a Charlie y Allan como skins de 1 estilo cada uno, a Pim como compañero Sidekick con 2 estilos y a Glep como mochila que escupe de vez en cuando y se pone a bailar cuando consigues eliminaciones. Insider Gaming habla además de hasta 8 objetos en total, con picos y un gesto aún sin identificar.",
+  "Tampoco hay precios oficiales: cualquier cifra que veas circulando (se especula con unos 1,500 paVos por skin) es una estimación basada en lotes parecidos, no un dato de Epic. El precio válido será el que marque tu tienda esta tarde. Y ojo: es un lote de pago con paVos, no parte de los regalos gratis de Winterfest, que sigue activo hasta el 8 de enero de 2027. ¿Vas por Charlie, por Allan o te gana el Glep bailarín?"
+ ],
+ "facts": [
+  "Smiling Friends llega hoy 22 de diciembre a Fortnite, confirmado por Epic con teaser oficial el 20 de diciembre",
+  "Cambio de tienda esperado hoy a las 18:00 hora del centro de México (estimación de la prensa; Epic no dio hora exacta)",
+  "Filtrado, sin confirmar por Epic: Charlie y Allan skins, Pim Sidekick con 2 estilos y Glep mochila que escupe y baila con eliminaciones",
+  "Sin precios oficiales todavía y es de pago con paVos, no un regalo gratis de Winterfest"
+ ],
+ "image": "assets/noticias/fortnite-smiling-friends-hoy-22-diciembre-tienda-charlie-allan.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://fortnitepost.com/article/433223824",
+ "sourceName": "The Fortnite Post e Insider Gaming, sobre el teaser oficial de Epic Games"
+},
+{
  "id": "ps-plus-extra-premium-pierde-6-juegos-19-enero-2027",
  "title": "PS Plus Extra y Premium pierden 6 juegos el 19 de enero de 2027",
  "category": "Videojuegos",
