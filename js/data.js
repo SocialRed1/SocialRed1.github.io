@@ -945,6 +945,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-starship-doble-captura-historica-nave-atrapada-22-diciembre",
+ "title": "¡Lo lograron! SpaceX atrapó la nave Starship y recuperó entero un cohete orbital por primera vez",
+ "category": "Ciencia y Espacio",
+ "hue": 220,
+ "icon": "rocket",
+ "date": "2026-12-22T15:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Este martes a la 1:46 p.m. centro de México, los brazos de la torre Mechazilla atraparon la nave Ship 43 de Starship tras 22.5 horas en órbita y 14 vueltas a la Tierra. Sumada a la captura del propulsor Super Heavy de ayer, es la primera recuperación completa de un cohete orbital en la historia.",
+ "lead": "🚀 ¡HISTÓRICO! El cohete volvió entero a casa: SpaceX completó la doble captura de Starship.",
+ "body": [
+  "SpaceX lo consiguió. Este martes 22 de diciembre, a la 1:46 p.m. tiempo del centro de México, los brazos mecánicos de Mechazilla, la torre de lanzamiento de Starbase, en el sur de Texas, atraparon en el aire la nave Ship 43 de Starship a su regreso del espacio, según reportaron CNN en Español, El País y FlightGlobal. La nave había despegado ayer lunes y pasó unas 22.5 horas en vuelo, dando unas 14 vueltas alrededor de la Tierra.",
+  "La hazaña es doble: ayer, unos seis minutos y medio después del despegue del vuelo 16, la misma torre ya había atrapado el propulsor Super Heavy. Con la captura de hoy, por primera vez en la historia se recuperaron las dos etapas de un cohete orbital en una misma misión, y ambas quedaron de vuelta en la plataforma desde la que despegaron. SpaceX lo celebró en su transmisión como la demostración de la reutilización total de Starship.",
+  "Durante el vuelo, la nave desplegó los 24 satélites Starlink V3 que llevaba a bordo. Para volver, encendió sus motores para salir de órbita, atravesó la atmósfera soportando temperaturas extremas en su escudo térmico, se enderezó en el aire y descendió frenando con sus motores hasta quedar suspendida entre los brazos de la torre, sin patas de aterrizaje.",
+  "Ojo: recuperar el cohete entero no significa que mañana vuelva a volar tal cual. Ambas etapas pasarán inspecciones para comprobar en qué condiciones quedaron, y SpaceX aún no anuncia la fecha del próximo vuelo, previsto para principios de 2027 según El País. Pero el paso es gigante: si un cohete orbital puede volar, volver completo y reutilizarse, el costo de llegar al espacio puede bajar como nunca. ¿Crees que veremos cohetes reutilizables volando cada semana?"
+ ],
+ "facts": [
+  "Captura de la nave Ship 43 hoy martes 1:46 p.m. centro de México en Starbase, Texas",
+  "Primera recuperación completa de un cohete orbital: propulsor ayer y nave hoy, en la misma misión",
+  "22.5 horas de vuelo, unas 14 órbitas y 24 satélites Starlink V3 desplegados",
+  "Faltan inspecciones antes de reutilizarlo; próximo vuelo previsto para principios de 2027"
+ ],
+ "image": "assets/noticias/spacex-starship-doble-captura-historica-nave-atrapada-22-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://cnnespanol.cnn.com/2026/12/22/ciencia/spacex-starship-recuperacion-exitosa-eeuu-trax?cid=external-feeds_iluminar_meta",
+ "sourceName": "CNN en Español, con El País y FlightGlobal (22 dic 2026)"
+},
+{
  "id": "amazon-drones-zipline-entregas-30-minutos-2027",
  "title": "Amazon contratará drones de Zipline para entregas en 30 minutos desde 2027",
  "category": "Tecnología",
