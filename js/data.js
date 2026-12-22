@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "honor-x9e-pro-11000-mah-808-mm-vietnam",
+ "title": "Honor X9e Pro: 11,000 mAh en un teléfono de solo 8.08 mm",
+ "category": "Celulares",
+ "hue": 265,
+ "icon": "phone",
+ "date": "2026-12-21T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Honor lanzó oficialmente en Vietnam el 19 de diciembre el X9e Pro, con batería de silicio-carbono de 11,000 mAh típicos (10,510 nominales) en un cuerpo de 8.08 mm y 203 g, carga de 80W, IP69K, pantalla AMOLED de 6.8 pulgadas 1.5K a 120Hz y cámara de 108MP con OIS. Por ahora solo Vietnam: sin fecha global ni para México.",
+ "lead": "🔋📱 11,000 mAh… en un teléfono delgado. Honor acaba de romper la excusa de «no cabe una batería grande».",
+ "body": [
+  "Honor lanzó oficialmente el X9e Pro en Vietnam el 19 de diciembre, y su carta de presentación es la batería: 11,000 mAh típicos (10,510 mAh nominales, según la ficha oficial de Honor) de silicio-carbono de cuarta generación, metidos en un cuerpo de apenas 8.08 mm de grosor y unos 203 gramos. La carga es de 80W con HONOR SuperCharge y trae carga inversa por cable de 27W, o sea que puede funcionar como power bank para audífonos u otro teléfono.",
+  "El resto de la ficha, verificada en el sitio oficial de Honor: pantalla AMOLED de 6.8 pulgadas con resolución 1.5K y 120Hz, procesador Snapdragon 6 Gen 5, cámara principal de 108MP con estabilización óptica (OIS) y electrónica, ultra gran angular de 5MP y selfie de 16MP, con MagicOS 10 basado en Android 16. En resistencia presume certificaciones IP66, IP68, IP69 e IP69K y 5 estrellas SGS en caídas.",
+  "Ojo con la letra chica: en Vietnam se vende con RAM real de 6 u 8GB (con 128 o 256GB de almacenamiento); las cifras de «18GB» o «24GB» que verás en la publicidad suman RAM virtual tomada del almacenamiento, que no es RAM física. Y las cifras estrella —hasta 3 días de uso mixto, brillo pico de 10,000 nits y caídas de hasta 3 metros— son resultados de laboratorio de Honor, no garantías de uso diario.",
+  "Lo importante para nosotros: el lanzamiento oficial es solo en Vietnam y Honor no ha anunciado fecha global ni llegada a México, así que por ahora no hay precio ni disponibilidad oficial aquí. Si llega, sería de los teléfonos con más batería del mercado sin convertirse en un ladrillo. ¿Te gustaría un celular que dure 3 días sin cargar, aunque la cámara no sea de gama alta?"
+ ],
+ "facts": [
+  "Honor X9e Pro lanzado oficialmente en Vietnam el 19 de diciembre; sin fecha global ni para México anunciada",
+  "Batería de silicio-carbono de 11,000 mAh típicos (10,510 nominales) en 8.08 mm y unos 203 g; carga 80W e inversa de 27W",
+  "AMOLED de 6.8 pulgadas 1.5K a 120Hz, Snapdragon 6 Gen 5, cámara de 108MP con OIS, IP66/IP68/IP69/IP69K",
+  "RAM real de 6/8GB en Vietnam (la «18/24GB» es virtual); 3 días, 10,000 nits y caídas de 3 m son cifras de laboratorio de Honor"
+ ],
+ "image": "assets/noticias/honor-x9e-pro-11000-mah-808-mm-vietnam.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.honor.com/pk/phones/honor-x9e-pro/spec/",
+ "sourceName": "Honor (ficha oficial de especificaciones); lanzamiento en Vietnam reportado el 19 de diciembre"
+},
+{
  "id": "ofertas-compras-tech-21-diciembre",
  "title": "Ofertas tech del 21 de diciembre: Audífonos HyperX Cloud Flight 2 a $69.99 USD y Control 8BitDo Ultimate 2C Wireless a $23.99 USD",
  "category": "Compras",
