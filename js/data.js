@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-scam-alert-alerta-estafa-desconocidos-sin-fecha-mexico",
+ "title": "WhatsApp te avisará si un desconocido te quiere estafar… pero aún no en México",
+ "category": "Apps y Herramientas",
+ "hue": 145,
+ "icon": "shield",
+ "date": "2026-12-22T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "WhatsApp estrenó Scam Alert (Alerta de estafa) desde el 8 de diciembre: detecta patrones típicos de estafa en mensajes de desconocidos y te advierte antes de responder, con análisis en tu propio teléfono. Viene desactivada y por ahora solo llega a ciertos países de habla inglesa; para México aún no hay fecha.",
+ "lead": "🛡️📱 WhatsApp ahora puede pausar el chat si huele a estafa. Ojo: todavía no llega a México.",
+ "body": [
+  "WhatsApp empezó a desplegar desde el 8 de diciembre de 2026 una función llamada Scam Alert (Alerta de estafa), pensada para frenar uno de los fraudes más comunes: el mensaje de un desconocido que se hace pasar por banco, repartidor, familiar en apuros o inversión milagrosa. Si la conversación sigue patrones típicos de estafa, la app pausa el chat y te muestra una advertencia con datos del remitente, como el país desde donde escribe y los grupos que tienen en común, para que decidas si bloqueas y denuncias o sigues hablando.",
+  "Lo interesante es cómo lo hace sin romper la privacidad: el análisis ocurre en tu propio dispositivo, con un modelo que se descarga al teléfono. El contenido de tus mensajes no sale de ahí y tus chats personales siguen cifrados de extremo a extremo, así que ni siquiera WhatsApp puede leerlos.",
+  "La función viene desactivada por defecto: hay que encenderla a mano en Ajustes → Cuenta → Alerta de estafa, cuando aparezca en tu cuenta. Y aquí va el caveat importante: por ahora solo está disponible en Android y iOS en ciertos países de habla inglesa, con usuarios limitados. La llegada al resto del mundo será gradual a partir de 2027 y todavía no hay fecha establecida para México ni para el español. En la versión web y en Windows/Mac tampoco está disponible por ahora.",
+  "Tampoco es un escudo perfecto: no marca todos los mensajes sospechosos, puede dar falsos positivos y solo cubre a remitentes desconocidos, no a cuentas de conocidos que hayan sido robadas. Mientras llega, la defensa sigue siendo la de siempre: desconfiar de urgencias y premios, no compartir códigos y verificar por otro canal. ¿Activarías esta alerta en cuanto llegue a tu cuenta?"
+ ],
+ "facts": [
+  "Scam Alert se despliega desde el 8 de diciembre de 2026 en WhatsApp",
+  "Avisa y pausa el chat si un desconocido escribe con patrones típicos de estafa",
+  "Análisis en el dispositivo: los mensajes siguen cifrados de extremo a extremo",
+  "Desactivada por defecto: Ajustes → Cuenta → Alerta de estafa",
+  "Solo ciertos países de habla inglesa por ahora; llegada gradual desde 2027, sin fecha para México"
+ ],
+ "image": "assets/noticias/whatsapp-scam-alert-alerta-estafa-desconocidos-sin-fecha-mexico.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://expansion.mx/tecnologia/2026/12/09/whatsapp-lanza-alerta-de-estafa-como-se-activa?_amp=true",
+ "sourceName": "Expansión (9 dic 2026), con anuncio de Meta/WhatsApp del 8 dic"
+},
+{
  "id": "spacex-starship-doble-captura-historica-nave-atrapada-22-diciembre",
  "title": "¡Lo lograron! SpaceX atrapó la nave Starship y recuperó entero un cohete orbital por primera vez",
  "category": "Ciencia y Espacio",
