@@ -945,6 +945,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-ctrl-d-escritorio-virtual-nuevo-consejo-dia-16",
+ "title": "Consejo de Windows #16: Win+Ctrl+D crea un escritorio virtual nuevo al instante",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "window",
+ "date": "2026-12-22T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimosexto consejo diario de Windows: pulsa Win+Ctrl+D y Windows crea al instante un escritorio virtual nuevo y te lleva a él, ideal para separar el trabajo del ocio. Con Win+Tab ves todos tus escritorios y cambias entre ellos.",
+ "lead": "💡 ¡Consejo de Windows #16! ¿Tu pantalla es una mezcla de trabajo, música y mil ventanas? Win+Ctrl+D te abre un escritorio limpio en un segundo.",
+ "body": [
+  "Cuando todo vive en un solo escritorio —el documento del trabajo, el correo, la música, el video de fondo— concentrarse cuesta. Windows tiene una solución integrada que mucha gente no usa: los escritorios virtuales, espacios de trabajo separados dentro de la misma pantalla, cada uno con sus propias ventanas abiertas. Como explica Microsoft Support, sirven justo para separar actividades: por ejemplo, las apps del trabajo en un escritorio y las personales en otro.",
+  "El atajo de hoy es el más rápido para crear uno: pulsa Win+Ctrl+D. Al instante, Windows crea un escritorio virtual nuevo y te lleva directamente a él, vacío y listo para abrir ahí lo que quieras. Sin menús y sin tocar el mouse. Ojo con no confundirlo: Win+D a secas solo muestra u oculta las ventanas del escritorio actual; el Ctrl es el que crea el escritorio nuevo.",
+  "¿Y cómo vuelves? Pulsa Win+Tab para abrir la Vista de tareas: abajo verás las miniaturas de todos tus escritorios y podrás hacer clic en el que quieras. Desde ahí también puedes ponerle nombre a cada escritorio —por ejemplo «Trabajo» y «Ocio»— y, en Windows 11, darle un fondo distinto a cada uno para reconocerlos de un vistazo, según Microsoft Support. Para moverte sin abrir la Vista de tareas, Win+Ctrl+flecha izquierda o derecha salta al escritorio vecino.",
+  "Un uso práctico: deja en el primer escritorio solo lo del trabajo o la escuela, crea otro con Win+Ctrl+D para música, videos y redes, y cambia entre ambos con Win+Tab cuando necesites un respiro, sin cerrar nada. Tus ventanas quedan esperándote en cada escritorio, tal como las dejaste.",
+  "¿Tú ya separas trabajo y ocio en escritorios distintos, o todo vive en uno solo?"
+ ],
+ "facts": [
+  "Atajo del consejo: Win+Ctrl+D crea un escritorio virtual nuevo al instante y te lleva a él",
+  "Win+Tab abre la Vista de tareas para ver todos tus escritorios y cambiar entre ellos",
+  "Win+Ctrl+flecha izquierda/derecha salta al escritorio vecino sin abrir la Vista de tareas",
+  "Puedes renombrar cada escritorio (p. ej. «Trabajo» y «Ocio») y en Windows 11 darle un fondo distinto (Microsoft Support)",
+  "No confundir: Win+D solo muestra u oculta las ventanas del escritorio actual"
+ ],
+ "image": "assets/noticias/windows-win-ctrl-d-escritorio-virtual-nuevo-consejo-dia-16.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/en-us/windows/experience/configure-multiple-desktops-in-windows",
+ "sourceName": "Microsoft Support (escritorios múltiples en Windows)"
+},
+{
  "id": "srinivasa-ramanujan-nacio-22-diciembre-1887",
  "title": "Un día como hoy nació Srinivasa Ramanujan, el autodidacta que asombró a Cambridge",
  "category": "Cultura Digital e Historia Tech",
