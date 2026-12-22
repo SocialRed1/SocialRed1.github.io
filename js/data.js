@@ -945,6 +945,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "amazon-drones-zipline-entregas-30-minutos-2027",
+ "title": "Amazon contratará drones de Zipline para entregas en 30 minutos desde 2027",
+ "category": "Tecnología",
+ "hue": 35,
+ "icon": "bolt",
+ "date": "2026-12-22T15:05:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Amazon anunció un acuerdo con Zipline para entregas con drones, principalmente para Amazon Now en 30 minutos y sitios Same-Day selectos en EE. UU. desde 2027. Zipline ya tiene certificación FAA Part 135; no se anunciaron ciudades ni fecha exacta, y no implica México.",
+ "lead": "📦🚁 Tu pedido, llegando por el aire en media hora: Amazon se alió con Zipline.",
+ "body": [
+  "Amazon anunció el 18 de diciembre un acuerdo con Zipline, la empresa de drones de reparto, para llevar paquetes por el aire. El servicio se enfocará principalmente en Amazon Now, con entregas en 30 minutos, y en sitios Same-Day selectos en Estados Unidos, a partir de 2027.",
+  "Zipline no es una empresa improvisada: ya opera entregas con drones a gran escala y cuenta con certificación FAA Part 135, el permiso que en EE. UU. habilita operaciones comerciales de reparto aéreo. Para Amazon, la alianza acelera su ambición de entregas ultrarrápidas sin depender solo de repartidores en tierra.",
+  "Ojo con los límites del anuncio: Amazon no reveló qué ciudades tendrán el servicio ni una fecha exacta de arranque dentro de 2027, y todo esto es para Estados Unidos. Nada de lo anunciado implica que el servicio llegue a México, al menos por ahora.",
+  "Si el plan funciona, pedir algo urgente y recibirlo en media hora desde el cielo dejará de ser ciencia ficción para millones de clientes. La pregunta es si el clima, el ruido y la regulación dejarán que escale. ¿Te gustaría que un dron dejara tus paquetes?"
+ ],
+ "facts": [
+  "Acuerdo Amazon–Zipline anunciado el 18 de diciembre de 2026",
+  "Entregas en 30 minutos para Amazon Now y sitios Same-Day selectos en EE. UU. desde 2027",
+  "Zipline ya tiene certificación FAA Part 135 para reparto comercial",
+  "Sin ciudades ni fecha exacta anunciadas; no implica México"
+ ],
+ "image": "assets/noticias/amazon-drones-zipline-entregas-30-minutos-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+ "sourceName": "Amazon (anuncio oficial, 18 dic 2026)"
+},
+{
  "id": "windows-win-ctrl-d-escritorio-virtual-nuevo-consejo-dia-16",
  "title": "Consejo de Windows #16: Win+Ctrl+D crea un escritorio virtual nuevo al instante",
  "category": "Windows",
