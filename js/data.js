@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spotify-local-files-audio-propio-todos-dispositivos",
+ "title": "Spotify ya deja que tu propio audio te siga entre celular, compu y tele",
+ "category": "Apps y Herramientas",
+ "hue": 140,
+ "icon": "app",
+ "date": "2026-12-21T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Spotify renovó Local Files el 17 de diciembre: el audio que importes a tu biblioteca ya suena en celular, computadora y tele con la misma cuenta, es privado por defecto y la música elegible se puede compartir con hasta 10 personas. Límites reportados: 10 horas en gratis y 100 en Premium. Despliegue gradual en mercados seleccionados; Spotify no ha enumerado países, así que la llegada a México no está confirmada.",
+ "lead": "🎧📱 Tu audio ya no se queda atrapado en un solo aparato: Spotify por fin lo deja seguirte a todas tus pantallas.",
+ "body": [
+  "Spotify anunció el 17 de diciembre una renovación de Local Files, su función para importar audio propio. Hasta ahora, lo que agregabas quedaba encerrado en el dispositivo donde lo subiste; con la nueva versión, lo que importes a tu biblioteca se sincroniza con tu cuenta y suena en tu celular, tu computadora y tu tele. La ruta nueva es simple: en la app móvil o de escritorio entra a Crear → Importar a tu biblioteca, elige el archivo y luego encuéntralo en la colección de archivos locales de Tu biblioteca.",
+  "Todo lo importado es privado por defecto. Si es una pista musical que cumple los requisitos de Spotify, puedes compartirla con hasta 10 personas y retirar el acceso cuando quieras; también puedes meterla en playlists públicas o colaborativas, pero solo la verán y escucharán tú y las personas autorizadas. Los límites reportados a partir de la documentación de soporte son 10 horas de audio subido en cuentas gratuitas y 100 horas en Premium, y el consumo se ve en la propia sección de archivos locales.",
+  "Ojo con la letra chica: es un despliegue gradual para usuarios de 18 años o más, gratis y Premium, en mercados seleccionados que Spotify no ha enumerado. Eso significa que no podemos prometer que ya esté activo en México: revisa en tu app si te aparece Crear → Importar a tu biblioteca. Además, los archivos locales que ya tenías se quedan en su dispositivo original y no cuentan para el límite nuevo.",
+  "Y no, no es una forma de publicar música: el audio importado no genera regalías, no se puede monetizar y no aparece en la búsqueda, las recomendaciones ni las listas de éxitos de Spotify. Es para tu escucha personal: grabaciones de clase, notas de voz, demos o esa canción que no está en el catálogo. ¿Qué audio tuyo importarías primero?"
+ ],
+ "facts": [
+  "Local Files renovado anunciado el 17 de diciembre: importar desde Crear → Importar a tu biblioteca y escuchar en celular, compu y tele",
+  "Privado por defecto; música elegible compartible con hasta 10 personas, con acceso revocable",
+  "Límites reportados: 10 horas de audio en cuentas gratis y 100 horas en Premium",
+  "Despliegue gradual, 18+, mercados seleccionados sin enumerar: llegada a México no confirmada; sin regalías ni aparición en búsqueda o recomendaciones"
+ ],
+ "image": "assets/noticias/spotify-local-files-audio-propio-todos-dispositivos.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.qore.com/tecnologia/spotify-deja-subir-audio-y-compartirlo-con-hasta-10-usuarios/",
+ "sourceName": "Qore (17 de diciembre); corroborado con la cobertura del anuncio de Spotify"
+},
+{
  "id": "fortnite-kim-kardashian-skin-navidena-hoy-tienda-winterfest",
  "title": "Kim Kardashian vuelve a Fortnite hoy con skin navideña: ya llegó a la tienda de Winterfest",
  "category": "Videojuegos",
