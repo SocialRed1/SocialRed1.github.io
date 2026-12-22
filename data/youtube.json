@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:53:47.047814Z",
+  "generated_at": "2026-12-22T18:31:44.973895Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "hq2HFSP1N6M",
+      "title": "JavaScript en 1 minuto: flat() aplana listas dentro de listas",
+      "date": "2026-12-22T16:22:52Z",
+      "url": "https://www.youtube.com/shorts/hq2HFSP1N6M",
+      "thumbnail": "https://i1.ytimg.com/vi/hq2HFSP1N6M/hqdefault.jpg"
+    },
     {
       "id": "mOQW7YtPuqw",
       "title": "Bjarne Stroustrup: el hombre que le puso clases a C y creó C++",
@@ -699,20 +706,13 @@
       "date": "2026-12-01T01:01:35Z",
       "url": "https://www.youtube.com/shorts/RE0FBElwSv0",
       "thumbnail": "https://i3.ytimg.com/vi/RE0FBElwSv0/hqdefault.jpg"
-    },
-    {
-      "id": "KqxplNIeScw",
-      "title": "¿Qué es Data Mining? Descubre Cómo Funciona la Minería de Datos",
-      "date": "2026-11-30T17:27:29Z",
-      "url": "https://www.youtube.com/watch?v=KqxplNIeScw",
-      "thumbnail": "https://i4.ytimg.com/vi/KqxplNIeScw/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 589,
-    "views": 112531,
-    "videos": 215,
-    "fetched_at": "2026-12-22T11:53:47.982791Z",
+    "views": 112823,
+    "videos": 216,
+    "fetched_at": "2026-12-22T18:31:45.686969Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
