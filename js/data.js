@@ -934,6 +934,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ps-plus-extra-premium-pierde-6-juegos-19-enero-2027",
+ "title": "PS Plus Extra y Premium pierden 6 juegos el 19 de enero de 2027",
+ "category": "Videojuegos",
+ "hue": 220,
+ "icon": "game",
+ "date": "2026-12-21T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La sección Last Chance to Play ya marca las salidas de enero: Like a Dragon: Infinite Wealth, Resident Evil Village, No More Heroes 3, Omega Quintet, Tails Noir y Tin Hearts dejan PS Plus Extra (y con él Premium) el 19 de enero de 2027. No son juegos Essential y, al salir, dejan de poder jugarse aunque estén descargados, salvo que los compres.",
+ "lead": "🎮⏳ Si tienes PS Plus Extra o Premium, apunta la fecha: el 19 de enero de 2027 se van seis juegos del catálogo, incluidos dos pesos pesados.",
+ "body": [
+  "PlayStation actualizó la sección Last Chance to Play de su tienda y, según reportó GameRant el 18 de diciembre, ya están marcadas las salidas de enero, salvo cambios de último momento. Los seis juegos que dejan el catálogo el 19 de enero de 2027 son Like a Dragon: Infinite Wealth, Resident Evil Village, No More Heroes 3, Omega Quintet, Tails Noir y Tin Hearts.",
+  "Ojo con el nivel: todos son juegos del catálogo Extra. Como Extra forma parte de Premium, quienes pagan Premium también pierden acceso ese día; en cambio, no hay juegos de la biblioteca clásica exclusiva de Premium en esta lista y tampoco son juegos mensuales Essential. Los Essential que ya reclamaste no se ven afectados por esta salida: esos se conservan mientras mantengas tu suscripción.",
+  "Y aquí está la parte que más duele: en Extra, tener el juego descargado no lo salva. Cuando salga del catálogo dejará de poder jugarse aunque siga instalado en tu consola; la única forma de seguir con él será comprarlo. Por eso, si estás a mitad de alguno, este mes es para terminarlo o decidir si vale la compra.",
+  "La lista puede variar por región —Omega Quintet, por ejemplo, fue reportado en algunos listados como salida para Japón—, así que antes de planear tu maratón revisa Last Chance to Play en tu propia tienda de PlayStation y confirma qué juegos y qué fecha te marca a ti. ¿Cuál de los seis vas a terminar primero: el terror de Resident Evil Village o las decenas de horas de Like a Dragon: Infinite Wealth?"
+ ],
+ "facts": [
+  "Salen el 19 de enero de 2027: Like a Dragon: Infinite Wealth, Resident Evil Village, No More Heroes 3, Omega Quintet, Tails Noir y Tin Hearts",
+  "Son salidas del catálogo Extra; Premium también pierde acceso porque incluye Extra",
+  "No son juegos Essential: los mensuales ya reclamados no se afectan",
+  "Al salir dejan de poder jugarse aunque estén descargados, salvo que los compres; la lista puede variar por región, revisa Last Chance to Play en tu tienda"
+ ],
+ "image": "assets/noticias/ps-plus-extra-premium-pierde-6-juegos-19-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://gamerant.com/ps-plus-games-leaving-soon-list-january-resident-evil-village/",
+ "sourceName": "GameRant (18 de diciembre, sobre Last Chance to Play)"
+},
+{
  "id": "apple-ocultar-fotos-album-ocultas-iphone-consejo-dia-15",
  "title": "Consejo Apple del día 15: oculta fotos sensibles en el álbum Ocultas de tu iPhone",
  "category": "Consejos Apple",
