@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "xbox-live-caida-mayor-inicio-sesion-22-diciembre-2026",
+ "title": "¡Xbox se cayó! Falla mayor deja a miles sin poder iniciar sesión ni jugar en línea",
+ "category": "Videojuegos",
+ "hue": 120,
+ "icon": "game",
+ "date": "2026-12-22T09:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Microsoft confirmó este martes 22 de diciembre una caída mayor de Xbox Live: muchos jugadores no pueden iniciar sesión en su perfil y las funciones que lo requieren, incluidos la mayoría de juegos y apps, no están disponibles. La empresa ya ve una recuperación gradual, pero el problema sigue para parte de los usuarios.",
+ "lead": "🎮🚨 Si tu Xbox dice que no hay internet, no eres tú: es una caída mayor de Xbox Live confirmada por Microsoft.",
+ "body": [
+  "Xbox Live amaneció este martes 22 de diciembre con una falla mayor de inicio de sesión. La página oficial de estado de Xbox registra el incidente desde las 5:30 a.m. hora del Este (4:30 a.m. del centro de México) bajo la categoría de cuenta y perfil, y Microsoft lo marcó como una interrupción mayor.",
+  "Según el aviso oficial, es posible que no puedas iniciar sesión en tu perfil de Xbox, que te desconecte si ya estabas dentro o que tengas problemas relacionados. Las funciones que requieren iniciar sesión, como la mayoría de los juegos, las aplicaciones y la actividad social, pueden no estar disponibles. El alcance cubre consolas Xbox Series X|S y Xbox One, Xbox 360 y retrocompatibilidad, Xbox en Windows, dispositivos Android y Apple, servicios web y juego en la nube.",
+  "La cuenta oficial de soporte de Xbox confirmó en X que su equipo investiga el problema y trabaja para restablecer el servicio lo antes posible. En una actualización posterior, hacia las 9:41 a.m. hora del Este (8:41 a.m. del centro de México), Xbox dijo que ya veía una recuperación gradual, pero advirtió que algunos jugadores seguirían con problemas para iniciar sesión o jugar en línea hasta resolverlo por completo. Medios como Kotaku y USA TODAY reportaron miles de quejas en Downdetector durante la mañana.",
+  "Microsoft todavía no ha explicado la causa ni ha dado una hora estimada de solución total, así que cualquier explicación que circule por ahora no es oficial. Si tu consola muestra un error de conexión aunque tu internet funciona en otros dispositivos, lo más probable es que sea esta caída y no tu red: no hace falta reiniciar el router ni borrar tu perfil. Para jugar títulos sin conexión puedes probar el modo sin conexión de la consola, y el avance oficial se puede seguir en la página de estado de Xbox."
+ ],
+ "facts": [
+  "Caída mayor de inicio de sesión de Xbox Live confirmada por Microsoft este martes 22 de diciembre",
+  "Incidente registrado desde las 5:30 a.m. ET (4:30 a.m. centro de México), en cuenta y perfil",
+  "Afecta a Series X|S, Xbox One, Xbox 360, PC, móvil, web y juego en la nube",
+  "Xbox reportó recuperación gradual, pero algunos jugadores siguen sin poder entrar",
+  "Sin causa oficial ni hora estimada de solución total por ahora"
+ ],
+ "image": "assets/noticias/xbox-live-caida-mayor-inicio-sesion-22-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://kotaku.com/xbox-live-is-down-along-with-most-of-microsoft-services-360-2001012157",
+ "sourceName": "Kotaku y USA TODAY (22 dic 2026), sobre el aviso oficial de Xbox"
+},
+{
  "id": "primer-trailer-pelicula-zelda-live-action-22-diciembre",
  "title": "¡Ya está aquí el primer tráiler de la película de Zelda! Link, la princesa y Ganondorf en acción real",
  "category": "Videojuegos",
