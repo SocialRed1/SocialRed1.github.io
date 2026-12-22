@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ios-27-3-1-parche-urgente-seguridad-iphone-21-diciembre",
+ "title": "Actualiza tu iPhone ya: iOS 27.3.1 corrige una falla que pudo usarse en ataques dirigidos",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2026-12-22T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Apple lanzó el lunes 21 de diciembre iOS 27.3.1, un parche urgente con 3 correcciones. La más grave, en MobileBackup (CVE-2026-145459), pudo explotarse en un ataque extremadamente sofisticado contra personas específicas en versiones anteriores a iOS 27.3. No fue un ataque masivo, pero conviene actualizar hoy.",
+ "lead": "🛡️📱 Si tienes iPhone, no dejes esta actualización para después: iOS 27.3.1 cierra una falla que ya pudo usarse contra personas concretas.",
+ "body": [
+  "Apple publicó el lunes 21 de diciembre iOS 27.3.1 y iPadOS 27.3.1, una actualización de seguridad urgente con tres correcciones. Está disponible para iPhone 11 y modelos posteriores, además de iPad compatibles, y también salieron parches para equipos más antiguos, como iOS 18.7.13 para iPhone XS, XS Max y XR.",
+  "La falla más seria está en MobileBackup, el componente de las copias de seguridad (CVE-2026-145459): procesar una base de datos SQLite manipulada podía llevar a ejecutar código arbitrario en el dispositivo. Apple dice que conoce un reporte según el cual este problema pudo haberse explotado en un ataque extremadamente sofisticado contra personas específicas, en versiones anteriores a iOS 27.3. Ojo con el matiz: Apple habla de personas específicas, no de un ataque masivo contra todos los usuarios, y no ha dicho quiénes fueron los objetivos ni cómo llegaba el archivo malicioso.",
+  "Las otras dos correcciones también importan. Una en WebKit (CVE-2026-145443) permitía que un sitio web determinara tu dirección IP aunque tuvieras Private Relay activado, justo la función que debería ocultarla. La tercera, en boringssl (CVE-2026-114015), era un problema de validación de certificados que podía permitir a un atacante en una posición privilegiada de la red interceptar tráfico.",
+  "Actualizar toma unos minutos: ve a Ajustes → General → Actualización de software e instala iOS 27.3.1. Si tu equipo es más antiguo y no llega a esa versión, instala igual el parche más reciente que te ofrezca el sistema, como iOS 18.7.13. Y si te aparece el aviso de «Tal vez más tarde», esta vez mejor no posponerlo: es el parche que cierra la falla de los ataques dirigidos."
+ ],
+ "facts": [
+  "iOS 27.3.1 y iPadOS 27.3.1 lanzados el lunes 21 de diciembre de 2026, con 3 correcciones de seguridad",
+  "MobileBackup (CVE-2026-145459): una base SQLite manipulada podía ejecutar código; pudo explotarse contra personas específicas en versiones anteriores a iOS 27.3",
+  "WebKit (CVE-2026-145443) exponía tu IP con Private Relay activo; boringssl (CVE-2026-114015) fallaba al validar certificados",
+  "Disponible para iPhone 11 y posteriores; parches también para equipos antiguos (iOS 18.7.13)",
+  "Apple habla de personas específicas, no de un ataque masivo. Actualiza en Ajustes → General → Actualización de software"
+ ],
+ "image": "assets/noticias/ios-27-3-1-parche-urgente-seguridad-iphone-21-diciembre.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://support.apple.com/en-us/150281",
+ "sourceName": "Apple Support, contenido de seguridad de iOS 27.3.1 (21 dic 2026)"
+},
+{
  "id": "xbox-live-caida-mayor-inicio-sesion-22-diciembre-2026",
  "title": "¡Xbox se cayó! Falla mayor deja a miles sin poder iniciar sesión ni jugar en línea",
  "category": "Videojuegos",
