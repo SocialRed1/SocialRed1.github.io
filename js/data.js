@@ -945,6 +945,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "claude-opus-5-6-sonnet-5-6-anthropic-21-diciembre",
+ "title": "Claude Opus 5.6 y Sonnet 5.6 ya están aquí, al mismo precio que la generación anterior",
+ "category": "Inteligencia Artificial",
+ "hue": 25,
+ "icon": "bolt",
+ "date": "2026-12-22T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Anthropic lanzó el lunes 21 de diciembre Claude Opus 5.6 y Sonnet 5.6 al mismo precio por token que la generación 5.5. Sonnet 5.6 es el nuevo modelo por defecto del plan gratuito, y los planes de pago elegibles tienen hasta el doble de límites del 21 de diciembre al 3 de enero.",
+ "lead": "🤖 Anthropic estrenó Claude Opus 5.6 y Sonnet 5.6 sin subir el precio por token, y el plan gratuito de Claude ya usa Sonnet 5.6 por defecto.",
+ "body": [
+  "Anthropic presentó el lunes 21 de diciembre dos modelos nuevos: Claude Opus 5.6, su modelo más potente para trabajo complejo como programación larga y análisis, y Claude Sonnet 5.6, la opción rápida para el trabajo diario. Ambos están disponibles en las aplicaciones de Claude y para desarrolladores en las principales plataformas en la nube.",
+  "La noticia que más notará la mayoría está en el plan gratuito: Sonnet 5.6 pasa a ser el modelo por defecto en claude.ai, sin pagar nada. Opus 5.6 queda para los planes de pago. Además, Anthropic anunció que los planes de pago elegibles (Pro, Max, Ultra, Team y Enterprise por asiento, en cuentas creadas antes del anuncio) tienen hasta el doble de límites de uso del 21 de diciembre al 3 de enero, como promoción de fin de año.",
+  "En precios de API no hay subida: Opus 5.6 cuesta 4 dólares por millón de tokens de entrada y 20 por millón de salida, y Sonnet 5.6 cuesta 2 y 10 dólares, exactamente lo mismo que Opus 5.5 y Sonnet 5.5. Es decir, Anthropic promete modelos mejores cobrando lo mismo por token que la generación anterior.",
+  "Conviene leer las cifras de rendimiento con calma: los benchmarks que colocan a Opus 5.6 al frente son los publicados por la propia Anthropic, así que habrá que esperar pruebas independientes. La compañía también estrenó salvaguardas nuevas en temas como biología, ciberseguridad, criptografía e investigación de preentrenamiento de IA, que pueden redirigir o bloquear algunas peticiones sensibles, incluso algunas legítimas al principio.",
+  "Si usas Claude gratis, ya tienes Sonnet 5.6 sin hacer nada. ¿Notas la diferencia frente al modelo anterior?"
+ ],
+ "facts": [
+  "Claude Opus 5.6 y Sonnet 5.6 lanzados el lunes 21 de diciembre de 2026",
+  "Mismo precio por token que 5.5: Opus 4/20 USD y Sonnet 2/10 USD por millón de tokens entrada/salida",
+  "Sonnet 5.6 es el modelo por defecto del plan gratuito en claude.ai; Opus 5.6, para planes de pago",
+  "Hasta el doble de límites en planes de pago elegibles del 21 de diciembre al 3 de enero",
+  "Ojo: los benchmarks son de Anthropic; hay salvaguardas nuevas en biología, ciberseguridad, criptografía y preentrenamiento de IA"
+ ],
+ "image": "assets/noticias/claude-opus-5-6-sonnet-5-6-anthropic-21-diciembre.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/",
+ "sourceName": "La Nación (22 dic 2026), sobre el anuncio de Anthropic"
+},
+{
  "id": "python-zip-recorre-dos-listas-a-la-par-consejo-dia-22",
  "title": "Consejo de programación #22: en Python, zip() recorre dos listas a la par",
  "category": "Programación",
