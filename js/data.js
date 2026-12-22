@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-games-dungeon-clawler-gratis-22-diciembre",
+ "title": "¡Gratis por 24 horas! Dungeon Clawler es el séptimo juego misterioso de Navidad de Epic Games",
+ "category": "Videojuegos",
+ "hue": 260,
+ "icon": "game",
+ "date": "2026-12-22T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy martes 22 de diciembre a las 10:00 a.m. centro de México su séptimo juego misterioso navideño: Dungeon Clawler, un roguelike de construcción de mazos con máquina de garra. Está gratis 24 horas, hasta el miércoles 23 de diciembre a las 10:00 a.m. México, y una vez reclamado se queda en tu biblioteca.",
+ "lead": "🎁🕹️ ¡Séptimo regalo revelado! Dungeon Clawler está GRATIS en Epic Games Store, pero solo por 24 horas.",
+ "body": [
+  "Epic Games Store sigue con su tradición navideña de regalar un juego misterioso cada día, y hoy martes 22 de diciembre a las 10:00 a.m. centro de México se reveló el séptimo: Dungeon Clawler. Está gratis para reclamar durante 24 horas, hasta el miércoles 23 de diciembre a las 10:00 a.m. centro de México. A esa hora volverá a su precio normal, de unos $14.99 USD, y se revelará el octavo juego misterioso.",
+  "¿Y qué es Dungeon Clawler? Es un roguelike de construcción de mazos del estudio Stray Fawn con una idea muy original: en lugar de robar cartas, peleas con una máquina de garra, como las de peluches de la feria. Metes armas, escudos y objetos en la máquina, la garra los atrapa al azar y con eso armas tus combos para bajar piso por piso de la mazmorra hasta llegar con el jefe. Cada partida cambia según lo que la garra decida darte.",
+  "Reclamarlo toma menos de un minuto: entra a la Epic Games Store en la web o en el launcher, inicia sesión, abre la ficha de Dungeon Clawler en la sección de juegos gratis, pulsa «Obtener» y confirma el pedido en $0. No necesitas instalarlo hoy; lo importante es que quede en tu biblioteca antes de la hora límite, porque una vez reclamado es tuyo para siempre, aunque después deje de estar gratis. Recuerda que Epic pide tener activada la autenticación en dos pasos para reclamar juegos gratis.",
+  "Ojo con el reloj: el de ayer, Demonic Mahjong, ya venció hoy a las 10:00 a.m. y no se puede recuperar. Mañana a la misma hora llega otro juego misterioso, cuyo nombre Epic todavía no revela; no hagas caso a listas filtradas que circulan por ahí, porque no son oficiales. Además, las ofertas navideñas de la tienda siguen hasta el 7 de enero de 2027. ¿Ya reclamaste el tuyo o se te han escapado algunos de esta temporada?"
+ ],
+ "facts": [
+  "Séptimo juego misterioso navideño de Epic: Dungeon Clawler, revelado hoy 22 dic 10:00 a.m. centro de México",
+  "Gratis 24 horas: hasta el miércoles 23 dic 10:00 a.m. centro de México; precio normal aprox. $14.99 USD",
+  "Roguelike de mazos de Stray Fawn donde peleas atrapando armas con una máquina de garra",
+  "Una vez reclamado se queda en tu biblioteca para siempre; Epic pide autenticación en dos pasos",
+  "Mañana 10:00 a.m. México se revela el octavo juego; ofertas navideñas hasta el 7 ene 2027"
+ ],
+ "image": "assets/noticias/epic-games-dungeon-clawler-gratis-22-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+ "sourceName": "Polygon (22 dic 2026), con la ficha de juegos gratis de Epic Games Store"
+},
+{
  "id": "ofertas-compras-tech-22-diciembre",
  "title": "Ofertas tech del 22 de diciembre: Batería Anker Zolo 20,000 mAh 45W a $37.99 USD y Amazon Echo Pop a $39.99 USD",
  "category": "Compras",
