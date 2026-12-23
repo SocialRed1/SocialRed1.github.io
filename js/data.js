@@ -945,6 +945,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nba-2k25-power-rangers-battle-for-the-grid-servidores-31-diciembre",
+ "title": "NBA 2K25 y Power Rangers: Battle for the Grid apagan su online el 31 de diciembre: qué sigue jugable sin internet",
+ "category": "Videojuegos",
+ "hue": 25,
+ "icon": "game",
+ "date": "2026-12-22T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 31 de diciembre de 2026 se acaban los servicios en línea de NBA 2K25 y de Power Rangers: Battle for the Grid. Ojo, no es lo mismo que borrar los juegos: ambos ya salieron de las tiendas digitales, pero si ya los tienes podrás seguir jugando sus modos sin conexión. Te explicamos qué se pierde y qué se queda en cada uno.",
+ "lead": "🏀⚡ Dos despedidas el mismo día: el 31 de diciembre se apaga el online de NBA 2K25 y de Power Rangers: Battle for the Grid. Si ya los tienes, no todo se pierde.",
+ "body": [
+  "El cierre de servidores y el retiro de tienda son dos cosas distintas, y en estos dos juegos ya pasaron ambas. Retirar un juego de la tienda significa que ya no se puede comprar nuevo, pero quien lo compró lo conserva en su biblioteca y puede volver a descargarlo. Apagar los servidores, en cambio, mata todo lo que necesita internet: partidas en línea, clasificaciones y modos que dependen de los servidores de la editora. Eso es lo que ocurrirá el 31 de diciembre de 2026 con NBA 2K25 y con Power Rangers: Battle for the Grid.",
+  "En NBA 2K25, 2K confirma en su página oficial de estado de servicios en línea que las funciones online estarán disponibles hasta el 31 de diciembre de 2026; el juego ya había dejado de venderse el 30 de octubre. Desde el 1 de enero de 2027 no habrá multijugador en línea y, según el aviso de cierre de 2K, tampoco estarán disponibles MyCAREER ni MyTEAM, porque dependen de los servidores y de la moneda virtual VC, que ya no se podrá ganar. Lo que sí seguirá jugable sin conexión, según la lista oficial de 2K, es Play Now, MyNBA/MyLeague/MyGM, 2KU/Learn 2K, MyWNBA y The W. Si te queda VC sin gastar, úsala antes de fin de año.",
+  "En Power Rangers: Battle for the Grid, el equipo del juego anunció en su sitio oficial que el juego y todos sus DLC dejaron de venderse el 4 de diciembre de 2026 en PlayStation Store, Microsoft Store, Nintendo eShop y Steam (el horario pudo variar por plataforma), y que el 31 de diciembre terminan los servicios en línea: matchmaking clasificado y casual, salas en línea, juego cruzado entre plataformas y tablas de clasificación. Tu progreso sin conexión guardado en tu consola o PC se queda, pero los datos en línea como rankings dejarán de estar accesibles.",
+  "La buena noticia en Battle for the Grid es que, si ya lo tienes, seguirás pudiendo jugar sin internet los modos Arcade, Story, Training y versus local, y los luchadores DLC que hayas comprado seguirán disponibles sin conexión; también podrás volver a descargar el juego desde tu biblioteca aunque ya no esté en la tienda. En resumen: el 31 de diciembre no desaparecen estos juegos de tu biblioteca, desaparece su online. ¿Cuál de los dos vas a jugar por última vez en línea antes de que se apague?"
+ ],
+ "facts": [
+  "El 31 de diciembre de 2026 terminan los servicios en línea de NBA 2K25 y de Power Rangers: Battle for the Grid",
+  "Retiro de tienda no es lo mismo que cierre de servidores: si ya compraste los juegos, los conservas y puedes volver a descargarlos",
+  "NBA 2K25 dejó de venderse el 30 de octubre; desde el 1 de enero de 2027 no habrá online, MyCAREER ni MyTEAM, y ya no se podrá ganar VC",
+  "NBA 2K25 seguirá jugable sin conexión en Play Now, MyNBA/MyLeague/MyGM, 2KU/Learn 2K, MyWNBA y The W (lista oficial de 2K)",
+  "Battle for the Grid dejó de venderse el 4 de diciembre; el 31 se acaban matchmaking, salas, juego cruzado y clasificaciones",
+  "Battle for the Grid seguirá sin conexión en Arcade, Story, Training y versus local, con tus DLC comprados"
+ ],
+ "image": "assets/noticias/nba-2k25-power-rangers-battle-for-the-grid-servidores-31-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.2k.com/hc/en-us/articles/33058906107667-2K-Online-Services-Status",
+ "sourceName": "2K Support (estado de servicios en línea, actualizado el 3 dic 2026) y sitio oficial de Power Rangers: Battle for the Grid (battleforthegrid.com)"
+},
+{
  "id": "microsoft-reinstalar-windows-11-error-actualizacion-diciembre-kb5135566",
  "title": "¿Windows 11 se queda al 99% al actualizar? Microsoft explica cuándo reinstalar sin perder tus archivos",
  "category": "Windows",
