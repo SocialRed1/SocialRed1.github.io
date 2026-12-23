@@ -964,6 +964,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cisa-servicenow-falla-critica-explotada-25-diciembre-23-diciembre",
+ "title": "CISA pone fecha límite de Navidad: una falla crítica de ServiceNow ya está siendo explotada y debe corregirse antes del 25 de diciembre",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-23T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "CISA añadió el 22 de diciembre CVE-2026-138442 a su catálogo de vulnerabilidades explotadas conocidas (KEV): un escape de sandbox sin autenticación en ServiceNow AI Platform, con CVSS 9.3, que permite ejecutar código arbitrario. ServiceNow reconoció explotación limitada antes del parche KB3241765. Las agencias federales de EE. UU. deben corregirlo a más tardar el 25 de diciembre, con triage forense.",
+ "lead": "🚨🛡️ Navidad con parche urgente: EE. UU. ordenó corregir antes del 25 de diciembre una falla crítica de ServiceNow que ya fue explotada.",
+ "body": [
+  "La Agencia de Ciberseguridad y Seguridad de Infraestructura de Estados Unidos (CISA) añadió el 22 de diciembre de 2026 la vulnerabilidad CVE-2026-138442 a su catálogo de vulnerabilidades explotadas conocidas, conocido como KEV. No es una falla teórica: CISA la incluyó basándose en evidencia de explotación activa. El aviso oficial de CISA de ese día la lista como «ServiceNow AI Platform Unsafe Reflection Vulnerability» y la entrada del catálogo marca fecha de incorporación el 22 de diciembre y fecha límite el 25 de diciembre de 2026.",
+  "El problema está en ServiceNow AI Platform, la plataforma empresarial que muchas organizaciones usan para automatizar procesos y agentes de IA. Según CISA, contiene un uso de entrada controlada externamente para seleccionar clases o código —una «reflexión insegura»— que permite a un atacante remoto sin autenticación saltarse las restricciones del sandbox de scripts y ejecutar código arbitrario en una instancia afectada. En palabras simples: alguien sin cuenta podría romper la caja de arena que debía aislar el código y tomar control de la instancia. ServiceNow la califica con CVSS 9.3, nivel crítico, en su aviso KB3241765, publicado el 16-17 de diciembre.",
+  "ServiceNow reconoció que detectó explotación limitada relacionada con CVE-2026-138442 antes de la remediación y que notificó directamente a los clientes afectados. Por eso CISA no solo pide parchear: la entrada KEV marca «triage forense requerido» según la directiva BOD 26-04, es decir, las agencias federales civiles de EE. UU. deben revisar si ya hubo compromiso previo, no solo aplicar la corrección. El plazo es de apenas tres días y cae en Navidad, el 25 de diciembre. CISA también indica que se desconoce si se ha usado en campañas de ransomware.",
+  "Ojo con el alcance: el plazo del 25 de diciembre obliga a las agencias federales de Estados Unidos, no directamente a empresas de México u otros países. Pero si tu empresa, escuela o dependencia usa ServiceNow, la acción es la misma y no debería esperar: verificar la versión exacta de la instancia contra las versiones corregidas del aviso KB3241765 de ServiceNow y actualizar si hace falta; si es una instancia alojada, confirmar con el proveedor que ya está en una versión remediada. ¿En tu trabajo usan ServiceNow para trámites o soporte?"
+ ],
+ "facts": [
+  "CISA añadió CVE-2026-138442 al catálogo KEV el 22 de diciembre de 2026, por evidencia de explotación activa",
+  "Falla: escape de sandbox sin autenticación en ServiceNow AI Platform; permite ejecutar código arbitrario",
+  "Gravedad CVSS 9.3 (crítica) según ServiceNow; aviso KB3241765 del 16-17 de diciembre",
+  "ServiceNow reconoció explotación limitada antes del parche y avisó a clientes afectados",
+  "Agencias federales de EE. UU.: corregir a más tardar el 25 de diciembre de 2026, con triage forense (BOD 26-04)",
+  "Uso en ransomware: desconocido, según CISA",
+  "El plazo obliga a agencias de EE. UU.; empresas usuarias deben verificar su versión contra KB3241765"
+ ],
+ "image": "assets/noticias/cisa-servicenow-falla-critica-explotada-25-diciembre-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+ "sourceName": "CISA (aviso oficial y catálogo KEV, 22 de diciembre de 2026) y aviso KB3241765 de ServiceNow"
+},
+{
  "id": "hp-retira-chromebooks-fortis-g1m-tornillo-incendio-23-diciembre",
  "title": "HP retira dos Chromebooks escolares por riesgo de incendio: un tornillo suelto puede perforar la batería",
  "category": "Tecnología",
