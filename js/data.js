@@ -945,6 +945,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ue-baterias-reemplazables-celulares-febrero-2027-norma",
+ "title": "En la UE, desde febrero de 2027 las baterías deberán poder cambiarse sin taller: qué aplica de verdad a los celulares",
+ "category": "Tecnología",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-22T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 18 de febrero de 2027 empieza a aplicarse en la Unión Europea el artículo 11 del Reglamento (UE) 2023/1542: las baterías portátiles deberán poder retirarse y reemplazarse por el propio usuario, sin calor ni disolventes. Pero ojo con los celulares: tienen una norma propia ya vigente y una alternativa que puede evitar el regreso de la tapa extraíble. Es una norma europea; no implica a México.",
+ "lead": "🔋🇪🇺 Europa quiere que tu próximo aparato dure más: desde el 18 de febrero de 2027 cambiar la batería no debería ser trabajo de taller. Con los celulares, eso sí, hay letra pequeña.",
+ "body": [
+  "La fecha clave es el 18 de febrero de 2027. Ese día empieza a aplicarse el artículo 11 del Reglamento (UE) 2023/1542, el reglamento europeo de baterías: los productos con baterías portátiles que se pongan en el mercado de la Unión Europea deberán diseñarse para que el usuario final pueda retirar y reemplazar la batería durante toda la vida útil del aparato. Para que cuente como fácil, debe poder hacerse con herramientas disponibles en el comercio —o con las suministradas gratis con el producto—, sin herramientas propietarias, sin calor y sin disolventes. Además, los fabricantes tendrán que publicar instrucciones e información de seguridad, ofrecer la batería como repuesto durante al menos cinco años desde la última unidad comercializada del modelo, a un precio razonable y no discriminatorio, y no podrán usar software para impedir que instales otra batería compatible. La norma no es retroactiva: el teléfono que ya tienes en el bolsillo no cambia.",
+  "Ahora, el matiz que casi ningún titular cuenta: los celulares y las tabletas ya tienen su propia norma, el Reglamento (UE) 2023/1670 de diseño ecológico, aplicable desde el 20 de junio de 2025, y según las guías de la Comisión Europea sus condiciones de extracción y sustitución prevalecen en estos equipos. Ese reglamento da dos caminos: o la batería la puede cambiar un usuario no especializado en casa, o el fabricante opta por un diseño sellado y resistente, dejando el cambio en manos de profesionales. Para esa segunda vía hay que cumplir todo a la vez: protección IP67 contra polvo e inmersión, que la batería conserve al menos el 83% de su capacidad tras 500 ciclos de carga y al menos el 80% tras 1.000 ciclos. Por eso no hay que esperar un regreso automático a las tapas traseras de antes: muchos celulares seguirán sellados, pero con baterías obligadas a durar más.",
+  "De hecho, varias funciones para alargar la vida útil ya son obligatorias en los celulares nuevos vendidos en Europa desde junio de 2025, no desde febrero: un ajuste para limitar la carga al 80% (con aviso al configurarlo de que ayuda a cuidar la batería), datos de salud de la batería en ajustes, un mínimo de 800 ciclos conservando el 80% de capacidad en la vía general, repuestos disponibles durante siete años tras el fin de la comercialización y actualizaciones gratuitas del sistema durante al menos cinco años después de que se deje de vender el modelo. La idea de fondo es la misma en ambos reglamentos: que una batería desgastada no sea el motivo para tirar un aparato que por lo demás funciona, y reducir así los residuos electrónicos.",
+  "¿Y en México? Esta es una norma de la Unión Europea y aplica a los productos puestos en el mercado europeo; no obliga a vender así los equipos en México ni cambia los que ya tienes. Aun así, puede acabar beneficiándonos a todos: cuando los fabricantes diseñan para el mercado europeo, muchas de esas mejoras —baterías más duraderas, límite de carga al 80%, más años de repuestos y actualizaciones— suelen llegar en los mismos modelos a otros países. Si vas a comprar celular en 2027, fíjate en los ciclos de batería garantizados, los años de actualizaciones prometidos y si la batería se puede reemplazar y a qué precio. ¿Preferirías un celular con batería extraíble en casa o uno sellado contra el agua con batería que dure 1.000 ciclos?"
+ ],
+ "facts": [
+  "18 de febrero de 2027: se aplica el artículo 11 del Reglamento (UE) 2023/1542 en la Unión Europea",
+  "Regla general: batería retirable y reemplazable por el usuario con herramientas comerciales, sin calor ni disolventes",
+  "Repuesto disponible al menos 5 años tras la última unidad vendida, a precio razonable; el software no puede bloquear baterías compatibles",
+  "Celulares y tabletas: manda el Reglamento (UE) 2023/1670, vigente desde el 20 de junio de 2025",
+  "Alternativa sellada: IP67 + 83% de capacidad tras 500 ciclos y 80% tras 1.000; el cambio queda para profesionales",
+  "Ya obligatorio desde junio de 2025 en Europa: límite de carga al 80%, 800 ciclos al 80%, repuestos 7 años y 5 años de actualizaciones",
+  "No es retroactiva y es norma europea: no implica a México ni cambia tu teléfono actual"
+ ],
+ "image": "assets/noticias/ue-baterias-reemplazables-celulares-febrero-2027-norma.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.lanacion.com.ar/economia/IA/es-oficial-la-ue-cambia-las-normas-y-desde-febrero-los-celulares-estaran-obligados-a-incorporar-una-nid18122026/",
+ "sourceName": "La Nación (reporte del 18 de diciembre de 2026) y reglamentos (UE) 2023/1542 y 2023/1670"
+},
+{
  "id": "apple-silenciar-llamadas-desconocidos-iphone-consejo-dia-16",
  "title": "Consejo de Apple #16: silencia las llamadas de números desconocidos en tu iPhone y que vayan al buzón",
  "category": "Apple",
