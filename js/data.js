@@ -964,6 +964,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-fortune-seller-juego-misterioso-gratis-23-diciembre",
+ "title": "¡Fortune Seller GRATIS en Epic! El octavo juego misterioso de Navidad solo está hoy",
+ "category": "Videojuegos",
+ "hue": 270,
+ "icon": "gamepad",
+ "date": "2026-12-23T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy miércoles 23 de diciembre su octavo juego misterioso de Navidad: Fortune Seller, un roguelike gótico de Kiwick donde diriges una tienda de antigüedades endeudada, vendes reliquias y lees el tarot para pagar la renta. Está gratis (precio habitual USD 6.99) solo 24 horas: reclámalo antes del jueves 24 de diciembre a las 10:00 a.m., hora del centro de México, y se queda en tu biblioteca para siempre.",
+ "lead": "🎁🔮 ¡Octavo regalo de Navidad de Epic! Hoy toca Fortune Seller, gratis solo por 24 horas.",
+ "body": [
+  "Ya se reveló el octavo juego misterioso de las fiestas de Epic Games Store: Fortune Seller. Lo verificamos hoy miércoles 23 de diciembre directamente en la tienda oficial de Epic, donde aparece gratis con -100% de descuento sobre su precio habitual de USD 6.99. La ficha oficial indica que la oferta termina el jueves 24 de diciembre a las 10:00 a.m., hora del centro de México (GMT-6), así que tienes menos de un día para reclamarlo; si lo agregas a tu cuenta a tiempo, se queda en tu biblioteca para siempre, aunque lo instales después.",
+  "¿De qué trata? Fortune Seller es un roguelike gótico de comercio para un solo jugador, desarrollado y publicado por Kiwick, dentro de los géneros Casual, Estrategia y Rompecabezas. Diriges una tienda de antigüedades endeudada: vendes reliquias a clientes extraños, lees el tarot para obtener cartas poderosas, acomodas tu inventario al estilo tetris y hasta apuestas, todo para pagar una renta que aumenta brutalmente cada semana. Está disponible para Windows y macOS.",
+  "Para reclamarlo: entra a la Epic Games Store (web o lanzador), inicia sesión con tu cuenta, abre la ficha de Fortune Seller y pulsa «Obtener»; confirma el pedido con total en cero y listo. Si no tienes cuenta, crearla es gratis. Ojo: Epic ya muestra la tarjeta del siguiente «juego secreto» con cuenta atrás para mañana 24 de diciembre por la mañana, hora de México, pero su identidad sigue oculta y no hay ninguna lista oficial de los que faltan: cualquier lista filtrada que veas por ahí no está confirmada.",
+  "Además, las ofertas festivas de Epic Games, con hasta 75% de descuento según el banner de la tienda, siguen hasta el 7 de enero a las 10:00 a.m., hora de México. Así que el plan de hoy es simple: reclama Fortune Seller antes de mañana a las 10:00 a.m. y revisa las ofertas con calma. ¿Ya lo agregaste a tu biblioteca o esperas el de mañana?"
+ ],
+ "facts": [
+  "Octavo juego misterioso de Navidad de Epic Games Store, revelado hoy miércoles 23 de diciembre: Fortune Seller",
+  "Gratis solo 24 horas: la ficha oficial de Epic marca fin de oferta el 24 de diciembre a las 10:00 a.m. GMT-6 (centro de México); precio habitual USD 6.99",
+  "Roguelike gótico de comercio de Kiwick para un jugador (Casual, Estrategia, Rompecabezas): tienda de antigüedades endeudada, reliquias, tarot, inventario estilo tetris y renta que sube cada semana; Windows y macOS",
+  "Al reclamarlo a tiempo se queda en tu biblioteca para siempre; el siguiente juego secreto se desbloquea el 24 de diciembre por la mañana, hora de México, y su identidad no está revelada",
+  "Ofertas festivas de Epic (hasta 75% según la tienda) hasta el 7 de enero a las 10:00 a.m. hora de México"
+ ],
+ "image": "assets/noticias/epic-fortune-seller-juego-misterioso-gratis-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/es-MX/p/fortune-seller-218103",
+ "sourceName": "Epic Games Store (ficha oficial de Fortune Seller, verificada hoy 23 de diciembre)"
+},
+{
  "id": "ofertas-compras-tech-23-diciembre",
  "title": "Ofertas tech del 23 de diciembre: Audífonos Logitech G535 LIGHTSPEED a $60.00 USD y Mouse Glorious Model O Eternal a $22.99 USD",
  "category": "Compras",
