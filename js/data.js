@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "microsoft-reinstalar-windows-11-error-actualizacion-diciembre-kb5135566",
+ "title": "¿Windows 11 se queda al 99% al actualizar? Microsoft explica cuándo reinstalar sin perder tus archivos",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "windows",
+ "date": "2026-12-22T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "No es para todos: solo para equipos con Windows 11 24H2, 25H2 o 26H2 que fallan una y otra vez al instalar la actualización de seguridad de diciembre KB5135566 con el error 0x800f081f. Microsoft dice que primero debe actuar una reparación automática y, si no, puedes reinstalar tu versión actual conservando apps, archivos y configuración.",
+ "lead": "💻⚠️ Si tu Windows 11 descarga la actualización de diciembre pero se queda al 99% y marca error, no formatees: Microsoft tiene una reparación oficial que conserva tus cosas.",
+ "body": [
+  "Microsoft confirmó un problema concreto, no una orden general para reinstalar Windows. Afecta a algunos equipos con Windows 11 24H2, 25H2 y 26H2 que intentan instalar la actualización de seguridad de diciembre de 2026, identificada como KB5135566. La descarga puede terminar bien, pero la instalación falla una y otra vez con el error 0x800f081f; en algunos casos el avance llega hasta el 99% antes de detenerse. Según Microsoft, esos equipos habían instalado antes la actualización preliminar de octubre de 2026 KB5127936. Si tus actualizaciones se instalan con normalidad, no necesitas hacer nada de esto.",
+  "La primera solución no la haces tú: Microsoft marcó la incidencia como mitigada el 18 de diciembre porque los equipos que encuentran el error ahora inician una reparación automática mediante Windows Update, y después las actualizaciones deberían poder instalarse. Por eso, antes de tocar opciones avanzadas, deja la PC conectada a internet y a la corriente, entra a Configuración → Windows Update, busca actualizaciones y dale tiempo a que esa reparación actúe.",
+  "Si el equipo no se repara solo, Microsoft recomienda usar la opción integrada «Solucionar problemas mediante Windows Update». Ve a Inicio → Configuración → Sistema → Recuperación y, en esa sección, pulsa «Reinstalar ahora». Elige si permites que la PC se reinicie automáticamente 15 minutos después de terminar y confirma con «Aceptar». Windows descargará una versión de reparación de tu versión actual para reparar archivos y componentes del sistema. Microsoft aclara que este proceso conserva tus aplicaciones, archivos personales y configuración: no es restablecer la PC de fábrica ni formatear.",
+  "Aun así, haz primero una copia de seguridad de tus documentos importantes en una unidad externa o en la nube, guarda tu trabajo y mantén la computadora conectada a internet y a una fuente de alimentación durante todo el proceso, como pide la guía oficial. Ojo: en equipos administrados por el trabajo o la escuela la opción puede no aparecer; en ese caso toca pedir ayuda al área de sistemas. Microsoft todavía prepara una corrección definitiva en una actualización futura y no ha dado fecha. ¿A tu PC le apareció el error 0x800f081f o actualizó sin problema?"
+ ],
+ "facts": [
+  "Solo aplica a algunos Windows 11 24H2, 25H2 y 26H2 que fallan al instalar KB5135566 con error 0x800f081f, a veces al 99%",
+  "Esos equipos habían instalado la actualización preliminar de octubre KB5127936; si actualizas normal, no reinstales nada",
+  "Primero debe actuar una reparación automática por Windows Update; la incidencia está mitigada desde el 18 de diciembre",
+  "Si no se repara solo: Inicio → Configuración → Sistema → Recuperación → Solucionar problemas mediante Windows Update → Reinstalar ahora",
+  "La reinstalación conserva apps, archivos y configuración; aun así respalda antes y mantén internet y corriente conectados"
+ ],
+ "image": "assets/noticias/microsoft-reinstalar-windows-11-error-actualizacion-diciembre-kb5135566.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+ "sourceName": "Microsoft Learn y Microsoft Support (actualizado el 18 dic 2026)"
+},
+{
  "id": "fortnite-jovenes-titanes-llegan-24-diciembre-navidad-tienda",
  "title": "¡Los Jóvenes Titanes llegan a Fortnite en Navidad! Epic confirma fecha y hora para Robin, Raven, Starfire, Cyborg y Beast Boy",
  "category": "Videojuegos",
