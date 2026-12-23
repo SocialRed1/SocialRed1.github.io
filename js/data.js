@@ -964,6 +964,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "hp-retira-chromebooks-fortis-g1m-tornillo-incendio-23-diciembre",
+ "title": "HP retira dos Chromebooks escolares por riesgo de incendio: un tornillo suelto puede perforar la batería",
+ "category": "Tecnología",
+ "hue": 25,
+ "icon": "laptop",
+ "date": "2026-12-23T09:40:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "HP inició un programa de retiro y modificación de las Chromebook HP Fortis G1m y HP Fortis Flip G1m de 11 pulgadas, fabricadas entre diciembre de 2024 y mayo de 2026. Un tornillo no asegurado pudo quedar entre el teclado y la batería y, con la presión al apoyar las muñecas, perforarla y provocar un incendio. HP pide no usarlas hasta instalar una actualización que limita la carga al 50%.",
+ "lead": "🚨🔥 Una Chromebook escolar con un tornillo de más adentro: HP pide dejar de usar dos modelos Fortis hasta actualizarlos, por riesgo de incendio.",
+ "body": [
+  "HP puso en marcha un programa de retiro y modificación de dos Chromebooks pensadas para escuelas: la HP Fortis G1m de 11 pulgadas y la HP Fortis Flip G1m de 11 pulgadas, en unidades fabricadas entre diciembre de 2024 y mayo de 2026. La Oficina de Seguridad de Productos y Estándares del Reino Unido publicó el aviso oficial de retiro el 21 de diciembre de 2026, y HP ya había emitido su comunicado el 17 de diciembre. El problema no es un virus ni una falla de software: es un tornillo que no debía estar ahí.",
+  "Según el aviso oficial británico, durante la fabricación un tornillo sin asegurar pudo quedar alojado entre el teclado y la batería. Con el uso normal, la presión sostenida sobre el reposamuñecas —la zona donde apoyas las manos al teclear— podría empujar ese tornillo hasta perforar la batería de litio, lo que puede provocar un evento térmico, un incendio y quemaduras. HP explicó que a finales de octubre de 2026 supo de dos incidentes térmicos relacionados: uno en Estados Unidos, con daños materiales menores, y otro en una escuela primaria de Japón, con una lesión menor. Al revisar ambos equipos encontró el tornillo no previsto entre la batería y el chasis, y atribuyó el fallo a un problema de mano de obra de su socio fabricante, no a un defecto de diseño.",
+  "El detalle que complica todo: el socio fabricante no pudo identificar qué unidades concretas llevan el tornillo extra, así que HP está aplicando medidas preventivas sobre todos los equipos Fortis G1m y Fortis Flip G1m de los países afectados. La primera es una actualización de firmware temporal que limita la capacidad máxima de carga de la batería al 50%, para reducir la energía almacenada y el riesgo mientras se revisan los equipos. HP recomienda no usar ninguna de estas Chromebooks hasta que reciba esa actualización; el aviso británico aclara que sí se pueden encender y conectar a Wi-Fi para buscarla e instalarla. Después vendrá un programa de inspección física para detectar los equipos con tornillos sueltos y repararlos; una vez inspeccionado y confirmado como seguro, cada equipo recuperará su capacidad de carga completa.",
+  "Si en tu casa o en tu escuela hay una Chromebook HP Fortis G1m o Fortis Flip G1m de 11 pulgadas, revisa el modelo, no la uses hasta instalar la actualización y consulta la página oficial de retiros de HP para seguir el proceso en tu país; el despliegue de la actualización ya comenzó en Estados Unidos y en Europa y Reino Unido desde el 18 de diciembre, según HP. Ojo: el aviso formal publicado es el del Reino Unido y HP habla de países afectados, así que la disponibilidad exacta del programa puede variar según la región. ¿En tu escuela usan Chromebooks de este modelo?"
+ ],
+ "facts": [
+  "Modelos afectados: HP Fortis G1m 11\" Chromebook y HP Fortis Flip G1m 11\" Chromebook",
+  "Unidades fabricadas entre diciembre de 2024 y mayo de 2026",
+  "Causa: un tornillo sin asegurar pudo quedar entre el teclado y la batería durante la fabricación",
+  "Riesgo: la presión al apoyar las muñecas podría perforar la batería de litio y provocar incendio y quemaduras",
+  "HP supo de dos incidentes térmicos a finales de octubre de 2026: daños materiales menores en EE. UU. y una lesión menor en una escuela primaria de Japón",
+  "No usar el equipo hasta instalar la actualización de firmware que limita la carga al 50%; sí se puede encender para instalarla",
+  "Después habrá inspección física y reparación; al confirmarse seguro, vuelve la carga completa"
+ ],
+ "image": "assets/noticias/hp-retira-chromebooks-fortis-g1m-tornillo-incendio-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-hp-fortis-g1m-11-inch-chromebook-and-hp-fortis-flip-g1m-11-inch-chromebook-2612-0077",
+ "sourceName": "GOV.UK / Oficina de Seguridad de Productos y Estándares (aviso oficial, 21 de diciembre de 2026) y comunicado de HP"
+},
+{
  "id": "ftc-demanda-roblox-seguridad-infantil-coppa-23-diciembre",
  "title": "La FTC y dos estados demandan a Roblox y a su CEO: alegan que engañó a los padres sobre la seguridad infantil",
  "category": "Videojuegos",
