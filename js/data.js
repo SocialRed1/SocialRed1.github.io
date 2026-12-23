@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-k-transmitir-pantalla-miracast-consejo-dia-17",
+ "title": "Consejo de Windows #17: Win+K transmite tu pantalla a una TV sin cables",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "window",
+ "date": "2026-12-23T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoséptimo consejo diario de Windows: pulsa Win+K y se abre el panel para conectarte de forma inalámbrica a una TV, proyector o monitor compatible con Miracast, sin cables. Tu PC y la pantalla receptora deben admitir Miracast o usar un adaptador compatible.",
+ "lead": "💡 ¡Consejo de Windows #17! ¿Quieres ver tu laptop en la TV sin buscar el cable HDMI? Prueba Win+K.",
+ "body": [
+  "A veces quieres mostrar una presentación, una película o tus fotos en la pantalla grande y el cable HDMI está perdido, es corto o ni siquiera tienes uno a la mano. Windows trae una salida integrada: la proyección inalámbrica. Como explica Microsoft Support, con ella puedes mostrar el contenido de tu PC en un televisor, un proyector, una pantalla inalámbrica u otro equipo Windows, sin conectar ningún cable entre ellos.",
+  "El atajo de hoy lo abre todo: pulsa Win+K (la tecla con el logotipo de Windows más la K). Se abre el panel de transmisión con la lista de pantallas inalámbricas disponibles cerca de ti. Solo elige la TV, el proyector o el monitor al que quieres conectarte y sigue las instrucciones adicionales que aparezcan en pantalla para completar la conexión. Eso sí, primero enciende la pantalla receptora para que pueda aparecer en la lista.",
+  "Ojo con el requisito clave, que Microsoft Support deja claro: para conectarte de forma inalámbrica, tu equipo y la pantalla receptora deben admitir Miracast, o bien usar un adaptador de pantalla inalámbrico compatible conectado a la TV. Si tu televisor no admite Miracast y no tienes adaptador, no aparecerá en el panel de Win+K; en ese caso la salida sigue siendo el cable HDMI de siempre. Y si la pantalla no aparece, revisa que el Wi-Fi de tu PC esté encendido.",
+  "Un extra útil una vez conectado: pulsa Win+P para elegir cómo se ve tu pantalla en la TV —duplicada, extendida como segundo monitor o solo en la pantalla grande—, según Microsoft Support. Ideal para presentar en clase o en el trabajo, ver una película en familia o usar la TV como monitor extra sin cables cruzando la sala.",
+  "¿Tu TV aparece cuando pulsas Win+K, o sigues fiel al cable HDMI?"
+ ],
+ "facts": [
+  "Atajo del consejo: Win+K abre el panel para transmitir tu pantalla a una TV, proyector o monitor inalámbrico",
+  "Elige la pantalla en la lista y sigue las instrucciones en pantalla para completar la conexión (Microsoft Support)",
+  "Requisito: tu PC y la pantalla receptora deben admitir Miracast, o usar un adaptador inalámbrico compatible",
+  "Si la pantalla no aparece, enciéndela primero y revisa que el Wi-Fi de tu PC esté activado",
+  "Ya conectado, Win+P elige el modo: duplicar, extender o solo segunda pantalla"
+ ],
+ "image": "assets/noticias/windows-win-k-transmitir-pantalla-miracast-consejo-dia-17.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/screen-mirroring-and-projecting-to-your-pc-or-wireless-display",
+ "sourceName": "Microsoft Support (reflejo de pantalla y proyección inalámbrica en Windows)"
+},
+{
  "id": "voyager-vuelta-mundo-sin-escalas-1986-23-diciembre",
  "title": "Un día como hoy en 1986: el Voyager dio la vuelta al mundo sin escalas ni repostar en 9 días",
  "category": "Cultura Digital",
