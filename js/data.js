@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "honor-magic9-pro-max-medio-oriente-arri-23-diciembre",
+ "title": "HONOR Magic9 Pro Max llega a Medio Oriente: doble cámara de 200 MP con tecnología de cine ARRI",
+ "category": "Smartphones",
+ "hue": 160,
+ "icon": "phone",
+ "date": "2026-12-23T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "HONOR presentó el Magic9 Pro Max en Abu Dabi el 22 de diciembre y abrió la preventa en Emiratos Árabes Unidos desde 4,499 dírhams: doble cámara de 200 MP con ARRI LogC3 y 14 ARRI Looks, Snapdragon 8 Elite Extreme Gen 6 y batería de 8,000 mAh con carga de 100 W. Sin fecha ni precio para México por ahora.",
+ "lead": "📱🎬 Un teléfono que quiere grabar como cámara de cine: el HONOR Magic9 Pro Max ya se vende en preventa en Medio Oriente.",
+ "body": [
+  "HONOR llevó su buque insignia Magic9 Pro Max a Medio Oriente y África con un evento de tecnología de imagen en Abu Dabi, en el Emirates Palace Mandarin Oriental, el 22 de diciembre. La preventa ya abrió en Emiratos Árabes Unidos desde 4,499 dírhams (unos 1,225 dólares) para el modelo de 12 GB de RAM y 256 GB de almacenamiento, según GSMArena y Notebookcheck; la tienda oficial de HONOR en Emiratos indica que los envíos de la preventa empiezan el 25 de diciembre. Los colores anunciados son Shadow Black, Glacier Silver y Moss Green.",
+  "La estrella es la cámara, desarrollada con ARRI, la marca alemana de cámaras de cine profesional. Según la página oficial de HONOR, el equipo lleva una cámara principal Ultra Night de 200 MP (sensor de 1/1.28 pulgadas, f/1.57, estabilización óptica) y un teleobjetivo Ultra Night también de 200 MP (1/1.4 pulgadas, f/2.6, zoom óptico 3.5x), más un ultra gran angular de 50 MP. El modo ARRI CINEMA graba video 4K con la curva de color LogC3, el espacio de color ARRI Wide Gamut 3 y 14 ARRI Looks precargados que se pueden previsualizar mientras grabas, con compatibilidad con LUTs LogC3 de terceros para la postproducción.",
+  "Por dentro, HONOR confirma el procesador Snapdragon 8 Elite Extreme Gen 6, pantalla LTPO OLED de 6.8 pulgadas y una batería de silicio-carbono de 8,000 mAh con carga rápida por cable de 100 W e inalámbrica de 80 W. Ojo: son cifras del fabricante —la capacidad nominal de la batería es de 7,745 mAh según la letra pequeña de HONOR— y todavía no hay pruebas independientes de este modelo en la región.",
+  "¿Y México? Por ahora HONOR no ha anunciado fecha ni precio para nuestro país, así que toca esperar. Si te gusta grabar video con el teléfono, este es de los lanzamientos a seguir: ¿pagarías un gama alta por herramientas de color de cine, o prefieres que el teléfono lo haga todo automático?"
+ ],
+ "facts": [
+  "Presentado en Abu Dabi el 22 de diciembre de 2026; preventa en Emiratos desde 4,499 dírhams (12 GB + 256 GB)",
+  "La tienda oficial de HONOR en Emiratos indica envíos de la preventa desde el 25 de diciembre",
+  "Doble cámara de 200 MP (principal y teleobjetivo) + ultra gran angular de 50 MP, con ARRI LogC3 y 14 ARRI Looks",
+  "Snapdragon 8 Elite Extreme Gen 6, pantalla LTPO OLED de 6.8 pulgadas",
+  "Batería de 8,000 mAh (cifra del fabricante; nominal 7,745 mAh) con carga de 100 W por cable y 80 W inalámbrica",
+  "Sin fecha ni precio anunciados para México"
+ ],
+ "image": "assets/noticias/honor-magic9-pro-max-medio-oriente-arri-23-diciembre.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://www.honor.com/ae-en/phones/honor-magic9-pro-max/buy/",
+ "sourceName": "HONOR Emiratos Árabes Unidos (tienda oficial) y HONOR global"
+},
+{
  "id": "windows-win-k-transmitir-pantalla-miracast-consejo-dia-17",
  "title": "Consejo de Windows #17: Win+K transmite tu pantalla a una TV sin cables",
  "category": "Windows",
