@@ -964,6 +964,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-23-diciembre",
+ "title": "Ofertas tech del 23 de diciembre: Audífonos Logitech G535 LIGHTSPEED a $60.00 USD y Mouse Glorious Model O Eternal a $22.99 USD",
+ "category": "Compras",
+ "hue": 265,
+ "icon": "cart",
+ "date": "2026-12-23T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos nuevos verificados hoy en Amazon: los audífonos Logitech G535 LIGHTSPEED (negro) están en $60.00 USD (-50% sobre $119.99) y el mouse Glorious Model O Eternal (blanco) en $22.99 USD (-43% sobre $39.99). Precios verificados hoy, 23 de diciembre, y pueden cambiar.",
+ "lead": "🛒 Hoy miércoles 23 de diciembre traemos dos productos nuevos en Compras, con precios verificados hoy: los audífonos Logitech G535 LIGHTSPEED (negro), a $60.00 USD, y el mouse Glorious Model O Eternal (blanco), a $22.99 USD.",
+ "body": [
+  "El primer producto son los audífonos Logitech G535 LIGHTSPEED (negro): inalámbricos y ligeros, de solo 236 g, con tecnología LIGHTSPEED para PC y PlayStation, drivers de 40 mm, micrófono abatible y hasta 33 horas de batería. Su precio verificado hoy, 23 de diciembre, es de $60.00 USD en Amazon.com (EE. UU.), un 50% menos que su precio de lista de $119.99 USD, en stock y vendido y enviado por Amazon.com según la lectura de hoy a la 1:52 a.m. EST en CheckedDeals USA. Enlace de afiliado: https://www.amazon.com/dp/B08KY2WFGP?tag=socialred01-20",
+  "El segundo producto es el mouse Glorious Model O Eternal (blanco): con cable y ultraligero, de solo 55 g, con sensor óptico de 12,000 DPI, 6 botones programables, polling de 1000 Hz y RGB. Su precio verificado hoy, 23 de diciembre, es de $22.99 USD en Amazon.com (EE. UU.), un 43% menos que su precio de lista de $39.99 USD, en stock y vendido y enviado por Amazon.com según la lectura de hoy a las 3:34 a.m. EST en CheckedDeals USA. Enlace de afiliado: https://www.amazon.com/dp/B0F9B8L5X6?tag=socialred01-20",
+  "¿Cuál te conviene? Los G535 son para quien juega en PC o PlayStation y quiere libertad sin cables sin gastar de más: ligeros para sesiones largas, micrófono abatible para mutearte rápido y batería para varios días. El Model O Eternal es para quien busca precisión y velocidad en juegos competitivos: 55 g, sensor de 12,000 DPI y respuesta de 1000 Hz por muy poco dinero.",
+  "Como siempre en Social Red, los precios se verificaron hoy, 23 de diciembre, y ambos productos ya están publicados en la sección de Compras de la página. Los precios de Amazon pueden cambiar en cualquier momento, así que si te interesa alguno, conviene revisarlo antes de comprar. Aviso de afiliado: a ti te cuesta lo mismo; la tienda nos paga una comisión por los enlaces de afiliado."
+ ],
+ "facts": [
+  "Audífonos Logitech G535 LIGHTSPEED (negro) a $60.00 USD en Amazon, precio verificado hoy 23 de diciembre (lectura 1:52 a.m. EST, CheckedDeals USA, Amazon.com EE. UU., en stock, vendido y enviado por Amazon.com); -50% sobre $119.99 USD; 236 g, LIGHTSPEED para PC y PlayStation, drivers de 40 mm, micrófono abatible y hasta 33 horas de batería: https://www.amazon.com/dp/B08KY2WFGP?tag=socialred01-20",
+  "Mouse Glorious Model O Eternal (blanco) a $22.99 USD en Amazon, precio verificado hoy 23 de diciembre (lectura 3:34 a.m. EST, CheckedDeals USA, Amazon.com EE. UU., en stock, vendido y enviado por Amazon.com); -43% sobre $39.99 USD; con cable, 55 g, sensor óptico de 12,000 DPI, 6 botones programables, polling de 1000 Hz y RGB: https://www.amazon.com/dp/B0F9B8L5X6?tag=socialred01-20",
+  "Ambos productos son nuevos hoy en la sección de Compras de Social Red",
+  "Precios verificados hoy, 23 de diciembre, y pueden cambiar en Amazon; enlaces de afiliado con tag socialred01-20, a ti te cuesta lo mismo y la tienda paga una comisión"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-23-diciembre.jpg",
+ "imageCredit": "Fotos oficiales de los productos: Logitech / Glorious",
+ "sourceUrl": "https://www.amazon.com/dp/B08KY2WFGP?tag=socialred01-20",
+ "sourceName": "Amazon (precios verificados hoy 23 de diciembre en CheckedDeals USA, Amazon.com EE. UU.)"
+},
+{
  "id": "fortnite-attack-on-titan-levi-mikasa-regresan-24-diciembre",
  "title": "¡Attack on Titan regresa a Fortnite en Nochebuena! Levi y Mikasa vuelven a la tienda tras más de tres años",
  "category": "Videojuegos",
