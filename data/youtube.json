@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:42:30.878225Z",
+  "generated_at": "2026-12-23T18:26:20.484118Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,83 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "NPKe52gU8DQ",
+      "title": "🚀 PROYECTO FINAL con ARDUINO y WOKWI | Cap. 10: Crea un Semáforo Peatonal Inteligente",
+      "date": "2026-12-23T17:15:03Z",
+      "url": "https://www.youtube.com/watch?v=NPKe52gU8DQ",
+      "thumbnail": "https://i3.ytimg.com/vi/NPKe52gU8DQ/hqdefault.jpg"
+    },
+    {
+      "id": "0OUEDai_soU",
+      "title": "🖥️ Aprende ARDUINO con WOKWI | Cap. 9: Conecta y Programa una Pantalla LCD 16x2",
+      "date": "2026-12-23T17:00:33Z",
+      "url": "https://www.youtube.com/watch?v=0OUEDai_soU",
+      "thumbnail": "https://i1.ytimg.com/vi/0OUEDai_soU/hqdefault.jpg"
+    },
+    {
+      "id": "6FiGUEcbZ-Y",
+      "title": "⚙️ Aprende ARDUINO con WOKWI | Cap. 8: Controla un Servomotor con un Potenciómetro",
+      "date": "2026-12-23T16:45:12Z",
+      "url": "https://www.youtube.com/watch?v=6FiGUEcbZ-Y",
+      "thumbnail": "https://i3.ytimg.com/vi/6FiGUEcbZ-Y/hqdefault.jpg"
+    },
+    {
+      "id": "YrVuupeOkKw",
+      "title": "🎵 Aprende ARDUINO con WOKWI | Cap. 7: Crea Sonidos, Notas Musicales y Melodías con un Buzzer",
+      "date": "2026-12-23T16:30:12Z",
+      "url": "https://www.youtube.com/watch?v=YrVuupeOkKw",
+      "thumbnail": "https://i2.ytimg.com/vi/YrVuupeOkKw/hqdefault.jpg"
+    },
+    {
+      "id": "3Y1VQNU_5fE",
+      "title": "🌙 Aprende ARDUINO con WOKWI | Cap. 6: Crea una Luz Automática con Sensor LDR",
+      "date": "2026-12-23T16:15:33Z",
+      "url": "https://www.youtube.com/watch?v=3Y1VQNU_5fE",
+      "thumbnail": "https://i4.ytimg.com/vi/3Y1VQNU_5fE/hqdefault.jpg"
+    },
+    {
+      "id": "e4nBRa1If3Y",
+      "title": "JavaScript en 1 minuto: slice() copia una parte sin tocar la original",
+      "date": "2026-12-23T16:10:18Z",
+      "url": "https://www.youtube.com/shorts/e4nBRa1If3Y",
+      "thumbnail": "https://i2.ytimg.com/vi/e4nBRa1If3Y/hqdefault.jpg"
+    },
+    {
+      "id": "yFKKCkxzTZ4",
+      "title": "🎛️ Aprende ARDUINO con WOKWI | Cap. 5: Controla la Intensidad de un LED con un Potenciómetro",
+      "date": "2026-12-23T16:00:24Z",
+      "url": "https://www.youtube.com/watch?v=yFKKCkxzTZ4",
+      "thumbnail": "https://i2.ytimg.com/vi/yFKKCkxzTZ4/hqdefault.jpg"
+    },
+    {
+      "id": "FecoSnnaebo",
+      "title": "✨ Aprende ARDUINO con WOKWI | Cap. 4: Controla el Brillo de un LED con PWM",
+      "date": "2026-12-23T15:45:26Z",
+      "url": "https://www.youtube.com/watch?v=FecoSnnaebo",
+      "thumbnail": "https://i3.ytimg.com/vi/FecoSnnaebo/hqdefault.jpg"
+    },
+    {
+      "id": "L9xBEoeI-3M",
+      "title": "🔘 Aprende ARDUINO con WOKWI | Cap. 3: Controla un LED con un Botón ¡Fácil y Rápido!",
+      "date": "2026-12-23T15:30:36Z",
+      "url": "https://www.youtube.com/watch?v=L9xBEoeI-3M",
+      "thumbnail": "https://i1.ytimg.com/vi/L9xBEoeI-3M/hqdefault.jpg"
+    },
+    {
+      "id": "RN-23hTey1w",
+      "title": "🚦 Aprende ARDUINO con WOKWI | Cap. 2: Crea un Semáforo con 3 LEDs Paso a Paso",
+      "date": "2026-12-23T15:15:31Z",
+      "url": "https://www.youtube.com/watch?v=RN-23hTey1w",
+      "thumbnail": "https://i3.ytimg.com/vi/RN-23hTey1w/hqdefault.jpg"
+    },
+    {
+      "id": "13wcMK35a4E",
+      "title": "💡 Aprende ARDUINO desde CERO | Cap. 1: Enciende y Haz Parpadear tu Primer LED con WOKWI",
+      "date": "2026-12-23T15:00:11Z",
+      "url": "https://www.youtube.com/watch?v=13wcMK35a4E",
+      "thumbnail": "https://i2.ytimg.com/vi/13wcMK35a4E/hqdefault.jpg"
+    },
     {
       "id": "15SDpqXgcyo",
       "title": "Rasmus Lerdorf: creó PHP en 1994 para seguir visitas a su currículum",
@@ -629,90 +706,13 @@
       "date": "2026-12-02T21:54:57Z",
       "url": "https://www.youtube.com/watch?v=13QgzOedkJI",
       "thumbnail": "https://i2.ytimg.com/vi/13QgzOedkJI/hqdefault.jpg"
-    },
-    {
-      "id": "9LW8pS3HyhQ",
-      "title": "🏗️ Aprende JAVA desde CERO | Cap. 8 CLASES y OBJETOS - Domina la Programación Orientada a Objetos",
-      "date": "2026-12-02T21:51:27Z",
-      "url": "https://www.youtube.com/watch?v=9LW8pS3HyhQ",
-      "thumbnail": "https://i2.ytimg.com/vi/9LW8pS3HyhQ/hqdefault.jpg"
-    },
-    {
-      "id": "AYpnOpZa9VI",
-      "title": "⚙️ Aprende JAVA desde CERO | Cap. 7: MÉTODOS - Organiza tu Código y Programa como un Profesional",
-      "date": "2026-12-02T21:47:44Z",
-      "url": "https://www.youtube.com/watch?v=AYpnOpZa9VI",
-      "thumbnail": "https://i2.ytimg.com/vi/AYpnOpZa9VI/hqdefault.jpg"
-    },
-    {
-      "id": "MP3rwph_wjk",
-      "title": "📦Aprende JAVA desde CERO | Cap. 6: Aprende a Guardar y Organizar Múltiples Datos",
-      "date": "2026-12-02T21:43:07Z",
-      "url": "https://www.youtube.com/watch?v=MP3rwph_wjk",
-      "thumbnail": "https://i2.ytimg.com/vi/MP3rwph_wjk/hqdefault.jpg"
-    },
-    {
-      "id": "uHkBYyHYAcc",
-      "title": "🔁 Aprende JAVA desde CERO | Cap. 5: Bucles - Domina los Ciclos FOR, WHILE y DO WHILE",
-      "date": "2026-12-02T20:48:47Z",
-      "url": "https://www.youtube.com/watch?v=uHkBYyHYAcc",
-      "thumbnail": "https://i2.ytimg.com/vi/uHkBYyHYAcc/hqdefault.jpg"
-    },
-    {
-      "id": "Zl2DG6Pn9a4",
-      "title": "🧠 Aprende JAVA desde CERO | Cap. 4: Condicionales - Aprende a Tomar Decisiones IF, ELSE y ELSE IF",
-      "date": "2026-12-02T20:41:06Z",
-      "url": "https://www.youtube.com/watch?v=Zl2DG6Pn9a4",
-      "thumbnail": "https://i3.ytimg.com/vi/Zl2DG6Pn9a4/hqdefault.jpg"
-    },
-    {
-      "id": "f9cxC8JEWuM",
-      "title": "⌨️ Aprende JAVA desde CERO | Cap. 3: Capturar Datos en JAVA con Scanner ¡Paso a Paso!",
-      "date": "2026-12-02T20:29:28Z",
-      "url": "https://www.youtube.com/watch?v=f9cxC8JEWuM",
-      "thumbnail": "https://i3.ytimg.com/vi/f9cxC8JEWuM/hqdefault.jpg"
-    },
-    {
-      "id": "txpJm3S4WvI",
-      "title": "🔥Aprende JAVA desde CERO | Cap. 2: Variables y Tipos de Datos Explicados Fácil",
-      "date": "2026-12-02T20:23:30Z",
-      "url": "https://www.youtube.com/watch?v=txpJm3S4WvI",
-      "thumbnail": "https://i1.ytimg.com/vi/txpJm3S4WvI/hqdefault.jpg"
-    },
-    {
-      "id": "uFWirvZbfoI",
-      "title": "☕ Aprende JAVA desde CERO | Cap. 1: Instala IntelliJ IDEA y Crea tu Primer Programa",
-      "date": "2026-12-02T20:13:44Z",
-      "url": "https://www.youtube.com/watch?v=uFWirvZbfoI",
-      "thumbnail": "https://i2.ytimg.com/vi/uFWirvZbfoI/hqdefault.jpg"
-    },
-    {
-      "id": "ZhYwPJiirV0",
-      "title": "CSS en 1 minuto: centrar con Flexbox",
-      "date": "2026-12-02T16:00:37Z",
-      "url": "https://www.youtube.com/shorts/ZhYwPJiirV0",
-      "thumbnail": "https://i3.ytimg.com/vi/ZhYwPJiirV0/hqdefault.jpg"
-    },
-    {
-      "id": "OMo6wwmtV70",
-      "title": "La web nació en una oficina… y su jefe la llamó \"vaga pero emocionante\" 🌐",
-      "date": "2026-12-02T01:05:01Z",
-      "url": "https://www.youtube.com/shorts/OMo6wwmtV70",
-      "thumbnail": "https://i4.ytimg.com/vi/OMo6wwmtV70/hqdefault.jpg"
-    },
-    {
-      "id": "BKeYdfbvjdY",
-      "title": "🚀 ¡Adiós a Office! 👋 Descubre AWS Quick con IA 🤖",
-      "date": "2026-12-01T15:00:24Z",
-      "url": "https://www.youtube.com/watch?v=BKeYdfbvjdY",
-      "thumbnail": "https://i3.ytimg.com/vi/BKeYdfbvjdY/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 589,
-    "views": 113088,
-    "videos": 217,
-    "fetched_at": "2026-12-23T11:42:31.789639Z",
+    "subscribers": 590,
+    "views": 113399,
+    "videos": 228,
+    "fetched_at": "2026-12-23T18:26:21.168989Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
