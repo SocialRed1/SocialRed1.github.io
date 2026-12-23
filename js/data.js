@@ -964,6 +964,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "redmi-note-18-pro-max-bateria-10080-china-23-diciembre",
+ "title": "Redmi Note 18 ya se vende en China con baterías gigantes: el Pro Max llega a 10,080 mAh",
+ "category": "Tecnología",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-23T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Xiaomi lanzó el 22 de diciembre en China los Redmi Note 18, Note 18 Pro y Note 18 Pro Max, ya a la venta en su tienda en línea. Las baterías son de 8,888, 9,350 y 10,080 mAh. El Pro Max lleva Dimensity 7550-Ultra y carga de 67 W desde 2,099 yuanes; el modelo base tiene pantalla AMOLED de 7 pulgadas desde 1,499 yuanes. Por ahora es solo China: sin fecha ni precio para México.",
+ "lead": "🔋📱 ¿Un celular de gama media con batería de 10,080 mAh? Redmi lo acaba de poner a la venta en China, y ni el modelo más barato se queda corto de batería.",
+ "body": [
+  "Xiaomi presentó el martes 22 de diciembre en China la serie Redmi Note 18, con tres modelos: Redmi Note 18, Note 18 Pro y Note 18 Pro Max. Los tres ya están a la venta en la tienda en línea de Xiaomi en ese país, según Gadgets 360. El dato que manda es la batería: el Note 18 trae 8,888 mAh, el Note 18 Pro sube a 9,350 mAh y el Pro Max llega a 10,080 mAh, cifras que hace poco se veían en tabletas o en celulares de nicho, no en una gama media masiva.",
+  "El protagonista es el Redmi Note 18 Pro Max: procesador MediaTek Dimensity 7550-Ultra de 4 nm, pantalla AMOLED de 6.83 pulgadas con resolución 1.5K y 120 Hz, cámara principal de 50 MP con estabilización óptica, cámara frontal de 32 MP y carga rápida por cable de 67 W, además de carga inversa de 22.5 W para cargar otros aparatos. Su precio en China empieza en 2,099 yuanes para la versión de 8 GB de RAM y 128 GB de almacenamiento, y sube a 2,399 y 2,899 yuanes en las versiones de 256 y 512 GB. El Note 18 Pro comparte pantalla, lleva Dimensity 7300e Ultra, batería de 9,350 mAh con carga de 45 W y parte de 1,799 yuanes.",
+  "El modelo base, Redmi Note 18, apuesta por el tamaño: pantalla AMOLED de 7 pulgadas Full-HD+ con 120 Hz, procesador Snapdragon 4 Gen 4, cámara de 50 MP y batería de 8,888 mAh con carga de 45 W. Su precio en China empieza en 1,499 yuanes con 6 GB de RAM y 128 GB de almacenamiento. Los tres modelos corren HyperOS 4 sobre Android 17, la versión más reciente del sistema de Xiaomi, y los Pro presumen resistencia al agua y al polvo con certificaciones IP66, IP68, IP69 e IP69K según la marca.",
+  "Ojo con lo importante para México: por ahora es un lanzamiento solo para China. Xiaomi no ha anunciado fecha ni precio para México ni para otros mercados, y los precios en yuanes no se pueden convertir tal cual, porque al llegar a otros países suelen cambiar por impuestos, distribución y la configuración exacta que se venda aquí. Si buscas un celular que aguante días sin cargador, vale la pena seguirle la pista a esta serie, pero todavía no hay nada que comprar de forma oficial en México. ¿Te gustaría un celular con batería de más de 10,000 mAh aunque pese más?"
+ ],
+ "facts": [
+  "Serie Redmi Note 18 lanzada el 22 de diciembre de 2026 en China y ya a la venta en la tienda en línea de Xiaomi",
+  "Baterías: Note 18 de 8,888 mAh, Note 18 Pro de 9,350 mAh y Note 18 Pro Max de 10,080 mAh",
+  "Pro Max: Dimensity 7550-Ultra, carga de 67 W y carga inversa de 22.5 W, desde 2,099 yuanes (8 GB + 128 GB)",
+  "Note 18 Pro: Dimensity 7300e Ultra, carga de 45 W, desde 1,799 yuanes",
+  "Note 18 base: pantalla AMOLED de 7 pulgadas, Snapdragon 4 Gen 4, desde 1,499 yuanes (6 GB + 128 GB)",
+  "Los tres corren HyperOS 4 sobre Android 17",
+  "Solo China por ahora: sin fecha ni precio anunciados para México"
+ ],
+ "image": "assets/noticias/redmi-note-18-pro-max-bateria-10080-china-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037",
+ "sourceName": "Gadgets 360 (lanzamiento y precios en la tienda de Xiaomi en China, 23 de diciembre de 2026)"
+},
+{
  "id": "cisa-servicenow-falla-critica-explotada-25-diciembre-23-diciembre",
  "title": "CISA pone fecha límite de Navidad: una falla crítica de ServiceNow ya está siendo explotada y debe corregirse antes del 25 de diciembre",
  "category": "Ciberseguridad",
