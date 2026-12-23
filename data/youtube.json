@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:04:45.337837Z",
+  "generated_at": "2026-12-23T11:42:30.878225Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "15SDpqXgcyo",
+      "title": "Rasmus Lerdorf: creó PHP en 1994 para seguir visitas a su currículum",
+      "date": "2026-12-23T01:12:22Z",
+      "url": "https://www.youtube.com/shorts/15SDpqXgcyo",
+      "thumbnail": "https://i2.ytimg.com/vi/15SDpqXgcyo/hqdefault.jpg"
+    },
     {
       "id": "hq2HFSP1N6M",
       "title": "JavaScript en 1 minuto: flat() aplana listas dentro de listas",
@@ -699,20 +706,13 @@
       "date": "2026-12-01T15:00:24Z",
       "url": "https://www.youtube.com/watch?v=BKeYdfbvjdY",
       "thumbnail": "https://i3.ytimg.com/vi/BKeYdfbvjdY/hqdefault.jpg"
-    },
-    {
-      "id": "RE0FBElwSv0",
-      "title": "El GPS era un arma militar… y nos ubicaba con 100 metros de error 🛰️",
-      "date": "2026-12-01T01:01:35Z",
-      "url": "https://www.youtube.com/shorts/RE0FBElwSv0",
-      "thumbnail": "https://i3.ytimg.com/vi/RE0FBElwSv0/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 589,
     "views": 113088,
     "videos": 217,
-    "fetched_at": "2026-12-23T04:04:45.817903Z",
+    "fetched_at": "2026-12-23T11:42:31.789639Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
