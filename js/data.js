@@ -945,6 +945,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-jovenes-titanes-llegan-24-diciembre-navidad-tienda",
+ "title": "¡Los Jóvenes Titanes llegan a Fortnite en Navidad! Epic confirma fecha y hora para Robin, Raven, Starfire, Cyborg y Beast Boy",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "game",
+ "date": "2026-12-22T18:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games lo confirmó hoy martes 22 de diciembre: Robin, Cyborg, Raven, Starfire y Beast Boy llegan juntos a la tienda de Fortnite el 24 de diciembre a las 6:00 p.m., hora del centro de México, con atuendos invernales de Winterfest. El anuncio llegó con un video oficial de una hora de los Titanes junto a la chimenea. Los precios reportados son de 1,500 paVos por atuendo, pero el lote completo aún no es oficial.",
+ "lead": "🚨🎄 ¡Navidad con superhéroes! Los cinco Jóvenes Titanes aterrizan juntos en Fortnite… y ya hay fecha y hora confirmadas por Epic.",
+ "body": [
+  "Ya es oficial: los Jóvenes Titanes llegan a Fortnite esta Navidad. Epic Games lo confirmó hoy martes 22 de diciembre en la descripción de su video oficial «Fortnite Titan Wonderland | Yule Log 2026», publicado en el canal de Fortnite en YouTube: «Robin, Cyborg, Raven, Starfire y Beast Boy llegan a la tienda de Fortnite el 24 de diciembre a las 7 PM ET». Eso es el miércoles 24 de diciembre a las 6:00 p.m., hora del centro de México, justo en el cambio diario de tienda.",
+  "El anuncio no llegó solo: Epic estrenó además un video especial de una hora con los cinco héroes descansando junto a una chimenea en un paisaje nevado, según reportó Mandatory. En la escena, Cyborg asa malvaviscos junto al fuego, Robin descansa con su tabla de snowboard, Raven lee un libro, Starfire se relaja en un jacuzzi y Beast Boy aparece convertido en un oso verde. El video se puede ver gratis en YouTube mientras llega el día de la tienda.",
+  "La colaboración forma parte de Winterfest 2026, el evento navideño de Fortnite, y los cinco llegan con atuendos invernales a juego. Mandatory destaca que, aunque cada héroe ya había aparecido antes en el juego por separado, esta es la primera vez que el equipo completo se lanza junto con trajes de temporada coordinados. GameRant lista los nombres de los atuendos: Wonderland Starfire, Wonderland Robin, Wonderland Cyborg, Winter Warmth Raven y Rugged Beast Boy.",
+  "¿Y los precios? GameRant reporta 1,500 paVos por cada atuendo, pero ojo: Epic todavía no publica el precio oficial del lote completo y el conjunto entero de cosméticos se revelaría el 23 de diciembre a las 9:00 a.m. ET (8:00 a.m. en el centro de México), así que cualquier total que circule antes de ver la tienda debe tomarse como no confirmado. Tampoco se ha anunciado hasta qué día estarán disponibles. Si eres fan de los Titanes, aparta la tarde del 24: a las 6:00 p.m. de México entran a la tienda. ¿Cuál de los cinco te vas a llevar primero?"
+ ],
+ "facts": [
+  "Epic Games confirmó hoy 22 de diciembre: los Jóvenes Titanes llegan a la tienda de Fortnite el 24 de diciembre",
+  "Hora de llegada: 7:00 p.m. ET, es decir, 6:00 p.m. del centro de México, en el cambio diario de tienda",
+  "Llegan los cinco juntos con atuendos invernales de Winterfest: Robin, Cyborg, Raven, Starfire y Beast Boy",
+  "Precios reportados de 1,500 paVos por atuendo; el lote completo y la fecha de salida aún no son oficiales"
+ ],
+ "image": "assets/noticias/fortnite-jovenes-titanes-llegan-24-diciembre-navidad-tienda.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.youtube.com/watch?v=jPWudKlODtQ",
+ "sourceName": "Epic Games (Fortnite en YouTube), GameRant y Mandatory"
+},
+{
  "id": "epic-games-dungeon-clawler-gratis-22-diciembre",
  "title": "¡Gratis por 24 horas! Dungeon Clawler es el séptimo juego misterioso de Navidad de Epic Games",
  "category": "Videojuegos",
