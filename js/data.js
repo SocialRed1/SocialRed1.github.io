@@ -964,6 +964,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-murder-drones-uzi-n-esta-noche-23-diciembre",
+ "title": "Murder Drones llega a Fortnite esta noche: Uzi y N confirmados por Epic (y no, no viene Cyn)",
+ "category": "Videojuegos",
+ "hue": 270,
+ "icon": "game",
+ "date": "2026-12-23T12:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games confirmó esta mañana con tráiler oficial que Murder Drones entra a Fortnite esta noche, miércoles 23 de diciembre. Las skins son Uzi y Serial Designation N, no Cyn como decían las filtraciones. Se espera el lote en el cambio de tienda de las 6:00 p.m. hora del centro de México; Epic aún no anuncia precios en paVos.",
+ "lead": "🚨🤖 ¡Confirmado por Epic! Uzi y N aterrizan en Fortnite esta noche. La filtración que prometía a Cyn estaba mal.",
+ "body": [
+  "Ya no es filtración: es oficial. Epic Games publicó esta mañana, miércoles 23 de diciembre a las 8:01 a.m. hora del centro de México (9:01 a.m. ET), el tráiler de revelación de Fortnite x Murder Drones con el mensaje de que la colaboración llega «esta noche» (later tonight). En el tráiler aparecen Uzi, la dron obrera de pelo morado y gorro negro, y Serial Designation N, el dron de desmontaje de pelo blanco y gorra con luces amarillas, huyendo primero de una figura misteriosa que resulta ser Palito de Pescado (Fishstick) antes de entrar en combate con alas, garras y pico brillante.",
+  "Ojo con la corrección importante: la segunda skin NO es Cyn. Desde el 17 de diciembre circulaba una filtración que aseguraba el dúo Uzi + Cyn, y varias guías ya lo daban por hecho, pero el tráiler oficial y los cosméticos desencriptados esta mañana muestran a N, y el propio filtrador que difundió lo de Cyn reconoció públicamente el error. Si hoy ves una guía que te diga cómo conseguir la skin de Cyn, está desactualizada: en el set de esta noche no aparece.",
+  "¿Qué trae el set? Según los datos del juego publicados esta mañana (HYPEX y la base de datos fortnite-api.com), son 9 cosméticos: los trajes Uzi y Serial Designation N, las mochilas Solver Wings y Murder Drone Wings, los picos Solver Pickaxe y Disassembly Claws, el gesto Solver Slide, las zapatillas Sneaky Drones y el envoltorio Drone Special. En los mismos datos aparecen 2 pistas de improvisación (Jam Tracks) de la serie, «Disassembly Required» de Liam Vickers y «The Knife Dance» de AJ DiSpirito, aunque Epic aún no confirma si llegan esta noche junto a las skins o por separado. Cada traje figura con dos estilos, que en los datos corresponden a rostro animado o rostro estático.",
+  "¿A qué hora y cuánto cuesta? Epic solo dijo «esta noche», sin hora exacta ni precios. Lo esperado es el cambio diario de la tienda de objetos: hoy miércoles 23 de diciembre a las 6:00 p.m. hora del centro de México (7:00 p.m. ET / 00:00 UTC del 24). El video de tienda de Epic confirma que habrá un lote con ambas skins, pero al momento de publicar esta nota no hay precio oficial en paVos ni fecha de salida de la tienda; el número de 1,500 paVos por skin que circula viene de reportes previos a la revelación y NO está confirmado. No compres paVos por adelantado basándote en esa cifra: espera a ver las tarjetas oficiales en la tienda.",
+  "Murder Drones es la serie animada web de Glitch Productions, creada por Liam Vickers, una comedia oscura postapocalíptica en el planeta Copper 9 donde solo quedan robots; es más oscura y violenta que Fortnite, así que si eres menor, coméntalo con un adulto antes de buscarla. La colaboración se suma a una tienda de Winterfest cargadísima esta semana (Smiling Friends, Angry Birds y Kim Kardashian navideña, entre otras). Y la regla de oro de siempre: compra paVos solo dentro del juego o en tiendas oficiales, nunca en páginas que prometan paVos gratis."
+ ],
+ "facts": [
+  "Epic confirmó hoy 23 de diciembre con tráiler oficial: Murder Drones llega a Fortnite esta noche.",
+  "Las skins son Uzi y Serial Designation N; Cyn no viene en el set de esta noche (la filtración estaba mal).",
+  "Set de 9 cosméticos según datos del juego: 2 trajes, 2 mochilas, 2 picos, gesto, zapatillas y envoltorio, más 2 Jam Tracks en los datos.",
+  "Hora esperada: cambio de tienda hoy 6:00 p.m. centro de México; precios en paVos aún sin confirmar por Epic."
+ ],
+ "image": "assets/noticias/fortnite-murder-drones-uzi-n-esta-noche-23-diciembre.jpg",
+ "imageCredit": "Epic Games (fotograma del tráiler oficial Fortnite x Murder Drones)",
+ "sourceUrl": "https://islanddispatch.co.uk/articles/fortnite-murder-drones-skins-uzi-n/",
+ "sourceName": "Island Dispatch, con el tráiler y anuncio oficiales de Epic Games del 23 de diciembre de 2026"
+},
+{
  "id": "redmi-note-18-pro-max-bateria-10080-china-23-diciembre",
  "title": "Redmi Note 18 ya se vende en China con baterías gigantes: el Pro Max llega a 10,080 mAh",
  "category": "Tecnología",
