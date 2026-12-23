@@ -945,6 +945,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-angry-birds-accesorios-tienda-red-pig-axe-23-diciembre",
+ "title": "Angry Birds ya está en la tienda de Fortnite: Red en tu espalda y un cerdo como pico, lote de 1,000 paVos",
+ "category": "Videojuegos",
+ "hue": 0,
+ "icon": "game",
+ "date": "2026-12-23T06:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Los accesorios de Angry Birds debutaron en la tienda de Fortnite en el cambio de anoche: la mochila Red's Slingshot cuesta 500 paVos, el pico Pig-Axe 800 y el lote con ambos 1,000 en lugar de 1,300. No hay traje jugable de Red ni del cerdo. Estarán hasta el 29 de diciembre a las 6:00 p.m., hora del centro de México.",
+ "lead": "🚨🐦 ¡Red ya entró a Fortnite… pero no como skin! Va cargado en la resortera, en tu espalda, y el cerdo es tu pico.",
+ "body": [
+  "Ya es oficial y ya se puede comprar: los accesorios de Angry Birds entraron a la tienda de objetos de Fortnite en el cambio de tienda de anoche, martes 22 de diciembre a las 6:00 p.m. hora del centro de México (00:00 UTC del 23 de diciembre). La cuenta oficial de Fortnite lo anunció poco después con el mensaje «Look out! Angry Birds have entered the Fortnite Shop» («¡Cuidado! Angry Birds ha entrado a la tienda de Fortnite»), y la página oficial de la oferta en fortnite.com ya muestra el lote a la venta. Es el mismo cambio de tienda en el que debutó Smiling Friends, así que hoy la tienda trae dos colaboraciones nuevas a la vez.",
+  "Ojo con lo que incluye, porque no es lo que muchos esperaban: no hay traje jugable de Red ni del cerdo. Son dos accesorios de la Serie Leyendas de videojuegos. El primero es Red's Slingshot, una mochila (back bling) de 500 paVos en la que Red va sentado dentro de la resortera clásica de Angry Birds, listo para salir volando desde tu espalda. El segundo es Pig-Axe, un pico de 800 paVos con forma del cerdo verde, para golpear y cosechar materiales con él. Si quieres los dos, el lote Angry Birds Accessories Bundle cuesta 1,000 paVos en lugar de 1,300 por separado, un ahorro de 300 paVos, según la oferta oficial de Epic Games.",
+  "¿Hasta cuándo están? Las páginas oficiales de la tienda listan las tres ofertas como comprables hasta el 30 de diciembre a las 00:00 UTC, es decir, el martes 29 de diciembre a las 6:00 p.m. hora del centro de México. Como siempre, Epic puede cambiar la rotación, así que revisa el temporizador en la tarjeta de la tienda antes de comprar paVos. Y un detalle que la propia página de Epic advierte para Pig-Axe: los cosméticos de pico equipados no se ven en algunos modos en primera persona.",
+  "La llegada no es casualidad: Angry Birds ya tenía presencia en Fortnite desde el 16 de diciembre con Angry Birds: Egg Wars, la primera isla de Rovio creada con el Editor de Unreal para Fortnite, donde cuatro equipos de tres defienden su nido y lanzan pájaros con la resortera (código de isla 8138-3892-9385). Jugar Egg Wars no desbloquea estos accesorios: se compran aparte en la tienda. Y recuerda la regla de oro: compra paVos solo dentro de Fortnite o en tiendas oficiales; los sitios que prometen skins o paVos gratis son estafa. ¿Vas por el lote completo de 1,000 o solo por Red en la espalda?"
+ ],
+ "facts": [
+  "Los accesorios de Angry Birds debutaron en la tienda de Fortnite el 22 de diciembre a las 6:00 p.m. centro de México",
+  "Red's Slingshot: mochila con Red en la resortera, 500 paVos",
+  "Pig-Axe: pico con forma del cerdo verde, 800 paVos",
+  "Lote con ambos: 1,000 paVos en lugar de 1,300 (ahorras 300)",
+  "No hay traje jugable de Red ni del cerdo: son solo accesorios",
+  "Disponibles hasta el 29 de diciembre a las 6:00 p.m. centro de México, según Epic",
+  "La isla Angry Birds: Egg Wars sigue aparte con el código 8138-3892-9385"
+ ],
+ "image": "assets/noticias/fortnite-angry-birds-accesorios-tienda-red-pig-axe-23-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/item-shop/offers/angry-birds-accessories-bundle-96cbb28a",
+ "sourceName": "Epic Games (tienda oficial de Fortnite) y FortniteInsider"
+},
+{
  "id": "ue-baterias-reemplazables-celulares-febrero-2027-norma",
  "title": "En la UE, desde febrero de 2027 las baterías deberán poder cambiarse sin taller: qué aplica de verdad a los celulares",
  "category": "Tecnología",
