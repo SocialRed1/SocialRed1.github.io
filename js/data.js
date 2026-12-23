@@ -964,6 +964,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ftc-demanda-roblox-seguridad-infantil-coppa-23-diciembre",
+ "title": "La FTC y dos estados demandan a Roblox y a su CEO: alegan que engañó a los padres sobre la seguridad infantil",
+ "category": "Videojuegos",
+ "hue": 0,
+ "icon": "game",
+ "date": "2026-12-23T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La FTC, junto con Pensilvania y Utah, demandó el 21 de diciembre a Roblox y a su CEO David Baszucki. Alegan que la plataforma se promocionó como segura para niños mientras no todo el chat de texto se filtraba, el chat de voz no se filtraba y se violó la regla COPPA de privacidad infantil. Roblox discrepa y dice que sigue certificado. Son alegaciones de una demanda, no una sentencia.",
+ "lead": "⚖️🎮 Roblox enfrenta una demanda federal en EE. UU.: las autoridades dicen que la seguridad infantil que prometía a los padres no era tal. La empresa responde que las acusaciones son erróneas.",
+ "body": [
+  "La Comisión Federal de Comercio de Estados Unidos (FTC), junto con la fiscalía de Pensilvania y la División de Protección al Consumidor de Utah, demandó el lunes 21 de diciembre a Roblox y a su cofundador y CEO, David Baszucki, en un tribunal federal de Utah. La FTC lo anunció el 22 de diciembre. Según el comunicado oficial, la demanda alega que Roblox no protegió a niños y adolescentes de depredadores en el servicio, engañó a padres y usuarios sobre sus protecciones de seguridad —incluida la capacidad de los padres para impedir que sus hijos se conecten con adultos— y violó la Regla COPPA de privacidad infantil y leyes estatales. La comisión votó 2-0 autorizar la demanda.",
+  "El centro de la acusación es el chat. La FTC señala que Roblox ha afirmado que filtra todo el chat de texto para bloquear contenido inapropiado, intentos de sacar a un jugador de la plataforma y preguntas sobre datos personales como edad, teléfono o dirección. La demanda alega que eso es falso o engañoso: el chat de texto no se filtra en numerosos lugares de Roblox, y hasta noviembre de 2024 usuarios de cualquier edad podían chatear con cualquier otro usuario, incluidos adultos, por defecto. Además, alega que la empresa no filtra el chat de voz, que no avisa ni pide consentimiento a los padres antes de permitir que adolescentes más jóvenes lo usen y que no ofrece a los padres una forma de desactivarlo para sus hijos adolescentes. También sostiene que los controles parentales y la eliminación de cuentas son difíciles de encontrar y usar, y que ni siquiera esos controles aplican a todas las funciones de chat.",
+  "En privacidad, la Regla COPPA exige a los servicios dirigidos a niños, o que saben que recogen datos personales de menores de 13 años, avisar a los padres qué información recogen y obtener su consentimiento verificable antes de recogerla. La FTC alega que Roblox violó esa regla y las guías del programa kidSAFE COPPA, entre otras cosas por no avisar a los padres de los datos que recoge ni obtener su consentimiento verificable para recogerlos y compartirlos. Roblox respondió que discrepa: «No estamos de acuerdo con estas acusaciones erróneas», dijo un portavoz, y añadió que desde hace años está certificado por un programa aprobado por la FTC enfocado en la privacidad infantil en línea «y seguimos certificados hoy», además de señalar que fue de los primeros en exigir una verificación real de edad antes de poder chatear y que seguirá añadiendo protecciones.",
+  "Ojo con el matiz más importante: son alegaciones de una demanda, no una sentencia. La propia FTC recuerda que presenta una demanda cuando tiene motivos para creer que se está violando la ley y que el caso lo decidirá el tribunal. Mientras tanto, si en casa hay menores que juegan Roblox, vale la pena revisar hoy mismo los controles parentales de la cuenta, quién puede enviar mensajes y si el chat de voz está activado, y hablar con ellos de no compartir datos personales ni pasar la conversación a otra app. ¿Crees que las plataformas de juegos para niños deberían verificar la edad antes de cualquier chat?"
+ ],
+ "facts": [
+  "Demanda presentada el 21 de diciembre de 2026 en un tribunal federal de Utah; anunciada por la FTC el 22 de diciembre",
+  "Demandantes: FTC, Pensilvania y Utah; demandados: Roblox y su CEO David Baszucki; voto 2-0 para demandar",
+  "Alegación: no todo el chat de texto se filtra, pese a que Roblox decía filtrarlo todo",
+  "Alegación: el chat de voz no se filtra y se ofrece a adolescentes jóvenes sin aviso ni consentimiento parental",
+  "Alegación: violación de la Regla COPPA por no avisar ni obtener consentimiento verificable de los padres",
+  "Roblox discrepa, califica las acusaciones de erróneas y dice seguir certificado en el programa aprobado por la FTC",
+  "Son alegaciones, no una sentencia: el caso lo decidirá el tribunal"
+ ],
+ "image": "assets/noticias/ftc-demanda-roblox-seguridad-infantil-coppa-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+ "sourceName": "FTC (comunicado oficial, 22 de diciembre de 2026) y respuesta de Roblox recogida por ABC News"
+},
+{
  "id": "fortnite-angry-birds-accesorios-tienda-red-pig-axe-23-diciembre",
  "title": "Angry Birds ya está en la tienda de Fortnite: Red en tu espalda y un cerdo como pico, lote de 1,000 paVos",
  "category": "Videojuegos",
