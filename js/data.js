@@ -964,6 +964,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "voyager-vuelta-mundo-sin-escalas-1986-23-diciembre",
+ "title": "Un día como hoy en 1986: el Voyager dio la vuelta al mundo sin escalas ni repostar en 9 días",
+ "category": "Cultura Digital",
+ "hue": 200,
+ "icon": "globe",
+ "date": "2026-12-23T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 23 de diciembre de 1986, Dick Rutan y Jeana Yeager aterrizaron en la base Edwards, California, a bordo del Voyager y completaron la primera vuelta al mundo en avión sin escalas y sin repostar: 9 días, 3 minutos y 44 segundos, unos 40,212 km oficiales, en un avión de materiales compuestos diseñado por Burt Rutan.",
+ "lead": "✈️🌍 Nueve días en el aire, sin aterrizar y sin cargar una gota más de combustible: así se cerró un día como hoy, en 1986, una de las grandes hazañas de la aviación.",
+ "body": [
+  "El 23 de diciembre de 1986, el avión experimental Voyager aterrizó en la base aérea Edwards, en California, y completó la primera vuelta al mundo sin escalas y sin repostar en la historia. A los mandos iban Dick Rutan y Jeana Yeager, que habían despegado de esa misma base el 14 de diciembre a las 8:01 a.m. hora del Pacífico y regresaron nueve días después, a las 8:05 a.m. del 23 de diciembre. El tiempo total de vuelo fue de 9 días, 3 minutos y 44 segundos, según el Smithsonian, que hoy conserva el avión en su Museo Nacional del Aire y el Espacio en Washington.",
+  "La distancia oficial acreditada fue de unos 40,212 kilómetros, a una velocidad media cercana a 186 km/h, volando hacia el oeste y siguiendo una ruta ajustada por el clima y los vientos. Para dimensionarlo: casi duplicaron el récord de distancia anterior, que tenía un bombardero B-52 desde 1962. Y lo hicieron en una cabina diminuta, turnándose para descansar a ratos durante más de una semana, sin poder aterrizar ni recibir combustible en vuelo: todo el que necesitaban salió con ellos desde Edwards.",
+  "La clave fue la tecnología de materiales. El Voyager, diseñado por Burt Rutan (hermano de Dick), estaba construido casi por completo con materiales compuestos ligeros de grafito y panal, de modo que la estructura pesaba muy poco y casi todo el peso al despegue era combustible. Esa idea —hacer la estructura tan ligera que el avión sea, en la práctica, un tanque con alas— es la misma filosofía de materiales compuestos que hoy ves en aviones comerciales modernos, drones de larga autonomía y hasta en cohetes reutilizables.",
+  "El vuelo les valió a Dick Rutan, Jeana Yeager, al diseñador Burt Rutan y al jefe de tripulación Bruce Evans el Trofeo Collier, el premio más prestigioso de la aviación en Estados Unidos, y establecieron ocho récords absolutos y de clase mundial. Hoy el Voyager cuelga en el vestíbulo sur del Museo Nacional del Aire y el Espacio del Smithsonian, junto a otras máquinas que cambiaron la historia. ¿Te imaginas pasar 9 días seguidos en una cabina del tamaño de una cabina telefónica?"
+ ],
+ "facts": [
+  "23 de diciembre de 1986: el Voyager completó la primera vuelta al mundo sin escalas ni repostar.",
+  "Pilotos: Dick Rutan y Jeana Yeager; diseñador: Burt Rutan.",
+  "Tiempo de vuelo: 9 días, 3 minutos y 44 segundos (14 al 23 de diciembre de 1986).",
+  "Distancia oficial: unos 40,212 km, a unos 186 km/h de media, de Edwards, California, a Edwards.",
+  "Construido casi todo con materiales compuestos ligeros de grafito y panal; hoy está en el Smithsonian."
+ ],
+ "image": "assets/noticias/voyager-vuelta-mundo-sin-escalas-1986-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.si.edu/object/nasm_A19880548000",
+ "sourceName": "Smithsonian Institution, Museo Nacional del Aire y el Espacio (ficha del Rutan Voyager); distancia oficial contrastada con Guinness World Records"
+},
+{
  "id": "fortnite-murder-drones-uzi-n-esta-noche-23-diciembre",
  "title": "Murder Drones llega a Fortnite esta noche: Uzi y N confirmados por Epic (y no, no viene Cyn)",
  "category": "Videojuegos",
