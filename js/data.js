@@ -877,7 +877,26 @@ SR.ITEMS = {
   // MANTENIMIENTO: AirPods 4 $99.00 -> $129.99 (pricehistory.app
   // HOY 22 dic para su ASIN B0DGHMNQ5Z, InStock).
     { id: 'anker-zolo-powerbank-20000-45w-azul', name: 'Batería Anker Zolo 20,000 mAh 45W (azul)', tagline: 'Dos cables USB-C integrados', desc: 'Batería portátil de 20,000 mAh con carga rápida de 45W, dos cables USB-C integrados y puertos para cargar hasta 4 dispositivos a la vez.', price: 37.99, currency: 'USD', category: 'Accesorios', store: 'amazon', url: 'https://www.amazon.com/dp/B0DT12DNVF?tag=socialred01-20', image: 'assets/compras/anker-zolo-powerbank-20000-45w-azul.jpg', hue: 200, icon: 'bolt', tags: ['anker', 'bateria', 'usb-c', 'carga'] },
-    { id: 'echo-pop-lavanda', name: 'Amazon Echo Pop (lavanda)', tagline: 'Alexa compacta para tu cuarto', desc: 'Bocina inteligente compacta con Alexa para música, temporizadores y controlar luces y enchufes compatibles con la voz.', price: 39.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B09ZXJDSL5?tag=socialred01-20', image: 'assets/compras/echo-pop-lavanda.jpg', hue: 270, icon: 'play', tags: ['amazon', 'echo', 'alexa', 'bocina'] }
+    { id: 'echo-pop-lavanda', name: 'Amazon Echo Pop (lavanda)', tagline: 'Alexa compacta para tu cuarto', desc: 'Bocina inteligente compacta con Alexa para música, temporizadores y controlar luces y enchufes compatibles con la voz.', price: 39.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B09ZXJDSL5?tag=socialred01-20', image: 'assets/compras/echo-pop-lavanda.jpg', hue: 270, icon: 'play', tags: ['amazon', 'echo', 'alexa', 'bocina'] },
+  // 23 dic 2026: +2 productos. Audífonos Logitech G535 LIGHTSPEED
+  // negros $60.00, ASIN B08KY2WFGP, verificados HOY con CheckedDeals
+  // USA (lectura 23 dic 1:52 AM EST, InStock, vendido y enviado por
+  // Amazon.com, -50% sobre lista $119.99). Mouse Glorious Model O
+  // Eternal blanco $22.99, ASIN B0F9B8L5X6, verificado HOY con
+  // CheckedDeals USA (lectura 23 dic 3:34 AM EST, InStock, vendido y
+  // enviado por Amazon.com, -43% sobre lista $39.99). Sin rating: el
+  // rastreador no publica estrellas de Amazon para estos listados.
+  // Imágenes locales: fotos oficiales de Amazon (m.media-amazon.com,
+  // variante _AC_SL1000_). Quedó FUERA hoy el SteelSeries Arctis Nova
+  // 7X Gen 2 ($169.99 hoy en smartvaluelab.co): su ASIN varía por
+  // color y el rastreador no cierra la variante exacta.
+  // MANTENIMIENTO: sin cambios — lecturas de HOY confirman Logitech
+  // G432 en $39.88 e HyperX Cloud II en $59.99 (smartvaluelab.co 23
+  // dic), iguales a lo publicado; DualSense blanco y JBL Flip 6
+  // negro sin lectura única de HOY para su ASIN (fuentes en
+  // conflicto), así que no se tocan.
+    { id: 'logitech-g535-lightspeed-negro', name: 'Audífonos Logitech G535 LIGHTSPEED (negro)', tagline: 'Inalámbrico ligero a mitad de precio', desc: 'Audífonos gamer inalámbricos de solo 236 g con LIGHTSPEED para PC y PlayStation, drivers de 40 mm, micrófono abatible y hasta 33 horas de batería.', price: 60.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B08KY2WFGP?tag=socialred01-20', image: 'assets/compras/logitech-g535-lightspeed-negro.jpg', hue: 265, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico'] },
+    { id: 'glorious-model-o-eternal-blanco', name: 'Mouse Glorious Model O Eternal (blanco)', tagline: 'Ultraligero de 55 g por $23', desc: 'Mouse gamer con cable de solo 55 g, sensor óptico de 12,000 DPI, 6 botones programables, polling de 1000 Hz y RGB.', price: 22.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F9B8L5X6?tag=socialred01-20', image: 'assets/compras/glorious-model-o-eternal-blanco.jpg', hue: 290, icon: 'game', tags: ['glorious', 'mouse', 'gaming', 'rgb'] }
   ]
 };
 
