@@ -945,6 +945,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-silenciar-llamadas-desconocidos-iphone-consejo-dia-16",
+ "title": "Consejo de Apple #16: silencia las llamadas de números desconocidos en tu iPhone y que vayan al buzón",
+ "category": "Apple",
+ "hue": 220,
+ "icon": "news",
+ "date": "2026-12-22T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "¿Te llaman todo el día de números que no conoces? Tu iPhone puede silenciarlos automáticamente: no suenan, van directo al buzón de voz y quedan registrados en Recientes. Solo ojo: también silencia números legítimos que no tengas guardados, como repartos o citas.",
+ "lead": "💡🍎 Consejo de Apple #16: deja de saltar con cada llamada de un número desconocido. Tu iPhone puede mandarlos al buzón sin que suene.",
+ "body": [
+  "Si estás harto de las llamadas de spam, de bancos que no son el tuyo o de números que cuelgan al contestar, el iPhone trae una función justo para eso: silenciar las llamadas de números desconocidos. Con ella activada, cuando llama un número que no tienes guardado en tus contactos, el iPhone no suena ni vibra: la llamada se silencia, se envía al buzón de voz y aparece en la lista de Recientes, para que puedas revisarla después con calma. Tus contactos, en cambio, siguen sonando como siempre.",
+  "Activarla toma menos de un minuto. En las versiones actuales de iOS ve a Configuración → Apps → Teléfono, entra a «Filtrar números desconocidos» y elige «Silenciar». En versiones anteriores la ruta es Ajustes → Teléfono → «Silenciar desconocidos» y se enciende el interruptor. Apple también ofrece una opción intermedia en las versiones nuevas, «Solicitar motivo de la llamada»: el iPhone le pide a quien llama que diga su nombre y para qué llama antes de que suene, y tú decides si contestas. Si el spam es lo que te molesta, «Silenciar» es la opción directa.",
+  "Ahora, la advertencia importante: para el iPhone, «desconocido» es todo número que no esté en tus contactos, sea spam o no. Eso significa que también se silenciarán llamadas legítimas que no tengas guardadas: el repartidor de tu paquete, la clínica que confirma tu cita, la escuela o un cliente nuevo. No se pierden —quedan en Recientes y pueden dejar mensaje en el buzón—, pero no las escucharás en el momento. Si esperas una llamada importante de un número nuevo, guarda antes ese número en tus contactos o desactiva la función ese día.",
+  "Un truco para no perder nada: revisa Recientes y el buzón de voz una vez al día, y guarda en contactos los números legítimos que te hayan llamado, para que la próxima vez sí suenen. Y recuerda que silenciar no es bloquear: el número no queda bloqueado, solo deja de interrumpirte; si un número en concreto te acosa, bloquéalo aparte desde Recientes. ¿Lo vas a activar o prefieres que suene todo y tú decides?"
+ ],
+ "facts": [
+  "Con «Silenciar», las llamadas de números no guardados no suenan: van al buzón de voz y quedan en Recientes",
+  "iOS actual: Configuración → Apps → Teléfono → Filtrar números desconocidos → Silenciar",
+  "Versiones anteriores: Ajustes → Teléfono → Silenciar desconocidos (interruptor)",
+  "Opción intermedia: «Solicitar motivo de la llamada», el iPhone pregunta quién llama antes de sonar",
+  "Ojo: también silencia números legítimos no guardados (repartos, citas); guarda esos números o revisa Recientes a diario"
+ ],
+ "image": "assets/noticias/apple-silenciar-llamadas-desconocidos-iphone-consejo-dia-16.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/111106",
+ "sourceName": "Apple Support (Administra números desconocidos en el iPhone)"
+},
+{
  "id": "nba-2k25-power-rangers-battle-for-the-grid-servidores-31-diciembre",
  "title": "NBA 2K25 y Power Rangers: Battle for the Grid apagan su online el 31 de diciembre: qué sigue jugable sin internet",
  "category": "Videojuegos",
