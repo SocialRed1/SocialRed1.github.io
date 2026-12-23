@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-attack-on-titan-levi-mikasa-regresan-24-diciembre",
+ "title": "¡Attack on Titan regresa a Fortnite en Nochebuena! Levi y Mikasa vuelven a la tienda tras más de tres años",
+ "category": "Videojuegos",
+ "hue": 150,
+ "icon": "gamepad",
+ "date": "2026-12-23T15:45:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games lo confirmó hoy 23 de diciembre en su video oficial de la tienda de la semana: Levi y Mikasa de Attack on Titan regresan a Fortnite el 24 de diciembre en el cambio de tienda de las 6:00 p.m., hora del centro de México, en lote. No se vendían desde el 24 de abril de 2023. Epic aún no confirma los precios de esta vez; en 2023 costaban 1,500 paVos cada uno o 2,200 el lote. Eren no aparece en el video.",
+ "lead": "🚨⚔️ ¡Después de más de tres años! Levi y Mikasa regresan a Fortnite justo en Nochebuena… y ya es oficial.",
+ "body": [
+  "Ya es oficial: Attack on Titan regresa a Fortnite. Epic Games lo confirmó hoy miércoles 23 de diciembre en su video oficial de la tienda de la semana, publicado a las 11:02 a.m., hora del centro de México. Casi al final del video aparecen Levi y Mikasa junto a las palabras «Bundle» y «Dec 24»: el lote vuelve a la tienda mañana jueves 24 de diciembre, en el cambio diario de tienda de las 6:00 p.m., hora del centro de México (7:00 p.m. ET).",
+  "El regreso llega tras una ausencia larguísima: las skins se vendieron por última vez el 24 de abril de 2023, así que habrán pasado exactamente tres años y ocho meses fuera de la tienda. Epic venía insinuándolo desde el 21 de diciembre, cuando la cuenta oficial de Fortnite cambió su biografía para decir que sí sabe cuándo regresa Attack on Titan. En el video, Levi y Mikasa llevan sus capas verdes de la Legión de Reconocimiento, pero Epic no nombró los accesorios que los acompañarán.",
+  "¿Y los precios? Epic todavía no los confirma para esta vuelta. Como referencia, en abril de 2023 el Capitán Levi (con la mochila Suero de Transformación) y Mikasa Ackermann (con la mochila Luz de Mineral) costaban 1,500 paVos cada uno, o 2,200 paVos el lote de los dos, un ahorro de 800 paVos; el lote de Equipo de Operaciones Especiales costaba 1,600 paVos. El video de Epic vuelve a decir «Bundle», así que debería haber precio especial por la pareja, pero puede cambiar: espera a ver la tienda antes de comprar paVos. Tampoco se sabe hasta qué día estarán disponibles; en 2023 estuvieron unas dos semanas.",
+  "Ojo con Eren: no aparece en el video de Epic y no se espera su regreso, porque su skin fue del Pase de Batalla del Capítulo 4, Temporada 2, y nunca se vendió en la tienda. Tampoco se ha anunciado el regreso del equipo ODM como arma. Así que el plan de Nochebuena queda claro: mañana 24 de diciembre a las 6:00 p.m. de México entran Levi y Mikasa, el mismo día que los Jóvenes Titanes invernales y el Ferrari FXX-K EVO. ¿Te llevas a Levi, a Mikasa o el lote completo?"
+ ],
+ "facts": [
+  "Epic Games lo confirmó hoy 23 de diciembre en su video oficial de la tienda de la semana",
+  "Levi y Mikasa regresan el 24 de diciembre en el cambio de tienda: 6:00 p.m. hora del centro de México (7:00 p.m. ET)",
+  "No se vendían desde el 24 de abril de 2023: tres años y ocho meses de ausencia",
+  "Precios de 2023 (referencia, aún no confirmados esta vez): 1,500 paVos cada skin o 2,200 el lote de los dos",
+  "Eren no aparece en el video: su skin fue del Pase de Batalla y no se espera en la tienda",
+  "Epic no ha confirmado precios, accesorios incluidos ni fecha de salida de la tienda"
+ ],
+ "image": "assets/noticias/fortnite-attack-on-titan-levi-mikasa-regresan-24-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://islanddispatch.co.uk/articles/fortnite-attack-on-titan-skins-return-christmas-eve/",
+ "sourceName": "Island Dispatch (23 de diciembre de 2026), a partir del video oficial de la tienda de Epic Games"
+},
+{
  "id": "honor-magic9-pro-max-medio-oriente-arri-23-diciembre",
  "title": "HONOR Magic9 Pro Max llega a Medio Oriente: doble cámara de 200 MP con tecnología de cine ARRI",
  "category": "Smartphones",
