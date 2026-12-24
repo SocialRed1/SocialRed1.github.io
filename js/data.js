@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "samsung-exynos-2700-oficial-2nm-produccion-masa-23-diciembre",
+ "title": "Samsung hace oficial el Exynos 2700: 2 nm, 10 núcleos y ya en producción en masa",
+ "category": "Tecnología",
+ "hue": 220,
+ "icon": "cpu",
+ "date": "2026-12-23T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Samsung publicó el 22 de diciembre la ficha oficial del Exynos 2700 y lo marca en producción en masa: proceso de 2 nm, CPU de 10 núcleos hasta 4.24 GHz, GPU Xclipse 970 y NPU de 40K MAC. Samsung promete hasta 19% más CPU y 33% más GPU e IA que el Exynos 2600, pero solo admite RAM LPDDR5X, sin LPDDR6. Las cifras son internas de Samsung y aún no están verificadas de forma independiente; tampoco confirmó qué teléfonos lo usarán.",
+ "lead": "🔵⚡ El próximo chip insignia de Samsung ya es oficial… y ya se está fabricando en masa.",
+ "body": [
+  "Samsung hizo oficial el Exynos 2700 el 22 de diciembre al publicar su ficha en el sitio de Samsung Semiconductor, donde ya aparece en producción en masa. Es su segundo procesador móvil de 2 nm, fabricado con proceso GAA (Gate-All-Around) de segunda generación. Su CPU es de 10 núcleos: un núcleo Arm C2-Ultra a 4.24 GHz, otro C2-Ultra a 3.36 GHz, cuatro C2-Pro a 3.74 GHz y cuatro núcleos a 2.88 GHz.",
+  "En gráficos estrena la GPU Xclipse 970 y en inteligencia artificial una NPU de 40K MAC. Según las cifras internas de Samsung frente al Exynos 2600, el nuevo chip promete hasta 19% más rendimiento de CPU y 38% mejor eficiencia energética; la GPU sería hasta 33% más rápida y 40% más eficiente, y la NPU hasta 33% más rápida y 50% más eficiente. Ojo: son promesas del fabricante, no resultados verificados de forma independiente.",
+  "El detalle que más debate genera está en la memoria: la ficha oficial solo lista RAM LPDDR5X, sin LPDDR6, aunque sí admite almacenamiento UFS 4.1 y UFS 5.0. Samsung también usa empaquetado Side-by-Side, que coloca la memoria junto al procesador en lugar de encima para mejorar la disipación de calor. En cámara y video, la ficha habla de sensores de hasta 320 megapíxeles y grabación APV en 8K a 30 fps.",
+  "¿Y en qué teléfonos llegará? Samsung no confirmó ningún modelo. Se espera que parte de la serie Galaxy S27 lo use en 2027, pero eso sigue sin confirmar oficialmente, igual que las regiones y variantes. La producción en masa en diciembre sugiere que los equipos no están lejos, pero el veredicto real llegará con teléfonos en mano y pruebas independientes. ¿Te convence un Exynos de 2 nm o sigues prefiriendo Snapdragon?"
+ ],
+ "facts": [
+  "Exynos 2700 oficial el 22 de diciembre y ya en producción en masa, según Samsung Semiconductor",
+  "Proceso de 2 nm GAA de segunda generación y CPU de 10 núcleos hasta 4.24 GHz",
+  "GPU Xclipse 970 y NPU de 40K MAC",
+  "Promesas internas de Samsung: hasta +19% CPU y +33% GPU e IA frente al Exynos 2600, sin verificación independiente",
+  "Solo RAM LPDDR5X (sin LPDDR6); almacenamiento UFS 4.1 y UFS 5.0",
+  "Samsung no confirmó teléfonos; se espera en parte de la serie Galaxy S27, sin confirmar"
+ ],
+ "image": "assets/noticias/samsung-exynos-2700-oficial-2nm-produccion-masa-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.sammobile.com/news/galaxy-s27-exynos-2700-chip-official-33-percent-more-powerful-gpu",
+ "sourceName": "Samsung Semiconductor, ficha oficial del Exynos 2700 (22 de diciembre de 2026), reportada por SamMobile"
+},
+{
  "id": "apple-ocultar-mi-correo-hide-my-email-consejo-dia-17",
  "title": "Consejo Apple del día: regístrate sin dar tu correo real con Ocultar mi correo",
  "category": "Consejos Apple",
