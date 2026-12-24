@@ -780,7 +780,7 @@ SR.ITEMS = {
   // Viper V3 Pro negro sigue en conflicto ($99 el 15-16 dic sin
   // color confirmado frente a $119.99 publicados); se mantiene.
     { id: 'logitech-g432-negro', name: 'Audífonos Logitech G432 (negro)', tagline: 'Sonido 7.1 por menos de $40', desc: 'Audífonos gamer con cable, drivers de 50 mm, sonido envolvente DTS Headphone:X 2.0 por USB y micrófono abatible que se silencia al subirlo.', price: 39.88, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07MRMHML9?tag=socialred01-20', image: 'assets/compras/logitech-g432-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming'] },
-    { id: 'tp-link-archer-ax73', name: 'Router TP-Link Archer AX73 WiFi 6', tagline: 'WiFi 6 rápido para toda la casa', desc: 'Router WiFi 6 AX5400 de doble banda con seis antenas, canales de 160 MHz y HomeShield, ideal para gaming, streaming 4K y casas grandes.', price: 99.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B08TH4D3QV?tag=socialred01-20', image: 'assets/compras/tp-link-archer-ax73.jpg', hue: 160, icon: 'globe', tags: ['tp-link', 'router', 'wifi-6', 'hogar'], rating: 4.5 },
+    { id: 'tp-link-archer-ax73', name: 'Router TP-Link Archer AX73 WiFi 6', tagline: 'WiFi 6 rápido para toda la casa', desc: 'Router WiFi 6 AX5400 de doble banda con seis antenas, canales de 160 MHz y HomeShield, ideal para gaming, streaming 4K y casas grandes.', price: 129.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B08TH4D3QV?tag=socialred01-20', image: 'assets/compras/tp-link-archer-ax73.jpg', hue: 160, icon: 'globe', tags: ['tp-link', 'router', 'wifi-6', 'hogar'], rating: 4.5 },
   // 17 dic 2026: +2 productos (Mouse Razer Basilisk V3 negro $32.99,
   // ASIN B09C13PZX7, verificado HOY con TechDeals: precios revisados
   // 17 dic 11:20 UTC, -53% sobre $69.99; corroborado por amezprice
@@ -896,7 +896,23 @@ SR.ITEMS = {
   // negro sin lectura única de HOY para su ASIN (fuentes en
   // conflicto), así que no se tocan.
     { id: 'logitech-g535-lightspeed-negro', name: 'Audífonos Logitech G535 LIGHTSPEED (negro)', tagline: 'Inalámbrico ligero a mitad de precio', desc: 'Audífonos gamer inalámbricos de solo 236 g con LIGHTSPEED para PC y PlayStation, drivers de 40 mm, micrófono abatible y hasta 33 horas de batería.', price: 60.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B08KY2WFGP?tag=socialred01-20', image: 'assets/compras/logitech-g535-lightspeed-negro.jpg', hue: 265, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico'] },
-    { id: 'glorious-model-o-eternal-blanco', name: 'Mouse Glorious Model O Eternal (blanco)', tagline: 'Ultraligero de 55 g por $23', desc: 'Mouse gamer con cable de solo 55 g, sensor óptico de 12,000 DPI, 6 botones programables, polling de 1000 Hz y RGB.', price: 22.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F9B8L5X6?tag=socialred01-20', image: 'assets/compras/glorious-model-o-eternal-blanco.jpg', hue: 290, icon: 'game', tags: ['glorious', 'mouse', 'gaming', 'rgb'] }
+    { id: 'glorious-model-o-eternal-blanco', name: 'Mouse Glorious Model O Eternal (blanco)', tagline: 'Ultraligero de 55 g por $23', desc: 'Mouse gamer con cable de solo 55 g, sensor óptico de 12,000 DPI, 6 botones programables, polling de 1000 Hz y RGB.', price: 22.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F9B8L5X6?tag=socialred01-20', image: 'assets/compras/glorious-model-o-eternal-blanco.jpg', hue: 290, icon: 'game', tags: ['glorious', 'mouse', 'gaming', 'rgb'] },
+  // 24 dic 2026: +2 productos. Monitor Acer Nitro EDA320Q curvo
+  // 31.5" 180 Hz $159.99, ASIN B0C9JN5TDZ, verificado HOY con
+  // CheckedDeals USA (lectura 24 dic 4:26 AM EST, InStock, vendido
+  // y enviado por Amazon.com, -30% sobre lista $229.99); sin
+  // rating: el rastreador no publica estrellas de Amazon.
+  // Monitor Samsung S30GD 24" 100 Hz $79.99, ASIN B0DK468KVS,
+  // verificado HOY con smartvaluelab.co (lectura 24 dic 8:02 AM
+  // UTC, InStock, mínimo en 89 días, rating 4.5 real con 1,328
+  // reseñas); corroborado por BasketPrice verificado 24 dic
+  // 12:49 AM ET a $79.99. Imágenes locales: fotos oficiales de
+  // Amazon (m.media-amazon.com, variante _AC_SL1000_).
+  // MANTENIMIENTO: Router TP-Link Archer AX73 (publicado 16 dic a
+  // $99.99, más de 7 días) sube a $129.99 hoy según
+  // smartvaluelab.co (lectura 24 dic 9:02 AM UTC, InStock).
+    { id: 'acer-nitro-eda320q-31-5-curvo-180hz', name: 'Monitor Acer Nitro EDA320Q curvo 31.5" 180 Hz', tagline: 'Curvo de 180 Hz para jugar en grande', desc: 'Monitor gamer curvo 1500R de 31.5 pulgadas Full HD con 180 Hz, 1 ms VRB y AMD FreeSync Premium.', price: 159.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0C9JN5TDZ?tag=socialred01-20', image: 'assets/compras/acer-nitro-eda320q-31-5-curvo-180hz.jpg', hue: 230, icon: 'tv', tags: ['acer', 'monitor', 'gaming', 'curvo', '180hz'] },
+    { id: 'samsung-s30gd-24-100hz', name: 'Monitor Samsung S30GD 24" 100 Hz', tagline: 'IPS de 100 Hz por menos de $80', desc: 'Monitor Samsung de 24 pulgadas con panel IPS Full HD, 100 Hz, modo juego y cuidado de la vista para tu setup o segundo monitor.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DK468KVS?tag=socialred01-20', image: 'assets/compras/samsung-s30gd-24-100hz.jpg', hue: 215, icon: 'tv', tags: ['samsung', 'monitor', 'ips', '100hz'], rating: 4.5 }
   ]
 };
 
