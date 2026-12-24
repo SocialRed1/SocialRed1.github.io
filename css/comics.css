@@ -230,3 +230,7 @@
   .comic-card-btn, .comic-reader, .comic-buy, .comic-next, .comic-modal-close { transition: none; }
   .comic-card-btn:hover, .comic-reader:hover, .comic-buy:hover { transform: none; }
 }
+
+/* Cargar más (catálogo grande) */
+.comic-more-wrap{display:flex;justify-content:center;padding:26px 0 6px}
+.comic-more{min-width:min(340px,90vw);justify-content:center}

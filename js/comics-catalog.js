@@ -142,6 +142,26 @@ SR.views = SR.views || {};
       editions: [enUS('Sheena Jumbo Comics golden age reprint')] }
   ];
 
+  /* Catálogo ampliado (js/comics-data.js): cientos de títulos
+     reales por tandas. Marvel/DC solo compra oficial; dominio
+     público lectura/descarga gratis en Internet Archive. */
+  (window.SR_COMICS_EXTRA || []).forEach((r, i) => {
+    const [brand, id, title, year, creators, desc, extra] = r;
+    const hue = (year * 7 + title.length * 13 + i * 29) % 360;
+    if (brand === 'publico') {
+      SR.COMICS.push({ id, brand, title, year, creators, publisher: extra, hue, size: '—', desc,
+        read: { url: 'https://archive.org/search?query=' + encodeURIComponent(title + ' comic'), label: 'Leer / descargar gratis', source: 'Internet Archive' },
+        editions: [enUS(title + ' golden age reprint')] });
+    } else {
+      const label = brand === 'marvel' ? 'Marvel Comics' : 'DC Comics';
+      const eds = [];
+      if (extra) eds.push(esMX(title + ' Panini español comic'));
+      eds.push(enUS(title + ' ' + label + ' graphic novel'));
+      SR.COMICS.push({ id, brand, title, year, creators, hue, desc,
+        publisher: label + (extra ? ' · Panini (español)' : ''), editions: eds });
+    }
+  });
+
   const READERS = [
     { name: 'Amazon Kindle', platform: 'Windows · Android · iPhone · iPad', hue: 35,
       text: 'Para los cómics que compres en Amazon (español e inglés). Se descargan dentro de la app para leer sin conexión.',
@@ -267,6 +287,7 @@ SR.views = SR.views || {};
         <h1><em>${SR.esc(sec.title[0])}</em><strong>${SR.esc(sec.title[1])}</strong></h1>
         <p class="cat-sub">${SR.esc(sec.subtitle)}</p>
         <div class="comic-stats" data-reveal>
+          <span><b>${SR.COMICS.length}</b> cómics y creciendo por tandas</span><i>·</i>
           <span><b>${counts.marvel}</b> Marvel</span><i>·</i>
           <span><b>${counts.dc}</b> DC</span><i>·</i>
           <span><b>${counts.publico}</b> dominio público gratis</span>
@@ -330,6 +351,7 @@ SR.views = SR.views || {};
 
         <p class="comic-count" id="comicCount" aria-live="polite"></p>
         <div class="comic-grid" id="comicGrid"></div>
+        <div class="comic-more-wrap"><button type="button" class="btn comic-more" id="comicMore" hidden>Cargar más cómics</button></div>
         <div class="comic-empty" id="comicEmpty" hidden>
           <span class="comic-empty-ic">${SR.icon('book')}</span>
           <h3>Sin resultados con esos filtros</h3>
@@ -339,7 +361,7 @@ SR.views = SR.views || {};
 
         <aside class="shop-disclosure" data-reveal>
           <b>Cómo funciona y divulgación de afiliado</b>
-          <p>Social Red no aloja cómics de Marvel ni DC: cada botón te lleva a la tienda o app oficial, donde compras y descargas para leer sin conexión. Como afiliado de Amazon, gano por las compras que cumplan los requisitos en Amazon.com, sin costo adicional para ti. Los cómics de dominio público se leen y descargan gratis desde Comic Book Plus y Digital Comic Museum. Las apps oficiales de Marvel y DC tienen su catálogo principalmente en inglés; las ediciones en español latino son las de Panini en Amazon México.</p>
+          <p>Este catálogo reúne cientos de títulos y sigue creciendo por tandas; no es todavía el archivo completo de Marvel y DC (son decenas de miles). Social Red no aloja cómics de Marvel ni DC: cada botón te lleva a la tienda o app oficial, donde compras y descargas para leer sin conexión. Como afiliado de Amazon, gano por las compras que cumplan los requisitos en Amazon.com, sin costo adicional para ti. Los cómics de dominio público se leen y descargan gratis desde Comic Book Plus y Digital Comic Museum. Las apps oficiales de Marvel y DC tienen su catálogo principalmente en inglés; las ediciones en español latino son las de Panini en Amazon México.</p>
         </aside>
         <p class="tagline-strip">${sec.tagline.map((t) => `<span>${SR.esc(t)}</span>`).join('<i>·</i>')}</p>
       </div>
@@ -355,22 +377,31 @@ SR.views = SR.views || {};
         const sort = SR.$('#comicSort', root);
         let brand = '';
         let lang = '';
+        const PAGE = 48;
+        let shown = PAGE;
+        const moreBtn = SR.$('#comicMore', root);
         const hasLang = (c, l) => c.editions.some((e) => e.lang === l) || (l === 'en' && !!c.read);
-        const draw = () => {
+        const draw = (keepShown) => {
+          if (!keepShown) shown = PAGE;
           const q = SR.norm(search.value.trim());
           let list = SR.COMICS.filter((c) =>
             (!brand || c.brand === brand) &&
             (!lang || hasLang(c, lang)) &&
             (!q || SR.norm([c.title, c.creators, c.publisher, c.desc].join(' ')).includes(q)));
-          if (sort.value === 'new') list.sort((a, b) => b.year - a.year);
-          if (sort.value === 'old') list.sort((a, b) => a.year - b.year);
+          if (sort.value === 'new') list.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title, 'es'));
+          if (sort.value === 'old') list.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, 'es'));
           if (sort.value === 'az') list.sort((a, b) => a.title.localeCompare(b.title, 'es'));
-          grid.innerHTML = list.map(card).join('');
+          const slice = list.slice(0, shown);
+          grid.innerHTML = slice.map(card).join('');
           empty.hidden = list.length > 0;
-          count.textContent = list.length === 1 ? '1 cómic' : list.length + ' cómics';
+          count.textContent = (list.length === 1 ? '1 cómic' : list.length + ' cómics') +
+            (list.length > slice.length ? ' · mostrando ' + slice.length : '');
+          moreBtn.hidden = list.length <= shown;
+          if (!moreBtn.hidden) moreBtn.textContent = 'Cargar más cómics (' + (list.length - shown) + ' restantes)';
           SR.reveal(grid);
         };
         draw();
+        moreBtn.addEventListener('click', () => { shown += PAGE; draw(true); });
         const wire = (sel, attr, set) => {
           SR.$(sel, root).addEventListener('click', (e) => {
             const b = e.target.closest('.chip');
