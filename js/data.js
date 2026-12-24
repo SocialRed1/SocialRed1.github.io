@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-kpop-demon-hunters-nfl-regresan-tienda-23-diciembre",
+ "title": "¡HUNTR/X está de vuelta en Fortnite! KPop Demon Hunters y las skins de la NFL regresan a la tienda esta noche",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "gamepad",
+ "date": "2026-12-23T18:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El cambio de tienda de hoy 23 de diciembre a las 6:00 p.m., hora del centro de México, trae doble regreso: Rumi, Mira y Zoey de KPop Demon Hunters vuelven tras 45 días fuera (última vez el 8 de noviembre), y las 10 skins NFL Gridiron Gang regresan en dos lotes de 3,500 paVos cada uno, o 1,500 paVos por skin, con salida listada el 28 de diciembre a las 6:00 p.m. de México.",
+ "lead": "🚨🎤 ¡Doble regreso en la tienda de Fortnite! HUNTR/X vuelve esta noche… y las skins de la NFL también.",
+ "body": [
+  "La tienda de Fortnite de esta noche, miércoles 23 de diciembre, viene cargada de regresos. En el cambio diario de las 6:00 p.m., hora del centro de México (7:00 p.m. ET), volvieron Rumi, Mira y Zoey, las tres cazadoras de KPop Demon Hunters, según reportaron hoy los filtradores HYPEX y ShiinaBR con las secciones de la tienda, corroboradas por FireMonkey y FN_Assist: la tienda trae tres secciones de KPop Demon Hunters. Epic Games no suele anunciar los regresos de tienda por adelantado, así que la confirmación final es ver las fichas en tu propia tienda.",
+  "El trío HUNTR/X no se vendía desde el 8 de noviembre de 2026: son 45 días de ausencia. El arte de hoy muestra a Zoey, Rumi y Mira con sus atuendos originales; Jinu y las variantes Golden no aparecen en las imágenes publicadas, lo que no confirma que estén ausentes de la tienda, solo que no salen en ese arte. Al momento de publicar esta nota, los precios de esta vuelta de KPop Demon Hunters aún no estaban confirmados en los reportes: como referencia, en noviembre el lote original costaba 3,500 paVos y cada skin 1,500 paVos, pero revisa el precio en tu tienda antes de comprar.",
+  "El otro regreso de la noche sí trae precios confirmados en la tienda oficial de Epic: las 10 skins NFL Gridiron Gang, de vuelta bajo la sección Game Time Glory. Son atuendos que regresan del Capítulo 2, Temporada 4, no skins navideñas nuevas. Hay dos lotes de cinco skins a 3,500 paVos cada uno (en lugar de 7,500 por separado): Ultimate Rush, con Scrimmage Scrapper, Pass Rush Ranger, Blitz Brigade, Red Zone Renegade y TD Titan; y Extra Point, con Crossbar Crusher, Trench Runner, Formation Fighter, Snap Squad y Punt Paragon. Cada skin por separado cuesta 1,500 paVos.",
+  "Cada skin de la NFL permite elegir equipo: los datos actuales muestran opciones de jersey para los 32 equipos de la NFL (principal y alternativo), además de número y visor, desde Editar estilo en el casillero; no necesitas comprar otra skin para cambiar de equipo. Según los datos de la tienda, las ofertas de Game Time Glory tienen salida listada el 28 de diciembre a las 6:00 p.m., hora del centro de México, aunque eso puede cambiar: revisa el temporizador dentro del juego. Y ojo, porque mañana 24 de diciembre la tienda sigue fuerte con los Jóvenes Titanes invernales y el regreso de Levi y Mikasa de Attack on Titan. ¿Te llevas a HUNTR/X, una de la NFL o esperas a mañana?"
+ ],
+ "facts": [
+  "KPop Demon Hunters regresa hoy 23 de diciembre: Rumi, Mira y Zoey, tras 45 días fuera (última vez el 8 de noviembre)",
+  "La tienda trae 3 secciones de KPop Demon Hunters, según HYPEX, ShiinaBR, FireMonkey y FN_Assist; Epic no anuncia regresos por adelantado",
+  "Precios de KPop Demon Hunters aún sin confirmar al publicar; referencia de noviembre: lote 3,500 paVos, skin 1,500 paVos",
+  "Las 10 skins NFL Gridiron Gang regresan en Game Time Glory: lotes Ultimate Rush y Extra Point a 3,500 paVos cada uno, skin individual 1,500 paVos",
+  "Cada skin NFL permite elegir jersey de los 32 equipos, número y visor desde Editar estilo",
+  "Salida listada de las ofertas NFL: 28 de diciembre, 6:00 p.m. hora del centro de México (revisa el temporizador en el juego)"
+ ],
+ "image": "assets/noticias/fortnite-kpop-demon-hunters-nfl-regresan-tienda-23-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://fortnitepost.com/article/970844650",
+ "sourceName": "The Fortnite Post y Clan Camp Gaming (23 de diciembre de 2026), con datos de la tienda oficial de Epic Games"
+},
+{
  "id": "epic-fortune-seller-juego-misterioso-gratis-23-diciembre",
  "title": "¡Fortune Seller GRATIS en Epic! El octavo juego misterioso de Navidad solo está hoy",
  "category": "Videojuegos",
