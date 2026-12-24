@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:32:36.711970Z",
+  "generated_at": "2026-12-24T11:05:01.450180Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "BVyvq1tdrmY",
+      "title": "Ken Thompson: co-creó Unix en 1969 en una PDP-7 #Shorts",
+      "date": "2026-12-24T01:06:50Z",
+      "url": "https://www.youtube.com/shorts/BVyvq1tdrmY",
+      "thumbnail": "https://i3.ytimg.com/vi/BVyvq1tdrmY/hqdefault.jpg"
+    },
     {
       "id": "NPKe52gU8DQ",
       "title": "🚀 PROYECTO FINAL con ARDUINO y WOKWI | Cap. 10: Crea un Semáforo Peatonal Inteligente",
@@ -699,20 +706,13 @@
       "date": "2026-12-02T23:45:29Z",
       "url": "https://www.youtube.com/watch?v=X2n4H9aq9nc",
       "thumbnail": "https://i1.ytimg.com/vi/X2n4H9aq9nc/hqdefault.jpg"
-    },
-    {
-      "id": "13QgzOedkJI",
-      "title": "🧬Aprende JAVA desde CERO | Cap. 9: HERENCIA - Reutiliza Código y Comprende la POO",
-      "date": "2026-12-02T21:54:57Z",
-      "url": "https://www.youtube.com/watch?v=13QgzOedkJI",
-      "thumbnail": "https://i2.ytimg.com/vi/13QgzOedkJI/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 593,
-    "views": 113399,
+    "subscribers": 595,
+    "views": 113725,
     "videos": 229,
-    "fetched_at": "2026-12-24T03:32:37.301076Z",
+    "fetched_at": "2026-12-24T11:05:02.267402Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
