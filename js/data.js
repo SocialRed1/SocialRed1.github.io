@@ -964,6 +964,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-ocultar-mi-correo-hide-my-email-consejo-dia-17",
+ "title": "Consejo Apple del día: regístrate sin dar tu correo real con Ocultar mi correo",
+ "category": "Consejos Apple",
+ "hue": 265,
+ "icon": "shield",
+ "date": "2026-12-23T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "Ocultar mi correo (Hide My Email) crea direcciones únicas y aleatorias que reenvían los mensajes a tu correo real, para registrarte en sitios y boletines sin entregar tu dirección verdadera. Se gestiona en Ajustes → tu nombre → iCloud → Ocultar mi correo y requiere iCloud+, según Apple.",
+ "lead": "💡🍎 Consejo Apple #17: tu correo real no tiene que ir en cada registro.",
+ "body": [
+  "¿Te registras en una tienda, un boletín o una app y luego tu bandeja se llena de spam? Ocultar mi correo (Hide My Email) de Apple crea direcciones de correo únicas y aleatorias que reenvían los mensajes a tu cuenta personal. El sitio solo ve la dirección aleatoria, nunca tu dirección verdadera, y tú sigues recibiendo todo en tu bandeja de siempre.",
+  "Para crear y administrar tus direcciones en el iPhone o iPad, ve a Ajustes, toca tu nombre en la parte superior, entra a iCloud y luego a Ocultar mi correo. Ahí toca «Crear nueva dirección» y sigue las instrucciones en pantalla; puedes ponerle una etiqueta para recordar en qué sitio la usaste. También puedes generar una dirección al momento en Safari o Mail cuando un campo te pida un correo: toca el campo y elige Ocultar mi correo sobre el teclado.",
+  "El detalle clave: según Apple, Ocultar mi correo requiere una suscripción a iCloud+ (tuya o de alguien de tu grupo de Compartir en familia). Si una dirección empieza a recibir correo que no quieres, puedes desactivarla desde esa misma pantalla de ajustes y el reenvío se detiene, sin tocar tu correo real. ¿Ya lo usas o sigues dando tu dirección verdadera en cada registro?"
+ ],
+ "facts": [
+  "Ocultar mi correo crea direcciones únicas y aleatorias que reenvían a tu correo real",
+  "Ruta: Ajustes → tu nombre → iCloud → Ocultar mi correo → Crear nueva dirección",
+  "También se puede generar al momento en Safari o Mail al tocar un campo de correo",
+  "Requiere iCloud+ (propio o de Compartir en familia), según Apple",
+  "Puedes desactivar una dirección cuando ya no quieras recibir su correo"
+ ],
+ "image": "assets/noticias/apple-ocultar-mi-correo-hide-my-email-consejo-dia-17.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/guide/icloud/mm9d9012c9e8/icloud",
+ "sourceName": "Apple Support (configurar y usar Ocultar mi correo en iCloud+)"
+},
+{
  "id": "epic-prohibe-entrenar-ia-fortnite-rocket-league-fall-guys-23-diciembre",
  "title": "Epic prohíbe entrenar IA generativa con Fortnite, Rocket League y Fall Guys… y la regla no es nueva",
  "category": "Videojuegos",
