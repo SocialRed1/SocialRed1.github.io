@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "paises-bajos-prohibe-meta-vender-lentes-inteligentes-privacidad",
+ "title": "Países Bajos prohíbe a Meta vender sus lentes inteligentes: un tribunal dice que graban demasiado fácil sin que te des cuenta",
+ "category": "Privacidad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-24T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "El Tribunal de Distrito de Ámsterdam ordenó este jueves 24 de diciembre a Meta detener de inmediato la venta de sus lentes inteligentes en Países Bajos y no procesar grabaciones de residentes del país ni usarlas para entrenar IA. Si incumple desde el 18 de enero de 2027, pagará 100,000 euros por día hasta un máximo de 10 millones. Meta dice que apelará.",
+ "lead": "👓🚫 ¡Freno histórico a los lentes con cámara! Países Bajos prohibió vender los de Meta por privacidad. ¿Debería pasar lo mismo en México?",
+ "body": [
+  "Un tribunal de Ámsterdam ordenó este jueves 24 de diciembre a Meta detener con efecto inmediato la venta de sus lentes inteligentes en Países Bajos. Según Reuters, el Tribunal de Distrito consideró que los dispositivos suponen una amenaza inaceptable para la privacidad porque permiten grabar a otras personas de forma encubierta y a gran escala. Es una resolución provisional, pero una de las restricciones más duras impuestas hasta ahora en el mundo a este tipo de lentes con cámara.",
+  "El problema, según el tribunal, está en el diseño: los lentes se parecen a unos normales y la luz LED que avisa cuando graban no es suficientemente eficaz ni fiable, así que baja mucho el umbral para grabar a alguien sin que se dé cuenta. La corte reconoció que cada usuario es responsable de lo que graba, pero concluyó que eso no exime a Meta de ofrecer el producto sin salvaguardas suficientemente eficaces para proteger la privacidad de los demás.",
+  "La orden va más allá de la venta: Meta tampoco podrá procesar grabaciones de personas que vivan en Países Bajos ni usarlas para entrenar sus modelos de inteligencia artificial. Si no cumple, enfrentará multas de 100,000 euros por día a partir del 18 de enero de 2027, con un tope de 10 millones de euros. El caso lo llevaron la asociación de consumidores Consumentenbond y las organizaciones de derechos digitales Offlimits y The Firewall.",
+  "Meta respondió que no está de acuerdo y que apelará: en un comunicado citado por Reuters, la empresa dijo que el fallo se basa en una valoración incorrecta de cómo funcionan sus productos y sus protecciones de privacidad. Ojo con el alcance: la prohibición aplica solo en Países Bajos, no es mundial, y todavía puede cambiar en apelación. Aun así, marca un precedente que otros países europeos podrían mirar de cerca. Y tú, ¿te sentirías cómodo hablando con alguien que trae lentes con cámara?"
+ ],
+ "facts": [
+  "El Tribunal de Distrito de Ámsterdam ordenó el 24 de diciembre detener de inmediato la venta de los lentes inteligentes de Meta en Países Bajos",
+  "Motivo: su diseño discreto y la luz de grabación poco eficaz facilitan grabar a otros sin que lo noten",
+  "Meta tampoco podrá procesar grabaciones de residentes neerlandeses ni usarlas para entrenar IA",
+  "Multa si incumple desde el 18 de enero de 2027: 100,000 euros por día, hasta 10 millones",
+  "Meta anunció que apelará; la prohibición es solo en Países Bajos, no mundial"
+ ],
+ "image": "assets/noticias/paises-bajos-prohibe-meta-vender-lentes-inteligentes-privacidad.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.reuters.com/es/tecnologia/4JFKQPC2ORNX5GD7ZIJNZATGH4-2026-12-24/",
+ "sourceName": "Reuters, tribunal ordena a Meta suspender las ventas de gafas inteligentes en Países Bajos (24 de diciembre de 2026); corroborado por EFE/Infobae y El País"
+},
+{
  "id": "oppo-reno-17-reno-17-f-indonesia-baterias-8000-7000-mah",
  "title": "OPPO Reno 17 y Reno 17 F ya se venden en Indonesia: baterías de 8,000 y 7,000 mAh, carga de 80 W y teleobjetivo de 50 MP",
  "category": "Celulares",
