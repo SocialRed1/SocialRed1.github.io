@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "oppo-coloros-17-actualizacion-diciembre-enlaces-estafa-23-diciembre",
+ "title": "Tu OPPO te avisará antes de abrir un enlace de estafa: así es AI Link Scam Protection de ColorOS 17",
+ "category": "Tecnología y vida diaria",
+ "hue": 150,
+ "icon": "shield",
+ "date": "2026-12-23T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La actualización de diciembre de ColorOS 17 de OPPO, en despliegue por fases del 1 al 31 de diciembre en India para 9 modelos Find X10, Find X9, Find X8 y Reno16 5G, añade AI Link Scam Protection: analiza el enlace y el mensaje que lo acompaña para avisar de phishing, pagos falsos y estafas de inversión. Anunciado para India; sin fecha confirmada para México.",
+ "lead": "🛡️📱 Un enlace sospechoso ya no se abre a ciegas: ColorOS 17 quiere avisarte antes de que caigas.",
+ "body": [
+  "OPPO anunció la actualización mensual de diciembre de ColorOS 17 para sus teléfonos elegibles en India. El despliegue comenzó el 1 de diciembre y está programado para concluir el 31 de diciembre de 2026, por fases, así que no todos los usuarios recibirán la notificación al mismo tiempo. Los 9 modelos incluidos son el Find X10 Pro Max, Find X10, Find X9 Ultra, Find X9 Pro, Find X9s, Find X9, Find X8 Pro, Find X8 y Reno16 5G, según reportó Gadgets 360 a partir del anuncio de la compañía.",
+  "La novedad principal es AI Link Scam Protection, que llega a India con esta actualización. La función analiza los enlaces que recibes en distintas apps junto con el contexto del mensaje que los acompaña, para ayudar a identificar posibles intentos de phishing, solicitudes de pago falsas y estafas de inversión antes de que sigas adelante. OPPO pone un ejemplo claro: si abres un enlace malicioso que llegó en un mensaje fraudulento de «actualización de vuelo», el teléfono puede mostrar una alerta que identifica el tipo de estafa y te recomienda verificar la información por los canales oficiales.",
+  "Ojo con dos detalles importantes. Primero, según varios reportes la protección vendría desactivada por defecto, así que habría que activarla manualmente tras actualizar; y como toda detección con IA, no garantiza atrapar el 100% de los enlaces fraudulentos. Segundo, esta actualización está anunciada para India y no hay fecha confirmada para México: tener el mismo modelo fuera de India no asegura recibir la misma función, porque la disponibilidad varía por región. La alerta tampoco sustituye lo básico: revisar quién te escribió y desconfiar de mensajes que meten prisa para pagar o iniciar sesión.",
+  "La actualización trae más cosas: AI Photo Agent en la app de Fotos llega a más modelos elegibles (todos los de la lista excepto el Reno16 5G), el modo agente de AI Mind Pilot integra Manus para tareas de varios pasos, Payment Protection ahora permite agregar manualmente más apps de pago para darles una capa extra de seguridad, y hay mejoras de almacenamiento inteligente, OSee y estabilidad general. Si tu OPPO está en la lista y estás en India, revisa en Ajustes si ya te llegó; en México toca esperar confirmación oficial. ¿Te gustaría que tu teléfono te avisara así antes de abrir un enlace?"
+ ],
+ "facts": [
+  "Actualización de diciembre de ColorOS 17 de OPPO: despliegue por fases del 1 al 31 de diciembre de 2026 en India; no todos reciben la notificación al mismo tiempo",
+  "9 modelos elegibles: Find X10 Pro Max, Find X10, Find X9 Ultra, Find X9 Pro, Find X9s, Find X9, Find X8 Pro, Find X8 y Reno16 5G",
+  "AI Link Scam Protection analiza enlaces en distintas apps junto con el contexto del mensaje para avisar de phishing, pagos falsos y estafas de inversión, con recomendación de verificar por canales oficiales",
+  "Según reportes, la protección vendría desactivada por defecto y hay que activarla; no garantiza detectar todos los enlaces fraudulentos ni sustituye revisar el remitente",
+  "Anunciado para India; sin fecha confirmada para México y la disponibilidad de funciones varía por región",
+  "Extras de la actualización: AI Photo Agent (excepto Reno16 5G), Manus en AI Mind Pilot, Payment Protection con apps agregadas manualmente y mejoras de almacenamiento y estabilidad"
+ ],
+ "image": "assets/noticias/oppo-coloros-17-actualizacion-diciembre-enlaces-estafa-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gadgets360.com/mobiles/news/oppo-coloros-17-december-update-ai-scam-protection-manus-integration-eligible-models-features-12502651/amp",
+ "sourceName": "Gadgets 360 (23 de diciembre de 2026), a partir del anuncio de OPPO en India"
+},
+{
  "id": "fortnite-kpop-demon-hunters-nfl-regresan-tienda-23-diciembre",
  "title": "¡HUNTR/X está de vuelta en Fortnite! KPop Demon Hunters y las skins de la NFL regresan a la tienda esta noche",
  "category": "Videojuegos",
