@@ -980,6 +980,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "dnssec-firma-valida-zona-equivocada-resolvers-respuestas-falsas-validadas",
+ "title": "Una firma válida en la zona equivocada: así engañaron a resolvers DNSSEC para validar respuestas falsas",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-24T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Unit 42 y tres universidades revelaron el 22 de diciembre el «cross-zone wildcard cache poisoning»: quien controla una zona hija firmada con DNSSEC podía hacer que resolvers vulnerables devolvieran respuestas falsas de la zona padre marcadas como validadas. BIND, Knot Resolver y PowerDNS devolvieron la falsificación con AD=1; Unbound bloqueó el ataque básico. CVSS 7.5 y parches disponibles desde julio de 2026.",
+ "lead": "🛡️⚠️ La firma era auténtica… pero autenticaba datos de otra zona. Ese hueco entre reglas de DNSSEC ya tiene parche.",
+ "body": [
+  "DNSSEC existe para que un resolver pueda comprobar que una respuesta DNS es auténtica y marcarla con el bit AD (Authenticated Data). El 22 de diciembre, Unit 42 de Palo Alto Networks, junto con Purdue University, University of Texas at Dallas y UC Irvine, publicó una investigación que muestra cómo esa garantía puede romperse sin robar ninguna clave: basta controlar una zona hija firmada para envenenar la caché de un resolver vulnerable y hacer que devuelva respuestas falsas para nombres inexistentes de la zona padre, marcadas como validadas.",
+  "El ataque se llama «cross-zone wildcard cache poisoning» y, en el laboratorio de los investigadores, toma solo tres consultas. Primero, la zona hija del atacante responde con una firma cuyo campo Labels es menor de lo debido; el resolver reconstruye entonces un comodín (wildcard) que en realidad pertenece a la zona padre y lo guarda en caché como seguro. Después, una consulta por un nombre vecino inexistente hace que el resolver guarde una prueba NSEC genuina de la zona padre. Por último, al preguntar por el nombre objetivo, el resolver combina ambas piezas y entrega la dirección falsa del atacante con AD=1, sin siquiera salir a preguntar de nuevo.",
+  "El problema no está en un solo programa, sino en cómo encajan varias especificaciones: el RFC 4034 solo limita el campo Labels por arriba, el RFC 4035 manda reconstruir el nombre comodín sin exigir que quede dentro de la zona que firmó, y el RFC 8198 permite responder desde la caché con síntesis agresiva. Cada regla se cumple por separado, pero juntas dejan el hueco. El ataque no necesita interceptar tráfico, ni comprometer claves, ni una mala configuración; sí necesita una zona hija firmada, un registro NSEC de la zona padre que cubra el nombre objetivo y un resolver con síntesis agresiva, algo que los cuatro resolvers afectados activan por defecto.",
+  "En las pruebas, BIND 9.20.22, Knot Resolver 6.2.0 y PowerDNS Recursor 5.4.0 devolvieron la respuesta falsificada con AD=1. Unbound 1.24.2 bloqueó el ataque básico con SERVFAIL, aunque una variante con un registro DS de algoritmo no soportado devolvió la falsificación marcada como insegura (AD=0). La buena noticia: no es un cero días. Los cuatro fabricantes confirmaron el fallo y publicaron correcciones en julio de 2026, con severidad CVSS 7.5 (alta) según ISC y PowerDNS. Las versiones corregidas son BIND 9.20.26 y 9.21.24 (CVE-2026-11721), Unbound 1.25.2 (CVE-2026-44690), PowerDNS Recursor 5.2.12, 5.3.9 y 5.4.4 (CVE-2026-52688) y Knot Resolver 6.4.1, esta última sin CVE, así que toca revisar por número de versión.",
+  "¿Te afecta como usuario final? Directamente, no: no hay nada que instalar en tu teléfono o computadora, y no se ha reportado explotación real en el mundo. El riesgo es para quien opera resolvers DNS —proveedores de internet, empresas, universidades, administradores de red—: la acción es actualizar a las versiones corregidas y mantener activada la validación DNSSEC, no apagarla. Los investigadores también propusieron actualizar los RFC para que una firma solo autentique nombres dentro de su propia zona. ¿Tu proveedor ya actualizó su resolver o sigue confiando en una firma de la zona equivocada?"
+ ],
+ "facts": [
+  "Unit 42 (Palo Alto Networks) con Purdue, UT Dallas y UC Irvine reveló el fallo el 22 de diciembre de 2026",
+  "Una zona hija firmada podía envenenar la caché y falsificar respuestas de la zona padre marcadas validadas (AD=1)",
+  "BIND, Knot Resolver y PowerDNS Recursor devolvieron la falsificación con AD=1; Unbound bloqueó el ataque básico",
+  "Severidad CVSS 7.5 (alta); sin explotación real reportada",
+  "Parches desde julio de 2026: BIND 9.20.26/9.21.24, Unbound 1.25.2, PowerDNS Recursor 5.2.12/5.3.9/5.4.4, Knot Resolver 6.4.1",
+  "CVE-2026-11721 (BIND), CVE-2026-44690 (Unbound), CVE-2026-52688 (PowerDNS); Knot sin CVE",
+  "Afecta a operadores de resolvers, no al usuario final: actualizar y mantener la validación DNSSEC"
+ ],
+ "image": "assets/noticias/dnssec-firma-valida-zona-equivocada-resolvers-respuestas-falsas-validadas.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+ "sourceName": "Unit 42, Palo Alto Networks (22 de diciembre de 2026)"
+},
+{
  "id": "congreso-eeuu-aprueba-controles-exportacion-chips-ia-trump-decide",
  "title": "Congreso de EE. UU. aprueba controles duros a chips de IA para China… y Trump duda firmarlos",
  "category": "Tecnología",
