@@ -993,6 +993,32 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-24-diciembre",
+ "title": "Ofertas tech del 24 de diciembre: monitor Acer Nitro curvo de 31.5\" y 180 Hz a $159.99 y Samsung de 24\" y 100 Hz a $79.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-24T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos monitores verificados hoy 24 de diciembre: el Acer Nitro EDA320Q curvo de 31.5 pulgadas y 180 Hz a $159.99 USD y el Samsung S30GD IPS de 24 pulgadas y 100 Hz a $79.99 USD, ambos en stock en Amazon.",
+ "lead": "🖥️🔥 ¡Nochebuena con setup nuevo! Curvo gigante de 180 Hz o IPS de 100 Hz por menos de $80: ¿cuál va para tu escritorio?",
+ "body": [
+  "Hoy, 24 de diciembre, verificamos dos monitores en oferta en Amazon, ideales tanto para jugar como para trabajar o estudiar. El primero es el Acer Nitro EDA320Q, un monitor gamer curvo 1500R de 31.5 pulgadas con resolución Full HD, 180 Hz, 1 ms VRB y AMD FreeSync Premium. Su precio verificado hoy es de $159.99 USD, con un 30% de descuento sobre el precio de lista de $229.99, según la lectura de CheckedDeals USA del 24 de diciembre a las 4:26 AM EST, donde aparece en stock (InStock), vendido y enviado por Amazon.com. Puedes verlo aquí: https://www.amazon.com/dp/B0C9JN5TDZ?tag=socialred01-20",
+  "El segundo es el Samsung S30GD de 24 pulgadas, con panel IPS Full HD, 100 Hz, modo juego y cuidado de la vista, perfecto como monitor principal para estudio y oficina o como segundo monitor. Su precio verificado hoy es de $79.99 USD, según la lectura de smartvaluelab.co del 24 de diciembre a las 8:02 AM UTC, donde aparece en stock (InStock), en su mínimo en 89 días, con calificación real de 4.5 y 1,328 reseñas; BasketPrice lo corroboró el 24 de diciembre a las 12:49 AM ET al mismo precio de $79.99. Puedes verlo aquí: https://www.amazon.com/dp/B0DK468KVS?tag=socialred01-20",
+  "¿Cuál te conviene? Si juegas y quieres inmersión en grande, el Acer curvo de 31.5 pulgadas y 180 Hz es el salto más notorio. Si buscas algo compacto, con buenos colores IPS y el menor precio posible, el Samsung de 24 pulgadas y 100 Hz es difícil de superar por menos de $80. Aviso de afiliado: Social Red puede ganar una comisión si compras desde los enlaces de este artículo, sin costo extra para ti; los precios y la disponibilidad pueden cambiar en cualquier momento, así que confirma el precio final en Amazon antes de pagar. ¿Curvo gigante o IPS compacto: con cuál te quedas?"
+ ],
+ "facts": [
+  "Acer Nitro EDA320Q curvo 1500R de 31.5\" Full HD, 180 Hz, 1 ms VRB y AMD FreeSync Premium: $159.99 USD (-30% sobre $229.99), verificado el 24 de diciembre con CheckedDeals USA (4:26 AM EST, InStock, vendido y enviado por Amazon.com)",
+  "Samsung S30GD de 24\" IPS Full HD, 100 Hz, modo juego y cuidado de la vista: $79.99 USD, verificado el 24 de diciembre con smartvaluelab.co (8:02 AM UTC, InStock, mínimo en 89 días, 4.5 con 1,328 reseñas) y corroborado por BasketPrice (12:49 AM ET)",
+  "Aviso de afiliado: Social Red puede ganar una comisión si compras desde los enlaces, sin costo extra para ti; precios y disponibilidad pueden cambiar"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-24-diciembre.jpg",
+ "imageCredit": "Imágenes de producto: Acer y Samsung vía Amazon, compuestas por Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B0C9JN5TDZ?tag=socialred01-20",
+ "sourceName": "CheckedDeals USA y smartvaluelab.co, lecturas del 24 de diciembre de 2026 (precios verificados hoy)"
+},
+{
  "id": "obsidian-1-16-interfaz-nativa-movil-captura-voz-android",
  "title": "Obsidian 1.16 ya es público: interfaz nativa en iPhone y Android, teclado de formato y captura por voz",
  "category": "Apps y Herramientas",
