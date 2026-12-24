@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apolo-8-nochebuena-1968-earthrise-genesis-orbita-lunar",
+ "title": "Nochebuena de 1968: el Apolo 8 orbitó la Luna, fotografió el «Earthrise» y leyó el Génesis en vivo para mil millones de personas",
+ "category": "Cultura Digital",
+ "hue": 220,
+ "icon": "globe",
+ "date": "2026-12-24T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "El 24 de diciembre de 1968, Frank Borman, Jim Lovell y William Anders se convirtieron en los primeros humanos en orbitar otro mundo. En su cuarta órbita lunar fotografiaron la Tierra saliendo sobre el horizonte de la Luna —la foto «Earthrise», AS08-14-2383— y esa noche transmitieron en vivo desde la órbita lunar leyendo los primeros diez versículos del Génesis, ante una audiencia estimada de mil millones de personas en 64 países.",
+ "lead": "🌍🌕 Una Nochebuena como ninguna: tres astronautas orbitando la Luna, la foto más famosa de la Tierra y una transmisión en vivo que escuchó medio planeta.",
+ "body": [
+  "El 24 de diciembre de 1968, la tripulación del Apolo 8 —Frank Borman, Jim Lovell y William Anders— entró en órbita lunar y se convirtió en la primera en la historia en orbitar otro mundo. Habían despegado el 21 de diciembre en el primer vuelo tripulado del cohete Saturno V, en una misión que la NASA replanteó sobre la marcha: sin módulo lunar listo, decidieron enviarlos directamente a rodear la Luna y volver, sin aterrizar.",
+  "Al comenzar su cuarta órbita, la Tierra apareció sobre el horizonte lunar. Anders tomó primero una foto en blanco y negro y enseguida la de color que hoy conocemos como «Earthrise» (amanecer de la Tierra), catalogada por la NASA como AS08-14-2383: nuestro planeta, azul y frágil, flotando sobre la superficie gris de la Luna. Un detalle que suele contarse mal: esa foto NO se vio en la transmisión de esa noche; era película fotográfica y el rollo regresó con ellos a la Tierra, donde se reveló después.",
+  "Esa noche, al iniciar su novena órbita, los tres hicieron una transmisión en vivo de unos 27 minutos desde la órbita lunar: mostraron la superficie de la Luna, describieron lo que veían y cerraron turnándose para leer los primeros diez versículos del Génesis —Anders los versículos 1 al 4, Lovell del 5 al 8 y Borman el 9 y el 10—, con el deseo final de «feliz Navidad y que Dios los bendiga a todos, a todos en la buena Tierra». Según la NASA, se estima que mil millones de personas en 64 países vieron o escucharon la transmisión: la mayor audiencia que había tenido una voz humana hasta entonces.",
+  "Tras completar diez órbitas lunares en unas 20 horas, el Apolo 8 encendió su motor detrás de la Luna para volver a casa y amerizó en el océano Pacífico el 27 de diciembre de 1968. La misión demostró que el viaje de ida y vuelta a la Luna era posible y preparó el camino para el alunizaje del Apolo 11, siete meses después. Como dijo Anders años después: fueron a explorar la Luna y terminaron descubriendo la Tierra. ¿Qué habrías pensado tú al ver nuestro planeta salir así, en plena Nochebuena?"
+ ],
+ "facts": [
+  "24 de diciembre de 1968: Borman, Lovell y Anders, primeros humanos en orbitar otro mundo (Apolo 8)",
+  "«Earthrise» (AS08-14-2383) se tomó en la cuarta órbita lunar; la foto no se vio en vivo, el rollo volvió con ellos",
+  "Transmisión en vivo de unos 27 minutos en la novena órbita, cerrando con Génesis 1:1-10 leído por turnos",
+  "Audiencia estimada por la NASA: mil millones de personas en 64 países",
+  "Diez órbitas lunares en unas 20 horas; amerizaje en el Pacífico el 27 de diciembre de 1968"
+ ],
+ "image": "assets/noticias/apolo-8-nochebuena-1968-earthrise-genesis-orbita-lunar.jpg",
+ "imageCredit": "NASA / William Anders, Apolo 8 (AS08-14-2383), dominio público",
+ "sourceUrl": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+ "sourceName": "NASA, «50 Years Ago: Apollo 8 in Lunar Orbit» (cuarta órbita, transmisión, Génesis y audiencia); foto AS08-14-2383 de NASA"
+},
+{
  "id": "html-details-summary-acordeon-sin-javascript-consejo-24",
  "title": "Consejo de programación #24: en HTML, details + summary crea un acordeón sin JavaScript",
  "category": "Programación",
