@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-prohibe-entrenar-ia-fortnite-rocket-league-fall-guys-23-diciembre",
+ "title": "Epic prohíbe entrenar IA generativa con Fortnite, Rocket League y Fall Guys… y la regla no es nueva",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-23T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Los términos de Epic Games prohíben usar código o contenido extraído de Fortnite, Rocket League, Fall Guys, UEFN y PostParty para entrenar IA generativa, o como prompts en sistemas que entrenan con lo que reciben. Ojo con el matiz: la cláusula ya rige desde el 10 de septiembre de 2026 y se mantiene igual en los términos que entran en vigor el 21 de enero de 2027; no es una prohibición nueva de enero.",
+ "lead": "🚫🤖 Epic le puso un alto a entrenar IA con sus juegos, pero la historia tiene un detalle que casi nadie está contando.",
+ "body": [
+  "Epic Games prohíbe en sus términos de servicio usar «código o contenido extraído de los Productos Licenciados» como material de entrenamiento para cualquier programa de IA generativa, y también como entrada en prompts cuando ese programa entrena con los datos que recibe. La definición de Epic abarca tecnologías de inteligencia artificial, aprendizaje automático, aprendizaje profundo y redes neuronales diseñadas para generar o ayudar a crear contenido nuevo de audio, imagen o texto. Los «Productos Licenciados» incluyen Fortnite, Rocket League y Fall Guys, además de Unreal Editor for Fortnite (UEFN), la app de clips PostParty, el contenido dentro del juego (personajes, gestos, atuendos e islas, entre otros) y servicios de Epic.",
+  "Aquí va el matiz importante: no es una prohibición nueva que nazca en enero. La cláusula ya está en los términos vigentes, actualizados y efectivos desde el 10 de septiembre de 2026, y se mantiene con la misma redacción en la actualización publicada el 13 de diciembre que entrará en vigor el 21 de enero de 2027. Lo que sí cambia en enero son otros apartados, como la responsabilidad de los padres sobre cuentas de menores y el arbitraje por lotes de reclamaciones masivas. La regla de IA, en cambio, ya aplica hoy a quien acepta los términos.",
+  "¿Por qué la puso Epic? Tim Sweeney lo explicó el 21 de diciembre, ante las críticas de hipocresía porque la compañía impulsa la IA en su propio trabajo: dijo que a Epic no le molesta que se entrene IA con su trabajo hecho público, como el código fuente del motor o su contenido en Fab, pero que Fortnite mezcla trabajo de Epic con propiedad intelectual de terceros (atuendos, gestos y Jam Tracks de muchas industrias) y con código y contenido de creadores de Fortnite. Como todo eso convive bajo los mismos términos de Fortnite, la prohibición busca proteger a esos terceros y creadores. En la Epic Games Store y en Fab, en cambio, cada producto tiene controles individuales sobre entrenamiento de IA, y estos términos no aplican a Unreal Engine, la tienda ni los marketplaces como Fab.",
+  "La prohibición tiene tres excepciones claras para herramientas que no crean contenido nuevo: las que solo operan sobre el contenido original, como el escalado de imagen; las que generan etiquetas para clasificar contenido visual; y las que generan instrucciones para ordenar contenido existente sin crear nada nuevo. En resumen: escalar, etiquetar u ordenar sí; entrenar un modelo generativo con código, arte, audio o texto sacado de estos juegos, no. ¿Te parece justo proteger así el trabajo de creadores y terceros, o Epic debería abrir la puerta?"
+ ],
+ "facts": [
+  "Prohibido: usar código o contenido extraído de Fortnite, Rocket League, Fall Guys, UEFN y PostParty para entrenar IA generativa",
+  "También está prohibido meter ese material como prompt en un programa de IA que entrena con los datos que recibe",
+  "La cláusula ya rige desde el 10 de septiembre de 2026 y se mantiene igual en los términos que entran en vigor el 21 de enero de 2027",
+  "Tim Sweeney (21 de diciembre): Fortnite mezcla trabajo de Epic con IP de terceros y de creadores; la prohibición los protege",
+  "Excepciones: escalado de imagen, etiquetado/clasificación y ordenar contenido existente sin crear nada nuevo",
+  "Estos términos no aplican a Unreal Engine, la Epic Games Store ni marketplaces como Fab, con controles por producto"
+ ],
+ "image": "assets/noticias/epic-prohibe-entrenar-ia-fortnite-rocket-league-fall-guys-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://gamerquant.com/news/epics-fortnite-terms-ban-ai-training-a-rule-live-since-sep-10/",
+ "sourceName": "Términos de servicio oficiales de Epic Games (vigentes desde el 10 de septiembre de 2026 y vista previa efectiva el 21 de enero de 2027), comparados por GamerQuant el 22 de diciembre de 2026; explicación de Tim Sweeney el 21 de diciembre"
+},
+{
  "id": "oppo-coloros-17-actualizacion-diciembre-enlaces-estafa-23-diciembre",
  "title": "Tu OPPO te avisará antes de abrir un enlace de estafa: así es AI Link Scam Protection de ColorOS 17",
  "category": "Tecnología y vida diaria",
