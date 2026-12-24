@@ -993,6 +993,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "obsidian-1-16-interfaz-nativa-movil-captura-voz-android",
+ "title": "Obsidian 1.16 ya es público: interfaz nativa en iPhone y Android, teclado de formato y captura por voz",
+ "category": "Apps y Herramientas",
+ "hue": 265,
+ "icon": "bolt",
+ "date": "2026-12-24T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Obsidian 1.16, anunciado el 23 de diciembre, renueva su app móvil con interfaz nativa en iOS y en teléfonos Android 12 o superior, teclado de formato y Markdown Gamepad, escaneo y dibujo integrados, y Quick Capture y Voice Capture en Android, con transcripción en vivo desde Android 13. La app sigue siendo gratis.",
+ "lead": "🟣📝 ¡Obsidian por fin se siente nativo en el teléfono! La versión 1.16 trae interfaz nueva, captura por voz en Android y sigue gratis. ¿Ya la actualizaste?",
+ "body": [
+  "Obsidian, la app de notas en Markdown que guarda todo en archivos locales, lanzó su versión 1.16 para el público general, anunciada el 23 de diciembre. La novedad principal está en el teléfono: en iOS y en teléfonos con Android 12 o superior, la app ahora usa botones, menús, alertas, hojas, avisos y campos de búsqueda nativos del sistema, con arranque más rápido y transiciones más suaves en toda la interfaz. La interfaz nativa viene activada por defecto y, si no te convence, se puede apagar en Ajustes → Interfaz, donde también puedes personalizar la navegación, la barra de herramientas del editor y los comandos.",
+  "Escribir en móvil también mejora: el nuevo teclado de formato pone encabezados, formato en línea, enlaces, notas al pie y listas a un toque con el botón Aa, y el Markdown Gamepad añade una cruceta para mover el cursor, seleccionar texto, mover e indentar líneas e insertar llamadas, bloques de código, matemáticas, incrustados y tablas sin salir del área del teclado. Dentro de una tabla, el Gamepad cambia a controles para añadir, mover, duplicar, alinear y borrar filas y columnas.",
+  "La captura de contenido se vuelve más completa: ahora puedes añadir bocetos, documentos escaneados y fotos desde el menú de adjuntos de la barra de edición o con el comando «Insertar adjunto». Puedes dibujar con pluma, marcador y borrador e incrustar el resultado como imagen, escanear páginas como PDF o como imágenes individuales, elegir varias fotos de tu biblioteca o tomar una foto directamente, todo sin salir de la nota.",
+  "En Android llegan Quick Capture, con widget para la pantalla de inicio y mosaicos de Ajustes rápidos, y Voice Capture, que transcribe mientras hablas en Android 13 y versiones posteriores. En iOS, Voice Capture gana widget en la pantalla bloqueada, widget en el Centro de control y un atajo para empezar a grabar sin abrir la app, además de transcribir 22 idiomas más. Ojo con los requisitos: la interfaz nativa es para iOS y teléfonos Android 12+, y la transcripción por voz en Android pide Android 13+; en equipos más antiguos, esas funciones no estarán disponibles. La app sigue siendo gratis, así que solo toca actualizarla en tu tienda. ¿Usas Obsidian para tus notas o prefieres otra app?"
+ ],
+ "facts": [
+  "Obsidian 1.16 es público, anunciado el 23 de diciembre de 2026",
+  "Interfaz nativa en iOS y teléfonos Android 12+: botones, menús y búsqueda nativos, activada por defecto y desactivable en Ajustes → Interfaz",
+  "Teclado de formato y Markdown Gamepad para editar Markdown sin salir del área del teclado",
+  "Escaneo, dibujo y fotos integrados desde el menú de adjuntos",
+  "Quick Capture y Voice Capture llegan a Android; la transcripción por voz requiere Android 13 o superior",
+  "La app sigue siendo gratis"
+ ],
+ "image": "assets/noticias/obsidian-1-16-interfaz-nativa-movil-captura-voz-android.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://obsidian.md/changelog/",
+ "sourceName": "Obsidian, registro oficial de cambios de la versión 1.16 (interfaz nativa, teclado de formato, escaneo, Quick Capture y Voice Capture)"
+},
+{
  "id": "paises-bajos-prohibe-meta-vender-lentes-inteligentes-privacidad",
  "title": "Países Bajos prohíbe a Meta vender sus lentes inteligentes: un tribunal dice que graban demasiado fácil sin que te des cuenta",
  "category": "Privacidad",
