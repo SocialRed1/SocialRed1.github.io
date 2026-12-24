@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "oppo-reno-17-reno-17-f-indonesia-baterias-8000-7000-mah",
+ "title": "OPPO Reno 17 y Reno 17 F ya se venden en Indonesia: baterías de 8,000 y 7,000 mAh, carga de 80 W y teleobjetivo de 50 MP",
+ "category": "Celulares",
+ "hue": 160,
+ "icon": "phone",
+ "date": "2026-12-24T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "OPPO puso a la venta el 23 de diciembre en Indonesia —primer mercado fuera de China— los Reno 17 5G y Reno 17 F 5G, con baterías enormes de 8,000 y 7,000 mAh, carga rápida de 80 W, cámaras de 50 MP con teleobjetivo de zoom óptico 3.5x y ColorOS 17 sobre Android 17. En oferta de lanzamiento parten de Rp12,999,000 y Rp8,999,000, hasta el 3 de enero de 2027; aún no hay fecha ni precio para México.",
+ "lead": "🔋📱 ¡Batería para rato! Los nuevos OPPO Reno 17 presumen 8,000 mAh y teleobjetivo de 50 MP. ¿Te gustaría verlos en México?",
+ "body": [
+  "OPPO empezó a vender el 23 de diciembre en Indonesia los Reno 17 5G y Reno 17 F 5G, el primer mercado fuera de China para esta serie. Lo que más llama la atención es la batería: el Reno 17 lleva 8,000 mAh y el Reno 17 F se queda en 7,000 mAh, cifras muy por encima de lo habitual en un teléfono de gama media-alta, y ambos cargan por cable a 80 W con SUPERVOOC.",
+  "En cámaras, los dos comparten sensor principal de 50 MP con estabilización óptica, teleobjetivo periscópico de 50 MP con zoom óptico 3.5x y cámara frontal de 50 MP. La diferencia está en el ultra gran angular: 50 MP en el Reno 17 y 8 MP en el modelo F. Las pantallas AMOLED son de 6.56 pulgadas (Reno 17, resolución 2,624 × 1,208) y 6.57 pulgadas (Reno 17 F, 2,372 × 1,080), ambas con refresco adaptativo de hasta 120 Hz.",
+  "Por dentro, el Reno 17 usa el procesador Snapdragon 7 Gen 4 con 8 o 12 GB de RAM y 256 o 512 GB de almacenamiento, mientras que el Reno 17 F monta un Dimensity 7360 Max con 8 GB de RAM y 128 o 256 GB. Los dos estrenan ColorOS 17 sobre Android 17 y protección IP69K contra polvo y agua.",
+  "Los precios de lanzamiento en Indonesia son promocionales y estarán vigentes hasta el 3 de enero de 2027: el Reno 17 parte de Rp12,999,000 (8+256 GB; su precio regular es Rp13,999,000) y el Reno 17 F de Rp8,999,000 (8+128 GB; regular Rp9,499,000). Ojo: son precios solo para Indonesia y con oferta de lanzamiento; OPPO no ha anunciado fecha ni precio para México, así que cualquier conversión sería solo una referencia, no el precio que pagarías aquí. ¿Cambiarías tu teléfono por uno con batería de 8,000 mAh?"
+ ],
+ "facts": [
+  "A la venta en Indonesia desde el 23 de diciembre de 2026, primer mercado fuera de China",
+  "Baterías: Reno 17 con 8,000 mAh y Reno 17 F con 7,000 mAh, ambos con carga de 80 W",
+  "Cámaras de 50 MP: principal, teleobjetivo periscópico con zoom óptico 3.5x y frontal en ambos",
+  "Reno 17 con Snapdragon 7 Gen 4; Reno 17 F con Dimensity 7360 Max; ColorOS 17 / Android 17",
+  "Oferta en Indonesia hasta el 3 de enero de 2027: desde Rp12,999,000 y Rp8,999,000; sin fecha ni precio para México"
+ ],
+ "image": "assets/noticias/oppo-reno-17-reno-17-f-indonesia-baterias-8000-7000-mah.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://thegadgetmasters.com/oppo-reno17-and-reno17-f-launch-in-indonesia-with-8000mah-and-7000mah-batteries/",
+ "sourceName": "The Gadget Masters, lanzamiento de OPPO Reno17 y Reno17 F en Indonesia (precios, baterías y especificaciones); corroborado con reportes del lanzamiento del 23 de diciembre"
+},
+{
  "id": "windows-win-n-centro-notificaciones-calendario-consejo-dia-18",
  "title": "Consejo de Windows #18: Win+N abre tus notificaciones y el calendario sin tocar el mouse",
  "category": "Windows",
