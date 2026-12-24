@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:05:01.450180Z",
+  "generated_at": "2026-12-24T17:52:08.390877Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "wg9VQzwVbuw",
+      "title": "JavaScript en 1 minuto: at(-1) da el último elemento sin contar",
+      "date": "2026-12-24T16:16:55Z",
+      "url": "https://www.youtube.com/shorts/wg9VQzwVbuw",
+      "thumbnail": "https://i4.ytimg.com/vi/wg9VQzwVbuw/hqdefault.jpg"
+    },
     {
       "id": "BVyvq1tdrmY",
       "title": "Ken Thompson: co-creó Unix en 1969 en una PDP-7 #Shorts",
@@ -699,20 +706,13 @@
       "date": "2026-12-03T01:03:11Z",
       "url": "https://www.youtube.com/shorts/-mIOp6CI_yw",
       "thumbnail": "https://i2.ytimg.com/vi/-mIOp6CI_yw/hqdefault.jpg"
-    },
-    {
-      "id": "X2n4H9aq9nc",
-      "title": "🚀Aprende JAVA desde CERO | Cap. 10: PROYECTO FINAL: Pon a Prueba Todo lo que Aprendiste",
-      "date": "2026-12-02T23:45:29Z",
-      "url": "https://www.youtube.com/watch?v=X2n4H9aq9nc",
-      "thumbnail": "https://i1.ytimg.com/vi/X2n4H9aq9nc/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 595,
-    "views": 113725,
-    "videos": 229,
-    "fetched_at": "2026-12-24T11:05:02.267402Z",
+    "subscribers": 593,
+    "views": 114110,
+    "videos": 230,
+    "fetched_at": "2026-12-24T17:52:08.972231Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
