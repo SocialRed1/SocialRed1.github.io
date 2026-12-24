@@ -980,6 +980,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "congreso-eeuu-aprueba-controles-exportacion-chips-ia-trump-decide",
+ "title": "Congreso de EE. UU. aprueba controles duros a chips de IA para China… y Trump duda firmarlos",
+ "category": "Tecnología",
+ "hue": 215,
+ "icon": "cpu",
+ "date": "2026-12-24T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "El Senado lo aprobó por consentimiento unánime el 20 de diciembre y la Cámara por 331-0 el 21: el paquete prohibiría los chips de IA más avanzados para China, exigiría mecanismos para detectar desvíos y presionaría a aliados sobre maquinaria. Pero aún NO es ley: Trump tiene hasta el 1 de enero y advirtió que podría causar una guerra comercial a gran escala.",
+ "lead": "🇺🇸🧠 Votación unánime en el Congreso, duda en la Casa Blanca: el futuro de los chips de IA más potentes se decide antes del 1 de enero.",
+ "body": [
+  "El Congreso de Estados Unidos aprobó el Export Controls Modernization Act of 2026, un paquete que endurece los controles de exportación de chips avanzados de inteligencia artificial. El Senado lo avaló por consentimiento unánime el domingo 20 de diciembre y la Cámara de Representantes lo pasó el lunes 21 por 331 votos contra 0. Ojo con lo más importante: todavía no es ley. El texto llegó al presidente Donald Trump el 21 de diciembre y él tiene hasta el 1 de enero para firmarlo o vetarlo; si no actúa, en principio se convertiría en ley sin su firma.",
+  "El paquete junta varias medidas, entre ellas AI Overwatch, Chip Security y el MATCH Act. En la práctica, exigiría licencia para enviar chips avanzados de centros de datos a entidades de países de preocupación —con China al centro— y ordenaría negar licencias para la categoría más potente, los llamados chips restringidos, donde encajan aceleradores de élite como los Blackwell de NVIDIA. También cerraría el atajo de rentar esa potencia por la nube: el Departamento de Comercio tendría 60 días desde la entrada en vigor para exigir licencia al acceso remoto a esos chips.",
+  "La segunda pata es rastrear el desvío. En un plazo de un año, los chips cubiertos exportados deberían llevar un mecanismo de seguridad que permita detectar si fueron desviados ilegalmente: puede incluir verificación de ubicación, auditorías o inventarios, pero la ley prohibiría mecanismos que frenen el funcionamiento del chip, como interruptores de apagado o geocercas. La tercera pata apunta a la maquinaria para fabricar semiconductores: los países aliados productores tendrían 150 días para alinear sus controles y, si no lo hacen, Estados Unidos extendería los suyos a equipos de esos países.",
+  "¿Y Trump? No ha confirmado la firma y sus señales son de rechazo. Dijo al Wall Street Journal que la ley podría dañar a la industria estadounidense de chips y, en un mensaje de madrugada del miércoles, advirtió que probablemente causaría «una guerra comercial a gran escala, y peor», además de poner en riesgo compras agrícolas chinas. Su postura: proteger solo Blackwell y los futuros chips de élite, y vender todo lo demás. Aun así, con una votación 331-0, un veto podría ser anulado por el Congreso, así que la historia no termina con su decisión.",
+  "Para México y la región, el efecto sería indirecto pero real: reglas más estrictas para comprar o rentar cómputo avanzado de IA, más controles sobre a quién se le vende y presión sobre toda la cadena de suministro. Nada de esto aplica todavía: hasta que haya firma, veto o vencimiento del plazo el 1 de enero, es un proyecto aprobado, no una ley vigente. ¿Crees que estas reglas frenan a China o solo empujan a cada país a fabricar lo suyo?"
+ ],
+ "facts": [
+  "Senado: consentimiento unánime el 20 de diciembre; Cámara: 331-0 el 21 de diciembre de 2026",
+  "Aún NO es ley: Trump la recibió el 21 de diciembre y decide hasta el 1 de enero de 2027",
+  "Licencia obligatoria para chips avanzados de IA a países de preocupación y negación para la categoría más potente",
+  "Acceso remoto por la nube también requeriría licencia, con reglas en 60 días desde la entrada en vigor",
+  "Mecanismos anti-desvío en chips exportados en un año, sin interruptores de apagado ni geocercas",
+  "Aliados tendrían 150 días para alinear controles sobre maquinaria de fabricación",
+  "Trump advirtió de una posible «guerra comercial a gran escala» y propone proteger solo Blackwell y chips de élite"
+ ],
+ "image": "assets/noticias/congreso-eeuu-aprueba-controles-exportacion-chips-ia-trump-decide.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.cnn.com/2026/12/23/politics/trump-chip-export-bill?cid=external-feeds_iluminar_meta",
+ "sourceName": "CNN / Wall Street Journal / Greenberg Traurig (23-24 de diciembre de 2026)"
+},
+{
  "id": "fortnite-frozen-sprites-llegan-hoy-24-diciembre-botin-legendario",
  "title": "¡Los Frozen Sprites llegan hoy a Fortnite! Más botín legendario en cada cofre desde las 8:00 a.m. de México",
  "category": "Videojuegos",
