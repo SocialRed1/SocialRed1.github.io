@@ -980,6 +980,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "html-details-summary-acordeon-sin-javascript-consejo-24",
+ "title": "Consejo de programación #24: en HTML, details + summary crea un acordeón sin JavaScript",
+ "category": "Programación",
+ "hue": 25,
+ "icon": "code",
+ "date": "2026-12-24T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo cuarto consejo diario de programación: con <details> y <summary> el navegador ya trae un acordeón que se abre y se cierra solo, sin una línea de JavaScript.",
+ "lead": "💡 ¡Consejo de programación #24! ¿Un acordeón que se abre y se cierra sin JavaScript? HTML ya lo trae de fábrica: details + summary.",
+ "body": [
+  "Imagina una sección de preguntas frecuentes, una respuesta que se revela al hacer clic o un «ver más» en tu página. La forma clásica es programarlo con JavaScript: escuchar el clic, alternar una clase, mostrar u ocultar el contenido. Funciona, pero HTML ya resuelve eso solo con dos etiquetas: <details> y <summary>.",
+  "Se escribe así: <details><summary>Ver respuesta</summary><p>¡HTML ya trae el acordeón!</p></details>. El texto de <summary> siempre se ve, con su triangulito, y al hacer clic el navegador muestra u oculta el resto. Como explica MDN, <summary> solo puede usarse como primer hijo de <details>, y al hacer clic en él, el elemento padre se abre o se cierra automáticamente. Sin eventos, sin clases, sin script.",
+  "¿Quieres que nazca abierto? Agrega el atributo open: <details open>. El navegador lo agrega y lo quita solo conforme el usuario interactúa, así que también sirve en CSS para dar estilo según el estado, por ejemplo details[open] summary { font-weight: bold; }. Y un extra moderno: si varios <details> comparten el mismo atributo name, forman un grupo donde solo uno puede estar abierto a la vez, justo como un acordeón clásico de preguntas frecuentes.",
+  "Regla rápida: si solo necesitas mostrar y ocultar contenido al hacer clic, prueba primero <details> y <summary>. Deja JavaScript para cuando necesites animaciones complejas o lógica extra.",
+  "¿Tú todavía programas tus acordeones con JavaScript, o ya usas details?"
+ ],
+ "facts": [
+  "Código del ejemplo: <details><summary>Ver respuesta</summary><p>¡HTML ya trae el acordeón!</p></details>",
+  "<summary> solo puede ser el primer hijo de <details>; al hacer clic, el padre se abre o se cierra solo (MDN)",
+  "Con el atributo open nace desplegado; el navegador lo agrega y quita al interactuar",
+  "Varios <details> con el mismo name forman un acordeón donde solo uno queda abierto"
+ ],
+ "image": "assets/noticias/html-details-summary-acordeon-sin-javascript-consejo-24.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary",
+ "sourceName": "MDN Web Docs (elemento <summary> de HTML)"
+},
+{
  "id": "dnssec-firma-valida-zona-equivocada-resolvers-respuestas-falsas-validadas",
  "title": "Una firma válida en la zona equivocada: así engañaron a resolvers DNSSEC para validar respuestas falsas",
  "category": "Ciberseguridad",
