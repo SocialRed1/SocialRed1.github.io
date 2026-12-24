@@ -9,6 +9,7 @@ window.SR = window.SR || {};
 SR.NAV = [
   { label: 'Inicio', route: '/', icon: 'home' },
   { label: 'Compras', route: '/compras', icon: 'cart' },
+  { label: 'Comics', route: '/comics', icon: 'book' },
   { label: 'Aplicaciones', route: '/aplicaciones', icon: 'app' },
   { label: 'Videos del Canal', route: '/aplicaciones-del-canal', icon: 'channel' },
   { label: 'Sistemas Operativos', route: '/sistemas-operativos', icon: 'os' },
@@ -42,6 +43,18 @@ SR.SECTIONS = {
       { icon: 'chart', title: 'Mejor precio', text: 'Comparamos antes de publicar cada recomendación.' },
       { icon: 'shield', title: 'Compra segura', text: 'Pagas en la tienda oficial, nunca en esta página.' },
       { icon: 'check', title: 'Sin costo extra', text: 'A ti te cuesta lo mismo: la tienda nos paga la comisión.' }
+    ]
+  },
+  'comics': {
+    key: 'comics', accent: 'comics', icon: 'book', label: 'Comics',
+    eyebrow: 'Marvel · DC · Dominio público', title: ['Comics', 'para leer en tu idioma'],
+    subtitle: 'Catálogo de Marvel y DC para comprar en tiendas y apps oficiales, en español latino o en inglés, más clásicos de dominio público gratis para leer y descargar.',
+    tagline: ['Español latino', 'English', 'Apps oficiales', 'Clásicos gratis'],
+    features: [
+      { icon: 'book', title: 'Marvel y DC', text: 'Historias imprescindibles de ambas casas.' },
+      { icon: 'globe', title: 'Tu idioma', text: 'Ediciones en español latino o en inglés.' },
+      { icon: 'shield', title: 'Compra oficial', text: 'Pagas en la tienda oficial, nunca aquí.' },
+      { icon: 'download', title: 'Dominio público', text: 'Clásicos Golden Age gratis y legales.' }
     ]
   },
   'aplicaciones-del-canal': {

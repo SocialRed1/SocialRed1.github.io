@@ -26,6 +26,9 @@ SR.views.category = function ({ route, query = {} }) {
   if (route === 'compras' && SR.comprasView) {
     return SR.comprasView(query);
   }
+  if (route === 'comics' && SR.comicsView) {
+    return SR.comicsView(query);
+  }
 
   // Si es la sección de aplicaciones, usar el catálogo autónomo integrado
   if (isApps) {
