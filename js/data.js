@@ -964,6 +964,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-frozen-sprites-llegan-hoy-24-diciembre-botin-legendario",
+ "title": "¡Los Frozen Sprites llegan hoy a Fortnite! Más botín legendario en cada cofre desde las 8:00 a.m. de México",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "gamepad",
+ "date": "2026-12-24T06:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Drop Day de Nochebuena: las variantes Frozen Sprite llegan hoy jueves 24 de diciembre a las 9:00 a.m. ET, 8:00 a.m. hora del centro de México, según las noticias dentro del juego de Epic. Su efecto confirmado en las notas v44.10: aumentan la probabilidad de encontrar botín legendario en cada cofre que abras. Se esperan 14 variantes, pero Epic no publicó la lista oficial ni las probabilidades exactas.",
+ "lead": "🚨❄️ ¡Nochebuena con botín dorado! Hoy llegan los Frozen Sprites a Fortnite y cambian lo que sale de tus cofres.",
+ "body": [
+  "Fortnite tiene regalo de Nochebuena para Battle Royale: hoy jueves 24 de diciembre es Drop Day y llegan las variantes Frozen Sprite. La hora viene de las noticias dentro del juego de Epic: 9:00 a.m. ET, es decir, 8:00 a.m. hora del centro de México. No es el cambio de tienda de la tarde —ese es a las 6:00 p.m. de México, con los Jóvenes Titanes y el regreso de Levi y Mikasa—: esto entra a las partidas desde la mañana y Epic no anunció tiempo de inactividad.",
+  "¿Y qué hacen? Las notas de la actualización v44.10 de Epic lo dicen en una línea: la variante Frozen aumenta la probabilidad de encontrar botín legendario en cada cofre que abras. Ojo con la palabra clave: cada. No solo cofres especiales de Sprite, también los cofres normales de la partida. Eso sí, es una probabilidad mayor, no una garantía: Epic no publicó los porcentajes exactos, así que puedes abrir varios cofres y que no salga nada dorado.",
+  "¿Cuántos son? Se esperan 14 variantes Frozen de los Sprites de esta temporada —entre ellos Snowbud, Pepp, Nox y Glitch, según reportes de la comunidad—, pero Epic no publicó una lista oficial, así que tómalo como esperado y no como confirmado nombre por nombre. Uno ya se podía tener antes: Frozen Nox es recompensa de maestría por dominar 12 Sprites. Y un aviso honesto: tampoco hay fecha de salida anunciada para las variantes Frozen; Winterfest 2026 corre hasta el 8 de enero de 2027, según Epic.",
+  "El consejo práctico: en cuanto consigas uno, equípalo, porque el bono cuenta para los cofres que abras después, no para los que ya abriste. Aterriza donde haya muchos cofres para multiplicar tus chances y, si lo quieres conservar, extráelo antes de que te eliminen, porque un Sprite sin extraer se queda en la partida. ¿Vas a cazar tu Frozen Sprite hoy o esperas a la tienda de la tarde?"
+ ],
+ "facts": [
+  "Drop Day hoy jueves 24 de diciembre: Frozen Sprites desde las 9:00 a.m. ET, 8:00 a.m. centro de México, según Epic dentro del juego",
+  "Efecto confirmado en notas v44.10: más probabilidad de botín legendario en cada cofre que abras",
+  "Es probabilidad, no garantía; Epic no publicó porcentajes exactos",
+  "Se esperan 14 variantes, pero Epic no publicó lista oficial",
+  "Frozen Nox ya existía como recompensa por dominar 12 Sprites",
+  "Sin fecha de salida anunciada; Winterfest 2026 va hasta el 8 de enero de 2027"
+ ],
+ "image": "assets/noticias/fortnite-frozen-sprites-llegan-hoy-24-diciembre-botin-legendario.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://islanddispatch.co.uk/articles/fortnite-frozen-sprites-drop-day-start-time/",
+ "sourceName": "Epic Games (noticias dentro del juego y notas v44.10), reportado por Island Dispatch (24 de diciembre de 2026)"
+},
+{
  "id": "samsung-exynos-2700-oficial-2nm-produccion-masa-23-diciembre",
  "title": "Samsung hace oficial el Exynos 2700: 2 nm, 10 núcleos y ya en producción en masa",
  "category": "Tecnología",
