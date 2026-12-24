@@ -197,18 +197,21 @@ SR.views = SR.views || {};
   const langLabel = (l) => (l === 'es' ? 'Español latino' : 'English');
   const byId = (id) => SR.COMICS.find((c) => c.id === id);
 
-  /* Portada estilizada (CSS/SVG propio, sin arte protegido):
-     lomo, banda de marca, título grande y año, como una
-     portada de cómic clásica. */
+  /* Portada oficial (miniatura local en assets/comics-covers/,
+     mapa en js/comics-covers.js) sobre el diseño estilizado de
+     respaldo: si no hay portada verificada o la imagen falla,
+     se ve el diseño propio (lomo, banda, título y año). */
   function cover(c, big) {
     const h = c.hue || 260;
     const brand = BRANDS[c.brand].label.toUpperCase();
-    return `<div class="comic-cover${big ? ' is-big' : ''}" style="--ch:${h}" aria-hidden="true">
-      <span class="comic-cover-band">${SR.esc(brand)}</span>
-      <span class="comic-cover-burst"></span>
-      <span class="comic-cover-title">${SR.esc(c.title)}</span>
-      <span class="comic-cover-meta"><b>${c.year}</b><i>${SR.esc(c.creators.split(' y ')[0].split(' · ')[0])}</i></span>
-      <span class="comic-cover-spine"></span>
+    const src = (window.SR_COMIC_COVERS || {})[c.id];
+    return `<div class="comic-cover${big ? ' is-big' : ''}" style="--ch:${h}">
+      <span class="comic-cover-band" aria-hidden="true">${SR.esc(brand)}</span>
+      <span class="comic-cover-burst" aria-hidden="true"></span>
+      <span class="comic-cover-title" aria-hidden="true">${SR.esc(c.title)}</span>
+      <span class="comic-cover-meta" aria-hidden="true"><b>${c.year}</b><i>${SR.esc(c.creators.split(' y ')[0].split(' · ')[0])}</i></span>
+      <span class="comic-cover-spine" aria-hidden="true"></span>
+      ${src ? `<img class="comic-cover-img" src="${SR.esc(src)}" alt="Portada oficial de ${SR.esc(c.title)}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
     </div>`;
   }
 

@@ -38,6 +38,24 @@ SR.router = (function () {
     return { view: SR.views.notFound, params: {} };
   }
 
+  /* Bloque de donación PayPal al inicio de todas las secciones
+     (pedido de SaId, 2026-12-24). Solo el QR, sin datos personales.
+     La URL es la que codifica el propio QR, verificada al recortarlo. */
+  const DONATE_URL = 'https://www.paypal.com/qrcodes/p2pqrc/MUSFNUK6KNRE2';
+  const DONATE_HTML = `
+    <section class="donate-banner" aria-label="Apoya a Social Red con una donación por PayPal">
+      <div class="container donate-inner">
+        <a class="donate-qr" href="${DONATE_URL}" target="_blank" rel="noopener" aria-label="Donar con PayPal">
+          <img src="assets/paypal-qr.png" alt="Código QR de PayPal para donar a Social Red" width="720" height="720" loading="lazy" decoding="async">
+        </a>
+        <div class="donate-text">
+          <h2>Apoya a Social Red 💙</h2>
+          <p>Si el contenido te ayuda, puedes donar con PayPal escaneando el QR o tocando el botón. ¡Gracias por apoyar el canal!</p>
+        </div>
+        <a class="btn donate-btn" href="${DONATE_URL}" target="_blank" rel="noopener">Donar con PayPal</a>
+      </div>
+    </section>`;
+
   function render(path, query, first) {
     const app = SR.$('#app');
     const { view, params } = match(path);
@@ -46,7 +64,8 @@ SR.router = (function () {
     document.title = (out.title ? out.title + ' · ' : '') + 'Social Red';
     document.body.dataset.view = out.view || 'home';
     document.body.dataset.theme = out.theme || 'dark';
-    app.innerHTML = out.html;
+    const showDonate = !['/privacidad', '/contacto'].includes(path) && out.title !== 'No encontrado';
+    app.innerHTML = (showDonate ? DONATE_HTML : '') + out.html;
     app.dataset.accent = out.accent || '';
     SR.setActiveNav(path);
 

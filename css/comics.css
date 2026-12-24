@@ -144,6 +144,12 @@
   position: absolute; z-index: 2; top: 0; bottom: 0; left: 0; width: 9px;
   background: linear-gradient(90deg, rgba(0,0,0,.5), rgba(255,255,255,.22) 55%, transparent);
 }
+/* Portada oficial sobre el respaldo estilizado */
+.comic-cover-img {
+  position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%;
+  object-fit: cover; object-position: top center; display: block;
+  background: #0a0d2b;
+}
 
 /* ---------- Estado vacío ---------- */
 .comic-empty {
