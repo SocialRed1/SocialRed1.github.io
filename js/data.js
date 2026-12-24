@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-n-centro-notificaciones-calendario-consejo-dia-18",
+ "title": "Consejo de Windows #18: Win+N abre tus notificaciones y el calendario sin tocar el mouse",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "bolt",
+ "date": "2026-12-24T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Decimoctavo consejo diario de Windows: en Windows 11, pulsa Win+N y se abre el centro de notificaciones junto al calendario, sin buscar el reloj de la barra de tareas. No lo confundas con Win+A, que abre los ajustes rápidos.",
+ "lead": "💡 ¡Consejo de Windows #18! ¿Qué avisos te perdiste? Win+N te los muestra al instante, con el calendario incluido.",
+ "body": [
+  "En Windows 11, las notificaciones que no atendiste no desaparecen: quedan guardadas en el centro de notificaciones, junto al calendario. La forma clásica de verlas es hacer clic en la fecha y la hora de la esquina de la barra de tareas, pero hay una vía directa desde el teclado: pulsa Win+N, es decir, la tecla con el logotipo de Windows más la N.",
+  "Al hacerlo se despliega el panel con tus avisos pendientes —correos, recordatorios, actualizaciones— y debajo el calendario del mes, listo para revisar qué día cae una fecha sin abrir ninguna app. Microsoft Support lo confirma en su guía de notificaciones: para revisar los avisos que te perdiste puedes seleccionar el reloj o la campana de la barra de tareas, o presionar la tecla Windows + N.",
+  "Ojo con la confusión más común: Win+N no es lo mismo que Win+A. En Windows 11, Win+A abre los ajustes rápidos (Wi-Fi, Bluetooth, volumen, brillo), mientras que Win+N abre las notificaciones y el calendario. Son dos paneles distintos que en Windows 10 vivían juntos en el antiguo centro de actividades; si pulsas el atajo equivocado, ya sabes por qué no aparece lo que buscabas.",
+  "Un extra útil dentro del mismo panel: desde ahí puedes activar el modo No molestar con el icono de la campana, para silenciar los avisos mientras trabajas o presentas, y revisar todo junto cuando tú decidas con otro Win+N.",
+  "¿Tú revisas tus notificaciones con Win+N o sigues haciendo clic en el reloj?"
+ ],
+ "facts": [
+  "Atajo del consejo: Win+N abre el centro de notificaciones y el calendario en Windows 11",
+  "Microsoft Support: también puedes abrirlo seleccionando el reloj o la campana de la barra de tareas",
+  "No confundir: Win+A abre los ajustes rápidos; Win+N, las notificaciones y el calendario",
+  "Desde el panel puedes activar No molestar con el icono de la campana"
+ ],
+ "image": "assets/noticias/windows-win-n-centro-notificaciones-calendario-consejo-dia-18.jpg",
+ "imageCredit": "Imagen de ejemplo generada para Social Red",
+ "sourceUrl": "https://support.microsoft.com/en-us/topic/feeca47f-0baf-5680-16f0-8801db1a8466",
+ "sourceName": "Microsoft Support, «Notifications and Do Not Disturb in Windows» (tecla Windows + N abre el centro de notificaciones)"
+},
+{
  "id": "apolo-8-nochebuena-1968-earthrise-genesis-orbita-lunar",
  "title": "Nochebuena de 1968: el Apolo 8 orbitó la Luna, fotografió el «Earthrise» y leyó el Génesis en vivo para mil millones de personas",
  "category": "Cultura Digital",
