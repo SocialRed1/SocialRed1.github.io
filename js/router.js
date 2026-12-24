@@ -46,7 +46,7 @@ SR.router = (function () {
     <section class="donate-banner" aria-label="Apoya a Social Red con una donación por PayPal">
       <div class="container donate-inner">
         <a class="donate-qr" href="${DONATE_URL}" target="_blank" rel="noopener" aria-label="Donar con PayPal">
-          <img src="assets/paypal-qr.png" alt="Código QR de PayPal para donar a Social Red" width="720" height="720" loading="lazy" decoding="async">
+          <img src="assets/paypal-qr-donacion.png" alt="Código QR de PayPal para donar a Social Red" width="720" height="720" loading="lazy" decoding="async">
         </a>
         <div class="donate-text">
           <h2>Apoya a Social Red 💙</h2>
