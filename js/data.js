@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cisa-kev-cuatro-fallos-explotados-catdv-movable-type-23-diciembre",
+ "title": "CISA alerta: 4 fallos ya explotados en CatDV y Movable Type; plazo federal vence el 26 de diciembre",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-25T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "CISA añadió el 23 de diciembre cuatro vulnerabilidades explotadas activamente a su catálogo KEV: dos en Quantum CatDV Server y dos en Six Apart Movable Type. Las agencias federales de EE. UU. deben remediarlas antes del 26 de diciembre, y CISA pide a todas las organizaciones priorizarlas.",
+ "lead": "🛡️⚠️ No es teoría: son 4 fallos que los atacantes ya están usando, y el plazo para cerrarlos vence mañana 26 de diciembre.",
+ "body": [
+  "La Agencia de Ciberseguridad y Seguridad de Infraestructuras de Estados Unidos (CISA) añadió el 23 de diciembre de 2026 cuatro vulnerabilidades a su catálogo de Vulnerabilidades Conocidas Explotadas (KEV), su lista oficial de fallos con evidencia de explotación activa. Dos afectan a Quantum CatDV Server, el sistema que usan productoras y televisoras para gestionar archivos de video, y dos a Six Apart Movable Type, una plataforma veterana para publicar sitios y blogs. CISA advierte que este tipo de fallos es una vía frecuente de ataque y un riesgo importante para las organizaciones.",
+  "En CatDV Server, el fallo más grave es CVE-2026-156441 (CVSS 9.1): falta autenticación en una función crítica, así que un atacante remoto sin cuenta puede crear usuarios, incluso administradores, y entrar a la aplicación como si fuera legítimo. El segundo, CVE-2026-156442 (CVSS 7.7), es una inyección SQL que un usuario con altos privilegios puede usar contra la confidencialidad e integridad de los datos. Quantum confirmó explotación real en diciembre contra un cliente con CatDV Server 10.8.0: los atacantes crearon cuentas administradoras y abusaron de funciones de reportes para escribir archivos en el servidor. La corrección está en CatDV Server 10.8.1, y Quantum recomienda desconectar el servidor hasta poder actualizar.",
+  "En Movable Type, CVE-2026-125615 es una inyección de comandos del sistema operativo en el asistente de instalación (mt-wizard.cgi): un atacante sin autenticar puede ejecutar comandos en el servidor, el escenario más peligroso para un sitio web. CVE-2026-144980 es una discrepancia observable en la Data API que permite a un atacante remoto sin autenticar obtener información sensible mediante los listados. Six Apart ya observó ataques contra estas fallas y publicó versiones corregidas (9.3.2, 9.0.12 y 8.8.8, con actualizaciones posteriores 9.3.3, 9.0.13 y 8.8.9), así que quien administre un Movable Type debe actualizar a la versión más reciente de su rama sin esperar.",
+  "El plazo es lo que hace urgente la alerta: las cuatro entradas del catálogo KEV tienen fecha límite del 26 de diciembre de 2026 para las agencias civiles federales de EE. UU., bajo la directiva BOD 26-04, que además exige revisar si el sistema ya fue comprometido antes de aplicar el parche. Esa obligación es solo para agencias federales, pero CISA recomienda a todas las organizaciones adoptar la misma prioridad: si tu empresa, escuela o medio usa CatDV Server o Movable Type, actualiza hoy, revisa cuentas administradoras desconocidas y registros de acceso, y no expongas esos servidores a internet sin protección. ¿Tu organización revisa el catálogo KEV de CISA o solo parchea cuando algo falla?"
+ ],
+ "facts": [
+  "CISA añadió el 23 de diciembre de 2026 cuatro fallos explotados activamente a su catálogo KEV: 2 en Quantum CatDV Server y 2 en Six Apart Movable Type",
+  "CVE-2026-156441 (CVSS 9.1) permite crear cuentas administradoras sin autenticarse en CatDV Server; CVE-2026-156442 (CVSS 7.7) es inyección SQL; corrección en la versión 10.8.1",
+  "CVE-2026-125615 permite ejecutar comandos del sistema en Movable Type sin autenticarse; CVE-2026-144980 expone información sensible por la Data API; actualiza a la versión más reciente de tu rama",
+  "Quantum confirmó explotación real en diciembre contra un cliente con CatDV Server 10.8.0 y recomienda desconectar el servidor hasta actualizar",
+  "Las agencias federales de EE. UU. deben remediar antes del 26 de diciembre de 2026 (BOD 26-04); CISA pide a todas las organizaciones priorizar estos parches y revisar si ya hubo compromiso"
+ ],
+ "image": "assets/noticias/cisa-kev-cuatro-fallos-explotados-catdv-movable-type-23-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+ "sourceName": "CISA, alerta oficial «CISA Adds Four Known Exploited Vulnerabilities to Catalog» (23 dic 2026) y catálogo KEV"
+},
+{
  "id": "openai-17-agentes-eim1-boda-virtual-heart-of-the-lake-informe",
  "title": "17 agentes de IA de OpenAI organizaron una boda virtual y crearon un juego 3D en 5 horas",
  "category": "Inteligencia Artificial",
