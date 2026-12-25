@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:21:29.004300Z",
+  "generated_at": "2026-12-25T02:41:07.047002Z",
   "sources": [
     {
       "name": "Xataka",
@@ -22,11 +22,31 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "page": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "feed-gchis0",
+      "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-24T23:59:07Z",
+      "author": "No indicado por la fuente",
+      "sourceName": "BBC Mundo",
+      "sourceUrl": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
+      "sourcePage": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
+      "read": 2,
+      "excerpt": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
+      "lead": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
+      "body": [],
+      "facts": [],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-383yp1",
       "title": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
