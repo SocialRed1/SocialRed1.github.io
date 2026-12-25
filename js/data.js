@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-sea-of-stars-sunset-edition-juego-misterioso-gratis-24-diciembre",
+ "title": "¡Sea of Stars: Sunset Edition GRATIS en Epic! El noveno juego misterioso de Navidad solo está hoy",
+ "category": "Videojuegos",
+ "hue": 210,
+ "icon": "gamepad",
+ "date": "2026-12-24T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy jueves 24 de diciembre su noveno juego misterioso de Navidad: Sea of Stars: Sunset Edition, el RPG por turnos de Sabotage Studio con su expansión Throes of the Watchmaker incluida. Está gratis (precio habitual USD 34.99) solo 24 horas: reclámalo antes del viernes 25 de diciembre a las 10:00 a.m., hora del centro de México, y se queda en tu biblioteca para siempre.",
+ "lead": "🎁⭐ ¡Noveno regalo de Navidad de Epic! Hoy toca Sea of Stars: Sunset Edition, gratis solo por 24 horas.",
+ "body": [
+  "Ya se reveló el noveno juego misterioso de las fiestas de Epic Games Store: Sea of Stars: Sunset Edition. Epic lo anunció hoy jueves 24 de diciembre a las 10:00 a.m., hora del centro de México, en reemplazo de Fortune Seller, el octavo juego, que venció a esa misma hora. Está gratis con -100% de descuento sobre su precio habitual de USD 34.99, pero solo durante 24 horas: la oferta termina el viernes 25 de diciembre a las 10:00 a.m., hora del centro de México. Si lo agregas a tu cuenta a tiempo, se queda en tu biblioteca para siempre, aunque lo instales después.",
+  "¿De qué trata? Sea of Stars es un RPG por turnos inspirado en los clásicos de 16 bits, desarrollado por Sabotage Studio, el equipo detrás de The Messenger, y ganador del premio a Mejor Juego Independiente en The Game Awards 2023. Esta Sunset Edition es la versión definitiva: incluye el juego base y su expansión Throes of the Watchmaker, una aventura adicional en el mundo en miniatura de Horloge, además de las actualizaciones posteriores al lanzamiento, como el cooperativo local para 3 jugadores. En Epic está disponible para Windows.",
+  "Para reclamarlo: entra a la Epic Games Store (web o lanzador), inicia sesión con tu cuenta, abre la ficha de Sea of Stars: Sunset Edition y pulsa «Obtener»; confirma el pedido con total en cero y listo. Si no tienes cuenta, crearla es gratis. Ojo: Epic ya muestra la tarjeta del décimo «juego secreto» con cuenta atrás para mañana 25 de diciembre a las 10:00 a.m., hora de México, pero su identidad sigue oculta y no hay ninguna lista oficial de los que faltan: cualquier lista filtrada que veas por ahí no está confirmada.",
+  "Además, las ofertas navideñas de Epic Games Store siguen hasta el 7 de enero de 2027. Así que el plan de hoy es simple: reclama Sea of Stars: Sunset Edition antes de mañana a las 10:00 a.m. y revisa las ofertas con calma. ¿Ya lo agregaste a tu biblioteca o esperas el de mañana?"
+ ],
+ "facts": [
+  "Noveno juego misterioso de Navidad de Epic Games Store, revelado hoy jueves 24 de diciembre a las 10:00 a.m. centro de México: Sea of Stars: Sunset Edition, en reemplazo de Fortune Seller",
+  "Gratis solo 24 horas: hasta el viernes 25 de diciembre a las 10:00 a.m. centro de México; precio habitual USD 34.99; al reclamarlo a tiempo se queda en tu biblioteca para siempre",
+  "RPG por turnos de Sabotage Studio (creadores de The Messenger), Mejor Juego Independiente en The Game Awards 2023; la Sunset Edition incluye la expansión Throes of the Watchmaker y el cooperativo local para 3 jugadores; en Epic, para Windows",
+  "El décimo juego secreto se desbloquea el 25 de diciembre a las 10:00 a.m. hora de México y su identidad no está revelada; no hay lista oficial de los siguientes",
+  "Ofertas navideñas de Epic Games Store hasta el 7 de enero de 2027"
+ ],
+ "image": "assets/noticias/epic-sea-of-stars-sunset-edition-juego-misterioso-gratis-24-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+ "sourceName": "GameSpot y Notebookcheck, 24 de diciembre de 2026, con el anuncio oficial de Epic Games Store"
+},
+{
  "id": "ofertas-compras-tech-24-diciembre",
  "title": "Ofertas tech del 24 de diciembre: monitor Acer Nitro curvo de 31.5\" y 180 Hz a $159.99 y Samsung de 24\" y 100 Hz a $79.99",
  "category": "Compras",
