@@ -993,6 +993,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "openai-voyager-gpt-ada-dos-juegos-dos-semanas-socios-seleccionados",
+ "title": "OpenAI Voyager y GPT-Ada: dos juegos jugables en dos semanas, pero solo para socios seleccionados",
+ "category": "Inteligencia Artificial",
+ "hue": 160,
+ "icon": "sparkles",
+ "date": "2026-12-24T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OpenAI presentó el 21 de diciembre Voyager, un programa para dar a empresas y organizaciones de investigación seleccionadas acceso anticipado a sus capacidades de IA más avanzadas, con GPT-Ada como primer modelo. Según OpenAI, un equipo pequeño construyó dos juegos jugables en dos semanas: CRITTERZ Island y Bite Size Town. No hay acceso público ni precio anunciado.",
+ "lead": "🎮🤖 OpenAI dice que su nuevo modelo GPT-Ada ayudó a crear dos juegos en dos semanas… pero por ahora solo lo prueban socios elegidos.",
+ "body": [
+  "OpenAI presentó el 21 de diciembre OpenAI Voyager, un programa nuevo para acercar a empresas y organizaciones de investigación a su frontera de inteligencia artificial. No es un lanzamiento para todo el público: empieza con un grupo pequeño de socios seleccionados, que podrán usar capacidades emergentes y trabajar junto a OpenAI en problemas concretos, incluso con desarrollos únicos para cada alianza. El primer modelo disponible en Voyager es GPT-Ada, nombrado en honor a Ada Lovelace, y los clientes del programa podrán usarlo en Codex, por la API de OpenAI y en plataformas asociadas.",
+  "El ejemplo más llamativo es de videojuegos. Según OpenAI, un equipo pequeño construyó dos juegos en dos semanas. El primero convirtió el mundo de CRITTERZ, la próxima película animada de Native Foreign y Amersia, en CRITTERZ Island, un juego jugable en Unreal Engine: a partir de metraje y arte conceptual, GPT-Ada recreó personajes y escenarios, generó geometría, texturas, materiales y animaciones, y armó el paisaje y sistemas como la física del planeador. OpenAI lo ofrece como vista previa de investigación descargable para Mac y Windows, con la advertencia de que el rendimiento puede variar y no correr en todos los equipos.",
+  "El segundo juego, Bite Size Town, nació desde cero en Unreal Engine 5.9, con lo aprendido de especialistas de Epic Games en arte, diseño técnico, jugabilidad, iluminación, física y renderizado. Empiezas como una engrapadora diminuta que muerde un pedazo de una manzana de madera y creces hasta que la casa que explorabas te cabe entre las mandíbulas. OpenAI cuenta que probaron docenas de prototipos y que cientos de objetos se pueden romper en fragmentos modelados individualmente; un pato de madera con casco que normalmente tomaría días a un artista se creó y animó en cuatro horas trabajando con GPT-Ada en Codex, y ese nivel de detalle se llevó a unos 600 objetos más. También es una vista previa de investigación.",
+  "Entre los socios citados por OpenAI están AMD, Shopify, Higgsfield, Epic Games y Diode Computers, con usos que van del diseño de chips y placas de circuito al software, el video y los videojuegos. Ojo con el contexto: las cifras, tiempos y demostraciones vienen de OpenAI y de sus socios, no de pruebas independientes, y algunos resultados usan modelos candidatos aún en desarrollo. No hay acceso público ni precio anunciado; lo que sí existe es un registro de interés para organizaciones que quieran sumarse a Voyager. ¿Te gustaría que una IA así llegara a los creadores independientes o prefieres que primero la prueben solo empresas grandes?"
+ ],
+ "facts": [
+  "OpenAI presentó Voyager el 21 de diciembre de 2026: acceso anticipado a capacidades avanzadas solo para un grupo pequeño de empresas y organizaciones de investigación seleccionadas",
+  "GPT-Ada, nombrado por Ada Lovelace, es el primer modelo del programa; los socios podrán usarlo en Codex, por la API de OpenAI y en plataformas asociadas",
+  "Según OpenAI, un equipo pequeño construyó dos juegos en dos semanas: CRITTERZ Island, del filme animado de Native Foreign y Amersia, y Bite Size Town desde cero en Unreal Engine 5.9 con guía de especialistas de Epic Games",
+  "Ambos juegos son vistas previas de investigación; CRITTERZ se puede descargar para Mac y Windows y el rendimiento puede variar según el equipo",
+  "Socios citados: AMD, Shopify, Higgsfield, Epic Games y Diode Computers; cifras y demos son de OpenAI y sus socios, no pruebas independientes, y algunos resultados vienen de modelos candidatos en desarrollo",
+  "Sin acceso público ni precio anunciado; las organizaciones interesadas pueden registrar su interés en la página de Voyager"
+ ],
+ "image": "assets/noticias/openai-voyager-gpt-ada-dos-juegos-dos-semanas-socios-seleccionados.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://openai.com/index/voyager/",
+ "sourceName": "OpenAI, «Introducing OpenAI Voyager» y «The next generation of game development», 21 de diciembre de 2026"
+},
+{
  "id": "att-pagara-59-millones-43-estados-filtraciones-2024-sin-pago-clientes",
  "title": "AT&T pagará 59 millones de dólares a 43 estados por dos filtraciones: ojo, no hay pago ni reclamo para clientes",
  "category": "Tech y Vida Diaria",
