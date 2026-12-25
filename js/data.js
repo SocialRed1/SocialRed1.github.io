@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "christmas-tree-exec-1987-gusano-navideno-ibm",
+ "title": "Christmas Tree EXEC (1987): la tarjeta navideña que colapsó las redes de IBM",
+ "category": "Historia",
+ "hue": 145,
+ "icon": "book",
+ "date": "2026-12-25T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En diciembre de 1987, un programa disfrazado de tarjeta navideña dibujaba un árbol de Navidad en terminales IBM y luego se reenviaba a todos los contactos de la víctima. Se propagó por EARN, BITNET y la red mundial VNET de IBM y es considerado el primer gusano ampliamente disruptivo.",
+ "lead": "🎄💻 Parecía una tarjeta de Navidad… pero al ejecutarla, se mandaba sola a todos tus contactos y saturaba la red.",
+ "body": [
+  "Diciembre de 1987, mucho antes de WhatsApp y de los correos con adjuntos: en las grandes computadoras IBM empezó a circular un archivo llamado CHRISTMA EXEC. Al ejecutarlo en el sistema VM/CMS, dibujaba en pantalla un árbol de Navidad hecho con asteriscos y deseaba una muy feliz Navidad. El problema venía después: el programa leía el archivo de contactos del usuario (el archivo NAMES de CMS) y se enviaba a sí mismo a cada dirección usando SENDFILE. Cada persona que lo abría por curiosidad multiplicaba el envío.",
+  "El autor fue un estudiante de la Universidad Técnica de Clausthal, en Alemania, y lo escribió en el lenguaje de scripts REXX. Ni siquiera se llamaba CHRISTMAS: en los sistemas IBM VM de la época el nombre de archivo tenía máximo ocho caracteres, así que quedó CHRISTMA, y EXEC era el tipo de archivo de los programas REXX. Algunas versiones escondían el código que hacía el reenvío en líneas larguísimas que solo se veían desplazando la pantalla a la derecha, y los comentarios del código invitaban a no leerlo y simplemente ejecutarlo para ver la sorpresa.",
+  "El resultado fue un colapso en cadena. El programa se extendió por EARN, la red académica europea; por BITNET, su contraparte en Estados Unidos; y por VNET, la red interna mundial de IBM, causando una disrupción masiva en las tres. No borraba archivos: el daño era la avalancha de copias saturando enlaces y sistemas, hasta obligar a cortar conexiones y limpiar las redes a mano. Por eso se le considera el primer gusano informático ampliamente disruptivo de la historia.",
+  "Su lección sigue vigente casi 40 años después: el mecanismo es casi idéntico al del famoso gusano ILOVEYOU del año 2000, que también se reenviaba a los contactos, solo que en PC con VBScript en lugar de mainframes con REXX. La ingeniería social no ha cambiado: un mensaje festivo, que parece venir de alguien conocido y que pide abrirlo sin pensar, sigue siendo la puerta de entrada favorita. Esta Navidad, si te llega una tarjeta o un archivo que no esperabas, aunque parezca inofensivo… piénsalo dos veces antes de abrirlo. ¿Conocías esta historia?"
+ ],
+ "facts": [
+  "Christmas Tree EXEC apareció en diciembre de 1987 y es considerado el primer gusano ampliamente disruptivo",
+  "Lo escribió en REXX un estudiante de la Universidad Técnica de Clausthal; corría en IBM VM/CMS",
+  "Dibujaba un árbol de Navidad con asteriscos y luego se reenviaba a todos los contactos del archivo NAMES usando SENDFILE",
+  "Se propagó por EARN, BITNET y la red mundial VNET de IBM, causando disrupción masiva",
+  "Se llamaba CHRISTMA porque el nombre de archivo IBM VM tenía máximo ocho caracteres; su mecanismo anticipó al gusano ILOVEYOU (2000)"
+ ],
+ "image": "assets/noticias/christmas-tree-exec-1987-gusano-navideno-ibm.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://en.wikipedia.org/wiki/Christmas_Tree_EXEC",
+ "sourceName": "Wikipedia, «Christmas Tree EXEC» (con referencias a IEEE Security & Privacy, «Merry Christma: An Early Network Worm», 2003)"
+},
+{
  "id": "fortnite-senor-de-los-anillos-oficial-trailer-navidad-25-diciembre",
  "title": "¡Es oficial! El Señor de los Anillos llega a Fortnite: Epic lo anunció en Navidad con tráiler",
  "category": "Videojuegos",
