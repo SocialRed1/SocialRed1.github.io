@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:41:48.290345Z",
+  "generated_at": "2026-12-25T16:57:10.896363Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "4iJ4L0OBbCg",
+      "title": "JavaScript en 1 minuto: findLast() da el último que cumple sin invertir",
+      "date": "2026-12-25T16:11:56Z",
+      "url": "https://www.youtube.com/shorts/4iJ4L0OBbCg",
+      "thumbnail": "https://i1.ytimg.com/vi/4iJ4L0OBbCg/hqdefault.jpg"
+    },
     {
       "id": "wg9VQzwVbuw",
       "title": "JavaScript en 1 minuto: at(-1) da el último elemento sin contar",
@@ -699,20 +706,13 @@
       "date": "2026-12-03T16:10:59Z",
       "url": "https://www.youtube.com/shorts/BqD7aoVZNh8",
       "thumbnail": "https://i3.ytimg.com/vi/BqD7aoVZNh8/hqdefault.jpg"
-    },
-    {
-      "id": "-mIOp6CI_yw",
-      "title": "Spacewar! 1962: el primer videojuego nació en el MIT 🚀",
-      "date": "2026-12-03T01:03:11Z",
-      "url": "https://www.youtube.com/shorts/-mIOp6CI_yw",
-      "thumbnail": "https://i2.ytimg.com/vi/-mIOp6CI_yw/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 593,
-    "views": 114519,
-    "videos": 230,
-    "fetched_at": "2026-12-25T09:41:48.808835Z",
+    "subscribers": 594,
+    "views": 114713,
+    "videos": 231,
+    "fetched_at": "2026-12-25T16:57:11.365261Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
