@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "capcom-habria-retirado-denuvo-resident-evil-requiem-pc",
+ "title": "Capcom habría retirado Denuvo de Resident Evil Requiem en PC, casi 10 meses después",
+ "category": "Videojuegos",
+ "hue": 350,
+ "icon": "gamepad",
+ "date": "2026-12-24T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Una actualización del 23 de diciembre en Steam redujo el ejecutable de Resident Evil Requiem en unos 312 MB, señal típica de que Capcom retiró Denuvo Anti-Tamper. Capcom no lo ha confirmado con notas de parche, y no hay pruebas que prometan mejor rendimiento.",
+ "lead": "🎮🔓 Buena noticia para quienes evitan Denuvo: Resident Evil Requiem en PC ya no lo llevaría, según los registros de SteamDB.",
+ "body": [
+  "Capcom habría retirado Denuvo Anti-Tamper de la versión de PC de Resident Evil Requiem con una actualización publicada en Steam el 23 de diciembre, casi 10 meses después del lanzamiento del juego el 27 de febrero de 2026. La pista principal está en SteamDB: el ejecutable principal, re9.exe, se redujo en 312.78 MiB, una bajada de tamaño consistente con la salida de esa capa de protección. PCGamingWiki también registra el 23 de diciembre como la fecha de retirada.",
+  "Ojo con lo que sí sabemos y lo que no: Capcom no ha publicado notas de parche ni un anuncio oficial confirmando el cambio. Al reportarse la noticia, la ficha de Steam aún listaba Denuvo y el límite de cinco activaciones en PC distintas por día, aunque reportes posteriores del 24 de diciembre señalan que el aviso de DRM de terceros ya no aparece en la página de la tienda. Por eso lo contamos como reportado, no como anuncio oficial.",
+  "¿Y el rendimiento? No prometemos nada: quitar Denuvo no garantiza automáticamente más FPS. Hasta ahora no hay comparativas sólidas de antes y después para este juego, así que cualquier mejora tendrá que demostrarse con pruebas, no con suposiciones. Lo que sí desaparece, si se confirma, es la capa extra de verificación y el límite de activaciones asociado.",
+  "El momento no es casual: el juego está al 43% de descuento en la venta de invierno de Steam, a USD 39.89 desde USD 69.99, hasta el 4 de enero. Y lo que sigue es el DLC de historia Echoes of Spencer, que llega el 19 de marzo de 2027. Si esperabas a que Requiem se quedara sin Denuvo para comprarlo en PC, este parece ser tu momento, con la salvedad de que Capcom aún no lo confirma oficialmente."
+ ],
+ "facts": [
+  "Actualización del 23 de diciembre de 2026 en Steam: el ejecutable re9.exe se redujo 312.78 MiB según SteamDB",
+  "PCGamingWiki registra el 23 de diciembre como fecha de retirada de Denuvo",
+  "Capcom no ha publicado notas de parche ni confirmación oficial; al reportarse, la ficha de Steam aún listaba Denuvo",
+  "Sin pruebas que garanticen mejor rendimiento tras la retirada",
+  "43% de descuento en Steam: USD 39.89 hasta el 4 de enero; DLC Echoes of Spencer el 19 de marzo de 2027"
+ ],
+ "image": "assets/noticias/capcom-habria-retirado-denuvo-resident-evil-requiem-pc.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://gamerant.com/resident-evil-requiem-update-denuvo-removed-pc/",
+ "sourceName": "GameRant, con datos de SteamDB y PCGamingWiki (23 dic 2026)"
+},
+{
  "id": "apple-foto-sticker-iphone-sin-apps-consejo-dia-18",
  "title": "Consejo Apple #18: convierte una foto en sticker en tu iPhone sin instalar apps",
  "category": "Consejos Apple",
