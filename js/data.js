@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-nochebuena-jovenes-titanes-attack-on-titan-precios",
+ "title": "¡Ya están en la tienda de Fortnite! Jóvenes Titanes y Attack on Titan con precios confirmados en Nochebuena",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-24T18:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite cambió hoy jueves 24 de diciembre a las 6:00 p.m., hora del centro de México, y ya están en vivo los Jóvenes Titanes invernales y el regreso de Levi y Mikasa de Attack on Titan, ahora sí con precios confirmados: lotes Titanes de 2,800 y 2,400 paVos, Levi + Mikasa por 2,200 y hasta el Ferrari FXX-K EVO por 2,400.",
+ "lead": "🚨🎄 ¡Nochebuena de tienda llena en Fortnite! Titanes, Attack on Titan y Ferrari ya están en vivo… y estos son los precios reales.",
+ "body": [
+  "Ya cambió la tienda: hoy jueves 24 de diciembre a las 6:00 p.m., hora del centro de México (7:00 p.m. ET), entraron en vivo los Jóvenes Titanes con atuendos invernales y el regreso de Levi y Mikasa de Attack on Titan. Epic Games ya muestra las ofertas en sus páginas oficiales de la tienda, así que los precios que antes eran solo reportes ahora están confirmados. Ojo: son cosméticos de pago de la tienda, no regalos gratis de Winterfest.",
+  "Los Jóvenes Titanes llegan en dos lotes. El Titan Wonderland Bundle cuesta 2,800 paVos (precio regular listado de 6,600) e incluye a Cabin Cozy Starfire, Boarder Robin y Chill Cyborg con sus mochilas, picos, el envoltorio Snowbird y demás accesorios, 10 objetos en total. El lote de Rugged Beast Boy y Winter Warmth Raven cuesta 2,400 paVos (regular listado de 5,500) e incluye a Winter Chic Raven, Rugged Beast Boy, el gesto Ice Bear-eaker, picos, mochila y los Kicks Raven's Fur Boots, 8 objetos en total. Por separado, Robin, Starfire, Cyborg y Raven cuestan 1,500 paVos cada uno y Beast Boy 1,800, así que los dos lotes juntos salen en 5,200 paVos frente a 7,800 comprando los cinco atuendos sueltos. Según los datos de la tienda, estarían disponibles hasta el 7 de enero de 2027 a las 6:00 p.m. hora del centro de México, pero manda el temporizador dentro del juego.",
+  "Attack on Titan volvió después de más de tres años: Levi y Mikasa no se vendían desde el 24 de abril de 2023. Ahora cada uno cuesta 1,500 paVos por separado, o 2,200 paVos el lote Mikasa & Levi con las mochilas Transformation Serum y Ore Light y la pantalla de carga Citadel Scouts. También regresó el lote Special Operations Gear por 1,600 paVos, con la capa Regiment Cloak, el Thunder Spear Flier como mochila y ala delta, el pico Snap Blade y los tres gestos Titan Run. En los datos de la tienda, Attack on Titan sale el 31 de diciembre a las 5:59 p.m., hora del centro de México; verifica el temporizador en tu tienda antes de decidir. Eren sigue sin volver, porque su skin fue del Pase de Batalla y nunca se vendió en tienda.",
+  "Y hay un extra sobre ruedas: el Ferrari FXX-K EVO también entró hoy a la tienda por 2,400 paVos, con salida listada el 3 de enero de 2027 a las 5:59 p.m. hora del centro de México según los datos de la tienda. Como siempre, si ya tienes parte de un lote, tu precio puede bajar, así que revisa tu precio final en la tienda antes de comprar paVos. ¿Qué te llevas esta Nochebuena: los Titanes, Levi y Mikasa o el Ferrari?"
+ ],
+ "facts": [
+  "La tienda cambió hoy jueves 24 de diciembre a las 6:00 p.m. centro de México: Jóvenes Titanes invernales y Attack on Titan ya están en vivo con precios confirmados por Epic",
+  "Titanes: lote Titan Wonderland 2,800 paVos (Starfire, Robin y Cyborg + accesorios) y lote Beast Boy + Raven 2,400 paVos; atuendos sueltos 1,500 paVos y Beast Boy 1,800; salida listada el 7 de enero de 2027",
+  "Attack on Titan: Levi y Mikasa 1,500 paVos cada uno o 2,200 el lote; equipo Special Operations Gear 1,600 paVos; salida listada el 31 de diciembre; Eren no regresa",
+  "Ferrari FXX-K EVO también entró hoy: 2,400 paVos, salida listada el 3 de enero de 2027",
+  "Son cosméticos de pago, no regalos de Winterfest; tu precio puede variar si ya tienes objetos del lote: revisa el temporizador y tu precio en la tienda"
+ ],
+ "image": "assets/noticias/fortnite-tienda-nochebuena-jovenes-titanes-attack-on-titan-precios.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/item-shop/offers/titan-wonderland-bundle-221f3a77",
+ "sourceName": "Epic Games, páginas oficiales de ofertas de la tienda de Fortnite, y datos en vivo de la tienda consultados el 24 de diciembre de 2026"
+},
+{
  "id": "epic-sea-of-stars-sunset-edition-juego-misterioso-gratis-24-diciembre",
  "title": "¡Sea of Stars: Sunset Edition GRATIS en Epic! El noveno juego misterioso de Navidad solo está hoy",
  "category": "Videojuegos",
