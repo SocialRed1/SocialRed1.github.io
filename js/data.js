@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "att-pagara-59-millones-43-estados-filtraciones-2024-sin-pago-clientes",
+ "title": "AT&T pagará 59 millones de dólares a 43 estados por dos filtraciones: ojo, no hay pago ni reclamo para clientes",
+ "category": "Tech y Vida Diaria",
+ "hue": 205,
+ "icon": "shield",
+ "date": "2026-12-24T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "AT&T acordó pagar 59 millones de dólares a 43 estados de EE. UU. por dos filtraciones de datos reveladas en 2024, anunciaron los fiscales generales el 17 de diciembre. El dinero va a los estados: en este acuerdo NO hay pago directo ni formulario de reclamo para clientes, así que desconfía de mensajes que prometan «reclamar tu parte».",
+ "lead": "📱🛡️ AT&T pagará 59 millones por dos filtraciones… pero ese dinero no va a los clientes. Cuidado con las estafas que prometan tu parte.",
+ "body": [
+  "AT&T llegó a un acuerdo de 59 millones de dólares con una coalición bipartidista de 43 fiscales generales estatales de Estados Unidos por dos filtraciones de datos reveladas en 2024. El anuncio se hizo el 17 de diciembre y la investigación fue liderada por Nueva York, Illinois, Maryland y Texas. Según los comunicados oficiales, la investigación concluyó que AT&T no implementó mejoras de seguridad comunes y que tardó en avisar a los afectados de una de las filtraciones.",
+  "La primera filtración ocurrió entre junio de 2019 y mayo de 2020: más de 70 millones de registros, en su mayoría de exclientes, incluyendo unos 39 millones de números de Seguro Social, fueron robados y parte apareció en la dark web entre 2020 y 2024; AT&T sostuvo hasta 2024 que los datos no venían de su red. La segunda fue en abril de 2024, cuando atacantes usaron credenciales robadas para entrar a un espacio de trabajo de AT&T en una plataforma en la nube de un tercero y accedieron a registros de llamadas y mensajes de texto de casi todos sus clientes inalámbricos y de operadores virtuales que usan su red.",
+  "Lo más importante para ti: los 59 millones se pagan a los estados, no a los clientes. En este acuerdo no hay pago directo ni formulario de reclamo para usuarios, así que si te llega un mensaje, correo o página prometiendo que puedes «reclamar tu parte» de estos 59 millones, es una estafa: no des tus datos ni pagues nada. AT&T no admitió responsabilidad y los fallos acordados aún están sujetos a aprobación judicial; además, la empresa deberá reforzar su seguridad: programa integral de seguridad de la información, plan de respuesta a incidentes, capacitación anual, cifrado, controles de acceso, monitoreo y gestión de proveedores.",
+  "No confundas este acuerdo con la demanda colectiva separada de 177 millones de dólares por las mismas filtraciones: esa sí era para clientes, pero su plazo de reclamo ya venció el 18 de diciembre de 2025, así que tampoco se puede reclamar hoy por esa vía. En resumen: titular grande, dinero para los estados y ninguna acción que debas tomar como cliente, más allá de desconfiar de quien te prometa un pago. ¿Te llegó algún mensaje sospechoso sobre este tema?"
+ ],
+ "facts": [
+  "AT&T acordó pagar 59 millones de dólares a 43 estados de EE. UU. por dos filtraciones reveladas en 2024; anuncio de los fiscales generales el 17 de diciembre de 2026, investigación liderada por Nueva York, Illinois, Maryland y Texas",
+  "Primera filtración (2019-2020): más de 70 millones de registros, unos 39 millones de números de Seguro Social; segunda (abril de 2024): registros de llamadas y mensajes de casi todos los clientes inalámbricos, vía credenciales robadas en la nube de un tercero",
+  "El dinero va a los estados: NO hay pago directo ni formulario de reclamo para clientes en este acuerdo; mensajes que prometan «reclamar tu parte» de los 59 millones son estafa",
+  "AT&T no admitió responsabilidad; los fallos acordados están sujetos a aprobación judicial y la empresa deberá reforzar su seguridad de datos",
+  "La demanda colectiva separada de 177 millones de dólares ya cerró reclamos el 18 de diciembre de 2025"
+ ],
+ "image": "assets/noticias/att-pagara-59-millones-43-estados-filtraciones-2024-sin-pago-clientes.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two",
+ "sourceName": "Fiscalía General de Nueva York y Fiscalía General de Michigan, comunicados del 17 de diciembre de 2026"
+},
+{
  "id": "fortnite-tienda-nochebuena-jovenes-titanes-attack-on-titan-precios",
  "title": "¡Ya están en la tienda de Fortnite! Jóvenes Titanes y Attack on Titan con precios confirmados en Nochebuena",
  "category": "Videojuegos",
