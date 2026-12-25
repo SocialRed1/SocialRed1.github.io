@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-any-all-comprueba-lista-consejo-dia-25",
+ "title": "💡 Consejo de programación #25: Python any() y all() comprueban tu lista en una línea",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-25T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con any() preguntas si al menos un elemento cumple una condición y con all() si la cumplen todos, sin escribir un bucle con banderas. Ejemplo con notas y salida verificada.",
+ "lead": "🐍 ¿Alguno aprobó con 9 o más? ¿Aprobaron todos? En Python esas dos preguntas se responden en una línea cada una.",
+ "body": [
+  "Cuando programas, una pregunta se repite todo el tiempo: ¿al menos un elemento de mi lista cumple esta condición?, ¿la cumplen todos? La forma larga es escribir un bucle for con una variable bandera que vas actualizando. Python trae dos funciones integradas justo para eso: any() y all(). Según la documentación oficial, any(iterable) devuelve True si algún elemento del iterable es verdadero, y False si el iterable está vacío. Por su parte, all(iterable) devuelve True si todos los elementos son verdaderos, o si el iterable está vacío.",
+  "El truco está en combinarlas con una expresión generadora, que aplica tu condición a cada elemento. Mira este ejemplo con notas de un examen: notas = [8, 9, 6, 10]. Si escribes print(any(n >= 9 for n in notas)), Python revisa nota por nota si alguna es 9 o más: el 9 y el 10 cumplen, así que la salida es True. Si escribes print(all(n >= 6 for n in notas)), preguntas si todas son 6 o más: la menor es 6, así que también sale True. Y print(all(n >= 9 for n in notas)) da False, porque el 8 y el 6 no llegan a 9. Salida completa: True, True, False.",
+  "Además de cortas, son eficientes: any() se detiene en cuanto encuentra el primer elemento verdadero y all() se detiene en el primer falso, sin recorrer el resto de la lista. Eso importa cuando la lista es grande o cuando la condición es costosa de comprobar. También funcionan con cualquier iterable, no solo listas: tuplas, conjuntos o el resultado de otra función.",
+  "Ojo con el caso vacío, que es el detalle que más confunde: any([]) devuelve False, porque no hay ningún elemento verdadero, mientras que all([]) devuelve True, porque no hay ningún elemento que incumpla. Si tu programa puede recibir una lista vacía, tenlo en cuenta antes de confiar en el resultado. Recuerda: any() = ¿alguno?, all() = ¿todos? ¿Ya las usabas o seguías escribiendo el bucle con bandera? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "any(iterable) devuelve True si algún elemento es verdadero; si el iterable está vacío, devuelve False (documentación oficial de Python)",
+  "all(iterable) devuelve True si todos los elementos son verdaderos, o si el iterable está vacío",
+  "Ejemplo: con notas = [8, 9, 6, 10], any(n >= 9) da True, all(n >= 6) da True y all(n >= 9) da False",
+  "Ambas se detienen en cuanto conocen la respuesta: any() en el primer verdadero y all() en el primer falso",
+  "Funcionan con cualquier iterable (listas, tuplas, conjuntos) combinadas con una expresión generadora"
+ ],
+ "image": "assets/noticias/python-any-all-comprueba-lista-consejo-dia-25.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://docs.python.org/es/3.11/library/functions.html",
+ "sourceName": "Documentación oficial de Python, «Built-in functions»: any() y all()"
+},
+{
  "id": "cisa-kev-cuatro-fallos-explotados-catdv-movable-type-23-diciembre",
  "title": "CISA alerta: 4 fallos ya explotados en CatDV y Movable Type; plazo federal vence el 26 de diciembre",
  "category": "Ciberseguridad",
