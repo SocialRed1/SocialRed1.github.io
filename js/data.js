@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "calico-gratis-epic-games-store-mobile-24-31-diciembre",
+ "title": "Calico, el simulador de cafetería de gatos, está gratis en Epic Games Store Mobile hasta el 31 de diciembre",
+ "category": "Apps y Herramientas",
+ "hue": 32,
+ "icon": "gamepad",
+ "date": "2026-12-25T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Calico, el acogedor simulador de cafetería de gatos de Peachy Keen Games, está gratis (-100%, antes US$4.99) en Epic Games Store Mobile para Android e iOS. La tienda oficial marca el fin de la oferta el jueves 31 de diciembre de 2026 a las 10:00 a.m. hora del centro de México: reclámalo antes y se queda en tu biblioteca. Ojo: en iPhone la tienda de Epic solo funciona en regiones seleccionadas, no en México.",
+ "lead": "🐱☕ ¡Regalo navideño para tu celular! Una cafetería llena de gatos, gratis por tiempo limitado.",
+ "body": [
+  "Si buscas un juego tranquilo para cerrar el año, este es perfecto: Calico, el simulador comunitario de cafetería de gatos de Peachy Keen Games (publicado por Whitethorn Games), está gratis en Epic Games Store Mobile. Lo verificamos hoy 25 de diciembre en las fichas oficiales de la tienda: tanto la versión de Android como la de iOS aparecen como «Free» con -100% de descuento, frente a su precio anterior de US$4.99. La oferta termina el jueves 31 de diciembre de 2026 a las 10:00 a.m. hora del centro de México, así que hay que reclamarlo antes de esa hora para que se quede en tu biblioteca de Epic.",
+  "¿De qué va Calico? Heredas la cafetería de gatos del pueblo, que está venida a menos, y tu misión es reconstruirla: decorarla con muebles bonitos, llenar la vitrina de pasteles, atraer animales adorables y ayudar a los vecinos con sus encargos. Es un juego sin estrés, sin enemigos ni temporizadores: exploras el pueblo, cocinas, personalizas tu personaje y convives con gatos (y alguna que otra criatura sorpresa). Ideal para jugar unos minutos al día o para los peques de la casa, aunque ojo: la ficha oficial indica que el juego está solo en inglés, tanto el audio como el texto.",
+  "Cómo reclamarlo: instala la app oficial de Epic Games Store en tu celular, inicia sesión con tu cuenta gratuita de Epic, busca Calico en la sección de juegos gratis y pulsa Obtener; al reclamarlo queda asociado a tu cuenta. Revisa el espacio antes de instalar: en Android pide Android 11 o superior y unos 750 MB de instalación (descarga de 698.75 MB); en iOS ocupa 1.56 GB instalados (descarga de 643 MB) y la ficha pide iOS 12 o superior. Son versiones móviles: reclamarlo no incluye la versión de PC.",
+  "El detalle importante para nuestra audiencia: en Android la tienda de Epic está disponible en México y en casi todo el mundo, así que ahí no hay problema. En iPhone, en cambio, la Epic Games Store solo funciona en regiones seleccionadas (Unión Europea, y más recientemente Japón y Brasil), porque Apple solo permite tiendas alternativas donde la ley lo exige; en México todavía no se puede instalar en iPhone. Así que si tienes Android, a reclamarlo ya; si tienes iPhone en México, la ficha existe pero por ahora no podrás instalar la tienda. ¿Ya tienes tu cafetería de gatos o vas corriendo a reclamarla?"
+ ],
+ "facts": [
+  "Calico está gratis (-100%, antes US$4.99) en Epic Games Store Mobile, verificado hoy 25 de diciembre en las fichas oficiales de Android e iOS",
+  "La oferta termina el jueves 31 de diciembre de 2026 a las 10:00 a.m. hora del centro de México; al reclamarlo se queda en tu biblioteca de Epic",
+  "Es un simulador acogedor de reconstruir una cafetería de gatos, de Peachy Keen Games y Whitethorn Games, solo en inglés (audio y texto)",
+  "Android: requiere Android 11 o superior y 750 MB de instalación; iOS: 1.56 GB instalados e iOS 12 o superior según la ficha",
+  "En iPhone la tienda de Epic solo funciona en regiones seleccionadas (UE, Japón, Brasil), no en México; en Android sí está disponible en México",
+  "Son versiones móviles: reclamarlo no incluye Calico para PC"
+ ],
+ "image": "assets/noticias/calico-gratis-epic-games-store-mobile-24-31-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/p/calico-android-83faf9",
+ "sourceName": "Epic Games Store, ficha oficial de Calico (Android) — gratis hasta el 31 dic 2026, 10:00 a.m. CST; ficha iOS: store.epicgames.com/p/calico-ios-868e00"
+},
+{
  "id": "fortnite-doble-xp-horas-infinitas-26-diciembre-2026",
  "title": "Fortnite: mañana sábado hay Doble XP por 24 horas y regresan las Horas Infinitas",
  "category": "Videojuegos",
