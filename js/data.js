@@ -1012,6 +1012,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-ctrl-shift-b-reinicia-controlador-grafico-consejo-dia-19",
+ "title": "Consejo de Windows #19: pantalla negra o congelada, reinicia el controlador gráfico con Win + Ctrl + Shift + B",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-25T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Consejo diario de Windows #19: si la pantalla se pone negra o se congela pero la PC sigue encendida, pulsa Windows + Ctrl + Shift + B. Windows restablece el controlador gráfico sin reiniciar el equipo: oirás un pitido o verás un parpadeo si funciona.",
+ "lead": "💡🖥️ Pantalla negra, pero la compu sigue viva… no la apagues a la fuerza: hay un atajo que revive la imagen.",
+ "body": [
+  "Consejo diario de Windows #19 de Social Red, y es de los que te salvan el día. Estás trabajando o jugando y de pronto la pantalla se pone negra o se congela, pero la computadora sigue encendida: se escucha el sonido, el ventilador gira y el teclado responde. Antes de mantener presionado el botón de encendido, prueba esto: pulsa Windows + Ctrl + Shift + B, las cuatro teclas al mismo tiempo.",
+  "Ese atajo le ordena a Windows restablecer el controlador de gráficos, es decir, el programa que conecta el sistema con tu tarjeta de video. Microsoft lo incluye en su propia guía oficial de solución de problemas de pantallas en blanco: «Presiona Windows + Ctrl + Mayús + B para restablecer el controlador de gráficos. Deberías escuchar un pitido o ver una pantalla parpadear si se realiza correctamente». La imagen parpadea un instante, suena un pitido breve y, en segundos, el escritorio vuelve tal como estaba, sin reiniciar la PC y sin cerrar tus programas.",
+  "Ojo con los límites: el atajo funciona cuando Windows ya arrancó y el problema es el controlador gráfico. Si la pantalla está negra desde que enciendes el equipo, si no hay pitido ni parpadeo, o si el fallo se repite seguido, el problema puede ser otro: revisa que el monitor esté encendido y el cable bien conectado, prueba Ctrl + Alt + Supr para abrir el Administrador de tareas y reiniciar el Explorador de Windows, y actualiza el controlador gráfico desde el Administrador de dispositivos, en Adaptadores de pantalla. Si empezó justo después de una actualización, Microsoft recomienda revertir el controlador.",
+  "Resumen rápido para guardarlo: pantalla negra o congelada con la PC encendida = Windows + Ctrl + Shift + B, espera el pitido o el parpadeo y sigue trabajando. Es el primer paso oficial de Microsoft antes de forzar un reinicio. ¿Ya conocías este atajo o acabas de descubrirlo? Mañana llega el consejo de Windows #20."
+ ],
+ "facts": [
+  "Windows + Ctrl + Shift + B restablece el controlador gráfico sin reiniciar la PC ni cerrar programas",
+  "Microsoft Support lo recomienda como primer paso ante una pantalla en blanco o negra: si funciona, oirás un pitido o verás un parpadeo",
+  "Sirve cuando Windows ya arrancó y la PC sigue encendida; no arregla fallos de hardware ni pantallas negras desde el encendido",
+  "Si no responde, Microsoft sugiere Ctrl + Alt + Supr para reiniciar el Explorador de Windows y actualizar o revertir el controlador gráfico"
+ ],
+ "image": "assets/noticias/windows-win-ctrl-shift-b-reinicia-controlador-grafico-consejo-dia-19.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-ES/Windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows",
+ "sourceName": "Microsoft Support, «Solución de problemas de pantallas en blanco en Windows»"
+},
+{
  "id": "christmas-tree-exec-1987-gusano-navideno-ibm",
  "title": "Christmas Tree EXEC (1987): la tarjeta navideña que colapsó las redes de IBM",
  "category": "Historia",
