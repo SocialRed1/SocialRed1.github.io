@@ -925,7 +925,26 @@ SR.ITEMS = {
   // $99.99, más de 7 días) sube a $129.99 hoy según
   // smartvaluelab.co (lectura 24 dic 9:02 AM UTC, InStock).
     { id: 'acer-nitro-eda320q-31-5-curvo-180hz', name: 'Monitor Acer Nitro EDA320Q curvo 31.5" 180 Hz', tagline: 'Curvo de 180 Hz para jugar en grande', desc: 'Monitor gamer curvo 1500R de 31.5 pulgadas Full HD con 180 Hz, 1 ms VRB y AMD FreeSync Premium.', price: 159.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0C9JN5TDZ?tag=socialred01-20', image: 'assets/compras/acer-nitro-eda320q-31-5-curvo-180hz.jpg', hue: 230, icon: 'tv', tags: ['acer', 'monitor', 'gaming', 'curvo', '180hz'] },
-    { id: 'samsung-s30gd-24-100hz', name: 'Monitor Samsung S30GD 24" 100 Hz', tagline: 'IPS de 100 Hz por menos de $80', desc: 'Monitor Samsung de 24 pulgadas con panel IPS Full HD, 100 Hz, modo juego y cuidado de la vista para tu setup o segundo monitor.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DK468KVS?tag=socialred01-20', image: 'assets/compras/samsung-s30gd-24-100hz.jpg', hue: 215, icon: 'tv', tags: ['samsung', 'monitor', 'ips', '100hz'], rating: 4.5 }
+    { id: 'samsung-s30gd-24-100hz', name: 'Monitor Samsung S30GD 24" 100 Hz', tagline: 'IPS de 100 Hz por menos de $80', desc: 'Monitor Samsung de 24 pulgadas con panel IPS Full HD, 100 Hz, modo juego y cuidado de la vista para tu setup o segundo monitor.', price: 79.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DK468KVS?tag=socialred01-20', image: 'assets/compras/samsung-s30gd-24-100hz.jpg', hue: 215, icon: 'tv', tags: ['samsung', 'monitor', 'ips', '100hz'], rating: 4.5 },
+  // 25 dic 2026: +2 productos. Tablet Samsung Galaxy Tab S10 FE
+  // 128 GB Wi-Fi plata $349.99, ASIN B0DVZSRJ8Q, verificada HOY
+  // con smartvaluelab.co (lectura 25 dic 7:02 AM UTC, InStock,
+  // rating 4.7 real con 1,210 reseñas); la foto del rastreador
+  // es la variante plata. Audífonos Logitech G Astro A10 Gen 2
+  // negro/Xbox $39.00, ASIN B098J6JQKY, verificados HOY con
+  // CheckedDeals USA (lectura 25 dic 1:10 AM EST, InStock,
+  // vendido y enviado por Amazon.com, -44% sobre lista $69.99);
+  // sin rating: el rastreador no publica estrellas de Amazon.
+  // Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com, variantes _SL1000_/_AC_SL1000_).
+  // MANTENIMIENTO: sin cambios — lecturas de HOY confirman
+  // Logitech G432 en $39.88 (smartvaluelab.co 25 dic 7:02 AM
+  // UTC) y SteelSeries Arctis Nova 5 en $99.99 (smartvaluelab.co
+  // 25 dic 4:02 AM UTC), iguales a lo publicado; DualSense
+  // blanco y AirPods 4 sin lectura única de HOY para su ASIN
+  // (fuentes en conflicto), así que no se tocan.
+    { id: 'samsung-galaxy-tab-s10-fe-128gb-plata', name: 'Tablet Samsung Galaxy Tab S10 FE 128 GB (plata)', tagline: 'S Pen incluido y pantalla de 90 Hz', desc: 'Tablet Android de 10.9 pulgadas a 90 Hz con S Pen en la caja, 128 GB, resistencia al agua IP68 y ranura microSD.', price: 349.99, currency: 'USD', category: 'Tecnología', store: 'amazon', url: 'https://www.amazon.com/dp/B0DVZSRJ8Q?tag=socialred01-20', image: 'assets/compras/samsung-galaxy-tab-s10-fe-128gb-plata.jpg', hue: 210, icon: 'tv', tags: ['samsung', 'tablet', 'android', 's-pen'], rating: 4.7 },
+    { id: 'logitech-astro-a10-gen2-negro-xbox', name: 'Audífonos Logitech G Astro A10 Gen 2 (negro, Xbox)', tagline: 'Astro con cable por menos de $40', desc: 'Audífonos gamer con cable de 3.5 mm para Xbox, PC y más, con micrófono abatible y almohadillas de tela cómodas para sesiones largas.', price: 39.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B098J6JQKY?tag=socialred01-20', image: 'assets/compras/logitech-astro-a10-gen2-negro-xbox.jpg', hue: 90, icon: 'game', tags: ['logitech', 'astro', 'audifonos', 'gaming', 'xbox'] }
   ]
 };
 
