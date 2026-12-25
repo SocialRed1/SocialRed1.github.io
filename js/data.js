@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-doble-xp-horas-infinitas-26-diciembre-2026",
+ "title": "Fortnite: mañana sábado hay Doble XP por 24 horas y regresan las Horas Infinitas",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-25T15:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic lo anunció hoy 25 de diciembre en las noticias del juego: este sábado 26 de diciembre habrá Doble XP durante 24 horas en Batalla Campal, Batalla Campal en primera persona y Recarga, desde las 8:00 a.m. centro de México. Además regresan las Horas Infinitas en dos tandas, con tres granadas de choque y más espíritus infinitos en los cofres.",
+ "lead": "🎮✨ ¡A subir niveles! Mañana sábado Fortnite duplica tu XP todo el día y suma dos Horas Infinitas.",
+ "body": [
+  "Epic Games lo confirmó hoy viernes 25 de diciembre en el aviso de noticias dentro del propio juego: este sábado 26 de diciembre de 2026 será día de Doble XP en Fortnite. La bonificación dura 24 horas completas, desde las 8:00 a.m. hora del centro de México del sábado (9:00 a.m. ET) hasta las 8:00 a.m. del domingo 27 de diciembre, y aplica en tres modos: Batalla Campal, Batalla Campal en primera persona y Recarga. Es el momento ideal para avanzar en el pase de batalla sin gastar ni un paVos.",
+  "Y eso no es todo: el mismo sábado regresan las Horas Infinitas (Infinite Hours) en dos tandas de dos horas, solo en Batalla Campal y Batalla Campal en primera persona (Recarga se queda fuera de esta parte). En horario del centro de México serán de 1:00 a 3:00 p.m. y de 8:00 a 10:00 p.m. Durante esas franjas, según el aviso de Epic, todos reciben tres granadas de choque y aumentan las probabilidades de encontrar variantes de espíritus infinitos en todos los cofres.",
+  "La combinación es lo mejor del plan: las dos tandas de Horas Infinitas caen dentro de las 24 horas de Doble XP, así que si juegas Batalla Campal en esos horarios juntas ambos beneficios a la vez: XP duplicada, granadas de choque desde el aterrizaje y más espíritus infinitos para tu colección. Fuera de las tandas, Recarga es una gran opción porque sus partidas son cortas y el Doble XP cuenta igual. Epic no detalló cuánto suben las probabilidades de los espíritus ni qué fuentes exactas de XP se duplican, así que eso queda sin confirmar.",
+  "Es el mismo formato del sábado pasado, 19 de diciembre, con una novedad en la isla: desde el jueves 24 están las variantes congeladas de los espíritus, así que este sábado hay más que buscar. Y no olvides que el Winterfest 2026 sigue activo con sus 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero de 2027: entra, abre tu regalo del día y a jugar. ¿En qué tanda te conectas: la de la tarde o la de la noche?"
+ ],
+ "facts": [
+  "Doble XP este sábado 26 de diciembre por 24 horas: de 8:00 a.m. centro de México del sábado a 8:00 a.m. del domingo 27",
+  "Aplica en Batalla Campal, Batalla Campal en primera persona y Recarga, según el aviso oficial de Epic en el juego",
+  "Horas Infinitas el sábado en dos tandas centro de México: 1:00–3:00 p.m. y 8:00–10:00 p.m., solo en Batalla Campal y primera persona",
+  "Durante las Horas Infinitas: tres granadas de choque y más probabilidades de variantes de espíritus infinitos en todos los cofres",
+  "El Winterfest 2026 sigue hasta el 8 de enero de 2027 con 14 regalos gratis en la cabaña de Crackshot"
+ ],
+ "image": "assets/noticias/fortnite-doble-xp-horas-infinitas-26-diciembre-2026.jpg",
+ "imageCredit": "Epic Games (arte oficial del aviso en el juego)",
+ "sourceUrl": "https://cuentazone.com/blog/xp-doble-fortnite-26-diciembre-horas-infinitas/",
+ "sourceName": "Cuentazone, «XP doble en Fortnite el 26 de diciembre: horario por países» (25 dic 2026, a partir del aviso oficial de Epic en el juego)"
+},
+{
  "id": "syte-80m-frisson-labs-ia-counter-strike-2-68-bots-elite",
  "title": "Una IA aprendió Counter-Strike 2 viendo partidas pro y ahora gana el 68% contra los bots de élite",
  "category": "Videojuegos",
