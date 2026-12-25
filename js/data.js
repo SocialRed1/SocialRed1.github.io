@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-senor-de-los-anillos-oficial-trailer-navidad-25-diciembre",
+ "title": "¡Es oficial! El Señor de los Anillos llega a Fortnite: Epic lo anunció en Navidad con tráiler",
+ "category": "Videojuegos",
+ "hue": 45,
+ "icon": "gamepad",
+ "date": "2026-12-25T12:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games lo confirmó este 25 de diciembre a las 11:00 a.m. centro de México: El Señor de los Anillos llega pronto a la tienda de Fortnite. El arte oficial muestra a Aragorn, Gandalf, Legolas, Sauron y Gollum. Epic aún no da fecha ni precios; la fecha del 27 de diciembre que circula es filtración sin confirmar.",
+ "lead": "💍🧙 ¡Un anillo para gobernarlos a todos… en la isla! Epic soltó el tráiler oficial en plena Navidad.",
+ "body": [
+  "Regalo de Navidad para los fans de la Tierra Media: este viernes 25 de diciembre de 2026, a las 11:00 a.m. hora del centro de México (12:01 p.m. ET), la cuenta oficial de Fortnite publicó el anuncio con tráiler completo: «Su viaje los ha traído hasta aquí. El Señor de los Anillos llega pronto a la tienda de Fortnite». El canal oficial de Fortnite en YouTube publicó el mismo tráiler, titulado «Lord of the Rings journeys into Fortnite!», con esa misma descripción. Es la primera confirmación de la propia Epic, después de días de filtraciones desde los archivos del juego.",
+  "El arte oficial del anuncio muestra a cinco personajes inconfundibles: Aragorn con su espada, Gandalf con sombrero y bastón, Legolas, el imponente Sauron con su armadura negra y Gollum agazapado a su lado. Ojo: que aparezcan en el arte promocional no significa que Epic haya confirmado la lista exacta de objetos que se venderán; el anuncio no nombra atuendos, lotes ni precios, solo dice que la colaboración llega «pronto» a la tienda.",
+  "Lo que todavía NO es oficial: la fecha que circula en la comunidad. Filtradores como ShiinaBR y FireMonkey apuntan a que los cosméticos llegarían a la tienda el domingo 27 de diciembre a las 6:00 p.m. centro de México (7:00 p.m. ET), con una posible revelación de los archivos el 26 de diciembre a las 8:00 a.m. centro de México, y hablan de unos 19 objetos entre atuendos, mochilas, picos, gestos, un compañero y un ala delta. Todo eso es filtración sin confirmar: Epic no ha dado fecha, precios ni contenido exacto, así que tómalo como rumor hasta que salga en la tienda.",
+  "La colaboración encaja con el Winterfest 2026, que sigue activo con sus 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero de 2027, y llega justo después de otra tienda fuerte: los Jóvenes Titanes invernales y el regreso de Attack on Titan. Si las filtraciones aciertan, el fin de semana habrá que estar pendiente de la tienda. ¿A quién quieres en tu casillero: Gandalf, Aragorn, Legolas… o te vas directo por Sauron y el Anillo Único?"
+ ],
+ "facts": [
+  "Epic lo confirmó hoy 25 de diciembre a las 11:00 a.m. centro de México con tráiler oficial: El Señor de los Anillos llega pronto a la tienda de Fortnite",
+  "El arte oficial muestra a Aragorn, Gandalf, Legolas, Sauron y Gollum; la lista exacta de objetos a la venta aún no está confirmada",
+  "Epic no dio fecha ni precios: el 27 de diciembre a las 6:00 p.m. centro de México que circula es filtración sin confirmar",
+  "Filtradores hablan de unos 19 cosméticos (atuendos, mochilas, picos, gestos, un compañero y un ala delta), sin confirmación oficial",
+  "El Winterfest 2026 sigue activo: 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero de 2027"
+ ],
+ "image": "assets/noticias/fortnite-senor-de-los-anillos-oficial-trailer-navidad-25-diciembre.jpg",
+ "imageCredit": "Epic Games (arte oficial del tráiler)",
+ "sourceUrl": "https://www.youtube.com/watch?v=7XP6_0TC_hk",
+ "sourceName": "Fortnite (canal oficial en YouTube), «Lord of the Rings journeys into Fortnite!» (25 dic 2026)"
+},
+{
  "id": "oneplus-turbo-7-pro-china-9000-mah-200-mp-185-hz",
  "title": "OnePlus Turbo 7 Pro: batería de 9,000 mAh, cámara de 200 MP y pantalla de hasta 185 Hz",
  "category": "Celulares",
