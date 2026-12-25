@@ -993,6 +993,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-foto-sticker-iphone-sin-apps-consejo-dia-18",
+ "title": "Consejo Apple #18: convierte una foto en sticker en tu iPhone sin instalar apps",
+ "category": "Consejos Apple",
+ "hue": 280,
+ "icon": "sparkles",
+ "date": "2026-12-24T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "Tu iPhone ya puede recortar el sujeto de una foto y convertirlo en sticker, sin apps de terceros: abre Fotos, mantén presionado el sujeto, suelta y toca «Añadir sticker». Si la foto es Live Photo, el sticker sale animado.",
+ "lead": "🍎✨ Tu mascota, tu comida favorita o esa foto graciosa pueden ser stickers en segundos, directo desde Fotos.",
+ "body": [
+  "No necesitas descargar ninguna app para hacer stickers con tus fotos en el iPhone. La función viene integrada: Apple permite separar el sujeto del fondo de una foto y guardarlo como sticker para usarlo en Mensajes, Marcación y otras apps compatibles. Solo necesitas una foto donde el sujeto —una persona, tu mascota o un objeto— se distinga bien del fondo.",
+  "Los pasos son estos: 1) Abre la app Fotos y toca la foto para verla a pantalla completa. 2) Mantén presionado el sujeto hasta que aparezca un contorno blanco brillante a su alrededor. 3) Suelta el dedo y, en las opciones que aparecen, toca «Añadir sticker» (en algunos iPhone dice «Agregar sticker»). El sticker se guarda automáticamente en tu colección, listo para enviarlo desde el teclado de emojis o la app Mensajes.",
+  "¿Quieres darle estilo? Después de crearlo, mantén presionado el sticker y toca «Añadir efecto»: puedes elegir efectos como Contorno, Cómic o Brillo, entre otros, y confirmar. Y el truco favorito: si partes de una Live Photo, el sticker conserva el movimiento y sale animado, como un mini video en bucle de tu sujeto. Ten en cuenta que algunos efectos pueden volverlo fijo, así que si quieres mantener la animación, déjalo en su efecto original.",
+  "¿Qué necesitas? Los recortes de fotos están disponibles desde iOS 16 en iPhone XS, iPhone XR y modelos posteriores, y los Live Stickers animados llegaron con iOS 17; además, para ver las actualizaciones de stickers, tú y tus contactos necesitan iOS 17.2 o posterior, según Apple. Si no te aparece la opción, prueba con otra foto con el sujeto más claro y bien iluminado. ¿Qué foto vas a convertir en tu primer sticker?"
+ ],
+ "facts": [
+  "Sin apps: en Fotos, mantén presionado el sujeto de la foto, suelta y toca «Añadir sticker»; se guarda en tu colección para Mensajes, Marcación y apps compatibles",
+  "Efectos disponibles en «Añadir efecto», como Contorno, Cómic o Brillo",
+  "Si la foto es una Live Photo, el sticker sale animado; algunos efectos pueden volverlo fijo",
+  "Recortes de fotos desde iOS 16 en iPhone XS/XR y posteriores; Live Stickers desde iOS 17, y iOS 17.2 o posterior para ver actualizaciones de stickers (Apple Support)"
+ ],
+ "image": "assets/noticias/apple-foto-sticker-iphone-sin-apps-consejo-dia-18.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-lamr/102460",
+ "sourceName": "Apple Support, «Crear y compartir recortes de fotos en el iPhone» y «Enviar stickers en la app Mensajes en el iPhone»"
+},
+{
  "id": "openai-voyager-gpt-ada-dos-juegos-dos-semanas-socios-seleccionados",
  "title": "OpenAI Voyager y GPT-Ada: dos juegos jugables en dos semanas, pero solo para socios seleccionados",
  "category": "Inteligencia Artificial",
