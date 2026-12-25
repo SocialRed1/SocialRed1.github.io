@@ -993,6 +993,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-gesto-sing-along-gratis-regresa-25-diciembre",
+ "title": "¡Gesto GRATIS en Fortnite! Sing Along regresa tras casi 6 años y solo tienes hasta el 27 de diciembre",
+ "category": "Videojuegos",
+ "hue": 150,
+ "icon": "gamepad",
+ "date": "2026-12-25T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El gesto Sing Along (Canta) está gratis, a 0 paVos, en la sección Winterfest de la tienda de Fortnite. No se veía desde el 5 de enero de 2021 y, según los datos de la tienda, se va el domingo 27 de diciembre a las 6:00 p.m. hora del centro de México. Hay que reclamarlo a mano: no llega solo a tu cuenta.",
+ "lead": "🚨🎄 ¡Regalo escondido de Navidad en Fortnite! Un gesto que llevaba casi 6 años sin aparecer está GRATIS en la tienda… pero por pocos días.",
+ "body": [
+  "Fortnite tiene un regalo fácil de pasar por alto esta Navidad: el gesto Sing Along (Canta) regresó a la tienda de objetos a 0 paVos, es decir, completamente gratis, sin código y sin misiones. Entró con el cambio de tienda del miércoles 24 de diciembre a las 6:00 p.m., hora del centro de México (7:00 p.m. ET), el mismo cambio que trajo a los Jóvenes Titanes y el regreso de Attack on Titan, y está en la sección Winterfest (Festival de invierno) de la tienda. La página oficial de Epic Games para el gesto lo lista como gratuito, con la descripción «C'mon, you know the words!» («Vamos, ¡tú sabes la letra!»).",
+  "Lo especial es cuánto llevaba desaparecido: Sing Along se vio por última vez en la tienda el 5 de enero de 2021, en pleno Winterfest 2020 del Capítulo 2, Temporada 5, así que su ausencia duró casi seis años. En su día salió a 200 paVos el 10 de diciembre de 2020 y Epic lo hizo gratis el 18 de diciembre de ese año, devolviendo los paVos a quienes ya lo habían comprado. Ahora vuelve igual de gratis, pero con una ventana mucho más corta: según los datos de la tienda, se va el domingo 27 de diciembre a las 6:00 p.m., hora del centro de México (7:00 p.m. ET). Como la página web de Epic puede mostrar la fecha de salida de forma confusa, lo seguro es reclamarlo hoy o mañana sábado 26, sin apurar hasta el domingo.",
+  "¿Qué hace el gesto? Tu personaje abre un cancionero verde y se pone a cantar villancicos. Epic lo marca como gesto de desplazamiento (Traversal), así que puedes moverte mientras lo usas, y como gesto grupal (Group Emote): si otros jugadores cercanos usan Sing Along al mismo tiempo, se unen a un coro y la canción cambia según cuántos participen, hasta cuatro. Por eso vale la pena avisarle a tu escuadrón: el coro completo solo suena si todos lo reclaman.",
+  "Reclamarlo toma menos de un minuto: abre Fortnite, entra a la tienda de objetos, baja hasta la sección Winterfest, elige Sing Along, verifica que el precio diga gratis o 0 paVos y confirma como si fuera una compra. También puedes hacerlo desde la tienda web oficial de Fortnite iniciando sesión con tu cuenta de Epic, útil si estás lejos de tu consola en Navidad. Ojo: no se añade solo a tu cuenta, tienes que reclamarlo tú, y si jugabas en 2020 revisa primero tu taquilla porque puede que ya lo tengas. Y la regla de oro: reclámalo solo dentro del juego o en fortnite.com; cualquier página que te pida tu contraseña a cambio de «regalos gratis» es una estafa."
+ ],
+ "facts": [
+  "Sing Along (Canta) está GRATIS, a 0 paVos, en la sección Winterfest de la tienda de Fortnite; sin código ni misiones",
+  "Entró el 24 de diciembre a las 6:00 p.m. centro de México y, según los datos de la tienda, se va el domingo 27 de diciembre a las 6:00 p.m. centro de México; reclámalo hoy o el sábado 26 para no arriesgar",
+  "No aparecía en la tienda desde el 5 de enero de 2021: casi 6 años de ausencia desde el Winterfest 2020",
+  "Es gesto de desplazamiento y grupal: cantas con cancionero, puedes moverte y otros jugadores se unen al coro, hasta 4",
+  "Hay que reclamarlo a mano en la tienda del juego o en fortnite.com; no llega solo a tu cuenta y ningún sitio externo debe pedirte tu contraseña"
+ ],
+ "image": "assets/noticias/fortnite-gesto-sing-along-gratis-regresa-25-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/item-shop/emotes/sing-along-efab376b",
+ "sourceName": "Epic Games, página oficial del gesto Sing Along en la tienda de Fortnite, y The Fortnite Post e Island Dispatch (25 dic 2026)"
+},
+{
  "id": "capcom-habria-retirado-denuvo-resident-evil-requiem-pc",
  "title": "Capcom habría retirado Denuvo de Resident Evil Requiem en PC, casi 10 meses después",
  "category": "Videojuegos",
