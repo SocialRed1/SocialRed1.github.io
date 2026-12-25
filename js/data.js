@@ -1012,6 +1012,32 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-25-diciembre",
+ "title": "Ofertas tech del 25 de diciembre: tablet Samsung Galaxy Tab S10 FE con S Pen a $349.99 y audífonos Logitech Astro A10 Gen 2 a $39.00",
+ "category": "Compras",
+ "hue": 210,
+ "icon": "cart",
+ "date": "2026-12-25T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos verificados hoy 25 de diciembre: la tablet Samsung Galaxy Tab S10 FE de 128 GB (plata) a $349.99 USD y los audífonos Logitech G Astro A10 Gen 2 (negro, Xbox) a $39.00 USD, ambos en stock en Amazon.",
+ "lead": "🎄🛒 ¡Navidad tech! Una tablet con S Pen para crear y estudiar, y unos Astro gamer por menos de $40.",
+ "body": [
+  "Hoy, 25 de diciembre, verificamos dos productos en Amazon para cerrar la Navidad con buen equipo. El primero es la Tablet Samsung Galaxy Tab S10 FE de 128 GB en color plata: tablet Android de 10.9 pulgadas a 90 Hz con S Pen en la caja, 128 GB de almacenamiento, resistencia al agua IP68 y ranura microSD para ampliar espacio. Es ideal para estudiar, tomar apuntes a mano, dibujar y ver series. Su precio verificado hoy es de $349.99 USD, según la lectura de smartvaluelab.co del 25 de diciembre a las 7:02 AM UTC, donde aparece en stock (InStock) con calificación de 4.7. Puedes verla aquí: https://www.amazon.com/dp/B0DVZSRJ8Q?tag=socialred01-20",
+  "El segundo producto son los Audífonos Logitech G Astro A10 Gen 2 en negro, versión Xbox: audífonos gamer con cable de 3.5 mm para Xbox, PC y más, con micrófono abatible y almohadillas de tela cómodas para sesiones largas. Al ser con cable, no te preocupas por batería ni latencia. Su precio verificado hoy es de $39.00 USD, un 44% menos que su precio de lista de $69.99, según la lectura de CheckedDeals USA del 25 de diciembre a la 1:10 AM EST, donde aparece en stock (InStock), vendido y enviado por Amazon.com. Puedes verlos aquí: https://www.amazon.com/dp/B098J6JQKY?tag=socialred01-20",
+  "¿Cuál te conviene? Si buscas una tablet completa para la escuela, el trabajo y el entretenimiento, la Galaxy Tab S10 FE con S Pen incluido es una opción muy sólida. Si juegas en Xbox o PC y quieres unos audífonos confiables sin gastar mucho, los Astro A10 Gen 2 por $39.00 son difíciles de superar. Aviso de afiliado: los enlaces de Amazon de este artículo son enlaces de afiliado (tag socialred01-20) y Social Red puede ganar una comisión si compras desde ellos, sin costo extra para ti. Los precios fueron verificados hoy 25 de diciembre y pueden cambiar en cualquier momento, igual que la disponibilidad, así que confirma el precio final en Amazon antes de pagar. ¿Tablet con S Pen o audífonos gamer: con cuál te quedas?"
+ ],
+ "facts": [
+  "Tablet Samsung Galaxy Tab S10 FE 128 GB (plata), 10.9 pulgadas a 90 Hz, S Pen en la caja, IP68 y ranura microSD: $349.99 USD, verificado el 25 de diciembre con smartvaluelab.co (7:02 AM UTC, InStock, rating 4.7)",
+  "Audífonos Logitech G Astro A10 Gen 2 (negro, Xbox), cable de 3.5 mm, micrófono abatible y almohadillas de tela: $39.00 USD (-44% sobre lista $69.99), verificado el 25 de diciembre con CheckedDeals USA (1:10 AM EST, InStock, vendido y enviado por Amazon.com)",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión sin costo extra para ti; precios verificados hoy y pueden cambiar"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-25-diciembre.jpg",
+ "imageCredit": "Imágenes de producto: Samsung y Logitech vía Amazon, compuestas por Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B0DVZSRJ8Q?tag=socialred01-20",
+ "sourceName": "smartvaluelab.co y CheckedDeals USA, lecturas del 25 de diciembre de 2026 (precios verificados hoy)"
+},
+{
  "id": "calico-gratis-epic-games-store-mobile-24-31-diciembre",
  "title": "Calico, el simulador de cafetería de gatos, está gratis en Epic Games Store Mobile hasta el 31 de diciembre",
  "category": "Apps y Herramientas",
