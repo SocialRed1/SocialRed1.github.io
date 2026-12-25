@@ -1012,6 +1012,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "oneplus-turbo-7-pro-china-9000-mah-200-mp-185-hz",
+ "title": "OnePlus Turbo 7 Pro: batería de 9,000 mAh, cámara de 200 MP y pantalla de hasta 185 Hz",
+ "category": "Celulares",
+ "hue": 265,
+ "icon": "smartphone",
+ "date": "2026-12-25T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El OnePlus Turbo 7 Pro ya se vende en China desde el 18 de diciembre con Snapdragon 8 Gen 5, batería de 9,000 mAh con carga de 100 W, cámara principal de 200 MP con OIS y pantalla AMOLED de 6.78 pulgadas que llega a 185 Hz en juegos compatibles. Todavía no hay fecha ni precio para México.",
+ "lead": "🔋📱 ¿9,000 mAh en un celular? El nuevo OnePlus Turbo 7 Pro apuesta por jugar muchas horas sin buscar el cargador.",
+ "body": [
+  "OnePlus lanzó en China el Turbo 7 Pro y lo puso a la venta el 18 de diciembre de 2026, junto al Turbo 7 estándar. Es un equipo pensado para jugar: combina un procesador de gama alta, una pantalla muy rápida y una batería enorme, una mezcla que cada vez se ve más en los celulares chinos enfocados en gaming. Por ahora su venta es en China; no hay fecha ni precio anunciados para México.",
+  "La pantalla es AMOLED LTPO de 6.78 pulgadas con resolución 1.5K (1,272 × 2,772 píxeles). Ojo con el dato de los 185 Hz: la frecuencia adaptativa va de 1 a 165 Hz en el uso general y sube hasta 185 Hz solo en escenarios de juego compatibles, así que no todo se mueve a 185 Hz todo el tiempo. Aun así, 165 Hz ya es una fluidez altísima para desplazarte, ver video y jugar títulos que lo soporten.",
+  "Por dentro lleva el Snapdragon 8 Gen 5 de Qualcomm, fabricado en 3 nm, con hasta 16 GB de RAM LPDDR5X y hasta 512 GB de almacenamiento UFS 4.1, y corre Android 17 con ColorOS 17. La batería es la estrella: 9,000 mAh con carga rápida por cable de 100 W, una capacidad muy por encima de los 5,000 mAh habituales en muchos gama alta. En la práctica, eso apunta a jornadas largas de juego y video sin cargar, aunque la autonomía real siempre depende del uso y del brillo.",
+  "La cámara principal es de 200 MP con apertura f/1.8 y estabilización óptica (OIS) de dos ejes, acompañada por un ultra gran angular de 8 MP y una cámara frontal de 16 MP. En China, el precio parte de 4,299 yuanes para la versión de 12 GB de RAM y 256 GB de almacenamiento, pero ese precio es solo del mercado chino: no lo tomes como precio para México, donde ni siquiera hay lanzamiento confirmado. Si te gusta jugar en el celular, ¿qué prefieres: batería gigante como esta o un equipo más ligero aunque cargues a diario?"
+ ],
+ "facts": [
+  "OnePlus Turbo 7 Pro a la venta en China desde el 18 de diciembre de 2026; sin fecha ni precio para México",
+  "Pantalla AMOLED LTPO de 6.78 pulgadas 1.5K (1,272 × 2,772), de 1 a 165 Hz en uso general y hasta 185 Hz en juegos compatibles",
+  "Snapdragon 8 Gen 5, hasta 16 GB de RAM LPDDR5X y hasta 512 GB UFS 4.1, con Android 17 y ColorOS 17",
+  "Batería de 9,000 mAh con carga rápida por cable de 100 W",
+  "Cámara principal de 200 MP f/1.8 con OIS, ultra gran angular de 8 MP y frontal de 16 MP; en China desde 4,299 yuanes (12 GB + 256 GB)"
+ ],
+ "image": "assets/noticias/oneplus-turbo-7-pro-china-9000-mah-200-mp-185-hz.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-price-launch-sale-date-features-specifications-12481429",
+ "sourceName": "Gadgets 360, «OnePlus Turbo 7 Pro Launched With Snapdragon 8 Gen 5 SoC, 185Hz Display» (18 dic 2026)"
+},
+{
  "id": "python-any-all-comprueba-lista-consejo-dia-25",
  "title": "💡 Consejo de programación #25: Python any() y all() comprueban tu lista en una línea",
  "category": "Programación",
