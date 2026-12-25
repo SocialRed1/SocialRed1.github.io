@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "syte-80m-frisson-labs-ia-counter-strike-2-68-bots-elite",
+ "title": "Una IA aprendió Counter-Strike 2 viendo partidas pro y ahora gana el 68% contra los bots de élite",
+ "category": "Videojuegos",
+ "hue": 28,
+ "icon": "gamepad",
+ "date": "2026-12-25T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Syte-80M, de Frisson Labs, es un modelo de 80 millones de parámetros entrenado con más de 2,000 partidas profesionales de CS2. Al principio perdió sus 39 partidas contra los bots Elite; tras aprendizaje por refuerzo ganó el 68% de 51 partidas. Contra un equipo solo de humanos, en cambio, perdió 9 rondas a 3.",
+ "lead": "🎮🤖 No usa wallhack ni puntería de aimbot: aprendió mirando a los pros… y ya le gana a los bots más difíciles de CS2.",
+ "body": [
+  "Frisson Labs presentó Syte-80M, un modelo de inteligencia artificial de unos 80 millones de parámetros creado para jugar Counter-Strike 2. No es un chatbot ni un modelo de lenguaje: es un modelo de políticas que interpreta el estado de la partida y predice sus próximos 250 milisegundos de movimientos del ratón y pulsaciones de teclado, parecido a cómo un modelo de lenguaje predice la siguiente palabra, pero con acciones de juego.",
+  "El entrenamiento tuvo dos fases. Primero aprendió por imitación con más de 2,000 partidas profesionales de CS2: cómo moverse por los mapas, dónde apuntar, cuándo rotar y cuándo usar granadas. Solo con eso no bastó: perdió las 39 partidas que jugó contra los bots Elite, la dificultad más alta del juego (bot_difficulty 5). Después llegó el aprendizaje por refuerzo: la IA jugó contra esos mismos bots recibiendo recompensa por ganar, y el resultado cambió por completo: ganó el 68% de 51 partidas contra los bots de élite. En un video publicado por el investigador principal, Ali Janati, Syte-80M elimina a los cinco bots Elite rivales en una sola ronda en Inferno, un ace en 17 segundos.",
+  "Lo interesante es cómo juega: según Frisson Labs, solo usa información disponible para un jugador humano, sin ver a través de paredes ni con precisión de aimbot, y con tiempos de reacción realistas. También comete errores muy humanos: a veces se acerca a una esquina con el cuchillo equipado, pierde de vista enemigos al retroceder o no mantiene la mira a la altura de la cabeza. Y el refuerzo tuvo un efecto curioso: aprendió que matar rápido ganaba más que usar utilidad, así que sus lanzamientos de granada cayeron de 1.76 a 0.14 por ronda, mientras sus eliminaciones por ronda subieron de 0.31 a 1.19.",
+  "¿Y contra personas de verdad? Ahí la historia cambia. En una prueba contra un equipo de un humano y cuatro bots Elite, Syte-80M ganó 9 rondas y perdió 3; pero contra un equipo formado solo por humanos perdió por el mismo marcador, 9 a 3. Es decir: domina a los bots más difíciles, pero aún no está probada de forma amplia contra jugadores humanos. Además, su repositorio en Hugging Face advierte que no puede usarse en el emparejamiento oficial de Valve, servidores protegidos por VAC, FACEIT ni ningún servidor competitivo en línea sin autorización explícita: es un proyecto de investigación, no una herramienta para hacer trampa. ¿Te gustaría entrenar contra una IA que juega como un pro… o prefieres rivales humanos de carne y hueso?"
+ ],
+ "facts": [
+  "Syte-80M, de Frisson Labs, tiene unos 80 millones de parámetros y predice sus próximos 250 ms de ratón y teclado; no es un modelo de lenguaje",
+  "Se entrenó con más de 2,000 partidas profesionales de CS2 y solo usa información disponible para un jugador humano, sin wallhack ni aimbot",
+  "Al principio perdió sus 39 partidas contra los bots Elite; tras aprendizaje por refuerzo ganó el 68% de 51 partidas",
+  "Contra un humano + 4 bots Elite ganó 9-3 en rondas, pero contra un equipo solo de humanos perdió 9-3",
+  "Su uso de granadas cayó de 1.76 a 0.14 por ronda y sus eliminaciones subieron de 0.31 a 1.19 por ronda",
+  "No puede usarse en matchmaking oficial, servidores VAC ni FACEIT sin autorización: es investigación, no una herramienta de trampas"
+ ],
+ "image": "assets/noticias/syte-80m-frisson-labs-ia-counter-strike-2-68-bots-elite.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://mezha.net/es/news/mezha-3795eaeb281f105a9a38affa_la-ia-de-counter-strike-2/",
+ "sourceName": "Mezha, «La IA de Counter-Strike 2 entrenada con partidas profesionales vence a los bots Elite usando información visible para los humanos»"
+},
+{
  "id": "windows-win-ctrl-shift-b-reinicia-controlador-grafico-consejo-dia-19",
  "title": "Consejo de Windows #19: pantalla negra o congelada, reinicia el controlador gráfico con Win + Ctrl + Shift + B",
  "category": "Windows",
