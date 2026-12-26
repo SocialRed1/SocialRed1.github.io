@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "papercut-ng-mf-ataque-servidores-impresion-parche-28-diciembre",
+ "title": "PaperCut pide desconectar de internet sus servidores NG/MF: hay ataques dirigidos y el parche llega el 28 de diciembre",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-26T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "PaperCut avisó el 24 de diciembre de 2026 que servidores NG/MF alcanzables desde internet están bajo explotación dirigida con ataques complejos de varios pasos generados con IA. Las versiones corregidas 26.0.8 y 25.0.15 llegan el 28 de diciembre a las 23:00 UTC; hasta entonces, la recomendación es sacar esos servidores de internet.",
+ "lead": "🛡️🖨️ Si en tu escuela u oficina administran la impresión con PaperCut, este aviso es urgente aunque sea Navidad.",
+ "body": [
+  "PaperCut publicó el 24 de diciembre de 2026 un aviso anticipado de seguridad: recibió informes confidenciales de grupos de inteligencia y del laboratorio de investigación de seguridad de Anthropic de que se están desarrollando y usando ataques complejos, de varios pasos y generados con IA contra PaperCut NG/MF, su software de gestión de impresión usado en escuelas, universidades y empresas. La empresa confirma explotación dirigida contra servidores que se pueden alcanzar desde internet.",
+  "Todavía no hay parche. Las versiones corregidas, 26.0.8 y 25.0.15, se publicarán el lunes 28 de diciembre de 2026 a las 23:00 UTC (17:00, hora del centro de México), todas al mismo tiempo y sin excepciones para nadie, según PaperCut. El ataque encadena varias vulnerabilidades (CVE) y los detalles técnicos se publicarán junto con la actualización. Ojo: ni siquiera estar al día protege por completo, porque las versiones 26.0.7 y 25.0.14 también necesitan la nueva actualización, y para la versión 24 o anteriores no habrá parche directo: hay que subir primero a la 26.",
+  "¿Qué hacer ahora? La recomendación principal de PaperCut es considerar sacar de internet los servidores expuestos hasta que llegue la corrección: bloquear en el firewall todas las conexiones entrantes desde internet, incluido el acceso a través de un proxy inverso, y usar VPN si se necesita administración remota. También pide revisar señales de compromiso, como cuentas de administrador desconocidas, cambios de configuración que nadie hizo, archivos de plugins no instalados por el equipo o reinicios inexplicables del servicio.",
+  "PaperCut sospecha que el ataque se programó en estas fechas para aprovechar la baja plantilla navideña, y advierte que, una vez publicado un parche, los bots automatizados suelen revertirlo y convertirlo en arma en 24 a 48 horas, así que conviene reservar la ventana de mantenimiento para actualizar en cuanto salga. PaperCut Hive, Pocket, Mobility Print y Print Deploy no están afectados. ¿En tu trabajo el servidor de impresión está expuesto a internet o solo funciona dentro de la red local?"
+ ],
+ "facts": [
+  "Aviso oficial de PaperCut publicado el 24 de diciembre de 2026",
+  "Explotación dirigida confirmada contra servidores NG/MF alcanzables desde internet, con ataques de varios pasos generados con IA",
+  "Parche: versiones 26.0.8 y 25.0.15 el 28 de diciembre de 2026 a las 23:00 UTC (17:00 centro de México)",
+  "Las versiones 26.0.7 y 25.0.14 también necesitan la actualización; la 24 o anteriores deben subir primero a la 26",
+  "Recomendación inmediata: bloquear el acceso desde internet en el firewall (también vía proxy inverso) y usar VPN para administrar",
+  "PaperCut Hive, Pocket, Mobility Print y Print Deploy no están afectados"
+ ],
+ "image": "assets/noticias/papercut-ng-mf-ataque-servidores-impresion-parche-28-diciembre.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+ "sourceName": "PaperCut"
+},
+{
  "id": "grok-4-8-modelo-looped-18-billones-beta-navidad",
  "title": "Grok 4.8 será el modelo «looped» de 1.8 billones de parámetros: Musk promete beta poco después de Navidad",
  "category": "IA",
