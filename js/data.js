@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "motorola-signature-27-india-12000-nits-7000-mah-200-mp",
+ "title": "Motorola Signature 27 en India: pantalla de 12,000 nits, batería de 7,000 mAh y telefoto de 200 MP",
+ "category": "Celulares",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-25T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El Motorola Signature 27 ya se vende en India desde el 16 de diciembre: pantalla AMOLED de 6.8 pulgadas con brillo máximo de 12,000 nits, batería silicio-carbono de 7,000 mAh, telefoto periscópico de 200 MP y Snapdragon 8 Elite Extreme Gen 6. Su precio efectivo parte de Rs. 124,999 con ofertas; para México todavía no hay fecha ni precio confirmados.",
+ "lead": "📱✨ ¡Brillo de otro nivel! Motorola llevó su Signature 27 a India con cifras que parecen de otro planeta.",
+ "body": [
+  "Motorola presentó el Signature 27 en India el 9 de diciembre de 2026 y lo puso a la venta el 16 de diciembre al mediodía, hora local, en Flipkart, Motorola.in, Reliance Digital y otras tiendas. Es el modelo más ambicioso de la marca en ese país: pantalla Extreme AMOLED Duo de 6.8 pulgadas, resolución 1.5K (2,772 × 1,272), refresco adaptativo de 1 a 120 Hz y un brillo máximo declarado de 12,000 nits. Ojo con la cifra: es un pico máximo en condiciones de laboratorio, no el brillo sostenido de toda la pantalla, pero aun así promete leerse muy bien bajo el sol.",
+  "Por dentro lleva el Snapdragon 8 Elite Extreme Gen 6, fabricado en 2 nanómetros, acompañado de 12 GB de RAM con 256 GB de almacenamiento o 16 GB con 512 GB. La batería es de silicio-carbono con 7,000 mAh en un cuerpo de 7.9 mm, con carga por cable de 90 W e inalámbrica de 50 W. Motorola también promete siete años de actualizaciones del sistema operativo, un punto fuerte para un equipo de este precio.",
+  "En cámaras, el conjunto trasero combina un sensor principal Sony LYTIA L910 de 50 MP con estabilización óptica, un telefoto periscópico de 200 MP con zoom óptico de 3x y hasta 100x digital, y una ultra gran angular de 50 MP que también sirve como macro desde 2.5 cm. La cámara frontal es de 50 MP con video 4K. Es una ficha pensada para competir de frente con los gama alta más caros.",
+  "¿Y el precio? En India cuesta Rs. 134,999 en la versión de 12 + 256 GB y Rs. 149,999 en la de 16 + 512 GB, antes de ofertas. Con descuentos bancarios o por canje de hasta Rs. 10,000, el precio efectivo parte de Rs. 124,999. Para México todavía no hay fecha de lanzamiento ni precio confirmados, así que cualquier cifra que circule por ahora es especulación. ¿Te gustaría que el Signature 27 llegara a México, o prefieres otro gama alta?"
+ ],
+ "facts": [
+  "Presentado en India el 9 de diciembre de 2026 y a la venta desde el 16 de diciembre en Flipkart, Motorola.in y Reliance Digital",
+  "Pantalla Extreme AMOLED Duo de 6.8 pulgadas, 1.5K, 1–120 Hz y brillo máximo declarado de 12,000 nits (pico en laboratorio)",
+  "Snapdragon 8 Elite Extreme Gen 6 de 2 nm; 12 + 256 GB o 16 + 512 GB; siete años de actualizaciones prometidos",
+  "Batería silicio-carbono de 7,000 mAh, carga de 90 W por cable y 50 W inalámbrica, cuerpo de 7.9 mm",
+  "Cámaras: principal Sony LYTIA L910 de 50 MP, telefoto periscópico de 200 MP con zoom óptico 3x y hasta 100x, ultra gran angular de 50 MP y frontal de 50 MP",
+  "Precios en India: Rs. 134,999 y Rs. 149,999 antes de ofertas; efectivo desde Rs. 124,999 con descuentos. Sin fecha ni precio para México"
+ ],
+ "image": "assets/noticias/motorola-signature-27-india-12000-nits-7000-mah-200-mp.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://mezha.net/es/news/mezha-eb0a1362e9265e025efb516e_motorola-signature-27-llega-a-india/",
+ "sourceName": "Mezha y reportes del lanzamiento en India (verificado 25 dic 2026)"
+},
+{
  "id": "dispositivo-nuevo-navidad-primeros-pasos-seguros",
  "title": "¿Te regalaron un dispositivo en Navidad? Haz estos primeros pasos seguros antes de estrenarlo",
  "category": "Tech y Vida Diaria",
