@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "deathloop-gratis-epic-decimo-juego-misterioso-navidad",
+ "title": "DEATHLOOP es el décimo juego misterioso gratis de Epic: reclámalo hoy antes del 26 de diciembre a las 10:00 a.m.",
+ "category": "Videojuegos",
+ "hue": 190,
+ "icon": "gamepad",
+ "date": "2026-12-25T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy 25 de diciembre su décimo juego misterioso de Navidad: DEATHLOOP, el shooter de bucle temporal de Arkane Lyon (Dishonored), normalmente US$59.99. Está gratis para PC hasta mañana sábado 26 de diciembre a las 10:00 a.m. hora del centro de México; al reclamarlo se queda en tu biblioteca para siempre.",
+ "lead": "🎁⏰ ¡Regalo de Navidad de Epic! Un AAA de US$59.99 gratis, pero solo por 24 horas.",
+ "body": [
+  "¡Ya se reveló el décimo juego misterioso de Navidad de Epic Games Store y es un peso pesado! Hoy viernes 25 de diciembre, a las 10:00 a.m. hora del centro de México, Epic desbloqueó DEATHLOOP como su décimo regalo navideño. Es el shooter en primera persona de Arkane Lyon, el estudio detrás de Dishonored, publicado por Bethesda Softworks. Normalmente cuesta US$59.99, pero hoy está gratis para PC y, si lo reclamas a tiempo, se queda en tu biblioteca de Epic para siempre. La ventana es cortita: cierra mañana sábado 26 de diciembre a las 10:00 a.m. hora del centro de México, cuando Epic revele el undécimo juego misterioso.",
+  "¿De qué va DEATHLOOP? Eres Colt, un asesino atrapado en un bucle temporal en la isla de Blackreef: cada vez que mueres, el día se reinicia. Tu misión es eliminar a ocho objetivos clave en un solo día perfecto para romper el ciclo, mientras Julianna, tu rival, caza para proteger el bucle. Es un juego de sigilo, disparos y poderes sobrenaturales con un estilo visual sesentero inconfundible, y cada vuelta al día te enseña rutas y secretos nuevos. La edición gratuita es el juego base estándar para Windows; incluye la actualización Goldenloop con juego cruzado completo.",
+  "Cómo reclamarlo en un minuto: entra a la Epic Games Store en tu navegador o en el Epic Games Launcher, inicia sesión con tu cuenta gratuita de Epic, busca DEATHLOOP en la sección de juegos gratis, pulsa «Obtener» y confirma la orden con total $0. No necesitas instalarlo antes de la fecha límite: lo importante es que quede reclamado en tu biblioteca antes de mañana 26 de diciembre a las 10:00 a.m. hora del centro de México. Después podrás descargarlo cuando quieras.",
+  "Ojo con los detalles: es solo para PC (Windows), es un juego clasificación M (17+), y la oferta es únicamente el juego base, no la edición Deluxe. Epic ya tiene programado el undécimo juego misterioso para mañana a la misma hora, así que la racha de regalos diarios sigue. ¿Ya reclamaste tu DEATHLOOP o vas corriendo antes de que se acabe el bucle?"
+ ],
+ "facts": [
+  "DEATHLOOP es el décimo juego misterioso gratis de Navidad de Epic Games Store, revelado hoy 25 de diciembre a las 10:00 a.m. hora del centro de México",
+  "Gratis para PC (Windows) hasta mañana sábado 26 de diciembre de 2026 a las 10:00 a.m. hora del centro de México; al reclamarlo se queda en tu biblioteca",
+  "Normalmente cuesta US$59.99; es el shooter de bucle temporal de Arkane Lyon (Dishonored), publicado por Bethesda Softworks",
+  "La oferta es el juego base estándar e incluye la actualización Goldenloop con juego cruzado; no incluye la edición Deluxe",
+  "Cómo reclamar: Epic Games Store o Launcher, iniciar sesión, buscar DEATHLOOP, pulsar Obtener y confirmar con total $0; no hace falta instalarlo antes de la fecha límite",
+  "Mañana 26 de diciembre a las 10:00 a.m. centro de México Epic revela el undécimo juego misterioso"
+ ],
+ "image": "assets/noticias/deathloop-gratis-epic-decimo-juego-misterioso-navidad.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.neowin.net/news/deathloop-is-free-to-claim-on-epic-games-store-today/",
+ "sourceName": "Epic Games Store, listado oficial de juegos gratis (verificado 25 dic 2026); Neowin"
+},
+{
  "id": "ofertas-compras-tech-25-diciembre",
  "title": "Ofertas tech del 25 de diciembre: tablet Samsung Galaxy Tab S10 FE con S Pen a $349.99 y audífonos Logitech Astro A10 Gen 2 a $39.00",
  "category": "Compras",
