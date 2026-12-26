@@ -1031,6 +1031,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-senor-anillos-set-descifrado-gollum-sidekick-26-diciembre-2026",
+ "title": "Fortnite: se descifra el set de El Señor de los Anillos, Gollum será compañero y Gandalf tendrá estilo blanco",
+ "category": "Videojuegos",
+ "hue": 45,
+ "icon": "game",
+ "date": "2026-12-26T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Los archivos de la colaboración se descifraron hoy 26 de diciembre: Aragorn, Gandalf el Gris, Legolas y Sauron como atuendos, Gollum como compañero (no skin) y una lista completa de cosméticos. Epic aún no confirma fecha ni precios; la llegada mañana 27 es filtración.",
+ "lead": "🧙‍♂️💍 ¡Ya se vio todo el set! La Tierra Media está a un paso de la tienda de Fortnite.",
+ "body": [
+  "La colaboración de El Señor de los Anillos con Fortnite dio hoy un paso más: según reportan The Fortnite Post y Sebastian.gg, los archivos del set se descifraron este sábado 26 de diciembre alrededor de las 8:00 a.m. centro de México (9:00 a.m. ET), un día después del tráiler oficial con el que Epic confirmó que la colaboración llega «pronto» a la tienda. Ojo: descifrar archivos no es lo mismo que estar a la venta; Epic todavía no publica fecha, precios ni fecha de salida de la tienda.",
+  "La lista descifrada trae cuatro atuendos: Aragorn, Gandalf el Gris, Legolas y Sauron. La aclaración más buscada es Gollum: no será una skin, sino un compañero (Sidekick) que te sigue en partida, con su gesto «My Preciousss». Gandalf, además, tendría tres aspectos en los archivos: el Gris clásico, sin sombrero y Gandalf el Blanco, con variantes blancas también para su capa y su pico Glamdring y Báculo. Los cuatro atuendos mostrarían además estilo LEGO.",
+  "El resto del set incluye siete mochilas (Evenstar, las capas de Aragorn, Gandalf y Legolas, los Fuegos Artificiales de Gandalf, el Ojo de Sauron y el Carcaj de Legolas), cuatro picos (Andúril, Glamdring y Báculo, la Maza de Sauron y las Cuchillas Élficas), dos gestos («¡No pasarás!» y Ojo de Sauron), el ala delta Gwaihir el Señor del Viento, un emoticono del Anillo Único y la pantalla de carga Fuegos de Mordor. Las fuentes cuentan entre 21 y 22 objetos según cómo agrupen los accesorios, así que el conteo exacto del lote se sabrá en la tienda.",
+  "¿Y cuándo sale y cuánto cuesta? Todavía no es oficial. Filtradores como ShiinaBR y FireMonkey apuntan a mañana domingo 27 de diciembre a las 6:00 p.m. centro de México (7:00 p.m. ET), y acertaron la hora del descifrado de hoy, pero Epic no lo ha confirmado y ningún precio en paVos se ha filtrado de forma fiable. También circula el reporte de un jefe Sauron para ganar el Anillo Único desde el 31 de diciembre, aún sin confirmación clara de Epic. En cuanto el set aparezca en la tienda con precios oficiales, te lo contamos. ¿Vas por Gandalf el Blanco o por el lote completo?"
+ ],
+ "facts": [
+  "Archivos descifrados hoy 26 de diciembre de 2026 ~8:00 a.m. centro de México, según The Fortnite Post y Sebastian.gg",
+  "Atuendos: Aragorn, Gandalf el Gris (con estilo Gandalf el Blanco y sin sombrero), Legolas y Sauron, con estilo LEGO",
+  "Gollum será compañero (Sidekick), no skin, con gesto «My Preciousss»",
+  "7 mochilas, 4 picos (Andúril, Glamdring y Báculo, Maza de Sauron, Cuchillas Élficas), 2 gestos y ala delta Gwaihir",
+  "Epic no confirma fecha ni precios; el 27 de diciembre 6:00 p.m. centro de México es filtración sin confirmar"
+ ],
+ "image": "assets/noticias/fortnite-senor-anillos-set-descifrado-gollum-sidekick-26-diciembre-2026.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://fortnitepost.com/article/272757991",
+ "sourceName": "The Fortnite Post"
+},
+{
  "id": "oppo-a7-ultra-bateria-12000-mah-china",
  "title": "OPPO A7 Ultra: batería de 12,000 mAh y carga de 80 W, ya a la venta en China",
  "category": "Celulares",
