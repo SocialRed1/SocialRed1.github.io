@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-marvel-hogwarts-regresan-tienda-25-diciembre",
+ "title": "¡Marvel y Hogwarts regresaron a Fortnite! Hulk, Spider-Man, Punisher y MJ ya están en la tienda de Navidad",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-25T18:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con el cambio de tienda de hoy 25 de diciembre a las 6:00 p.m. hora del centro de México, Fortnite trajo de vuelta a Hulk, Spider-Man (Brand New Day), The Punisher y MJ (No Way Home), además de todo el set de Hogwarts. Los trajes Marvel cuestan 1,500 paVos cada uno y, según los datos de la tienda, se van el 1 de enero a las 6:00 p.m. centro de México; Hogwarts se va antes, el 29 de diciembre.",
+ "lead": "🕷️💚 ¡Regreso doble en plena Navidad! Marvel y Hogwarts volvieron juntos a la tienda de Fortnite.",
+ "body": [
+  "¡La tienda de Fortnite se puso navideña y heroica a la vez! Con la rotación de hoy viernes 25 de diciembre a las 6:00 p.m. hora del centro de México (la tienda del 26 de diciembre en horario UTC), Epic trajo de vuelta una tanda de cosméticos de Marvel y, al mismo tiempo, todo el set de Hogwarts. Según los datos de la tienda recopilados por Fortnite-API y reportados por Clan Camp Gaming, son 15 ofertas Marvel que regresan frente al día anterior, con cuatro trajes y dos lotes protagonistas.",
+  "Del lado Marvel: Spider-Man (Brand New Day) y The Punisher cuestan 1,500 paVos cada uno, o juntos en el lote Brand New Day por 2,400 paVos (antes 4,900), que además trae el gesto Sentido arácnido, los picos Látigo de telaraña y Arsenal de Frank y las mochilas. Hulk también cuesta 1,500 paVos, o en su lote por 1,800 paVos (antes 2,600) con su mochila, pico y gesto. Y MJ (No Way Home) regresa por 1,500 paVos con su mochila incluida. Ojo: el lote Avengers: Doomsday con Doctor Doom y Cíclope (2,400 paVos) ya estaba antes, no es parte de este regreso. Según los datos de la tienda, estas ofertas Marvel se van el 1 de enero a las 6:00 p.m. hora del centro de México.",
+  "Del lado mágico: volvió el lote Celebración de Hogwarts por 3,200 paVos (antes 16,700) con 13 artículos: los diez trajes de estudiantes personalizables —con estilos de las cuatro casas: Gryffindor, Hufflepuff, Ravenclaw y Slytherin—, la mochila Búho nevado, el pico Saeta de Fuego y un gesto. Cada traje de estudiante también se vende suelto por 1,500 paVos; no son trajes de Harry, Ron o Hermione, sino estudiantes que tú personalizas. También regresó el Aston Martin Valhalla edición Mundo Mágico por 2,800 paVos con calcomanías de las cuatro casas. Según los datos de la tienda, Hogwarts se va antes que Marvel: el 29 de diciembre a las 6:00 p.m. hora del centro de México.",
+  "Como siempre, Epic puede cambiar la tienda en cualquier momento y el índice web oficial puede tardar en reflejar la rotación, así que confirma precios y el temporizador dentro del juego antes de comprar. Si ya tienes algunas piezas de un lote, revisa tu precio personalizado al iniciar sesión. ¿Con cuál te quedas: el lote de Spider-Man y Punisher, Hulk, o todo Hogwarts por 3,200 paVos?"
+ ],
+ "facts": [
+  "Con el cambio de tienda del 25 de diciembre a las 6:00 p.m. centro de México regresaron Marvel y Hogwarts a Fortnite",
+  "Spider-Man (Brand New Day), The Punisher, Hulk y MJ (No Way Home): 1,500 paVos cada traje",
+  "Lote Brand New Day (Spider-Man + Punisher y accesorios): 2,400 paVos, antes 4,900; lote Hulk: 1,800 paVos, antes 2,600",
+  "Según los datos de la tienda, las ofertas Marvel se van el 1 de enero a las 6:00 p.m. centro de México",
+  "Lote Celebración de Hogwarts: 3,200 paVos (antes 16,700), 13 artículos con los diez trajes de estudiantes de las cuatro casas; se va el 29 de diciembre a las 6:00 p.m. centro de México",
+  "Epic puede cambiar la tienda en cualquier momento: confirma precio y temporizador dentro del juego antes de comprar"
+ ],
+ "image": "assets/noticias/fortnite-marvel-hogwarts-regresan-tienda-25-diciembre.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://clancamp.gg/news/fortnite-marvel-christmas-shop-return",
+ "sourceName": "Clan Camp Gaming con datos de la tienda de Fortnite-API, rotación 26 dic 00:00 UTC (verificado 25 dic 2026)"
+},
+{
  "id": "deathloop-gratis-epic-decimo-juego-misterioso-navidad",
  "title": "DEATHLOOP es el décimo juego misterioso gratis de Epic: reclámalo hoy antes del 26 de diciembre a las 10:00 a.m.",
  "category": "Videojuegos",
