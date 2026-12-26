@@ -1031,6 +1031,121 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "grok-4-8-modelo-looped-18-billones-beta-navidad",
+ "title": "Grok 4.8 será el modelo «looped» de 1.8 billones de parámetros: Musk promete beta poco después de Navidad",
+ "category": "IA",
+ "hue": 230,
+ "icon": "bolt",
+ "date": "2026-12-26T09:12:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Elon Musk anunció el 24 de diciembre que Grok 4.8 usará el modelo «looped» de 1.8 billones de parámetros de xAI, que según él superó ampliamente al modelo de 1.7 billones, y que habrá al menos una beta poco después de Navidad. Es un anuncio, no un lanzamiento: aún no hay fecha exacta, precio ni resultados públicos.",
+ "lead": "🤖🎄 Cambio de planes en xAI: Grok 4.8 ya no será el modelo que Musk había anunciado una semana antes.",
+ "body": [
+  "Elon Musk anunció el 24 de diciembre de 2026, en una publicación en X, que xAI decidió usar su modelo «looped» de 1.8 billones de parámetros para Grok 4.8, porque según él superó ampliamente al modelo «unlooped» de 1.7 billones en las pruebas internas de la empresa. El modelo de 1.8 billones está ahora en aprendizaje por refuerzo y, en palabras de Musk, «sigue subiendo».",
+  "La promesa concreta es esta: xAI lanzará al menos una versión beta poco después de Navidad. Ojo, porque es solo un anuncio, no un lanzamiento: Musk no dio fecha exacta, ni precio, ni quién tendrá acceso a la beta, y xAI no ha publicado resultados de pruebas independientes que respalden que el modelo nuevo sea mejor. Hasta que la beta exista, todo lo demás son cifras de la propia empresa.",
+  "El cambio revierte el plan que el propio Musk había presentado el 18 de diciembre, cuando Grok 4.8 iba a ser el modelo de 1.7 billones y el «looped» de 1.8 billones llegaría semanas después como Grok 4.9. Ahora ese modelo adelantó su turno y tomó el nombre 4.8. La arquitectura «looped» hace pasar los datos varias veces por las mismas capas de la red neuronal, en lugar de usar capas distintas en cada paso.",
+  "Musk también confirmó que ya empezó el entrenamiento de un modelo «looped» aún mayor, de 3.6 billones de parámetros, con muchos más datos únicos de entrenamiento, y estimó unos 20 días para completarlo. Si la beta de Grok 4.8 llega en los próximos días, será la primera oportunidad de comprobar si el cambio de modelo se nota en el uso real. ¿Lo probarías en cuanto salga la beta o esperas a ver resultados primero?"
+ ],
+ "facts": [
+  "Musk anunció el 24 de diciembre de 2026 que Grok 4.8 usará el modelo «looped» de 1.8 billones de parámetros de xAI",
+  "Según Musk, ese modelo superó ampliamente al de 1.7 billones en pruebas internas; no hay resultados públicos independientes",
+  "Habrá al menos una beta poco después de Navidad, sin fecha exacta, precio ni reglas de acceso anunciadas",
+  "El modelo está en aprendizaje por refuerzo; es un anuncio, no un lanzamiento",
+  "Ya entrena un modelo «looped» de 3.6 billones de parámetros, con unos 20 días estimados de entrenamiento"
+ ],
+ "image": "assets/noticias/grok-4-8-modelo-looped-18-billones-beta-navidad.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms",
+ "sourceName": "The Economic Times"
+},
+{
+ "id": "javascript-coalescencia-nula-consejo-programacion-23",
+ "title": "Consejo de programación #23: JavaScript ?? usa el valor de la derecha solo si el de la izquierda no existe",
+ "category": "Programación",
+ "hue": 50,
+ "icon": "code",
+ "date": "2026-12-26T09:14:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo tercer consejo diario de programación: el operador ?? de JavaScript devuelve el valor de la derecha solo cuando el de la izquierda es null o undefined, sin pisar el 0 ni el texto vacío como hace ||.",
+ "lead": "💡 Consejo de programación #23: un operador cortito que evita un error muy común con los valores por defecto.",
+ "body": [
+  "En JavaScript, el operador ?? se llama coalescencia nula y sirve para poner un valor por defecto solo cuando el valor original no existe. La regla es simple: si lo de la izquierda es null o undefined, se usa lo de la derecha; en cualquier otro caso se queda el valor de la izquierda, tal cual. Así lo define la documentación de MDN.",
+  "El ejemplo clásico: const puntos = jugador.puntos ?? 0; Si el jugador todavía no tiene puntos registrados (undefined), puntos vale 0. Pero si el jugador ya jugó y su marcador es 0 de verdad, puntos se queda en 0 porque ese cero es un valor válido, no una ausencia de valor. Lo mismo pasa con el texto vacío: un nombre guardado como cadena vacía se respeta en lugar de reemplazarse.",
+  "Aquí está la diferencia con el operador ||, que muchos usan para lo mismo: || reemplaza cualquier valor «falso», incluido el 0, el texto vacío y false. Eso puede borrar datos legítimos sin que te des cuenta. Con ?? solo se reemplazan null y undefined, que son justamente los dos valores que significan «aquí no hay nada».",
+  "Un detalle a cuidar: JavaScript no permite mezclar ?? con && o || sin paréntesis, y marca error de sintaxis si lo intentas; la solución es agrupar con paréntesis lo que quieras evaluar primero. Úsalo la próxima vez que pongas un valor por defecto y pregúntate: ¿el 0 o el texto vacío son respuestas válidas en mi programa? Si la respuesta es sí, ?? es tu operador."
+ ],
+ "facts": [
+  "?? devuelve el valor de la derecha solo si el de la izquierda es null o undefined (MDN)",
+  "Ejemplo: const puntos = jugador.puntos ?? 0; respeta un marcador de 0 ya registrado",
+  "A diferencia de ||, no reemplaza el 0, el texto vacío ni false",
+  "No se puede mezclar ?? con && o || sin paréntesis: marca error de sintaxis"
+ ],
+ "image": "assets/noticias/javascript-coalescencia-nula-consejo-23.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing",
+ "sourceName": "MDN Web Docs"
+},
+{
+ "id": "google-antigravity-android-ios-agentes-ia-23-diciembre",
+ "title": "Google Antigravity llega a Android y iPhone: controla tus agentes de IA desde el celular",
+ "category": "Apps",
+ "hue": 210,
+ "icon": "app",
+ "date": "2026-12-26T09:16:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google lanzó el 21 de diciembre las apps nativas de Antigravity para Android 14+ e iOS/iPadOS 26+: desde el celular puedes seguir, responder y aprobar el trabajo de tus agentes de programación, en la nube de Google o en tu propia computadora, con acceso individual sin costo según Google.",
+ "lead": "📱🤖 Tus agentes de IA ya no te esperan en el escritorio: ahora te avisan al celular cuando necesitan tu aprobación.",
+ "body": [
+  "Google anunció el 21 de diciembre de 2026 las apps nativas de Antigravity para Android y para iPhone y iPad. Antigravity es su plataforma para construir software con agentes de IA, y hasta ahora vivía en la computadora; la app móvil es el control remoto de ese mundo: puedes ver qué están haciendo tus agentes, responder sus preguntas y aprobar o rechazar los comandos que quieran ejecutar, desde donde estés.",
+  "La app funciona de dos maneras. Con Remote Agents, el agente corre en un entorno aislado administrado por Google en la nube, así que puedes lanzar tareas aunque tu laptop esté cerrada, incluso desde un repositorio de GitHub conectado. Con Remote Control, el celular se empareja por una conexión cifrada con tu propia computadora (Mac, Windows o Linux) y diriges el trabajo que corre ahí. Las notificaciones push te llevan directo al hilo cuando un agente necesita tu respuesta.",
+  "Los requisitos según Google: Android 14 o posterior, o iOS/iPadOS 26 o posterior, y una cuenta personal de Google; algunas cuentas de Workspace elegibles también pueden entrar si el administrador activa las funciones remotas. Google indica que el acceso individual no tiene costo, con límites mayores en los planes de pago. La app no está disponible en el Espacio Económico Europeo, Reino Unido ni Suiza; México no está entre las regiones excluidas.",
+  "Eso sí, no es un editor completo en el bolsillo: no hay árbol de archivos, terminal ni pantalla de Git en el móvil, y la edición real sigue haciéndose en la computadora. La idea es no perder tiempo esperando: el agente avanza, te avisa y tú decides con un toque. ¿Te gustaría supervisar así tu código desde el celular o prefieres no despegarte de la computadora?"
+ ],
+ "facts": [
+  "Apps nativas de Google Antigravity para Android y iOS/iPadOS, anunciadas el 21 de diciembre de 2026",
+  "Remote Agents: agentes en la nube de Google, incluso con la laptop cerrada",
+  "Remote Control: diriges tu propia computadora por conexión cifrada",
+  "Requisitos: Android 14+ o iOS/iPadOS 26+ y cuenta personal de Google; acceso individual sin costo según Google",
+  "No disponible en el Espacio Económico Europeo, Reino Unido ni Suiza"
+ ],
+ "image": "assets/noticias/google-antigravity-android-ios-agentes-ia-23-diciembre.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+ "sourceName": "9to5Google"
+},
+{
+ "id": "knr-super-humanoid-robot-industrial-600-kg",
+ "title": "Super Humanoid: el robot industrial de 2.9 metros y 2 toneladas diseñado para cargar 600 kilos",
+ "category": "Robótica",
+ "hue": 20,
+ "icon": "bolt",
+ "date": "2026-12-26T09:18:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La surcoreana KNR Systems presentó el 23 de diciembre el cuerpo completo de su Super Humanoid: 2.9 metros, unas 2 toneladas y diseñado para levantar 300 kg con un brazo y 600 kg con los dos, para astilleros, acerías y desmantelamiento nuclear. Son cifras de diseño de la empresa, sin precio ni fecha de venta.",
+ "lead": "🦾🏭 Mientras la mayoría de los humanoides cargan cajas, este está pensado para cargar vigas de acero.",
+ "body": [
+  "La empresa surcoreana KNR Systems mostró el 23 de diciembre de 2026 el cuerpo completo de su Super Humanoid, uniendo el torso, los dos brazos y las manos robóticas a las piernas que ya había probado caminando. La máquina mide 2.9 metros, pesa unas 2 toneladas y está diseñada para levantar 300 kilos con un brazo y 600 kilos con los dos, con una fuerza de agarre de hasta 300 kilos-fuerza en las manos.",
+  "Conviene leer esas cifras con calma: son valores de diseño declarados por la propia empresa, y KNR no ha publicado las condiciones de ninguna prueba de carga completa, ni precio, ni fecha de entrega, ni clientes firmados. Es un prototipo presentado en público, no un producto a la venta. Aun así, el avance es real: el diseño empezó a finales del año pasado, las manos quedaron en julio, las piernas en septiembre y en noviembre el robot ya caminaba y giraba de forma estable.",
+  "El plan de uso va por etapas: primero control remoto, después un operador a bordo que lo pilotea desde dentro, y la operación autónoma con IA física como meta lejana, sin fecha. Los trabajos objetivo son los peligrosos y pesados: construcción naval, producción de acero, construcción, desmantelamiento de plantas nucleares y rescate en desastres, donde los humanoides actuales, que según KNR cargan entre 20 y 50 kilos, simplemente no alcanzan.",
+  "KNR también planea versiones con ruedas y con orugas para sitios donde dos piernas no tienen sentido, y vender por separado los actuadores, brazos y manos que desarrolló. La pregunta de fondo es si el primer humanoide que se gane su lugar en la industria pesada se parecerá más a una persona o a una máquina de obra con brazos. ¿Tú lo verías trabajando en un astillero?"
+ ],
+ "facts": [
+  "KNR Systems presentó el cuerpo completo del Super Humanoid el 23 de diciembre de 2026",
+  "Mide 2.9 metros, pesa unas 2 toneladas y está diseñado para 300 kg por brazo y 600 kg con ambos",
+  "Son cifras de diseño de la empresa: sin prueba de carga completa publicada, precio ni fecha de venta",
+  "Uso por etapas: control remoto, operador a bordo y autonomía como meta lejana",
+  "Objetivos: astilleros, acerías, construcción, desmantelamiento nuclear y rescate"
+ ],
+ "image": "assets/noticias/knr-super-humanoid-robot-industrial-600-kg.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://therobotdaily.com/knr-super-humanoid-600kg-full-body-unveil",
+ "sourceName": "The Robot Daily"
+},
+{
  "id": "fortnite-audi-r8-estreno-tienda-26-diciembre-2026",
  "title": "Fortnite estrena el Audi R8 en la tienda: 2,400 paVos y también se desbloquea en Rocket League",
  "category": "Videojuegos",
