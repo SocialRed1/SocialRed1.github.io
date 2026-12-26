@@ -1031,6 +1031,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "css-clamp-letra-adaptable-consejo-programacion-26",
+ "title": "💡 Consejo de programación #26: CSS clamp() hace que tu letra se adapte sola, sin media queries",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-26T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con clamp(mínimo, preferido, máximo) el tamaño de letra crece con la pantalla, pero nunca baja de tu mínimo ni pasa de tu máximo. Ejemplo completo con resultado en celular, tablet y PC.",
+ "lead": "🎨📱 Una sola línea de CSS y tu título se ve bien en el celular, la tablet y la computadora. Sin escribir ni una media query.",
+ "body": [
+  "Cuando haces una página web, el título perfecto para la computadora se ve gigante en el celular, y el perfecto para el celular se pierde en una pantalla grande. La forma clásica de resolverlo es escribir media queries: un tamaño para pantallas chicas, otro para medianas, otro para grandes, con saltos bruscos entre cada uno. CSS tiene una función pensada justo para esto: clamp(). Según MDN, clamp() recibe tres valores —un mínimo, un valor preferido y un máximo— y devuelve el preferido, pero nunca menos que el mínimo ni más que el máximo.",
+  "Mira el ejemplo: h1 { font-size: clamp(1.5rem, 5vw, 3rem); }. El primer valor, 1.5rem, es el piso: la letra nunca será más chica que eso. El último, 3rem, es el techo: nunca será más grande. El del centro, 5vw, es el valor preferido: el 5% del ancho de la pantalla, así que crece y se encoge con ella. Con la base habitual de 16 px por rem, el resultado es: en un celular de 360 px de ancho, 5vw serían 18 px, pero como el mínimo es 1.5rem, la letra se queda en 24 px y sigue siendo legible. En una tablet de 768 px, 5vw son 38.4 px, que está entre el mínimo y el máximo, así que ese es el tamaño que se usa. Y en una PC de 1,280 px, 5vw serían 64 px, pero el máximo de 3rem lo topa en 48 px, para que el título no se desboque.",
+  "Lo bonito es que el cambio es suave, no a saltos: conforme agrandas la ventana del navegador, la letra crece poco a poco entre el mínimo y el máximo. Y clamp() no sirve solo para letras: funciona en cualquier propiedad que acepte una medida, como width, padding, margin o gap. Por ejemplo, width: clamp(300px, 80%, 900px) hace un contenedor que ocupa el 80% de la pantalla, pero nunca menos de 300 px ni más de 900 px, en una sola línea.",
+  "Dos cuidados rápidos: el valor preferido debe depender de la pantalla (como vw o un porcentaje); si pones un valor fijo, clamp() siempre devolverá lo mismo y pierde su gracia. Y revisa que el mínimo sea menor que el máximo, porque si los inviertes el resultado no será el que esperas. Recuerda: clamp(mínimo, preferido, máximo) = tamaño que se adapta solo, con piso y techo. ¿Ya lo usabas en tus páginas o seguías con media queries para cada tamaño de letra? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "clamp() recibe tres valores: mínimo, preferido y máximo; devuelve el preferido sin bajar del mínimo ni pasar del máximo (MDN)",
+  "Ejemplo: h1 { font-size: clamp(1.5rem, 5vw, 3rem); } adapta el título según el ancho de la pantalla",
+  "Resultado con base de 16 px por rem: celular de 360 px → 24 px (mínimo); tablet de 768 px → 38.4 px (5vw); PC de 1,280 px → 48 px (máximo)",
+  "También sirve para width, padding, margin y gap, no solo para el tamaño de letra",
+  "El valor preferido debe depender de la pantalla (vw o porcentaje); con un valor fijo, clamp() siempre devuelve lo mismo"
+ ],
+ "image": "assets/noticias/css-clamp-letra-adaptable-consejo-programacion-26.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp",
+ "sourceName": "MDN Web Docs, «clamp() CSS function»"
+},
+{
  "id": "papercut-ng-mf-ataque-servidores-impresion-parche-28-diciembre",
  "title": "PaperCut pide desconectar de internet sus servidores NG/MF: hay ataques dirigidos y el parche llega el 28 de diciembre",
  "category": "Ciberseguridad",
