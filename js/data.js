@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "dispositivo-nuevo-navidad-primeros-pasos-seguros",
+ "title": "¿Te regalaron un dispositivo en Navidad? Haz estos primeros pasos seguros antes de estrenarlo",
+ "category": "Tech y Vida Diaria",
+ "hue": 150,
+ "icon": "shield",
+ "date": "2026-12-25T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Celular, tablet, consola, reloj o audífonos nuevos: antes de llenarlo de apps y cuentas, actualiza el sistema, crea contraseñas únicas, activa la verificación en dos pasos y revisa los permisos. Son 15 minutos que te protegen todo el año.",
+ "lead": "🎄🔐 ¡Estrena tu regalo sin estrenar un problema! Estos pasos dejan tu dispositivo nuevo seguro desde el primer día.",
+ "body": [
+  "¡Feliz Navidad! Si hoy estrenaste celular, tablet, consola, reloj inteligente, audífonos o cualquier dispositivo conectado, la emoción manda instalar todo de inmediato. Pero ojo: muchos equipos pasan meses en bodega antes de venderse, así que pueden llegar con software viejo y fallas de seguridad ya conocidas. El primer paso, antes de iniciar sesión en tus cuentas importantes, es actualizar: entra a Ajustes o Configuración, busca «Actualización de software» o «Sistema», instala todo lo pendiente y activa las actualizaciones automáticas. Haz lo mismo con las apps desde la tienda oficial. Las recomendaciones de ciberseguridad del Gobierno de México y de CISA coinciden en esto: mantener el software actualizado cierra las puertas que los delincuentes ya conocen.",
+  "Segundo paso: cuentas con contraseña única. Si el dispositivo pide crear una cuenta (o iniciar sesión con tu cuenta de Google, Apple, Microsoft, Sony, Nintendo o la marca que sea), usa una contraseña larga y distinta a todas las demás, idealmente de 16 caracteres o más, o una frase de varias palabras sin relación entre sí. Nada de fechas de cumpleaños ni la misma clave de tu correo. Un gestor de contraseñas te ayuda a generarlas y guardarlas sin memorizarlas. Y si es un dispositivo del hogar inteligente, como una cámara, un foco o un enrutador, cambia de inmediato la contraseña de fábrica: esas claves predeterminadas son públicas y son la primera puerta que se intenta forzar.",
+  "Tercer paso: activa la verificación en dos pasos (2FA) en tu cuenta principal y en las importantes: correo, banca, redes sociales y tiendas de aplicaciones. Con 2FA, aunque alguien consiga tu contraseña, no podrá entrar sin el segundo paso, que puede ser un código de una app autenticadora, un mensaje o tu huella o rostro. La opción suele estar en Configuración, dentro de «Seguridad» o «Contraseña y seguridad». De paso, configura el bloqueo del equipo con PIN seguro, huella o reconocimiento facial, y guarda los códigos de recuperación en un lugar seguro, fuera del propio dispositivo.",
+  "Cuarto paso: revisa los permisos antes de aceptar todo. Al instalar apps, concede solo lo indispensable: una linterna no necesita tu ubicación ni tus contactos, y un juego no necesita tu micrófono todo el tiempo. En los ajustes de privacidad puedes elegir permisos como «solo mientras uso la app» o «preguntar siempre», y revocar lo que no tenga sentido. Descarga aplicaciones solo de las tiendas oficiales, desconfía de enlaces que prometen regalos o premios navideños, y si el dispositivo es para un menor, activa los controles parentales desde el inicio. Con estos cuatro pasos —actualizar, contraseña única, 2FA y permisos mínimos— tu regalo queda listo para disfrutarse sin sustos. ¿Qué dispositivo estrenaste hoy y ya hiciste estos pasos?"
+ ],
+ "facts": [
+  "Antes de iniciar sesión en cuentas importantes, instala todas las actualizaciones del sistema y activa las automáticas: muchos equipos pasan meses en bodega con software viejo",
+  "Usa contraseñas largas (16 caracteres o más, o una frase de varias palabras) y únicas para cada cuenta; un gestor de contraseñas ayuda a guardarlas",
+  "En cámaras, focos, enrutadores y demás hogar inteligente, cambia de inmediato la contraseña de fábrica",
+  "Activa la verificación en dos pasos (2FA) en correo, banca, redes sociales y tiendas de apps, y configura PIN, huella o rostro para bloquear el equipo",
+  "Concede solo los permisos indispensables (ubicación, micrófono, cámara, contactos), prefiere «solo mientras uso la app» y descarga solo de tiendas oficiales",
+  "Guarda los códigos de recuperación fuera del dispositivo y activa controles parentales si el regalo es para un menor"
+ ],
+ "image": "assets/noticias/dispositivo-nuevo-navidad-primeros-pasos-seguros.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gob.mx/sesnsp/es/articulos/recomendaciones-para-una-ciberseguridad-efectiva",
+ "sourceName": "Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (gob.mx), recomendaciones de ciberseguridad; CISA Secure Our World (verificado 25 dic 2026)"
+},
+{
  "id": "fortnite-marvel-hogwarts-regresan-tienda-25-diciembre",
  "title": "¡Marvel y Hogwarts regresaron a Fortnite! Hulk, Spider-Man, Punisher y MJ ya están en la tienda de Navidad",
  "category": "Videojuegos",
