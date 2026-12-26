@@ -1031,6 +1031,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "blackboard-caido-mundo-incidente-seguridad-24-horas-26-diciembre-2026",
+ "title": "Blackboard sigue caído en todo el mundo: la plataforma no volverá en al menos 24 horas más",
+ "category": "Ciberseguridad",
+ "hue": 15,
+ "icon": "shield",
+ "date": "2026-12-26T15:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Blackboard apagó su plataforma de cursos en todo el mundo por un incidente de seguridad y avisó este sábado que seguirá fuera de línea un mínimo de 24 horas más. En México se reportaron caídos los campus de la UVM y la UNITEC; la empresa aún no confirma si se afectaron datos de estudiantes.",
+ "lead": "🎓⚠️ ¡Campus virtual apagado! Blackboard desconectó su plataforma en todo el mundo por un incidente de seguridad y no volverá hoy.",
+ "body": [
+  "Si hoy intentaste entrar a tus cursos y Blackboard no cargó, no es tu internet: la propia empresa apagó la plataforma. Blackboard anunció este sábado 26 de diciembre de 2026, a las 04:47 hora del Este (03:47, hora del centro de México), que investiga un incidente de seguridad que afecta a Blackboard LMS, su sistema de cursos, tareas y calificaciones, y que como precaución lo dejó fuera de línea en su servicio global en la nube mientras trabaja para restablecerlo de forma segura. La empresa reconoció que esto interrumpe la enseñanza y el aprendizaje y dijo que solo traerá los sistemas de vuelta cuando tenga confianza para hacerlo.",
+  "La caída no se resolvió en unas horas. Blackboard publicó actualizaciones a las 11:59 y a las 13:54 hora del Este diciendo que había avanzado en investigar y corregir el problema de seguridad, y en su aviso más reciente, a las 16:24 hora del Este (15:24, hora del centro de México), fue clara: la investigación continúa, están identificando a los clientes impactados —creen que es un subconjunto aislado de sus clientes de LMS— y, por abundancia de precaución, la plataforma seguirá sin estar disponible un mínimo de 24 horas adicionales desde ese aviso. Es decir, no esperes que vuelva antes de la tarde del domingo 27 de diciembre, hora del centro de México, y aun así no hay una hora exacta de regreso.",
+  "El alcance es grande: según la propia compañía, más de 980 instituciones en más de 70 países usan su plataforma. El medio HackerHoy comprobó este sábado que devolvían error de servicio no disponible campus en España, Perú y Chile, y en México los de la Universidad del Valle de México (UVM) y la UNITEC. En Bélgica, universidades como KU Leuven, Amberes y Hasselt perdieron el acceso justo en el periodo de estudio previo a los exámenes de enero. Ojo: que una institución use Blackboard no significa automáticamente que sus datos hayan sido afectados; la empresa dice que el grupo impactado sería un subconjunto aislado y que, si determina que la información de un cliente fue afectada, lo contactará directamente.",
+  "¿Se robaron datos de estudiantes? Hasta ahora no está confirmado. Blackboard habla de un incidente y un problema de seguridad, pero no ha publicado la causa, no ha mencionado un atacante ni un rescate, y tampoco ha confirmado ni descartado que alguien haya accedido a información. Cualquier afirmación de hackeo o filtración de datos, por ahora, es solo una afirmación sin confirmar hasta que la empresa o tu institución lo digan oficialmente.",
+  "¿Qué hacer si estudias o das clase con Blackboard? Revisa los avisos de tu institución en su sitio web y tu correo oficial: solo ella puede mover una entrega o un examen. Si tenías una entrega hoy, guarda una captura del error con la hora y escribe a tu docente por los canales oficiales. Y mucha precaución con mensajes que aprovechen la caída: desconfía de correos o enlaces que te pidan cambiar tu contraseña o confirmar datos por el incidente, y no uses páginas que prometan «entrar a Blackboard» durante el corte; entra siempre escribiendo tú mismo la dirección de tu institución. ¿Tu escuela usa Blackboard y también está caída? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Blackboard apagó Blackboard LMS en todo el mundo el 26 de diciembre de 2026 como precaución por un incidente de seguridad (aviso oficial, 03:47 hora del centro de México)",
+  "Actualización oficial de las 15:24 hora del centro de México: seguirá fuera de línea un mínimo de 24 horas más; no volvería antes de la tarde del domingo 27",
+  "La empresa cree que los clientes impactados son un subconjunto aislado y contactará directamente a quien tenga información afectada",
+  "Según Blackboard, más de 980 instituciones en más de 70 países usan su plataforma",
+  "En México, HackerHoy comprobó caídos los campus de la UVM y la UNITEC este sábado",
+  "No está confirmado que se hayan robado datos: la causa aún no se publica",
+  "Precaución: desconfía de enlaces que pidan cambiar tu contraseña por el incidente; usa solo los canales oficiales de tu institución"
+ ],
+ "image": "assets/noticias/blackboard-caido-mundo-incidente-seguridad-24-horas-26-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+ "sourceName": "Blackboard, página oficial de estado, «Blackboard LMS Service Interruption - Global» (avisos del 26 dic 2026, verificado 26 dic 2026); campus afectados en México según comprobación de HackerHoy"
+},
+{
  "id": "fortnite-ftc-reembolsos-48-millones-669977-tercera-ronda-diciembre-2026",
  "title": "Fortnite: la FTC envía más de 48 millones de dólares en reembolsos a 669,977 jugadores",
  "category": "Videojuegos",
