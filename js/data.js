@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-safari-lector-lista-lectura-consejo-dia-19",
+ "title": "Consejo Apple #19: Safari sin distracciones con Lector y Lista de lectura sin conexión",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-25T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En tu iPhone, Safari puede dejar un artículo limpio, sin menús ni distracciones, con el modo Lector. Y con la Lista de lectura guardas páginas para leerlas después, incluso sin conexión si activas el guardado automático.",
+ "lead": "🍎📖 ¡Lee tranquilo! Safari esconde el ruido de la página y guarda tus artículos para cuando no tengas internet.",
+ "body": [
+  "¿Abres una noticia y te persiguen menús, banners y ventanas por todos lados? Safari en el iPhone tiene una salida elegante: el modo Lector. Según Apple Support, Lector da formato a la página para mostrar solo el texto y las imágenes relevantes, ocultando menús de navegación y otros elementos que distraen. Para activarlo, abre el artículo en Safari, toca el botón de menú de página junto al campo de dirección y elige «Mostrar Lector». Para volver a la página completa, toca el mismo botón y elige «Ocultar Lector». Si la opción aparece atenuada o no se ve, esa página no es compatible con Lector.",
+  "¿Te gusta tanto que lo quieres siempre? Puedes hacer que Safari use Lector automáticamente en un sitio: en una página compatible, toca el menú de página, entra a «Ajustes del sitio web» y activa «Usar Lector automáticamente». En versiones recientes también puedes activarlo para todos los sitios compatibles desde Ajustes, en la sección de Safari y Lector. Es ideal para blogs y medios que lees todos los días: entras y el texto ya viene limpio, sin tocar nada.",
+  "La segunda mitad del consejo es la Lista de lectura, tu cajón de «lo leo al rato». Apple explica que sirve para guardar elementos interesantes y volver a ellos después, incluso sin conexión a internet. Para guardar la página actual, toca el botón Compartir y elige «Añadir a la lista de lectura». ¿Viste un enlace interesante sin abrirlo? Mantén presionado el enlace y toca «Añadir a la lista de lectura». Para ver lo guardado, abre tus marcadores en Safari y entra a la Lista de lectura; para borrar un elemento, deslízalo hacia la izquierda.",
+  "El truco clave para leer sin internet: activa el guardado automático. Ve a Ajustes, entra a Safari (en versiones nuevas, Ajustes > Apps > Safari) y enciende «Guardar automáticamente sin conexión», debajo de Lista de lectura. Así, todo lo que guardes se descarga mientras tienes conexión y queda listo para el avión, el metro, la carretera o ese rincón sin señal. Ojo: la descarga necesita internet en el momento de guardar, así que hazlo antes de salir. ¿Ya usabas Lector y la Lista de lectura, o es tu descubrimiento de Navidad?"
+ ],
+ "facts": [
+  "Lector en Safari muestra solo el texto y las imágenes relevantes, ocultando menús de navegación y distracciones (Apple Support)",
+  "Activar Lector: menú de página junto al campo de dirección > «Mostrar Lector»; para salir, «Ocultar Lector». Si está atenuado, la página no es compatible",
+  "Lector automático por sitio: menú de página > Ajustes del sitio web > «Usar Lector automáticamente»",
+  "Guardar en Lista de lectura: Compartir > «Añadir a la lista de lectura», o mantén presionado un enlace y elige la misma opción",
+  "Sin conexión: Ajustes > Safari (o Ajustes > Apps > Safari) > activa «Guardar automáticamente sin conexión» bajo Lista de lectura",
+  "La descarga para leer sin internet requiere conexión al momento de guardar: hazlo antes de salir"
+ ],
+ "image": "assets/noticias/apple-safari-lector-lista-lectura-consejo-dia-19.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/en-bw/guide/iphone/iph1a4721132/ios",
+ "sourceName": "Apple Support — Lista de lectura y Lector en Safari para iPhone (verificado 25 dic 2026)"
+},
+{
  "id": "motorola-signature-27-india-12000-nits-7000-mah-200-mp",
  "title": "Motorola Signature 27 en India: pantalla de 12,000 nits, batería de 7,000 mAh y telefoto de 200 MP",
  "category": "Celulares",
