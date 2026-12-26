@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "oppo-a7-ultra-bateria-12000-mah-china",
+ "title": "OPPO A7 Ultra: batería de 12,000 mAh y carga de 80 W, ya a la venta en China",
+ "category": "Celulares",
+ "hue": 160,
+ "icon": "bolt",
+ "date": "2026-12-26T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OPPO presentó el A7 Ultra el 24 de diciembre de 2026 y lo puso a la venta en China este 26 de diciembre: batería de silicio-carbono de 12,000 mAh típicos, carga rápida de 80 W, pantalla AMOLED de 6.78 pulgadas a 120 Hz y precio desde 3,099 yuanes. Todavía no hay fecha ni precio confirmados para México.",
+ "lead": "🔋📱 ¿Cargar el celular cada dos días? OPPO quiere que eso sea lo normal con su nuevo A7 Ultra.",
+ "body": [
+  "OPPO presentó en China el A7 Ultra el 24 de diciembre de 2026 y lo puso a la venta este sábado 26 de diciembre. Su carta de presentación es la batería: una celda de silicio-carbono de 12,000 mAh de capacidad típica (44.88 Wh; la capacidad nominal registrada es de 11,640 mAh), la más grande que la marca ha puesto en un teléfono. Aun así, el equipo mide 8.74 mm de grosor y pesa unos 228 gramos, así que no se convirtió en un ladrillo.",
+  "Según OPPO, con una carga completa alcanza para unas 18.1 horas de video corto a todo volumen, 20 horas de videollamadas o 39 horas de lectura, y en su modelo de uso de laboratorio se carga cada dos días. Ojo: son cifras de laboratorio de la propia marca, no una prueba independiente. La carga rápida es de 80 W por cable —llega al 50% en unos 44 minutos con la pantalla apagada— y suma carga inversa de 27 W para alimentar otros dispositivos. OPPO también afirma que la batería conserva al menos el 80% de su capacidad tras 1,500 ciclos completos.",
+  "Fuera de la batería, es un gama media bien equipado: pantalla AMOLED plana de 6.78 pulgadas con resolución 1.5K (2772 × 1272), refresco de 120 Hz y brillo máximo de 1,800 nits; procesador MediaTek Dimensity 7400 Max con 6, 8 o 12 GB de RAM y 256 o 512 GB de almacenamiento; cámara principal de 50 MP con estabilización óptica, sensor de profundidad de 2 MP y frontal de 50 MP; y protección IP66, IP68, IP69 e IP69K contra polvo y agua. Viene con Android 17 y ColorOS 17, en colores blanco, rojo intenso y gris arena.",
+  "En China cuesta desde 3,099 yuanes (unos 462 dólares) en la versión de 6 GB + 256 GB, hasta 3,999 yuanes (unos 596 dólares) en la de 12 GB + 512 GB. Por ahora OPPO no ha anunciado lanzamiento internacional, así que no hay fecha ni precio confirmados para México; si llega, el precio local podría variar por impuestos y distribución. ¿Te convence un celular pensado para cargarse cada dos días, aunque pese 228 gramos, o prefieres uno más ligero?"
+ ],
+ "facts": [
+  "Presentado el 24 de diciembre de 2026 en China; a la venta allí desde el 26 de diciembre de 2026",
+  "Batería de silicio-carbono de 12,000 mAh típicos (44.88 Wh; nominal 11,640 mAh), carga rápida de 80 W y carga inversa de 27 W",
+  "Autonomía según OPPO (laboratorio): 18.1 h de video corto, 20 h de videollamadas, 39 h de lectura; carga cada dos días en su modelo de uso",
+  "Pantalla AMOLED de 6.78 pulgadas, 2772 × 1272, 120 Hz y 1,800 nits; Dimensity 7400 Max, hasta 12 GB de RAM y 512 GB",
+  "Cámara principal de 50 MP con OIS, frontal de 50 MP, IP66/IP68/IP69/IP69K, Android 17 con ColorOS 17; 8.74 mm y 228 g",
+  "Precio en China: desde 3,099 yuanes (≈462 USD) hasta 3,999 yuanes (≈596 USD); sin fecha ni precio confirmados para México"
+ ],
+ "image": "assets/noticias/oppo-a7-ultra-bateria-12000-mah-china.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://www.notebookcheck.org/Oppo-lanza-un-telefono-5G-con-una-enorme-bateria-de-12-000-mAh-dos-camaras-de-50-MP-y-hasta-512-GB-de-almacenamiento.1487945.0.html",
+ "sourceName": "Notebookcheck"
+},
+{
  "id": "css-clamp-letra-adaptable-consejo-programacion-26",
  "title": "💡 Consejo de programación #26: CSS clamp() hace que tu letra se adapte sola, sin media queries",
  "category": "Programación",
