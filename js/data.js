@@ -1031,6 +1031,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "proton-translate-traductor-gratis-privado-75-idiomas",
+ "title": "Proton Translate: traductor gratis y privado para texto, imágenes y documentos en 75 idiomas",
+ "category": "Apps y Herramientas",
+ "hue": 265,
+ "icon": "app",
+ "date": "2026-12-26T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Proton lanzó Translate, un traductor web gratuito impulsado por su IA Lumo: traduce texto, imágenes y documentos entre 75 idiomas, sin cuenta para empezar y, según Proton, sin guardar registros ni usar lo que traduces para entrenar modelos.",
+ "lead": "🌐🔒 ¿Traducir un contrato sin subirlo a cualquier traductor? Proton Translate ya está disponible gratis en la web, en 75 idiomas.",
+ "body": [
+  "Proton, la empresa suiza conocida por sus servicios centrados en la privacidad, puso a disposición de todo el mundo Proton Translate, su nuevo traductor impulsado por Lumo, su inteligencia artificial. La idea es sencilla: hay cosas que necesitas traducir y que son justo las que menos quieres compartir, como un contrato de alquiler, una carta del banco, resultados médicos o una propuesta comercial confidencial. Para esos casos, Proton propone una alternativa a los traductores convencionales.",
+  "¿Qué puede traducir? Texto escrito o pegado, con detección automática del idioma original, además de fotos y documentos: puedes subir un PDF, un documento de Word o una presentación de PowerPoint y ver el original y la traducción lado a lado, conservando el diseño original para comparar la redacción. En documentos largos identifica los términos que se repiten y los traduce de forma coherente en todo el texto. Todo esto entre 75 idiomas, y también puedes dictar por voz para que transcriba y traduzca lo que dices.",
+  "Además puedes ajustar cómo suena la traducción: en la opción Estilo eliges entre un tono natural o literal, el nivel de formalidad y preferencias de género en los idiomas donde eso influye, e incluso darle contexto de a quién le escribes. Y si la precisión importa más que la velocidad, el Modo cuidadoso le da a Lumo más tiempo para analizar el texto antes de traducir; tarda un poco más, pero puede mejorar el resultado en pasajes complejos.",
+  "¿Qué significa que sea privado? Según Proton, el navegador cifra lo que envías antes de que salga de tu dispositivo, Lumo lo traduce y devuelve la traducción cifrada para que el navegador la descifre en tu equipo. El contenido se mantiene en memoria, sin escribirse en disco; Proton afirma que no guarda registros de tus solicitudes en sus servidores, que todo funciona en la infraestructura de Lumo en Suiza y Europa bajo las leyes suizas de privacidad, y que no recopila ni almacena tus datos para entrenar modelos de IA. Ojo: son las garantías que declara la propia empresa, así que como siempre, para documentos muy sensibles conviene leer sus condiciones.",
+  "Es gratis y ni siquiera necesitas una cuenta de Proton para empezar: sin registrarte puedes traducir hasta 2,000 caracteres a la vez; con una cuenta registrada, hasta 5,000; y con cualquier plan de pago de Proton, hasta 10,000 caracteres a la vez. Por ahora solo está disponible en la web, en translate.proton.me; Proton dice que podría crear aplicaciones móviles si hay suficiente interés. También lanzó una API para que los desarrolladores integren la traducción privada en sus propias aplicaciones. ¿Lo usarías para documentos delicados o sigues con tu traductor de siempre? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Proton Translate ya está disponible para todo el mundo en la web (translate.proton.me), impulsado por la IA Lumo de Proton",
+  "Traduce texto, imágenes y documentos (PDF, Word y PowerPoint) entre 75 idiomas, con el diseño original lado a lado",
+  "Gratis sin cuenta: hasta 2,000 caracteres a la vez; cuenta registrada: 5,000; plan de pago de Proton: 10,000",
+  "Según Proton: el navegador cifra antes de enviar, no guarda registros en servidores y no usa tus datos para entrenar IA",
+  "Funciona en la infraestructura de Lumo en Suiza y Europa, bajo leyes suizas de privacidad",
+  "Extras: dictado por voz, ajuste de estilo y formalidad, y Modo cuidadoso para mayor precisión",
+  "Por ahora solo en la web; las apps móviles llegarían solo si hay suficiente interés",
+  "Imagen: material oficial de Proton"
+ ],
+ "image": "assets/noticias/proton-translate-traductor-gratis-privado-75-idiomas.jpg",
+ "imageCredit": "Proton (material oficial)",
+ "sourceUrl": "https://proton.me/es-419/blog/proton-translate",
+ "sourceName": "Proton, blog oficial, «Proton Translate: traductor con IA gratuito y privado» (verificado 26 dic 2026)"
+},
+{
  "id": "blackboard-caido-mundo-incidente-seguridad-24-horas-26-diciembre-2026",
  "title": "Blackboard sigue caído en todo el mundo: la plataforma no volverá en al menos 24 horas más",
  "category": "Ciberseguridad",
