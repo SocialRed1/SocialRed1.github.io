@@ -1031,6 +1031,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-26-diciembre",
+ "title": "Ofertas tech del 26 de diciembre: mouse Logitech G305 X Superlight a $59.99 y audífonos Sony WH-CH730N a $98.00",
+ "category": "Compras",
+ "hue": 210,
+ "icon": "cart",
+ "date": "2026-12-26T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos productos verificados hoy 26 de diciembre: el mouse gamer Logitech G305 X Superlight (negro) a $59.99 USD y los audífonos Sony WH-CH730N (avena) con cancelación de ruido a $98.00 USD, ambos en Amazon.",
+ "lead": "🛒🎮 ¡Ofertas del sábado! Un mouse gamer de solo 59 gramos y unos Sony con cancelación de ruido y 50 horas de batería.",
+ "body": [
+  "Hoy, 26 de diciembre, verificamos dos productos en Amazon para tu setup. El primero es el Mouse Logitech G305 X Superlight en negro: mouse gamer inalámbrico de solo 59 gramos con sensor HERO 44K, conexión LIGHTSPEED y Bluetooth, iluminación RGB y más de 130 horas de batería recargable por USB-C. Es ideal si buscas precisión y ligereza para jugar o trabajar sin cables. Su precio verificado hoy es de $59.99 USD, por debajo de su precio de lista de $79.99, según la lectura de BasketPrice del 26 de diciembre a las 3:54 AM ET. Puedes verlo aquí: https://www.amazon.com/dp/B0GVSDM5CL?tag=socialred01-20",
+  "El segundo producto son los Audífonos Sony WH-CH730N en color avena: audífonos inalámbricos con cancelación activa de ruido, solo 207 gramos de peso, hasta 50 horas de batería con la cancelación activada y carga rápida de 3 minutos para salir del apuro. Perfectos para concentrarte, viajar o escuchar música sin distracciones. Su precio verificado hoy es de $98.00 USD, según la lectura de PicksHive del 26 de diciembre a las 8:53 AM EST, donde aparecen en stock (InStock), corroborada por RestockR el 26 de diciembre a las 7:08 AM ET al mismo precio. Puedes verlos aquí: https://www.amazon.com/dp/B0HFBMXJQ9?tag=socialred01-20",
+  "¿Cuál te conviene? Si tu mouse ya pesa o el cable te estorba, el G305 X Superlight de 59 gramos con sensor HERO 44K es un salto enorme por $59.99. Si lo tuyo es el silencio y la batería que dura días, los Sony WH-CH730N con cancelación de ruido y 50 horas por $98.00 son difíciles de superar. Ambos productos también están en nuestra sección Compras: https://socialred1.github.io/#/compras — Aviso de afiliado: los enlaces de Amazon de este artículo son enlaces de afiliado (tag socialred01-20) y Social Red puede recibir una comisión si compras desde ellos, sin costo extra para ti. Los precios fueron verificados hoy 26 de diciembre y pueden cambiar en Amazon en cualquier momento, igual que la disponibilidad, así que confirma el precio final antes de pagar. ¿Mouse ultraligero o audífonos con cancelación de ruido: con cuál te quedas?"
+ ],
+ "facts": [
+  "Mouse Logitech G305 X Superlight (negro), 59 g, sensor HERO 44K, LIGHTSPEED y Bluetooth, RGB y más de 130 horas por USB-C: $59.99 USD (lista $79.99), verificado el 26 de diciembre con BasketPrice (3:54 AM ET)",
+  "Audífonos Sony WH-CH730N (avena), cancelación activa de ruido, 207 g, hasta 50 horas con ANC y carga rápida de 3 minutos: $98.00 USD, verificados el 26 de diciembre con PicksHive (8:53 AM EST, InStock) y RestockR (7:08 AM ET)",
+  "Ambos productos están también en la sección Compras de Social Red: https://socialred1.github.io/#/compras",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede recibir una comisión sin costo extra para ti; precios verificados hoy y pueden cambiar en Amazon"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-26-diciembre.jpg",
+ "imageCredit": "Imágenes de producto: Logitech y Sony vía Amazon, compuestas por Social Red",
+ "sourceUrl": "https://socialred1.github.io/#/compras",
+ "sourceName": "BasketPrice, PicksHive y RestockR, lecturas del 26 de diciembre de 2026 (precios verificados hoy); sección Compras de Social Red"
+},
+{
  "id": "proton-translate-traductor-gratis-privado-75-idiomas",
  "title": "Proton Translate: traductor gratis y privado para texto, imágenes y documentos en 75 idiomas",
  "category": "Apps y Herramientas",
