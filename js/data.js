@@ -1031,6 +1031,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-ftc-reembolsos-48-millones-669977-tercera-ronda-diciembre-2026",
+ "title": "Fortnite: la FTC envía más de 48 millones de dólares en reembolsos a 669,977 jugadores",
+ "category": "Videojuegos",
+ "hue": 260,
+ "icon": "game",
+ "date": "2026-12-26T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Tercera ronda de reembolsos de Fortnite: la FTC de EE. UU. está enviando 669,977 pagos por más de 48 millones de dólares a jugadores en Estados Unidos que reclamaron antes del 9 de julio de 2025. No hay reclamos nuevos y el proceso fue solo para EE. UU.",
+ "lead": "💸🎮 ¡Más reembolsos de Fortnite en camino! La FTC confirmó una tercera ronda: más de 48 millones de dólares para 669,977 jugadores.",
+ "body": [
+  "La Comisión Federal de Comercio de Estados Unidos (FTC) actualizó su página oficial de reembolsos de Fortnite en diciembre de 2026 con una nueva ronda de pagos: está enviando 669,977 pagos que suman más de 48 millones de dólares a jugadores de Fortnite en Estados Unidos que fueron cobrados por compras no deseadas y que presentaron un reclamo válido antes del 9 de julio de 2025. Es la tercera ronda: las anteriores, en diciembre de 2024 y junio de 2025, ya habían devuelto más de 183 millones de dólares, así que con esta el total supera los 231 millones.",
+  "El dinero viene del acuerdo de Epic Games con la FTC. Según la agencia, Epic cobró a jugadores por compras que no querían, permitió que menores hicieran cargos sin permiso de sus padres y bloqueó a algunos usuarios que disputaron cargos indebidos con su banco, impidiéndoles acceder a contenido que ya habían comprado. El acuerdo también obliga a Epic a pedir consentimiento claro antes de cobrar y le prohíbe bloquear cuentas por disputar cargos no autorizados. Epic aceptó pagar 245 millones de dólares para estos reembolsos.",
+  "¿Quiénes podían reclamar? Jugadores en Estados Unidos en tres casos: cobros en moneda del juego por objetos no deseados entre enero de 2017 y septiembre de 2022; cargos de un menor a la tarjeta de sus padres sin su conocimiento entre enero de 2017 y noviembre de 2018; o cuentas bloqueadas entre enero de 2017 y septiembre de 2022 después de reclamar un cargo indebido al banco. Ojo con lo más importante para nuestra audiencia: el proceso fue solo para jugadores en Estados Unidos y la FTC ya no acepta reclamos nuevos; la fecha límite fue el 9 de julio de 2025. Si vives en México u otro país, esta ronda no aplica y nadie puede meterte a la lista ahora.",
+  "Para quienes sí reclamaron a tiempo, el pago llega por el método elegido en el reclamo: cheque o PayPal. La FTC pide cobrar el cheque dentro de 90 días y aceptar el pago de PayPal dentro de 30 días. Reclamar no afecta la cuenta de Fortnite ni hace perder objetos comprados. Y cuidado con estafas: la FTC recuerda que nunca cobra por presentar un reclamo ni por entregar un reembolso, así que desconfía de quien te pida dinero prometiendo meterte a esta ronda. ¿Crees que otras tiendas de juegos deberían devolver el dinero igual cuando un cobro fue engañoso? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Tercera ronda: 669,977 pagos por más de 48 millones de dólares (FTC, diciembre de 2026)",
+  "Rondas anteriores (dic 2024 y jun 2025): más de 183 millones de dólares; total acumulado: más de 231 millones",
+  "Solo jugadores en Estados Unidos que presentaron un reclamo válido antes del 9 de julio de 2025",
+  "La FTC ya no acepta reclamos nuevos; no aplica para México ni otros países",
+  "Pago por cheque (cobrar en 90 días) o PayPal (aceptar en 30 días), según lo elegido al reclamar",
+  "La cuenta de Fortnite no se afecta y no se pierden objetos comprados",
+  "La FTC nunca cobra por reclamar ni por entregar un reembolso: cuidado con estafas",
+  "Imagen: arte oficial de Epic Games"
+ ],
+ "image": "assets/noticias/fortnite-ftc-reembolsos-48-millones-669977-tercera-ronda-diciembre-2026.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.ftc.gov/enforcement/refunds/fortnite-refunds",
+ "sourceName": "FTC, «Fortnite Refunds» (actualizado diciembre de 2026, verificado 26 dic 2026)"
+},
+{
  "id": "windows-win-home-minimiza-todo-menos-activa-consejo-dia-20",
  "title": "Consejo de Windows #20: Win+Home minimiza todo menos la ventana que estás usando",
  "category": "Windows",
