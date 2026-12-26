@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-winterfest-2026-14-regalos-cabana-crackshot-8-enero",
+ "title": "Fortnite Winterfest 2026: 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "gamepad",
+ "date": "2026-12-25T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El Winterfest 2026 de Fortnite sigue activo hasta el 8 de enero de 2027 con 14 regalos gratis en la cabaña de Crackshot. Epic confirmó que al abrir 4 regalos desbloqueas el atuendo Snaffle y al abrir 8, el atuendo Tanker, ambos diseñados junto a Sony Pictures Animation.",
+ "lead": "🎁❄️ ¡Navidad en Fortnite! La cabaña de Crackshot tiene 14 regalos gratis esperándote bajo el árbol.",
+ "body": [
+  "Si todavía no entras por tus regalos de Navidad en Fortnite, aún estás a tiempo. Epic Games confirmó en su artículo oficial del Winterfest 2026 que del 17 de diciembre al 8 de enero puedes abrir regalos en la cabaña de Crackshot, que volvió con una remodelación acogedora para esta edición. En total hay 14 regalos únicos durante todo el evento, y la idea es entrar cada día a ver qué sorpresa te espera bajo el árbol.",
+  "Los premios estrella son dos atuendos gratuitos: Snaffle y Tanker, diseñados en colaboración con Sony Pictures Animation. Ojo con la condición, porque no se abren de inmediato: Epic explica que al abrir 4 regalos desbloqueas a Snaffle y al abrir 8 regalos desbloqueas a Tanker. Es decir, primero hay que ir abriendo los demás paquetes de la cabaña y los atuendos se van liberando en el camino, sin gastar paVos.",
+  "¿Y qué más traen los regalos? La lista oficial de Epic incluye a Snowbud, un espíritu muñeco de nieve; las mochilas Winter Kit Bag y Snow Scanner; los picos Snowy Ravers y Peppermint Thumper; el ala delta Holiday Herald; la estela Wintry Roadfaller; la pista de improvisación Deck The Wall; los grafitis Snaffle's Walkabout y Winter Flex; y el emoticono Deerest Holidays. Además, algunos regalos traen Gizmos extra de regalo, como el Ancla infinita (Infinite Anchor).",
+  "El consejo práctico: como es un regalo por día y el evento termina el 8 de enero de 2027, conviene entrar a diario a la cabaña para no quedarte sin completar los 14 ni sin los dos atuendos. Epic también añadió desde el 17 de diciembre un filtro Winterfest en la taquilla para ver juntos todos tus cosméticos festivos de ediciones anteriores. ¿Ya abriste tus regalos o vas a empezar hoy: te quedas con Snaffle, con Tanker o vas por los dos?"
+ ],
+ "facts": [
+  "Winterfest 2026: del 17 de diciembre de 2026 al 8 de enero de 2027, con 14 regalos únicos en la cabaña de Crackshot (Epic Games)",
+  "Al abrir 4 regalos desbloqueas el atuendo Snaffle; al abrir 8, el atuendo Tanker",
+  "Snaffle y Tanker fueron diseñados en colaboración con Sony Pictures Animation",
+  "Otros regalos: espíritu Snowbud, mochilas Winter Kit Bag y Snow Scanner, picos Snowy Ravers y Peppermint Thumper, ala delta Holiday Herald",
+  "También: estela Wintry Roadfaller, pista Deck The Wall, grafitis Snaffle's Walkabout y Winter Flex y emoticono Deerest Holidays",
+  "Algunos regalos incluyen Gizmos extra como el Ancla infinita; entra cada día para completar los 14 antes del 8 de enero"
+ ],
+ "image": "assets/noticias/fortnite-winterfest-2026-14-regalos-cabana-crackshot-8-enero.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+ "sourceName": "Epic Games — Fortnite Winterfest 2026: There's Snow Place Like Home, 17 dic 2026 (verificado 25 dic 2026)"
+},
+{
  "id": "apple-safari-lector-lista-lectura-consejo-dia-19",
  "title": "Consejo Apple #19: Safari sin distracciones con Lector y Lista de lectura sin conexión",
  "category": "Apple",
