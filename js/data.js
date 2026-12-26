@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-home-minimiza-todo-menos-activa-consejo-dia-20",
+ "title": "Consejo de Windows #20: Win+Home minimiza todo menos la ventana que estás usando",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "bolt",
+ "date": "2026-12-26T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Vigésimo consejo diario de Windows: pulsa Win+Home (Win+Inicio) y Windows minimiza todas las ventanas excepto la activa. Púlsalo otra vez y las demás regresan, sin cerrar nada.",
+ "lead": "💡 ¡Consejo de Windows #20! ¿Pantalla llena de ventanas y solo necesitas una? Win+Home despeja todo lo demás en un segundo.",
+ "body": [
+  "Seguro te ha pasado: tienes abiertas el navegador, el correo, un documento y varias carpetas, y la ventana que necesitas queda enterrada entre todas. Minimizar las demás una por una es lento, pero Windows trae un atajo pensado justo para eso: Win+Home, es decir, la tecla con el logotipo de Windows más la tecla Home (en muchos teclados en español esa tecla se llama Inicio).",
+  "Al pulsarlo, Windows minimiza todas las ventanas excepto la que está activa, la que estás usando en ese momento. Esa se queda en pantalla y todo lo demás se guarda en la barra de tareas, sin cerrarse: tus programas siguen abiertos y tu trabajo intacto. Microsoft lo describe así en su lista oficial de métodos abreviados de teclado: la tecla Windows + Home minimiza o restaura todas las ventanas excepto la ventana activa.",
+  "¿Y para deshacerlo? El mismo atajo funciona como interruptor: pulsa Win+Home otra vez y las ventanas que se minimizaron regresan a su lugar. Es ideal cuando quieres concentrarte en una sola tarea, compartir pantalla sin mostrar todo lo demás o simplemente ver tu ventana con calma, y después volver a tu escritorio tal como estaba.",
+  "No lo confundas con sus primos: Win+M minimiza absolutamente todas las ventanas, incluida la activa, y Win+D muestra u oculta el escritorio completo. Win+Home es el único de los tres que respeta la ventana en la que estás trabajando. Un detalle práctico: en algunas laptops la tecla Home (Inicio) comparte espacio con otra función y puede requerir también la tecla Fn; si no te funciona a la primera, prueba Win+Fn+Home. ¿Ya conocías este atajo o minimizabas ventana por ventana? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Win+Home (Win+Inicio en teclados en español) minimiza todas las ventanas excepto la activa",
+  "Pulsarlo otra vez restaura las ventanas minimizadas: funciona como interruptor",
+  "Nada se cierra: los programas siguen abiertos en la barra de tareas",
+  "Distinto a Win+M (minimiza todas, incluida la activa) y a Win+D (muestra u oculta el escritorio)",
+  "En algunas laptops puede requerir Win+Fn+Home si la tecla Home comparte función",
+  "Verificado en la lista oficial de métodos abreviados de teclado de Microsoft Support"
+ ],
+ "image": "assets/noticias/windows-win-home-minimiza-todo-menos-activa-consejo-dia-20.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+ "sourceName": "Microsoft Support, «Keyboard shortcuts in Windows»"
+},
+{
  "id": "charles-babbage-26-diciembre-1791-maquina-analitica",
  "title": "Un 26 de diciembre de 1791 nació Charles Babbage, el hombre que diseñó la primera computadora programable",
  "category": "Cultura Digital e Historia Tech",
