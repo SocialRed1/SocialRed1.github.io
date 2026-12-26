@@ -1031,6 +1031,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "charles-babbage-26-diciembre-1791-maquina-analitica",
+ "title": "Un 26 de diciembre de 1791 nació Charles Babbage, el hombre que diseñó la primera computadora programable",
+ "category": "Cultura Digital e Historia Tech",
+ "hue": 35,
+ "icon": "news",
+ "date": "2026-12-26T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Charles Babbage nació el 26 de diciembre de 1791 en Londres. Diseñó la Máquina Diferencial para calcular tablas sin errores humanos y, en la década de 1830, la Máquina Analítica: programable con tarjetas perforadas, con memoria y control secuencial, un siglo antes de la electrónica.",
+ "lead": "⚙️🎂 Hoy cumple años el padre de la computadora… y nació en 1791, cuando no existía ni la luz eléctrica en casa.",
+ "body": [
+  "Un 26 de diciembre de 1791 nació en Londres Charles Babbage, matemático e inventor británico al que hoy se le reconoce haber concebido la primera computadora digital automática. Su obsesión nació de algo muy práctico: las tablas matemáticas de la época, usadas en navegación y astronomía, estaban llenas de errores humanos. Su idea fue que una máquina hiciera los cálculos y hasta imprimiera los resultados, sin equivocarse por cansancio.",
+  "Su primer gran proyecto fue la Máquina Diferencial. Hacia 1819 empezó a diseñar una calculadora mecánica capaz de producir e imprimir tablas precisas, y en 1822 ya había construido una versión pequeña capaz de resolver ecuaciones. El gobierno británico apoyó la versión completa a partir de 1823, pero el proyecto se volvió más lento y caro de lo previsto: el trabajo se detuvo en 1834 y en 1842 el gobierno decidió abandonarlo. La máquina completa, del tamaño de una habitación, nunca se construyó en vida de Babbage.",
+  "Lejos de rendirse, a mediados de la década de 1830 Babbage dio el salto gigante: la Máquina Analítica. Ya no era una calculadora para una sola tarea, sino una computadora de propósito general. Se programaba con tarjetas perforadas —una idea tomada del telar de Jacquard—, tenía una memoria capaz de guardar 1,000 números de 50 dígitos, una unidad para hacer las operaciones aritméticas y control secuencial, es decir, la capacidad de seguir instrucciones paso a paso. En esencia, casi todos los elementos básicos de una computadora moderna, pero hechos con engranajes de bronce.",
+  "En 1843, Ada Lovelace tradujo un artículo sobre la Máquina Analítica y añadió sus propias notas, donde describió cómo la máquina podía ejecutar una secuencia de cálculos: lo que hoy se considera el primer programa de computadora. Aun así, la Máquina Analítica nunca se completó, por falta de fondos y por los límites de la ingeniería de su época. Babbage siguió trabajando en su diseño hasta su muerte, el 18 de octubre de 1871, y sus cuadernos quedaron olvidados hasta 1937.",
+  "La historia tuvo un final feliz tardío: en 1991, para el bicentenario de su nacimiento, el Science Museum de Londres construyó la Máquina Diferencial N.º 2 siguiendo los planos originales de Babbage, y funcionó, con precisión de 31 dígitos. La prueba de que su diseño era correcto llegó 120 años después de su muerte. ¿Te imaginas programar con tarjetas perforadas y engranajes, sin pantalla ni electricidad?"
+ ],
+ "facts": [
+  "Charles Babbage nació el 26 de diciembre de 1791 en Londres y murió el 18 de octubre de 1871",
+  "Máquina Diferencial: diseñada desde 1819 para calcular e imprimir tablas sin errores; versión pequeña funcionando en 1822",
+  "El gobierno británico la apoyó desde 1823, pero abandonó el proyecto en 1842; la máquina completa nunca se construyó en su época",
+  "Máquina Analítica (década de 1830): programable con tarjetas perforadas, memoria para 1,000 números de 50 dígitos y control secuencial",
+  "Ada Lovelace describió en 1843 una secuencia de cálculos para ella: el primer programa de computadora",
+  "En 1991 el Science Museum de Londres construyó la Máquina Diferencial N.º 2 con sus planos y funcionó (31 dígitos)"
+ ],
+ "image": "assets/noticias/charles-babbage-26-diciembre-1791-maquina-analitica.jpg",
+ "imageCredit": "Imagen generada con fines ilustrativos: Social Red",
+ "sourceUrl": "https://collection.sciencemuseumgroup.org.uk/people/cp36993/charles-babbage",
+ "sourceName": "Science Museum Group"
+},
+{
  "id": "fortnite-senor-anillos-set-descifrado-gollum-sidekick-26-diciembre-2026",
  "title": "Fortnite: se descifra el set de El Señor de los Anillos, Gollum será compañero y Gandalf tendrá estilo blanco",
  "category": "Videojuegos",
