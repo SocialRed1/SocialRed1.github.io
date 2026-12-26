@@ -636,7 +636,7 @@ SR.ITEMS = {
   // mañana. Nota: la página de SpecPicks del JBL Flip 6 (B09GJVTRNZ)
   // devolvió 404 y la del Switch 2 no renderizó precio; la
   // verificación de ambos se hizo con otros rastreadores.
-    { id: 'razer-blackshark-v2-x-negro', name: 'Audífonos Razer BlackShark V2 X (negro)', tagline: 'Sonido esports por menos de $40', desc: 'Audífonos gamer con cable con drivers TriForce de 50 mm, sonido 7.1 en PC y micrófono cardioide HyperClear, para PC, PS5, Switch y Xbox.', price: 39.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B086PKMZ21?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-x-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
+    { id: 'razer-blackshark-v2-x-negro', name: 'Audífonos Razer BlackShark V2 X (negro)', tagline: 'Sonido esports por menos de $35', desc: 'Audífonos gamer con cable con drivers TriForce de 50 mm, sonido 7.1 en PC y micrófono cardioide HyperClear, para PC, PS5, Switch y Xbox.', price: 34.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B086PKMZ21?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v2-x-negro.jpg', hue: 120, icon: 'game', tags: ['razer', 'audifonos', 'gaming'] },
     { id: 'logitech-g-pro-x-negro', name: 'Audífonos Logitech G PRO X (negro)', tagline: 'El headset pro con Blue VO!CE', desc: 'Audífonos gamer con cable para esports, micrófono desmontable con Blue VO!CE, sonido DTS 7.1, drivers PRO-G de 50 mm y tarjeta de sonido USB incluida.', price: 114.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B07PDFBJZD?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-negro.jpg', hue: 210, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'esports'], rating: 4.3 },
   // 10 dic 2026: +2 productos (Mouse Razer DeathAdder V3 Pro negro
   // $99.99, ASIN B0B6XZLNHQ, verificado HOY con neighborhaus:
@@ -944,7 +944,26 @@ SR.ITEMS = {
   // blanco y AirPods 4 sin lectura única de HOY para su ASIN
   // (fuentes en conflicto), así que no se tocan.
     { id: 'samsung-galaxy-tab-s10-fe-128gb-plata', name: 'Tablet Samsung Galaxy Tab S10 FE 128 GB (plata)', tagline: 'S Pen incluido y pantalla de 90 Hz', desc: 'Tablet Android de 10.9 pulgadas a 90 Hz con S Pen en la caja, 128 GB, resistencia al agua IP68 y ranura microSD.', price: 349.99, currency: 'USD', category: 'Tecnología', store: 'amazon', url: 'https://www.amazon.com/dp/B0DVZSRJ8Q?tag=socialred01-20', image: 'assets/compras/samsung-galaxy-tab-s10-fe-128gb-plata.jpg', hue: 210, icon: 'tv', tags: ['samsung', 'tablet', 'android', 's-pen'], rating: 4.7 },
-    { id: 'logitech-astro-a10-gen2-negro-xbox', name: 'Audífonos Logitech G Astro A10 Gen 2 (negro, Xbox)', tagline: 'Astro con cable por menos de $40', desc: 'Audífonos gamer con cable de 3.5 mm para Xbox, PC y más, con micrófono abatible y almohadillas de tela cómodas para sesiones largas.', price: 39.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B098J6JQKY?tag=socialred01-20', image: 'assets/compras/logitech-astro-a10-gen2-negro-xbox.jpg', hue: 90, icon: 'game', tags: ['logitech', 'astro', 'audifonos', 'gaming', 'xbox'] }
+    { id: 'logitech-astro-a10-gen2-negro-xbox', name: 'Audífonos Logitech G Astro A10 Gen 2 (negro, Xbox)', tagline: 'Astro con cable por menos de $40', desc: 'Audífonos gamer con cable de 3.5 mm para Xbox, PC y más, con micrófono abatible y almohadillas de tela cómodas para sesiones largas.', price: 39.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B098J6JQKY?tag=socialred01-20', image: 'assets/compras/logitech-astro-a10-gen2-negro-xbox.jpg', hue: 90, icon: 'game', tags: ['logitech', 'astro', 'audifonos', 'gaming', 'xbox'] },
+  // 26 dic 2026: +2 productos. Mouse Logitech G305 X Superlight
+  // negro $59.99, ASIN B0GVSDM5CL, verificado HOY con BasketPrice
+  // (lectura 26 dic 3:54 AM ET, lista $79.99); ASIN confirmado en
+  // SpecPicks y en el enlace de Amazon de Byte Sized Deals.
+  // Audífonos Sony WH-CH730N avena $98.00, ASIN B0HFBMXJQ9,
+  // verificados HOY con PicksHive (lectura 26 dic 8:53 AM EST,
+  // InStock) y RestockR (26 dic 7:08 AM ET, $98.00); CheckedDeals
+  // USA los midió a $98.00 el 25 dic 8:56 PM EST. Sin rating: los
+  // rastreadores no publican estrellas de Amazon para estos
+  // listados. Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com). MANTENIMIENTO: Razer BlackShark V2 X
+  // negro (publicado hace más de 7 días a $39.99) baja a $34.99
+  // hoy según BasketPrice (lectura 26 dic 12:41 AM ET; SpecPicks
+  // ya lo marcaba a $34.99 el 24 dic para su ASIN B086PKMZ21).
+  // Sin cambio: Logitech G305 LIGHTSPEED sigue a $26.99 hoy
+  // (BasketPrice 26 dic 6:44 AM ET) e HyperX Cloud Alpha Wireless
+  // sigue a $108.99 (CheckedDeals USA, datos 26 dic).
+    { id: 'logitech-g305-x-superlight-negro', name: 'Mouse Logitech G305 X Superlight (negro)', tagline: '59 gramos con sensor HERO 44K', desc: 'Mouse gamer inalámbrico de solo 59 g con sensor HERO 44K, LIGHTSPEED y Bluetooth, RGB y más de 130 horas de batería recargable por USB-C.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0GVSDM5CL?tag=socialred01-20', image: 'assets/compras/logitech-g305-x-superlight-negro.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'inalambrico'] },
+    { id: 'sony-wh-ch730n-avena', name: 'Audífonos Sony WH-CH730N (avena)', tagline: 'Cancelación de ruido y 50 horas', desc: 'Audífonos inalámbricos de Sony con cancelación activa de ruido, solo 207 g, hasta 50 horas de batería con ANC y carga rápida de 3 minutos.', price: 98.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0HFBMXJQ9?tag=socialred01-20', image: 'assets/compras/sony-wh-ch730n-avena.jpg', hue: 35, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido', 'bluetooth'] }
   ]
 };
 
