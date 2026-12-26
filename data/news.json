@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:13:45.146327Z",
+  "generated_at": "2026-12-26T22:54:54.573766Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-13ef41",
+      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-26T20:00:28Z",
+      "author": "Javier Jiménez",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas contenía 175 gramos de una bacteria llamada Bacillus subtilis; es decir, 87 billones de microorganismos por bombilla. Su misión era sencilla: destrozar los contenedores de vidrio en lugares que facilitaran la expansión de la bacteria. Más tarde, otro grupo de investigadores equipado con maquinaria para analizar el aire se encargaría de ver cómo, cuándo y cuánto era capaz de extenderse el microorganismo por las entrañas de la Ciudad de Nueva York. No era la primera vez que el Ejército norteamericano hacía algo así y no sería la última . El programa duró dos décadas, de 1949 a 1969, y durante cinco días la red de metro más grande del país se convirtió en uno de los laboratorios de guerra bacteriológ",
+      "lead": "El 6 de junio de 1966, un grupo de investigadores del Ejército de Estados Unidos rompieron discretamente decenas de bombillas de cristal en las líneas del metro de Nueva York. Cada una de ellas contenía 175 gramos de una bacteria llamada Bacillus subtilis; es decir, 87 billones de microorganismos por bombilla. Su misión era sencilla: destrozar los contenedores de vidrio en lugares que facilitaran la expansión de la bacteria. Más tarde, otro grupo de investigadores equipado con maquinaria para analizar el aire se encargaría de ver cómo, cuándo y cuánto era capaz de extenderse el microorganismo por las entrañas de la Ciudad de Nueva York. No era la primera vez que el Ejército norteamericano hacía algo así y no sería la última . El programa duró dos décadas, de 1949 a 1969, y durante cinco días la red de metro más grande del país se convirtió en uno de los laboratorios de guerra bacteriológ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/400038/photo-1749250731745-c66b6ca117e9/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1y0fzwy",
       "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/518a21/photo-1755857390534-51328c2ff92f/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1653em",
-      "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-25T15:00:31Z",
-      "author": "José A. Lizana",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o la sed. Sin embargo, hay un síndrome realmente interesante que aparece en estas fechas tan señaladas y que se llama 'síndrome del corazón festivo'. Y no es que el corazón comience a bailar al ritmo de la canción, sino que comienza a latir más rápido cuando comenzamos con los brindis. Un término curioso. Fue acuñado a partir de un estudio publicado en 1978 tras detectar un patrón llamativo en las urgencias hospitalarias que detectó un grupo de médicos. En concreto, vieron que los ingresos por alteraciones en el ritmo cardiaco se disparaban justo después de los fines de semana y los días festivos, normalmente cuando se consume alcohol. Y aunque a día de hoy se asocia este cuadro a personas sana",
-      "lead": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o la sed. Sin embargo, hay un síndrome realmente interesante que aparece en estas fechas tan señaladas y que se llama 'síndrome del corazón festivo'. Y no es que el corazón comience a bailar al ritmo de la canción, sino que comienza a latir más rápido cuando comenzamos con los brindis. Un término curioso. Fue acuñado a partir de un estudio publicado en 1978 tras detectar un patrón llamativo en las urgencias hospitalarias que detectó un grupo de médicos. En concreto, vieron que los ingresos por alteraciones en el ritmo cardiaco se disparaban justo después de los fines de semana y los días festivos, normalmente cuando se consume alcohol. Y aunque a día de hoy se asocia este cuadro a personas sana",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/06b156/corazonn/1024_2000.jpeg",
       "video": "",
       "external": true
     },
