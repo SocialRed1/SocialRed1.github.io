@@ -1012,6 +1012,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-audi-r8-estreno-tienda-26-diciembre-2026",
+ "title": "Fortnite estrena el Audi R8 en la tienda: 2,400 paVos y también se desbloquea en Rocket League",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "gamepad",
+ "date": "2026-12-26T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El Audi R8 se estrenó en la tienda de Fortnite con la rotación del 26 de diciembre: cuesta 2,400 paVos, incluye tres calcomanías y sus ruedas, estará hasta el 4 de enero de 2027 y al comprarlo en Fortnite también queda disponible en Rocket League, según la ficha oficial de Epic Games.",
+ "lead": "🏎️❄️ ¡Motor nuevo en la isla! El Audi R8 acaba de llegar a la tienda de Fortnite y no viene solo.",
+ "body": [
+  "La tienda de Fortnite amaneció con coche nuevo. Con la rotación del sábado 26 de diciembre de 2026 (que entró el 25 de diciembre a las 18:00, hora del centro de México) se estrenó el Audi R8, y Epic Games ya lo lista en su tienda oficial de objetos marcado como nuevo, con un precio de 2,400 paVos.",
+  "¿Qué incluye el lote? La ficha oficial de Epic enumera cinco cosméticos: la carrocería Audi R8, tres calcomanías (Runway, Formula R8 y Streetstyle) y las ruedas Audi R8. Las ruedas también se venden por separado por 400 paVos, según los datos de la tienda, pero si quieres el coche completo el lote es la opción directa. Como todo cosmético de vehículo, cambia la apariencia de tu coche en los modos que usan vehículos; no da ninguna ventaja en partida.",
+  "El dato que más vale: Epic confirma en la misma ficha que al comprar el Audi R8 en Fortnite también queda disponible en Rocket League, con la misma cuenta de Epic Games. Es decir, un solo gasto y el coche aparece en los dos juegos. Si ya lo tenías en Rocket League, revisa tu taquilla antes de comprarlo otra vez. Según los datos de la tienda, el Audi R8 estará disponible hasta el 4 de enero de 2027 (18:00, hora del centro de México), aunque Epic puede ajustar fechas en cada rotación diaria, así que confirma el temporizador en tu tienda antes de decidir.",
+  "Y no es el único coche de esta rotación: también está el Aston Martin Valhalla + Mundo Mágico por 2,800 paVos, con calcomanías de las cuatro casas de Hogwarts, hasta el 29 de diciembre, y regresó el Masamune por 1,500 paVos con seis calcomanías, hasta el 1 de enero. Recuerda que la tienda cambia cada día a las 18:00, hora del centro de México. ¿Te vas por el Audi R8, por el Valhalla de Hogwarts o te quedas con el Masamune?"
+ ],
+ "facts": [
+  "Audi R8 nuevo en la tienda de Fortnite desde la rotación del 26 de diciembre de 2026: 2,400 paVos (Epic Games)",
+  "El lote incluye carrocería, calcomanías Runway, Formula R8 y Streetstyle, y ruedas Audi R8",
+  "Al comprarlo en Fortnite también queda disponible en Rocket League con la misma cuenta de Epic",
+  "Estará hasta el 4 de enero de 2027 según datos de la tienda; confirma el temporizador en tu tienda",
+  "También en esta rotación: Aston Martin Valhalla + Mundo Mágico, 2,800 paVos, hasta el 29 de diciembre",
+  "Y regresó el Masamune: 1,500 paVos con seis calcomanías, hasta el 1 de enero de 2027"
+ ],
+ "image": "assets/noticias/fortnite-audi-r8-estreno-tienda-26-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.fortnite.com/item-shop/offers/audi-r8-22d3b411",
+ "sourceName": "Epic Games — tienda oficial de Fortnite, ficha Audi R8 (verificado 26 dic 2026); fechas según datos de la tienda Fortnite-API vía Clan Camp Gaming"
+},
+{
  "id": "fortnite-winterfest-2026-14-regalos-cabana-crackshot-8-enero",
  "title": "Fortnite Winterfest 2026: 14 regalos gratis en la cabaña de Crackshot hasta el 8 de enero",
  "category": "Videojuegos",
