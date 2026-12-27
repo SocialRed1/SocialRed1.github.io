@@ -1048,6 +1048,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "pixnapping-android-roba-codigos-2fa-pixeles-sin-permisos",
+ "title": "Pixnapping: así una app maliciosa en Android podría reconstruir tus códigos 2FA píxel a píxel, sin pedir permisos",
+ "category": "Ciberseguridad",
+ "hue": 190,
+ "icon": "shield",
+ "date": "2026-12-27T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Investigadores universitarios demostraron Pixnapping (CVE-2025-48561): una app maliciosa instalada y abierta podría inferir lo que otra app muestra en pantalla, incluidos códigos 2FA en menos de 30 segundos en laboratorio. Google mitigó parte del problema y dijo no ver explotación en el mundo real; no es un ataque nuevo de esta semana.",
+ "lead": "🛡️📱 No toma una captura: reconstruye tu pantalla píxel a píxel.",
+ "body": [
+  "Primero, el contexto sin exagerar: Pixnapping no es un ataque descubierto esta semana. Es una investigación de académicos de UC Berkeley, la Universidad de Washington, UC San Diego y Carnegie Mellon, divulgada públicamente en octubre de 2025 y registrada como CVE-2025-48561. La repasamos en Ciberseguridad porque sigue siendo un buen ejemplo de por qué una app aparentemente inofensiva merece desconfianza, y porque el estado del parche se ha contado de forma confusa.",
+  "¿Qué demostraron? Que una aplicación maliciosa de Android, sin declarar permisos especiales en su manifiesto, podría abrir la app objetivo (por ejemplo, un autenticador), forzar sus píxeles a entrar en el sistema de renderizado mediante intents y ventanas semitransparentes, y medir efectos gráficos dependientes del color usando el canal lateral de GPU conocido como GPU.zip. Repitiendo el proceso píxel a píxel, reconstruye lo que se ve en pantalla. En laboratorio recuperaron códigos 2FA de Google Authenticator en menos de 30 segundos, además de datos mostrados por Gmail, Google Accounts, Google Maps, Signal y Venmo.",
+  "El alcance probado es concreto: cinco equipos, Google Pixel 6, 7, 8 y 9 y Samsung Galaxy S25, con Android 13 a 16. Los investigadores advirtieron que los mecanismos necesarios están presentes en Android en general, pero eso no significa que cada modelo y cada fabricante hayan sido confirmados vulnerables. Y hay una condición clave que los titulares suelen omitir: la víctima tiene que instalar y abrir la app maliciosa; no es un ataque remoto automático que llegue solo por tener el teléfono encendido.",
+  "¿Y el parche? Google emitió una mitigación parcial en el boletín de seguridad de septiembre de 2025 y anunció un parche adicional para el boletín de diciembre de 2025, tras conocerse una variante que eludía la primera corrección. Google también dijo que no había visto evidencia de explotación en el mundo real ni apps maliciosas usándolo en Google Play, y que explotarlo requiere datos específicos del equipo objetivo. Como la corrección depende del fabricante y del nivel de parche de cada teléfono, no se puede afirmar que todos los Android quedaron protegidos de golpe.",
+  "Qué puedes hacer hoy: instala las actualizaciones de seguridad de tu fabricante en cuanto lleguen, descarga apps solo de tiendas oficiales, desconfía de apps desconocidas que te pidan instalarlas por fuera y borra las que no uses. Para tus cuentas más importantes, prefiere llaves de acceso (passkeys) o llaves físicas cuando el servicio las ofrezca, porque no dependen de un código visible en pantalla. ¿Revisas el nivel de parche de seguridad de tu Android o lo dejas en automático?"
+ ],
+ "facts": [
+  "Pixnapping es investigación divulgada en octubre de 2025 (CVE-2025-48561), no un ataque nuevo de diciembre de 2026",
+  "Una app maliciosa sin permisos especiales podría inferir píxeles de otra app usando intents, ventanas semitransparentes y el canal lateral GPU.zip",
+  "En laboratorio: códigos 2FA de Google Authenticator en menos de 30 segundos; también datos de Gmail, Signal, Venmo y Google Maps",
+  "Probado en Pixel 6, 7, 8 y 9 y Galaxy S25 con Android 13 a 16; otros modelos no fueron confirmados uno por uno",
+  "La víctima debe instalar y abrir la app maliciosa; no es un ataque remoto automático",
+  "Google mitigó parcialmente en septiembre de 2025 y anunció parche adicional para diciembre de 2025; dijo no ver explotación en el mundo real ni en Google Play",
+  "Defensa práctica: actualizaciones al día, apps solo de tiendas oficiales y passkeys o llaves físicas donde se pueda"
+ ],
+ "image": "assets/noticias/pixnapping-android-roba-codigos-2fa-pixeles-sin-permisos.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://thehackernews.com/2025/10/new-pixnapping-android-flaw-lets-rogue.html",
+ "sourceName": "The Hacker News — New Pixnapping Android Flaw Lets Rogue Apps Steal 2FA Codes Without Permissions (octubre de 2025), con la respuesta de Google; investigación Pixnapping (CVE-2025-48561)"
+},
+{
  "id": "fortnite-senor-anillos-llega-esta-noche-27-diciembre-confirmado-epic",
  "title": "Fortnite: Epic confirma que El Señor de los Anillos llega ESTA NOCHE, 27 de diciembre",
  "category": "Videojuegos",
