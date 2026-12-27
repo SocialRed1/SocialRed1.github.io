@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "steam-98-juegos-nuevos-dia-2026-10-porciento-tiempo",
+ "title": "Steam recibió unos 98 juegos nuevos por día en 2026… pero solo 10% del tiempo jugado fue a lanzamientos nuevos",
+ "category": "Videojuegos",
+ "hue": 210,
+ "icon": "gamepad",
+ "date": "2026-12-26T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En 2026 llegaron 35,147 juegos a Steam hasta el 25 de diciembre, un promedio de 98 por día. Aun así, según Steam Replay 2026, los lanzamientos de este año solo se llevaron 10% del tiempo total jugado.",
+ "lead": "🎮📚 Nunca hubo tantos juegos nuevos… y nunca jugamos tanto a los viejos.",
+ "body": [
+  "Steam vivió en 2026 una avalancha de lanzamientos. Según el recuento publicado el 25 de diciembre por el diario surcoreano Maeil Business Newspaper, hasta esa fecha se habían publicado 35,147 juegos en la plataforma en lo que va del año: 1.66 veces los 21,135 de todo 2025. Dicho de otro modo, un promedio de unos 98 juegos nuevos por día, frente a 58 diarios el año pasado: 40 lanzamientos extra cada día, fines de semana incluidos.",
+  "El salto es histórico. Los lanzamientos crecieron 66.3% en 2026, cuando en 2025 habían subido solo 14.9%. De los 157,474 juegos publicados en Steam desde su lanzamiento en 2003, el 22.3% llegó solo este año. El diario apunta a la IA generativa como factor clave: hoy puede ayudar a producir código, personajes, fondos, música y diálogos, bajando mucho la barrera para crear un juego. Ojo: es la explicación que propone el medio, no una medición oficial de Valve sobre cuántos juegos usan IA.",
+  "Pero aquí viene la paradoja: con tantos estrenos, la gente jugó sobre todo a juegos viejos. Según Steam Replay 2026, el resumen anual de la propia Steam, los juegos lanzados este año representaron solo 10% del tiempo total jugado en la plataforma, 4 puntos menos que el 14% de 2025. En cambio, los juegos de ocho años o más se llevaron 46% del tiempo, frente a 40% el año pasado y 37% en 2024. Casi la mitad de las horas de juego fueron a clásicos.",
+  "¿Qué significa para ti? Que descubrir un juego nuevo entre 98 lanzamientos diarios es cada vez más difícil, y que tu biblioteca acumulada compite de tú a tú con los estrenos. También es una señal para los estudios pequeños: publicar ya no basta, hay que destacar entre una multitud. Y tú, ¿este año jugaste más estrenos o volviste a tus clásicos de siempre?"
+ ],
+ "facts": [
+  "35,147 juegos publicados en Steam en 2026 hasta el 25 de diciembre: 1.66 veces los 21,135 de todo 2025 (Maeil Business Newspaper)",
+  "Promedio de unos 98 juegos nuevos por día en 2026, frente a 58 diarios en 2025",
+  "Crecimiento de lanzamientos de 66.3% en 2026, frente a 14.9% en 2025; 22.3% de todo el catálogo histórico de Steam llegó este año",
+  "Según Steam Replay 2026, los lanzamientos de 2026 solo fueron 10% del tiempo total jugado, frente a 14% en 2025",
+  "Los juegos de ocho años o más se llevaron 46% del tiempo jugado, frente a 40% en 2025 y 37% en 2024",
+  "El medio atribuye el aumento a la IA generativa que baja la barrera de crear juegos; no es una cifra oficial de Valve"
+ ],
+ "image": "assets/noticias/steam-98-juegos-nuevos-dia-2026-10-porciento-tiempo.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.mk.co.kr/en/it/12242976",
+ "sourceName": "Maeil Business Newspaper (MK) — 98 juegos de PC al día; datos Steam Replay 2026 (verificado 26 dic 2026)"
+},
+{
  "id": "apple-bloquear-ocultar-app-face-id-consejo-dia-20",
  "title": "Consejo Apple #20: bloquea u oculta una app del iPhone con Face ID",
  "category": "Apple",
