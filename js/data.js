@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "johannes-kepler-nacio-27-diciembre-1571-leyes-orbitas-satelites",
+ "title": "🪐 Un 27 de diciembre nació Johannes Kepler: sus leyes de 1609 aún calculan las órbitas de los satélites",
+ "category": "Cultura Digital",
+ "hue": 265,
+ "icon": "history",
+ "date": "2026-12-27T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Johannes Kepler nació el 27 de diciembre de 1571. Sus tres leyes del movimiento planetario, publicadas en 1609 y 1619, siguen siendo la base para describir cómo orbitan los satélites alrededor de la Tierra, según la NASA.",
+ "lead": "🛰️ El GPS de tu celular funciona gracias a unas reglas escritas hace más de 400 años.",
+ "body": [
+  "Un día como hoy, 27 de diciembre, pero de 1571, nació en Weil der Stadt (en la actual Alemania) Johannes Kepler, el astrónomo y matemático que cambió para siempre la forma de entender el cielo. Hasta entonces se creía que los planetas se movían en círculos perfectos; Kepler demostró, trabajando con las observaciones precisas de Tycho Brahe, que la órbita de Marte no era un círculo, sino una elipse: un círculo «aplastado».",
+  "De ese trabajo salieron sus tres leyes del movimiento planetario. La primera y la segunda las publicó en 1609 en su libro Astronomia Nova: cada planeta recorre una elipse con el Sol en uno de sus focos (no en el centro), y la línea imaginaria que une al planeta con el Sol barre áreas iguales en tiempos iguales, lo que significa que el planeta se mueve más rápido cuando está cerca del Sol y más lento cuando está lejos. La tercera llegó en 1619, en Harmonices Mundi: hay una relación matemática exacta entre la distancia de un planeta al Sol y el tiempo que tarda en dar una vuelta completa.",
+  "¿Y qué tiene que ver esto con la tecnología de hoy? Todo. La propia NASA explica que las leyes de Kepler también describen el movimiento de los satélites en órbita alrededor de la Tierra: la órbita de cada satélite es una elipse con la Tierra en uno de sus focos, y la línea que lo une con la Tierra barre áreas iguales en tiempos iguales. Es decir, las mismas reglas que Kepler dedujo mirando Marte son el punto de partida para calcular las órbitas de los satélites de comunicaciones, de observación y de navegación que usamos a diario.",
+  "Décadas después, Isaac Newton explicó el porqué con su ley de gravitación, pero la descripción de Kepler sigue siendo la base práctica. Incluso la NASA bautizó «Kepler» a su telescopio espacial cazador de planetas. Así que la próxima vez que tu celular te ubique en el mapa en segundos, recuerda: detrás hay un astrónomo nacido un 27 de diciembre de 1571 que se atrevió a decir que las órbitas no eran círculos perfectos. ¿Conocías esta historia? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Johannes Kepler nació el 27 de diciembre de 1571 en Weil der Stadt, en la actual Alemania (NASA)",
+  "Primera ley (1609): los planetas recorren elipses con el Sol en uno de los focos, no en el centro",
+  "Segunda ley (1609): la línea planeta–Sol barre áreas iguales en tiempos iguales; el planeta va más rápido cerca del Sol",
+  "Tercera ley (1619): relación exacta entre la distancia al Sol y el tiempo de una vuelta completa",
+  "Según la NASA, las leyes de Kepler también describen el movimiento de los satélites en órbita alrededor de la Tierra",
+  "La NASA nombró «Kepler» a su telescopio espacial buscador de planetas en su honor"
+ ],
+ "image": "assets/noticias/johannes-kepler-nacio-27-diciembre-1571-leyes-orbitas-satelites.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://svs.gsfc.nasa.gov/4642/",
+ "sourceName": "NASA Scientific Visualization Studio, «Kepler's Laws of Planetary Motion Described Using Earth Satellites»"
+},
+{
  "id": "nothing-phone-4c-presentacion-india-28-diciembre",
  "title": "Nothing Phone (4c): se presenta mañana 28 de diciembre en India, sin trasera transparente ni luces Glyph",
  "category": "Celulares",
