@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "steam-deck-ventas-caida-76-porciento-2026-estimacion",
+ "title": "🎮 Las ventas de Steam Deck habrían caído 76% en 2026: unas 270,000 unidades estimadas tras la subida de precio",
+ "category": "Videojuegos",
+ "hue": 210,
+ "icon": "game",
+ "date": "2026-12-27T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Un análisis de Boiling Steam estima que Valve vendió unas 270,000 Steam Deck en 2026 hasta el 8 de diciembre, frente a unas 1.13 millones en 2025: una caída cercana al 76%. Ojo: es una estimación, porque Valve no publica cifras oficiales.",
+ "lead": "📉 La portátil de Valve habría pasado de estrella a ventas mínimas en un año… y el precio tiene mucho que ver.",
+ "body": [
+  "La Steam Deck, la consola portátil de Valve que popularizó jugar la biblioteca de Steam en cualquier parte, habría tenido un 2026 muy difícil. Según un análisis de Boiling Steam publicado el 21 de diciembre y reportado el 26 de diciembre por medios como Notebookcheck y VideoCardz, Valve habría vendido unas 270,000 unidades en 2026 hasta el 8 de diciembre, frente a unas 1.13 millones estimadas en 2025. Eso equivale a una caída de alrededor del 76% año contra año.",
+  "Importante: son cifras estimadas, no oficiales. Valve no publica las ventas de su hardware, así que Boiling Steam modeló los números a partir de la posición de la Steam Deck en la lista semanal de más vendidos de Steam (que ordena por ingresos), estimando el ingreso semanal y dividiéndolo entre un precio medio de 835 dólares. El rango que maneja el análisis es amplio: entre 200,000 y 340,000 unidades en 2026, frente a entre 900,000 y 1.4 millones en 2025, por lo que la caída real podría ser menor o mayor que ese 76% calculado con los valores medios. Además, el conteo se detiene el 8 de diciembre, así que no incluye las últimas semanas de ventas navideñas.",
+  "¿Qué pasó? El análisis apunta a dos golpes seguidos. Primero, a inicios de 2026 hubo problemas de suministro por la escasez de memoria y almacenamiento, que dejaron a la Steam Deck fuera del top 100 de Steam durante varias semanas simplemente porque no había stock que comprar. Después, el 27 de mayo de 2026, Valve subió los precios citando el encarecimiento de la memoria y el almacenamiento: el modelo OLED de 512 GB pasó de 549 a 789 dólares y el de 1 TB de 649 a 949 dólares, según lo reportado. Con ese precio, la propuesta de valor que hizo famosa a la Deck quedó muy tocada frente a portátiles rivales más baratas.",
+  "El punto más bajo habría llegado en septiembre de 2026, con apenas entre 500 y 1,000 unidades semanales estimadas, frente a las 11,000 a 18,000 de una semana típica de 2025. Eso sí, hay una señal reciente algo mejor: en la semana del 15 al 22 de diciembre la Steam Deck volvió al puesto 10 de la lista global de ingresos de Steam, así que el cierre del año podría mejorar un poco el total. Por ahora no hay anuncio de bajada de precio, y mientras la memoria y los SSD sigan caros, no parece probable. ¿Tú pagarías 789 dólares por una Steam Deck OLED o te irías por otra portátil? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Estimación de Boiling Steam (21 dic 2026): unas 270,000 Steam Deck vendidas en 2026 hasta el 8 de diciembre",
+  "En 2025 la estimación es de unas 1.13 millones; la caída sería de alrededor del 76% usando los valores medios",
+  "Rangos estimados: 200,000–340,000 unidades en 2026 frente a 900,000–1.4 millones en 2025",
+  "Valve no publica cifras oficiales: el cálculo se modela desde la lista semanal de ingresos de Steam, con precio medio estimado de 835 dólares",
+  "Causas citadas: escasez de memoria y almacenamiento a inicios de 2026 y subida de precios el 27 de mayo (OLED 512 GB de 549 a 789 dólares; 1 TB de 649 a 949)",
+  "El conteo no incluye las últimas semanas navideñas; del 15 al 22 de diciembre la Deck volvió al puesto 10 de ingresos en Steam"
+ ],
+ "image": "assets/noticias/steam-deck-ventas-caida-76-porciento-2026-estimacion.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.notebookcheck.net/Steam-Deck-sales-reportedly-plunge-76-in-2026-with-an-estimated-270-000-units-sold-after-a-steep-price-hike.1488845.0.html",
+ "sourceName": "Notebookcheck (26 dic 2026), con análisis de Boiling Steam del 21 dic 2026; también reportado por VideoCardz"
+},
+{
  "id": "windows-win-ctrl-enter-narrador-consejo-windows-21",
  "title": "💡 Consejo Windows #21: Win + Ctrl + Enter enciende o apaga el Narrador, la voz que lee tu pantalla",
  "category": "Windows",
