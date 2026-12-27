@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-kingdom-hearts-madison-beer-regresan-tienda-26-diciembre-2026",
+ "title": "Fortnite: Kingdom Hearts y Madison Beer regresaron a la tienda esta noche, con precios y fecha de salida",
+ "category": "Videojuegos",
+ "hue": 230,
+ "icon": "game",
+ "date": "2026-12-26T18:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La rotación de tienda de este sábado 26 de diciembre a las 6:00 p.m. centro de México trajo de vuelta a Sora, Riku, Kairi y Roxas de Kingdom Hearts, además de los dos atuendos de Madison Beer y los lotes de casillero de Jumanji. Precios en paVos y hasta cuándo están, aquí.",
+ "lead": "🗝️✨ ¡Sora volvió a Fortnite! Kingdom Hearts regresó a la tienda esta noche junto a Madison Beer.",
+ "body": [
+  "La tienda de Fortnite se renovó este sábado 26 de diciembre de 2026 a las 6:00 p.m. hora del centro de México (7:00 p.m. ET, 00:00 UTC del 27) y la sorpresa de la noche es el regreso de Kingdom Hearts. Sora, Riku, Kairi y Roxas están otra vez a la venta casi tres meses después de su salida del 1 de octubre, según los datos en vivo de la tienda revisados tras el reinicio. El regreso lo habían adelantado esta tarde filtradores como ShiinaBR y HYPEX, pero ya no es filtración: los objetos aparecen en la tienda con precio.",
+  "Los precios son los mismos de su estreno en septiembre: Sora cuesta 1,800 paVos y Riku, Kairi y Roxas cuestan 1,600 paVos cada uno. El set en tienda suma 13 objetos, entre ellos los picos Keyblade, Soul Eater, Destiny's Embrace y Oathkeeper y Oblivion (800 paVos cada uno), los gestos de la nave Gummi (500) y el floreo de Keyblade (300), el calzado Tenis de la Oscuridad (1,000), el helado de sal marina como mochila (400) y el Arpeggio (800). Según los datos de la tienda, la sección se queda hasta el 31 de diciembre, así que su última ventana de compra sería la tarde de ese día, hora del centro de México; de todos modos, el temporizador de tu propia tienda es la palabra final.",
+  "Kingdom Hearts no llegó solo. También regresó Madison Beer con sus dos atuendos de la Serie de Ídolos, Madison Make You Mine y Madison Ángel de Satén, a 1,500 paVos cada uno, junto a sus gestos, mochilas, pico y envoltura, también listados hasta el 31 de diciembre. Y se sumaron los lotes de casillero de Jumanji: el lote de Oberon y el lote de Mouse, a 2,400 paVos cada uno, con atuendos como Rex (2,000) y Daninha (1,500) por separado, igualmente hasta el 31 de diciembre según los datos de la tienda.",
+  "Ojo con lo que se fue en este mismo reinicio: salieron 74 ofertas, entre ellas todo Kung Fu Panda, la sección de Drake, Santa 'Brina de Sabrina Carpenter y parte de Winterfest, sin fecha de regreso anunciada por Epic. Y lo que sigue también está marcado: mañana domingo 27 de diciembre a las 6:00 p.m. centro de México es el reinicio que las filtraciones señalan para El Señor de los Anillos, aunque Epic aún no confirma esa fecha. ¿Vas por Sora, por el set completo de Kingdom Hearts o guardas tus paVos para Gandalf?"
+ ],
+ "facts": [
+  "Kingdom Hearts regresó a la tienda de Fortnite hoy sábado 26 de diciembre de 2026 a las 6:00 p.m. centro de México, tras salir el 1 de octubre",
+  "Sora: 1,800 paVos; Riku, Kairi y Roxas: 1,600 paVos cada uno; picos Keyblade, Soul Eater, Destiny's Embrace y Oathkeeper y Oblivion: 800 paVos",
+  "La sección Kingdom Hearts (13 objetos) está listada hasta el 31 de diciembre de 2026 en los datos de la tienda",
+  "Madison Beer también regresó: atuendos Make You Mine y Ángel de Satén a 1,500 paVos cada uno, hasta el 31 de diciembre",
+  "Lotes de casillero de Jumanji (Oberon y Mouse): 2,400 paVos cada uno, hasta el 31 de diciembre",
+  "En este reinicio salieron 74 ofertas, entre ellas Kung Fu Panda, Drake y Santa 'Brina, sin fecha de regreso anunciada"
+ ],
+ "image": "assets/noticias/fortnite-kingdom-hearts-madison-beer-regresan-tienda-26-diciembre-2026.jpg",
+ "imageCredit": "Epic Games / Disney (arte oficial de Fortnite x Kingdom Hearts)",
+ "sourceUrl": "https://cibersistemas.pt/en/games/fortnite-item-shop/",
+ "sourceName": "Datos en vivo de la tienda de Fortnite revisados tras el reinicio del 27 dic 2026 00:00 UTC; regreso adelantado por ShiinaBR y HYPEX vía The Fortnite Post e Island Dispatch"
+},
+{
  "id": "unbeatable-gratis-epic-undecimo-juego-misterioso-navidad",
  "title": "UNBEATABLE es el undécimo juego misterioso gratis de Epic: reclámalo antes del 27 de diciembre a las 10:00 a.m.",
  "category": "Videojuegos",
