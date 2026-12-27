@@ -1048,6 +1048,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-ctrl-enter-narrador-consejo-windows-21",
+ "title": "💡 Consejo Windows #21: Win + Ctrl + Enter enciende o apaga el Narrador, la voz que lee tu pantalla",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-27T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con Win + Ctrl + Enter activas o desactivas el Narrador de Windows, el lector de pantalla integrado que lee en voz alta textos, botones y menús. El mismo atajo sirve para apagarlo si se encendió sin querer.",
+ "lead": "🔊⌨️ Si tu PC empezó a hablarte, este atajo es el interruptor.",
+ "body": [
+  "Windows trae de fábrica una herramienta de accesibilidad muy potente: el Narrador, un lector de pantalla que lee en voz alta lo que aparece en tu equipo —textos, botones, menús y notificaciones— para que puedas usar la computadora sin necesidad de ver la pantalla. Y encenderlo o apagarlo es cuestión de tres teclas: presiona la tecla del logotipo de Windows + Ctrl + Enter. Microsoft lo confirma en su página oficial del Narrador: ese atajo activa y desactiva el Narrador al instante.",
+  "El ejemplo es simple: pulsa Win + Ctrl + Enter y el Narrador arranca con un saludo y empieza a leer el elemento que tengas seleccionado; muévete con Tab o con las flechas y escucharás el nombre de cada botón o enlace. Pulsa la misma combinación otra vez y se apaga. Esto también resuelve el susto clásico: si un día tu computadora «empieza a hablar sola», casi seguro se activó el Narrador por accidente, y con Win + Ctrl + Enter lo detienes sin buscar nada en menús.",
+  "Si prefieres hacerlo desde la configuración, la ruta oficial es Inicio > Configuración > Accesibilidad > Narrador, donde puedes encenderlo o apagarlo con un interruptor y ajustar la voz, la velocidad y cuánto detalle lee. Ahí mismo está la opción del atajo de teclado: si en tu equipo Win + Ctrl + Enter no responde, revisa en esa pantalla que el atajo para iniciar el Narrador esté permitido.",
+  "¿Para quién sirve? Para personas ciegas o con baja visión es una herramienta esencial de todos los días, pero también ayuda a cualquiera: escuchar un documento largo mientras haces otra cosa, revisar un texto con los oídos para cazar errores, o seguir usando la PC si la pantalla falla. Recuerda: Win + Ctrl + Enter enciende y apaga el Narrador. ¿Alguna vez se te activó sin querer y no sabías cómo callarlo? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Atajo oficial: tecla del logotipo de Windows + Ctrl + Enter activa y desactiva el Narrador (Microsoft)",
+  "El Narrador es el lector de pantalla integrado de Windows: lee en voz alta textos, botones, menús y notificaciones",
+  "La misma combinación sirve para apagarlo si se encendió por accidente",
+  "Ruta en configuración: Inicio > Configuración > Accesibilidad > Narrador, con interruptor y ajustes de voz y velocidad",
+  "Si el atajo no responde, en esa misma pantalla se permite o bloquea el atajo de teclado del Narrador"
+ ],
+ "image": "assets/noticias/windows-win-ctrl-enter-narrador-consejo-windows-21.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.microsoft.com/es-mx/windows/tips/narrator",
+ "sourceName": "Microsoft, «Narrador» (Windows): presiona tecla del logotipo de Windows + Ctrl + Entrar para activar y desactivar Narrador; comandos en support.microsoft.com"
+},
+{
  "id": "johannes-kepler-nacio-27-diciembre-1571-leyes-orbitas-satelites",
  "title": "🪐 Un 27 de diciembre nació Johannes Kepler: sus leyes de 1609 aún calculan las órbitas de los satélites",
  "category": "Cultura Digital",
