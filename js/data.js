@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "android-quick-share-tocar-para-compartir-fotos-videos-modelos",
+ "title": "Android ya comparte fotos y videos acercando dos móviles: estos son los modelos compatibles",
+ "category": "Android",
+ "hue": 150,
+ "icon": "phone",
+ "date": "2026-12-26T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "«Tocar para compartir» de Quick Share ya no es solo de Pixel: llegó a modelos de Xiaomi, Oppo y Motorola, y Samsung viene «más adelante», según Google. Qué necesitas, cómo se usa y qué pasa en México, aquí.",
+ "lead": "📱✨ Acercas los dos móviles, brillan las pantallas y la foto se envía. Así de simple quiere Google que sea compartir en Android.",
+ "body": [
+  "Compartir una foto en Android ya puede ser tan simple como acercar dos teléfonos. La función se llama «Tocar para compartir» (Tap to share) y forma parte de Quick Share, el sistema de envío entre dispositivos cercanos de Google. En su paquete de novedades de diciembre de 2026, Google anunció que la función se expande más allá de los Pixel: ahora también está en modelos de Xiaomi, Oppo y Motorola, y el soporte para Samsung llegará «más adelante», sin fecha exacta.",
+  "La lista oficial de modelos compatibles que mantiene Google es esta: Pixel 6 y posteriores, Xiaomi 17 y 17 Ultra, Xiaomi 18 Pro y 18 Pro Max, Oppo Find X10 y Find X10 Pro, y Motorola Signature 27. Ojo: que tu marca aparezca no significa que todos sus modelos lo tengan; si tu equipo no está en la lista, Quick Share sigue funcionando como siempre en Android 6 o posterior, eligiendo el dispositivo desde el menú Compartir.",
+  "Usarlo es así de directo: abres la foto o el video, tocas Compartir (desde Google Fotos incluso puedes hacerlo sin abrir menús, solo con la foto en pantalla), acercas la parte superior de ambos teléfonos desbloqueados, con las pantallas hacia arriba, y los mantienes juntos hasta que brillen. La otra persona debe aceptar la solicitud; para cancelar, basta separar los equipos. Además de fotos y videos sirve para archivos, enlaces, ubicación y datos de contacto: desde la pantalla de inicio puedes intercambiar tu tarjeta de contacto eligiendo qué campos compartir. Lo recibido se guarda en la carpeta Quick Share, dentro de Descargas, en la app Archivos.",
+  "¿Y en México? Google no publicó una lista por país ni una fecha específica para México: la disponibilidad depende del modelo y de que la actualización ya haya llegado a tu equipo, así que puede variar incluso entre dos teléfonos iguales. Para que funcione, ambos equipos deben ser compatibles, estar desbloqueados y tener NFC activado; si falla, Google recomienda quitar fundas gruesas, acercar más las pantallas o probar espalda con espalda. La función viene activada por defecto (salvo cuentas administradas y no funciona en apps del perfil de trabajo) y se puede apagar en Ajustes > Google > Quick Share. ¿Tu móvil está en la lista o sigues esperando a Samsung?"
+ ],
+ "facts": [
+  "«Tocar para compartir» de Quick Share se expandió en diciembre de 2026 más allá de los Pixel, según el blog oficial de Google",
+  "Modelos compatibles según Google: Pixel 6 y posteriores, Xiaomi 17 y 17 Ultra, Xiaomi 18 Pro y 18 Pro Max, Oppo Find X10 y X10 Pro, Motorola Signature 27",
+  "Samsung llegará «más adelante», sin fecha exacta anunciada por Google",
+  "Se usa acercando la parte superior de dos teléfonos desbloqueados hasta que brillen; la otra persona debe aceptar y separar los equipos cancela",
+  "Sirve para fotos, videos, archivos, enlaces, ubicación y datos de contacto; lo recibido queda en Descargas > Quick Share",
+  "Google no anunció fecha específica para México: depende del modelo y de la actualización; se requiere NFC activado en ambos equipos"
+ ],
+ "image": "assets/noticias/android-quick-share-tocar-para-compartir-fotos-videos-modelos.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://support.google.com/android/answer/17161144?hl=en",
+ "sourceName": "Google, ayuda oficial de Android «Tap to share content with others» y blog oficial, Android Drop de diciembre de 2026 (1 dic 2026)"
+},
+{
  "id": "fortnite-kingdom-hearts-madison-beer-regresan-tienda-26-diciembre-2026",
  "title": "Fortnite: Kingdom Hearts y Madison Beer regresaron a la tienda esta noche, con precios y fecha de salida",
  "category": "Videojuegos",
