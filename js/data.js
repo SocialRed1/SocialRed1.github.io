@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "microsoft-controlador-nvme-nativo-windows-11-ssd",
+ "title": "Microsoft llevará su controlador NVMe nativo a Windows 11: tu SSD podría ir más rápido sin comprar nada",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "bolt",
+ "date": "2026-12-26T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El controlador NVMe nativo que Microsoft creó para Windows Server 2025 llegará a Windows 11 para PC de consumo: SSD más rápidos y menos carga al procesador, pero todavía sin fecha general confirmada. Qué significa para tu PC, aquí.",
+ "lead": "💾⚡ Tu SSD NVMe lleva años hablando con Windows a través de un traductor de los años 80. Microsoft por fin va a quitarlo.",
+ "body": [
+  "Microsoft prepara llevar a Windows 11 para PC de consumo su controlador NVMe nativo, el mismo que ya estrenó en Windows Server 2025. La confirmación vino de Greg Garbern, gerente de ingeniería de Microsoft, en la conferencia Future of Memory and Storage (FMS) de agosto de 2026, cuya charla se publicó en línea hace unas semanas y fue reportada el 24 y 25 de diciembre por medios como Tom's Hardware, Windows Latest y TechSpot. La idea es simple: que tu SSD trabaje a su velocidad real sin que tengas que comprar hardware nuevo.",
+  "El problema actual es histórico. Hoy Windows 11 se comunica con los SSD NVMe traduciendo cada lectura y escritura a comandos SCSI, un estándar pensado para discos duros de los años 80. Esa traducción añade pasos y limita cómo se reparten las peticiones. El controlador nativo elimina el traductor: cada núcleo del procesador puede tener su propia cola directa hacia el SSD, así que las peticiones pequeñas y aleatorias —las que más se notan al abrir programas y cargar juegos— se procesan en paralelo y con menos trabajo para la CPU.",
+  "¿Cuánto más rápido? En las pruebas de servidor de Microsoft, el controlador logró hasta 80% más lecturas aleatorias pequeñas por segundo usando cerca de 45% menos ciclos de procesador por operación, comparado con Windows Server 2022. En pruebas independientes de StorageReview sobre Server 2025, con el controlador activado y desactivado en el mismo equipo, las lecturas aleatorias de 4K subieron alrededor de 65%. Ojo: son cifras de servidor, con cargas extremas que una PC casera rara vez alcanza; nadie debe esperar que los juegos carguen 80% más rápido, aunque sí debería notarse un sistema más ágil y con menos carga al procesador.",
+  "¿Cuándo llega? Ahí está el detalle: Microsoft apuntaba a probarlo en compilaciones Insider (canal Canary, compilación 29500 o superior) antes de que terminara 2026, pero a pocos días de cerrar el año aún no hay señal de esa vista previa ni fecha general confirmada para todos los usuarios; los reportes apuntan a que la prueba podría moverse a inicios de 2027. Cuando llegue será solo software: si ya tienes un SSD NVMe no necesitas comprar nada, aunque si tu SSD usa el controlador propio del fabricante en lugar del de Microsoft, probablemente no veas diferencia. ¿Tu PC ya tiene SSD NVMe o sigues con disco duro?"
+ ],
+ "facts": [
+  "Microsoft llevará a Windows 11 de consumo el controlador NVMe nativo estrenado en Windows Server 2025, confirmado por Greg Garbern en FMS 2026 (agosto) y reportado el 24–25 dic 2026",
+  "Hoy Windows traduce las peticiones al SSD a comandos SCSI, estándar de los años 80; el controlador nativo elimina esa traducción y da a cada núcleo su propia cola directa",
+  "En pruebas de servidor de Microsoft: hasta 80% más lecturas aleatorias pequeñas por segundo y ~45% menos ciclos de CPU por operación frente a Server 2022",
+  "StorageReview midió ~65% más en lecturas aleatorias 4K en Server 2025 con el controlador activado; son cifras de servidor, no promesa para PC casera",
+  "La meta era probarlo en Insider Canary (compilación 29500+) antes de fin de 2026; aún no hay fecha general confirmada y la vista previa podría pasar a inicios de 2027",
+  "Será solo software, sin comprar hardware; los SSD con controlador propio del fabricante podrían no ver diferencia"
+ ],
+ "image": "assets/noticias/microsoft-controlador-nvme-nativo-windows-11-ssd.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html",
+ "sourceName": "TechSpot, «Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11» (25 dic 2026), con reportes de Tom's Hardware y Windows Latest sobre la charla de Microsoft en FMS 2026"
+},
+{
  "id": "android-quick-share-tocar-para-compartir-fotos-videos-modelos",
  "title": "Android ya comparte fotos y videos acercando dos móviles: estos son los modelos compatibles",
  "category": "Android",
