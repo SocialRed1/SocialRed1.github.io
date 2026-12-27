@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "python-walrus-asigna-y-usa-consejo-programacion-27",
+ "title": "💡 Consejo de programación #27: Python := (walrus) asigna y usa un valor en la misma línea",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-27T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El operador walrus := de Python guarda un valor en una variable y lo usa en la misma condición, sin llamar dos veces a la misma función. Ejemplo con len() y su resultado.",
+ "lead": "🐍💡 Dos ojos y dos colmillos: así se ve :=, y te ahorra una línea entera.",
+ "body": [
+  "En Python, el operador := se llama «walrus» (morsa en inglés) porque parece los ojos y los colmillos de una morsa, y su nombre oficial es expresión de asignación. Según la documentación de Python (docs.python.org), una expresión de asignación guarda el resultado en una variable y, al mismo tiempo, devuelve ese valor para que lo uses en la misma línea. Llegó en Python 3.8, así que funciona en prácticamente cualquier instalación actual.",
+  "Mira el ejemplo de la imagen: nombre = \"Social Red\" y luego if (n := len(nombre)) > 5: print(f\"Tiene {n} caracteres\"). En esa sola línea pasan tres cosas: len(nombre) cuenta los caracteres (10, contando el espacio), ese 10 se guarda en la variable n, y se comprueba si es mayor que 5. Como sí lo es, se imprime el mensaje reutilizando n. Resultado: Tiene 10 caracteres. Sin el walrus tendrías que escribir n = len(nombre) en una línea aparte, o llamar len(nombre) dos veces: una para comparar y otra para imprimir.",
+  "¿Dónde brilla más? En condiciones y bucles donde calculas algo, lo compruebas y luego lo necesitas otra vez: leer datos hasta que se acaben, buscar una coincidencia con expresiones regulares o filtrar una lista quedándote con el valor calculado. La documentación oficial pone justo esos casos: if matching := pattern.search(data): para usar la coincidencia dentro del if, y while chunk := file.read(9000): para procesar un archivo por fragmentos hasta que ya no quede nada.",
+  "Dos cuidados: los paréntesis importan. En if (n := len(nombre)) > 5: los paréntesis hacen que n guarde el número; sin ellos, Python podría guardar el resultado de la comparación. Y no abuses: la propia documentación de Python recomienda usarlo solo cuando reduce la complejidad y mejora la legibilidad; si la línea se vuelve difícil de leer, la asignación normal en dos líneas es mejor. Recuerda: := asigna y devuelve el valor en la misma expresión. ¿Ya lo usabas o es la primera vez que ves a la morsa? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  ":= es la expresión de asignación de Python, apodada «walrus» (morsa); llegó en Python 3.8 (docs.python.org)",
+  "Asigna un valor a una variable y devuelve ese mismo valor para usarlo en la misma línea",
+  "Ejemplo: if (n := len(nombre)) > 5: con nombre = \"Social Red\" guarda n = 10 y entra al if",
+  "Resultado del ejemplo: Tiene 10 caracteres, sin llamar len() dos veces ni usar una línea extra",
+  "Casos típicos según la documentación: coincidencias de expresiones regulares y leer un archivo por fragmentos en un while",
+  "Usa paréntesis para que la variable guarde el valor, no el resultado de la comparación; y úsalo solo si mejora la legibilidad"
+ ],
+ "image": "assets/noticias/python-walrus-asigna-y-usa-consejo-programacion-27.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://docs.python.org/es/3.13/whatsnew/3.8.html",
+ "sourceName": "Documentación oficial de Python (docs.python.org), «Qué hay de nuevo en Python 3.8: expresiones de asignación» y referencia de expresiones"
+},
+{
  "id": "pixnapping-android-roba-codigos-2fa-pixeles-sin-permisos",
  "title": "Pixnapping: así una app maliciosa en Android podría reconstruir tus códigos 2FA píxel a píxel, sin pedir permisos",
  "category": "Ciberseguridad",
