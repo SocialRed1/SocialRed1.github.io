@@ -1048,6 +1048,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "devin-iphone-ipad-agente-programacion-ia-cognition",
+ "title": "📱🤖 Devin llega a iPhone y iPad: inicia sesiones, recibe avisos y fusiona pull requests desde el móvil",
+ "category": "Apps y Herramientas",
+ "hue": 260,
+ "icon": "app",
+ "date": "2026-12-27T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Cognition lanzó la app de Devin, su agente de programación con IA, para iPhone y iPad el 22 de diciembre: asignas la tarea desde el móvil, Devin trabaja en la nube, te avisa cuando necesita una decisión y puedes revisar y fusionar el pull request sin abrir la computadora. Android está en prueba abierta.",
+ "lead": "💻➡️📱 El «ingeniero de software con IA» ya no vive solo en la computadora: ahora lo supervisas desde el bolsillo.",
+ "body": [
+  "Devin, el agente de programación con inteligencia artificial de Cognition, ya tiene app oficial para iPhone y iPad. El lanzamiento en la App Store fue el 22 de diciembre de 2026, según reportó TechCrunch, después de una beta con lista de espera que había empezado el 28 de septiembre. La idea no es teclear código en una pantalla pequeña, sino supervisar al agente: inicias una sesión desde el móvil, cierras la app y Devin sigue trabajando en su propia computadora en la nube.",
+  "El flujo es así: conectas el GitHub de tu equipo, le describes la tarea a Devin escribiendo o por voz, y el agente se pone a construir, probar y verificar el cambio en máquinas virtuales en la nube. Cuando necesita tu opinión o una decisión, la app te manda una notificación push; las decisiones pendientes aparecen en la sección «Needs» con el pull request adjunto. Desde ahí puedes revisar los cambios y fusionar (merge) el pull request directamente en el iPhone o iPad, sin tener que sentarte frente a la computadora.",
+  "¿Cuánto cuesta? La descarga es gratis, pero los planes se venden como compras dentro de la app: en la ficha de la App Store de Estados Unidos, Devin Pro aparece en 25.99 dólares al mes y Devin Max en 259.99 dólares al mes. Ojo con el detalle: en la web de Devin los mismos planes cuestan 20 y 200 dólares al mes, así que pagar dentro de la app sale alrededor de 30% más caro, probablemente por la comisión de la tienda. Antes de suscribirte, compara y revisa tu cuenta. La ficha oficial, del vendedor Cognition AI, Inc., exige iOS 26.0 o iPadOS 26.0 o posterior y la app está en inglés.",
+  "¿Y Android? Cognition señaló que su app de Android está en prueba abierta en Google Play junto al lanzamiento de iOS, y con un detalle curioso: uno de los propios bots de Devin construyó esa app de Android. Todavía no hay fecha anunciada de disponibilidad general para Android. Sobre México: no prometemos disponibilidad ni precio local sin confirmación, así que busca «Devin» de Cognition AI, Inc. en tu App Store y verifica el precio que te muestre tu tienda antes de pagar. ¿Supervisarías a un agente que programa por ti desde el celular o prefieres revisar cada línea en la computadora? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Lanzamiento en App Store para iPhone y iPad: 22 de diciembre de 2026 (TechCrunch), tras beta con lista de espera desde el 28 de septiembre",
+  "Desde la app: iniciar sesiones por texto o voz, avisos push cuando Devin necesita una decisión y revisar/fusionar pull requests",
+  "Devin trabaja en su propia computadora en la nube y sigue aunque cierres la app; conectas el GitHub de tu equipo",
+  "Descarga gratis; en la App Store de EE. UU. Pro cuesta 25.99 USD/mes y Max 259.99 USD/mes, frente a 20 y 200 USD/mes en la web",
+  "Requiere iOS 26.0 o iPadOS 26.0 o posterior; vendedor Cognition AI, Inc.; app en inglés",
+  "Android en prueba abierta en Google Play, construida por un bot de Devin según Cognition; sin fecha general anunciada",
+  "Disponibilidad y precio en México sin confirmar: verifica en tu App Store antes de pagar"
+ ],
+ "image": "assets/noticias/devin-iphone-ipad-agente-programacion-ia-cognition.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+ "sourceName": "TechCrunch (22 dic 2026) y ficha oficial de Devin de Cognition AI, Inc. en la App Store"
+},
+{
  "id": "steam-deck-ventas-caida-76-porciento-2026-estimacion",
  "title": "🎮 Las ventas de Steam Deck habrían caído 76% en 2026: unas 270,000 unidades estimadas tras la subida de precio",
  "category": "Videojuegos",
