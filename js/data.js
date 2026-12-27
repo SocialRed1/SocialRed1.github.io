@@ -1048,6 +1048,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "rabbit-r1-rebirth-os3-control-voz-agentes-ia",
+ "title": "Rabbit R1 renace con OS3: el gadget naranja ahora es un control por voz para agentes de IA en tus computadoras",
+ "category": "Inteligencia Artificial",
+ "hue": 25,
+ "icon": "sparkles",
+ "date": "2026-12-27T08:57:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Rabbit presentó el 24 de diciembre «r1 rebirth»: software nuevo que convierte el R1 en un dispositivo nativo de rabbit OS3. Puedes pedirle por voz que trabaje en tus computadoras, cree apps y juegos, y el paquete cuesta 199 USD el primer año y 240 USD al año después.",
+ "lead": "🐰🧡 El gadget que muchos daban por muerto acaba de renacer.",
+ "body": [
+  "Rabbit lo anunció el 24 de diciembre de 2026: «r1 rebirth» es software completamente nuevo que reconstruye el rabbit r1 desde cero como dispositivo nativo de rabbit OS3, el sistema operativo de agentes que la compañía lanzó en septiembre para computadoras. La actualización llega por aire a todos los r1 existentes, así que quien ya tiene uno no necesita comprar hardware nuevo: conserva su cuenta, ajustes, alarmas, fotos y grabaciones.",
+  "El cambio de fondo es el papel del aparato. Ya no intenta hacerlo todo solo: se vuelve un control por voz de bolsillo para agentes de IA que trabajan en tus propias computadoras Mac, Windows o Linux. Con el agente instalado, OS3 puede buscar y trabajar con archivos, ejecutar comandos, escribir y corregir código, y ver y controlar la pantalla de tu equipo. Según reportó The Verge, una cuenta puede conectar hasta 20 dispositivos, cada uno con sus archivos y apps. También se conecta a más de 50 servicios, entre ellos Notion, Microsoft 365, Zapier y Stripe, además de servidores MCP personalizados.",
+  "La función estrella son las «apps hechas pidiendo»: mantienes presionado el botón lateral, describes en tus palabras un juego, una herramienta o un registro, y OS3 escribe el programa, lo prueba en un r1 simulado, revisa cada pantalla, corrige lo que falla y lo manda directo a tu r1, listo para usarse con la rueda de desplazamiento. Puedes compartir tus creaciones con un código QR. Llega además r1 studio, un espacio en la app de escritorio de OS3 para Mac y Windows donde ves tu r1 en 3D con su pantalla en vivo, dibujas ideas y editas creaciones hablando.",
+  "También se reconstruyeron las funciones clásicas: cámara mágica, grabadora de reuniones que devuelve transcripción, resumen, decisiones y pendientes, intérprete en 102 idiomas, música y archivos enviados por Wi-Fi sin servidor de por medio, y un diario que abre incluso sin conexión. The Verge reportó además que, según el fundador Jesse Lyu, la batería en espera pasaría de unas 6 horas en el lanzamiento a entre 30 y 40 horas; es una cifra de la compañía, aún sin pruebas independientes. Y no estás atado a un solo modelo de IA: puedes usar el modelo alojado por rabbit, tu propia clave API de 12 proveedores (entre ellos Anthropic, OpenAI, Google y xAI) o un modelo corriendo en tu computadora.",
+  "¿Y el precio? El r1 ahora se vende con un año de rabbit OS3: 199 USD el primer año y después 240 USD al año (equivalente a 12 meses del plan de 20 USD mensuales) hasta cancelar, con correo de aviso antes de cada renovación. Quince días después de la compra, rabbit envía un enlace para canjear el r1, que se envía por una tarifa plana de 15 USD; también está en tiendas autorizadas como Amazon, Best Buy, Target y Walmart mientras haya existencias, porque no se está fabricando hardware nuevo. Ojo: son precios en dólares anunciados por rabbit; no hay precio ni fecha confirmados para México. ¿Le darías una segunda oportunidad al r1 ahora que manda en tus computadoras?"
+ ],
+ "facts": [
+  "«r1 rebirth» se anunció el 24 de diciembre de 2026 y llega por aire a todos los rabbit r1 existentes",
+  "El r1 se convierte en control por voz de agentes OS3 que trabajan en tus computadoras Mac, Windows o Linux; The Verge reporta hasta 20 dispositivos por cuenta",
+  "«Apps hechas pidiendo»: describes un juego o herramienta por voz y OS3 lo programa, lo prueba y lo instala en tu r1",
+  "Nuevo r1 studio en la app de escritorio de OS3 (Mac y Windows) para ver y editar tu r1 en 3D",
+  "Puedes usar el modelo de rabbit, tu propia clave API de 12 proveedores o un modelo local en tu computadora",
+  "Paquete: 199 USD el primer año con un año de OS3 y 240 USD al año después; envío del r1 por 15 USD; sin precio ni fecha confirmados para México",
+  "Batería en espera de 30 a 40 horas según Jesse Lyu vía The Verge, frente a unas 6 horas al lanzamiento; cifra aún sin verificar de forma independiente"
+ ],
+ "image": "assets/noticias/rabbit-r1-rebirth-os3-control-voz-agentes-ia.jpg",
+ "imageCredit": "rabbit (imagen oficial de prensa de r1 rebirth)",
+ "sourceUrl": "https://www.rabbit.tech/newsroom/r1-rebirth",
+ "sourceName": "rabbit — r1 rebirth, anuncio oficial (24 dic 2026); The Verge — Rabbit R1 gets a ‘rebirth’ with OS3 (24 dic 2026)"
+},
+{
  "id": "fortnite-sauron-jefe-31-diciembre-anillo-unico-confirmado-epic",
  "title": "Fortnite: Epic confirma al jefe Sauron el 31 de diciembre; al derrotarlo ganas el Anillo Único",
  "category": "Videojuegos",
