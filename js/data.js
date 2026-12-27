@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-senor-anillos-llega-esta-noche-27-diciembre-confirmado-epic",
+ "title": "Fortnite: Epic confirma que El Señor de los Anillos llega ESTA NOCHE, 27 de diciembre",
+ "category": "Videojuegos",
+ "hue": 35,
+ "icon": "game",
+ "date": "2026-12-27T09:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ya es oficial: Epic Games confirmó esta mañana que los héroes y villanos de la Tierra Media llegan esta noche, 27 de diciembre, a Fortnite. La hora exacta y los precios en paVos aún no son oficiales; las filtraciones apuntan a las 6:00 p.m. centro de México.",
+ "lead": "🧙‍♂️🌋 ¡La Tierra Media desembarca esta noche en Fortnite!",
+ "body": [
+  "Epic Games lo confirmó esta mañana de domingo 27 de diciembre: «Los héroes y villanos de la Tierra Media llegan esta noche a Fortnite». El mensaje se publicó en la cuenta oficial de Fortnite a las 7:00 a.m. centro de México (8:00 a.m. del Este), junto al tráiler completo de la colaboración con El Señor de los Anillos, según reportan The Fortnite Post y ClanCamp. Hasta hoy, la fecha del 27 venía solo de filtraciones; el tráiler de Navidad de Epic solo decía que llegaría «pronto» a la tienda. Ahora la llegada de esta noche ya es palabra oficial.",
+  "Lo que Epic confirmó hoy es la fecha: esta noche, 27 de diciembre. Lo que todavía NO es oficial es la hora exacta, los precios en paVos, si habrá lote con descuento ni hasta cuándo estará el set en la tienda. Las filtraciones de dataminers como FireMonkey apuntan a la rotación de tienda de las 6:00 p.m. centro de México (7:00 p.m. del Este), pero esa hora sigue siendo reporte de filtradores hasta que la tienda se actualice y lo veamos en vivo.",
+  "La alineación que muestra el tráiler oficial es Aragorn, Gandalf y Legolas como héroes, Sauron como villano y Gollum, que según los archivos descifrados el 26 de diciembre llegará como compañero (sidekick) y no como atuendo jugable completo. El set descifrado incluye 4 atuendos, 7 accesorios mochileros, 4 picos, 2 gestos y 1 ala delta, entre ellos Andúril, la maza de Sauron y el gesto «¡No puedes pasar!»; esa lista viene de los archivos del juego, no de una página oficial de tienda, así que el contenido final y los precios se confirman cuando el set aparezca en vivo.",
+  "Ojo, no confundas las dos fechas de esta colaboración: esta noche llegan los cosméticos a la tienda, y el 31 de diciembre empieza la pelea contra el jefe Sauron, al que al derrotar ganas el Anillo Único, como Epic confirmó el 26 de diciembre. En cuanto la tienda rote esta tarde y tengamos precios oficiales en paVos, te lo contamos aquí mismo. ¿A quién te llevas primero: Gandalf, Aragorn, Legolas… o te vas directo al lado oscuro con Sauron?"
+ ],
+ "facts": [
+  "Epic Games confirmó hoy 27 de diciembre a las 7:00 a.m. centro de México: El Señor de los Anillos llega esta noche a Fortnite",
+  "Hora exacta no oficial: las filtraciones apuntan a la rotación de tienda de las 6:00 p.m. centro de México (7:00 p.m. Este)",
+  "Precios en paVos, lote con descuento y fecha de salida aún sin confirmar; se sabrán cuando la tienda rote",
+  "Tráiler oficial: Aragorn, Gandalf, Legolas, Sauron y Gollum; según archivos descifrados, Gollum es compañero (sidekick), no atuendo",
+  "Set descifrado (no oficial): 4 atuendos, 7 mochilas, 4 picos, 2 gestos y 1 ala delta",
+  "Distinto al jefe Sauron del 31 de diciembre, al que al derrotar ganas el Anillo Único (confirmado por Epic el 26 dic)"
+ ],
+ "image": "assets/noticias/fortnite-senor-anillos-llega-esta-noche-27-diciembre-confirmado-epic.jpg",
+ "imageCredit": "Epic Games (arte oficial de Fortnite x El Señor de los Anillos)",
+ "sourceUrl": "https://fortnitepost.com/article/779926488",
+ "sourceName": "The Fortnite Post — Epic confirms Lord of the Rings arrives in Fortnite tonight, Dec 27 (27 dic 2026), con la publicación oficial de Fortnite de las 7:00 a.m. centro de México; ClanCamp (27 dic 2026)"
+},
+{
  "id": "rabbit-r1-rebirth-os3-control-voz-agentes-ia",
  "title": "Rabbit R1 renace con OS3: el gadget naranja ahora es un control por voz para agentes de IA en tus computadoras",
  "category": "Inteligencia Artificial",
