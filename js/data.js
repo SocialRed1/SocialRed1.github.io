@@ -1031,6 +1031,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-sauron-jefe-31-diciembre-anillo-unico-confirmado-epic",
+ "title": "Fortnite: Epic confirma al jefe Sauron el 31 de diciembre; al derrotarlo ganas el Anillo Único",
+ "category": "Videojuegos",
+ "hue": 20,
+ "icon": "game",
+ "date": "2026-12-27T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ya no es filtración: Epic Games confirmó que Sauron será jefe en Fortnite desde el 31 de diciembre de 2026 y que al derrotarlo obtienes el Anillo Único. Aún no hay hora, modo ni lugar de aparición oficiales.",
+ "lead": "🧙‍♂️💍 ¡El Señor Oscuro ya tiene fecha en Fortnite!",
+ "body": [
+  "Epic Games lo hizo oficial: Sauron llegará a Fortnite como jefe a partir del 31 de diciembre de 2026, y quien lo derrote ganará el Anillo Único. La confirmación llegó en la cuenta oficial de Fortnite, con el mensaje «El Señor Oscuro aguarda. Derrota al jefe Sauron y gana el Anillo Único. A partir del 31 de diciembre», acompañado de arte oficial de la colaboración con El Señor de los Anillos, según reporta The Fortnite Post.",
+  "Lo confirmado por Epic son tres cosas: Sauron es una pelea de jefe, la recompensa es el Anillo Único y la fecha de inicio es el 31 de diciembre. Lo que todavía NO es oficial: la hora exacta de inicio, en qué modo o modos aparecerá, en qué punto de la isla surgirá ni cuánto tiempo estará disponible. Epic tampoco ha detallado qué hace el Anillo dentro de la partida.",
+  "Los efectos que circulan en redes —invisibilidad en un reino de sombras, ver enemigos a través de estructuras, lentitud al llevarlo y la mirada de Sauron persiguiendo al portador— proceden de filtraciones de dataminers como HYPEX y ShiinaBR, no de Epic. Hay que tomarlos como no confirmados hasta que el objeto esté en el juego o Epic publique sus detalles. Ojo: este Anillo que se gana derrotando al jefe no es lo mismo que el emoticono del Anillo Único incluido en el set de cosméticos descifrado el 26 de diciembre.",
+  "El jefe es la segunda mitad de la colaboración. La primera es la tienda: el set con Aragorn, Gandalf, Legolas y Sauron como atuendos y Gollum como compañero se descifró el 26 de diciembre, y las filtraciones apuntan a su llegada hoy domingo 27 de diciembre a las 6:00 p.m. centro de México, aunque Epic aún no confirma esa fecha ni los precios en paVos. En cuanto el set aparezca en la tienda con precios oficiales, te lo contamos. ¿Vas a cazar a Sauron el 31 o primero aseguras a Gandalf?"
+ ],
+ "facts": [
+  "Epic Games confirmó oficialmente: jefe Sauron en Fortnite desde el 31 de diciembre de 2026",
+  "Al derrotar a Sauron ganas el Anillo Único; es recompensa de juego, no algo que se compra",
+  "Sin hora, modo ni lugar de aparición oficiales todavía",
+  "Los efectos del Anillo que circulan son filtración sin confirmar (HYPEX/ShiinaBR), no anuncio de Epic",
+  "El set de tienda (Aragorn, Gandalf, Legolas, Sauron, Gollum compañero) se espera hoy 27 dic 6:00 p.m. centro de México según filtraciones; Epic no confirma fecha ni precios"
+ ],
+ "image": "assets/noticias/fortnite-sauron-jefe-31-diciembre-anillo-unico-confirmado-epic.jpg",
+ "imageCredit": "Epic Games (arte oficial de Fortnite x El Señor de los Anillos)",
+ "sourceUrl": "https://fortnitepost.com/article/877603973",
+ "sourceName": "The Fortnite Post — Epic confirms Sauron boss in Fortnite on Dec 31 (27 dic 2026), con la publicación oficial de Fortnite del 26 dic"
+},
+{
  "id": "steam-98-juegos-nuevos-dia-2026-10-porciento-tiempo",
  "title": "Steam recibió unos 98 juegos nuevos por día en 2026… pero solo 10% del tiempo jugado fue a lanzamientos nuevos",
  "category": "Videojuegos",
