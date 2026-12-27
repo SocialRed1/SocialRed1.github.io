@@ -1048,6 +1048,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nothing-phone-4c-presentacion-india-28-diciembre",
+ "title": "Nothing Phone (4c): se presenta mañana 28 de diciembre en India, sin trasera transparente ni luces Glyph",
+ "category": "Celulares",
+ "hue": 20,
+ "icon": "phone",
+ "date": "2026-12-27T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nothing confirmó que el Phone (4c) se presenta el 28 de diciembre de 2026 en India, con trasera blanca texturizada y doble cámara en píldora diagonal. Es su modelo de entrada, por debajo del Phone (4b); las especificaciones que circulan aún son filtraciones y no hay precio ni fecha para México.",
+ "lead": "📱⚪ Adiós a la transparencia: el Nothing más barato cambia de look.",
+ "body": [
+  "Lo confirmado es poco, pero es oficial: la cuenta de Nothing India anunció el 24 de diciembre en X que el Phone (4c) se presenta en India el 28 de diciembre de 2026, con el lema «All you need» («Todo lo que necesitas») y un primer vistazo a su diseño. El adelanto muestra un teléfono blanco con trasera opaca y texturizada —el cofundador Akis Evangelidis la comparó con la superficie de una pelota de golf, inspirada en los Ear (1) originales— y un módulo de doble cámara en forma de píldora colocado en diagonal, con el flash LED aparte.",
+  "El cambio de diseño es la noticia: no hay panel trasero transparente ni luces Glyph, las dos señas de identidad de Nothing. La razón es el precio: el Phone (4c) se ubica por debajo del Phone (4b) como nueva puerta de entrada a la marca, y Evangelidis insinuó que costará menos de 25,000 rupias en India (unos 270 dólares), aunque la marca aún no publica el precio exacto ni las variantes. Una insinuación no es precio oficial: la cifra final se conocerá mañana en la presentación.",
+  "Ojo con la ficha técnica que ya circula, porque todavía es filtración y ni siquiera coincide entre fuentes: se habla de pantalla LCD de 6.7 pulgadas a 120 Hz, procesador MediaTek Dimensity 6300 (o de la serie 6000), 4 GB de RAM, 128 GB de almacenamiento, cámara principal de 50 MP y batería de 5,000 a 5,200 mAh. Nothing no ha confirmado ninguna de estas especificaciones, así que pueden cambiar mañana; hasta entonces hay que leerlas como rumores, no como datos del fabricante.",
+  "¿Y México? Por ahora el único lanzamiento confirmado es India. Nothing no ha anunciado fecha global ni precio para México u otros mercados, así que cualquier tienda que ya lo ofrezca está vendiendo expectativas. Mañana, con la presentación oficial, sabremos ficha, precio en India y si hay planes fuera de ese país. ¿Te convence un Nothing sin transparencia ni Glyph si el precio es bueno? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Confirmado por Nothing India en X (24 dic): presentación del Phone (4c) en India el 28 de diciembre de 2026, lema «All you need»",
+  "Diseño del adelanto oficial: trasera blanca opaca texturizada tipo pelota de golf, doble cámara en píldora diagonal, sin panel transparente ni luces Glyph",
+  "Se ubica por debajo del Phone (4b) como modelo de entrada; el cofundador insinuó menos de 25,000 rupias en India, sin precio exacto oficial",
+  "Filtraciones no confirmadas: LCD 6.7\" 120 Hz, Dimensity 6300, 4 GB RAM, 128 GB, cámara 50 MP, batería 5,000–5,200 mAh",
+  "Sin fecha ni precio para México: solo está confirmado el lanzamiento en India"
+ ],
+ "image": "assets/noticias/nothing-phone-4c-presentacion-india-28-diciembre.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.business-standard.com/technology/tech-news/nothing-phone-4c-teased-ahead-of-december-28-india-launch-what-to-expect-126122500193_1.html",
+ "sourceName": "Business Standard, «Nothing Phone 4c teased ahead of December 28 India launch» (confirmación de Nothing India en X, 24 dic 2026)"
+},
+{
  "id": "python-walrus-asigna-y-usa-consejo-programacion-27",
  "title": "💡 Consejo de programación #27: Python := (walrus) asigna y usa un valor en la misma línea",
  "category": "Programación",
