@@ -1048,6 +1048,33 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-27-diciembre",
+ "title": "🎧 Ofertas tech del 27 de diciembre: Razer Kraken V4 X a $59.99 y Turtle Beach Stealth 500 Xbox a $74.99",
+ "category": "Compras",
+ "hue": 145,
+ "icon": "cart",
+ "date": "2026-12-27T17:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos audífonos gamer verificados hoy 27 de diciembre en Amazon: los Razer Kraken V4 X (negro) con cable USB-C y RGB a $59.99 USD, y los Turtle Beach Stealth 500 Xbox (negro) inalámbricos a $74.99 USD.",
+ "lead": "🛒🎮 ¡Ofertas del domingo para tu setup! Unos Razer con RGB para PC y PS5, y unos Turtle Beach inalámbricos licenciados para Xbox.",
+ "body": [
+  "Hoy, 27 de diciembre, verificamos dos productos en Amazon para jugar con buen sonido. El primero son los Audífonos Razer Kraken V4 X en negro: audífonos gamer con cable USB-C y adaptador USB-A incluido, drivers TriForce de 40 mm, micrófono retráctil que se guarda cuando no lo usas, iluminación Chroma RGB y sonido envolvente 7.1. Están pensados para PC, PS5 y Switch 2. Su precio verificado hoy es de $59.99 USD, por debajo de su precio de lista de $79.99, según la lectura de bazar.earth marcada «Checked Dec 27, 2026», corroborada por PC Gamer al mismo precio en Amazon. Puedes verlos aquí: https://www.amazon.com/dp/B0D9ZQTZ8N?tag=socialred01-20",
+  "El segundo producto son los Audífonos Turtle Beach Stealth 500 Xbox en negro: audífonos gamer inalámbricos licenciados para Xbox Series X|S y Xbox One, con Bluetooth 5.2 para conectarlos también a otros dispositivos, drivers de 40 mm, micrófono flip-to-mute que se silencia al levantarlo y hasta 40 horas de batería. Su precio verificado hoy es de $74.99 USD, por debajo de su precio de lista de $89.99, según la lectura de bazar.earth marcada «Checked Dec 27, 2026» para la variante Xbox negra, corroborada por Android Authority el 21 de diciembre a $74.86. Puedes verlos aquí: https://www.amazon.com/dp/B0CYWLSCFW?tag=socialred01-20",
+  "¿Cuál te conviene? Si juegas en PC o PS5 y quieres RGB, sonido 7.1 y cero preocupaciones de batería, los Kraken V4 X por $59.99 son la opción con cable. Si tu consola es Xbox y prefieres libertad sin cables con hasta 40 horas de batería, los Stealth 500 por $74.99 encajan mejor. Ambos productos también están en nuestra sección Compras: https://socialred1.github.io/#/compras — Aviso de afiliado: los enlaces de Amazon de este artículo son enlaces de afiliado (tag socialred01-20) y Social Red puede ganar una comisión si compras desde ellos, sin costo extra para quien compra. Los precios fueron verificados hoy 27 de diciembre y pueden cambiar en Amazon en cualquier momento, igual que la disponibilidad, así que confirma el precio final antes de pagar. No prometemos disponibilidad ni precio en México sin confirmación. ¿Con cable y RGB o inalámbricos para Xbox: con cuáles te quedas?"
+ ],
+ "facts": [
+  "Audífonos Razer Kraken V4 X (negro), cable USB-C con adaptador USB-A, drivers TriForce de 40 mm, micrófono retráctil, Chroma RGB y sonido 7.1 para PC, PS5 y Switch 2: $59.99 USD (lista $79.99), verificado hoy 27 de diciembre con bazar.earth («Checked Dec 27, 2026») y corroborado por PC Gamer",
+  "Audífonos Turtle Beach Stealth 500 Xbox (negro), inalámbricos licenciados para Xbox Series X|S y Xbox One, Bluetooth 5.2, drivers de 40 mm, micrófono flip-to-mute y hasta 40 horas de batería: $74.99 USD (lista $89.99), verificado hoy 27 de diciembre con bazar.earth («Checked Dec 27, 2026») y corroborado por Android Authority el 21 de diciembre a $74.86",
+  "Ambos productos están también en la sección Compras de Social Red: https://socialred1.github.io/#/compras",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión sin costo extra para quien compra; precios verificados hoy y pueden cambiar en Amazon"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-27-diciembre.jpg",
+ "imageCredit": "Imágenes de producto: Razer y Turtle Beach vía Amazon, compuestas por Social Red",
+ "sourceUrl": "https://socialred1.github.io/#/compras",
+ "sourceName": "bazar.earth, lecturas marcadas «Checked Dec 27, 2026», corroboradas por PC Gamer y Android Authority (21 dic); sección Compras de Social Red"
+},
+{
  "id": "devin-iphone-ipad-agente-programacion-ia-cognition",
  "title": "📱🤖 Devin llega a iPhone y iPad: inicia sesiones, recibe avisos y fusiona pull requests desde el móvil",
  "category": "Apps y Herramientas",
