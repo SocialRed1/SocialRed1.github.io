@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "unbeatable-gratis-epic-undecimo-juego-misterioso-navidad",
+ "title": "UNBEATABLE es el undécimo juego misterioso gratis de Epic: reclámalo antes del 27 de diciembre a las 10:00 a.m.",
+ "category": "Videojuegos",
+ "hue": 320,
+ "icon": "gamepad",
+ "date": "2026-12-26T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy 26 de diciembre su undécimo juego misterioso de Navidad: UNBEATABLE, la aventura rítmica anime de D-CELL GAMES donde la música es ilegal, normalmente USD 27.99. Está gratis para PC hasta mañana domingo 27 de diciembre a las 10:00 a.m. hora del centro de México; al reclamarlo se queda en tu biblioteca para siempre.",
+ "lead": "🎁🎸 ¡Undécimo regalo de Epic! Una banda fugitiva en un mundo donde la música está prohibida, gratis por 24 horas.",
+ "body": [
+  "¡Ya se reveló el undécimo juego misterioso de Navidad de Epic Games Store! Hoy sábado 26 de diciembre, a las 10:00 a.m. hora del centro de México, Epic desbloqueó UNBEATABLE como su regalo navideño del día, en reemplazo de DEATHLOOP, que venció a esa misma hora. Lo verificamos directamente en la tienda oficial de Epic, donde aparece gratis con -100% de descuento sobre su precio habitual de USD 27.99. La ventana es de solo 24 horas: la oferta termina mañana domingo 27 de diciembre a las 10:00 a.m. hora del centro de México (GMT-6), cuando Epic revele el duodécimo juego misterioso. Si lo reclamas a tiempo, se queda en tu biblioteca para siempre, aunque lo instales después.",
+  "¿De qué va UNBEATABLE? Es una aventura rítmica con estilo anime dibujado a mano, de D-CELL GAMES y publicada por Playstack. Sigues a Beat y su banda en un mundo donde la música es ilegal: exploras la ciudad, hablas con la gente a tu ritmo y, cuando toca tocar, el ritmo se juega con solo dos botones, uno para las notas de arriba y otro para las de abajo. Suena simple, pero la gracia está en la historia, el arte y la banda sonora. Es un juego para un jugador, ideal para una tarde de vacaciones si te gustan los juegos musicales con mucha personalidad.",
+  "Un aviso importante antes de reclamarlo: según la ficha oficial de Epic, UNBEATABLE no tiene textos en español. Está disponible en inglés, japonés y chino simplificado, y es una aventura con bastante diálogo, así que si no lees inglés te perderás parte de los chistes y de la historia. Aun así, como es gratis y se queda en tu biblioteca, vale la pena agregarlo: no pierdes nada y el ritmo se disfruta igual.",
+  "Cómo reclamarlo en un minuto: entra a la Epic Games Store en tu navegador o en el Epic Games Launcher, inicia sesión con tu cuenta gratuita de Epic, busca UNBEATABLE en la sección de juegos gratis, pulsa «Obtener» y confirma la orden con total $0. No necesitas instalarlo antes de la fecha límite: lo importante es que quede reclamado antes de mañana 27 de diciembre a las 10:00 a.m. hora del centro de México. Después podrás descargarlo cuando quieras, y mañana a la misma hora llega el siguiente juego misterioso. ¿Ya reclamaste el tuyo o vas corriendo antes de que se acabe la música?"
+ ],
+ "facts": [
+  "UNBEATABLE es el undécimo juego misterioso gratis de Navidad de Epic Games Store, revelado hoy 26 de diciembre a las 10:00 a.m. hora del centro de México, en reemplazo de DEATHLOOP",
+  "Gratis para PC hasta mañana domingo 27 de diciembre de 2026 a las 10:00 a.m. hora del centro de México (GMT-6), según la ficha oficial; al reclamarlo se queda en tu biblioteca",
+  "Precio habitual: USD 27.99; aventura rítmica anime de D-CELL GAMES, publicada por Playstack, en un mundo donde la música es ilegal",
+  "Aviso: no tiene textos en español; la ficha oficial indica texto en inglés, japonés y chino simplificado",
+  "Cómo reclamar: Epic Games Store o Launcher, iniciar sesión, buscar UNBEATABLE, pulsar Obtener y confirmar con total $0; no hace falta instalarlo antes de la fecha límite",
+  "Mañana 27 de diciembre a las 10:00 a.m. centro de México Epic revela el duodécimo juego misterioso"
+ ],
+ "image": "assets/noticias/unbeatable-gratis-epic-undecimo-juego-misterioso-navidad.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/p/unbeatable-e0ea49?lang=es-MX",
+ "sourceName": "Epic Games Store, ficha oficial de UNBEATABLE y sección de juegos gratis (verificado 26 dic 2026)"
+},
+{
  "id": "ofertas-compras-tech-26-diciembre",
  "title": "Ofertas tech del 26 de diciembre: mouse Logitech G305 X Superlight a $59.99 y audífonos Sony WH-CH730N a $98.00",
  "category": "Compras",
