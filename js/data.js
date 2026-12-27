@@ -963,7 +963,24 @@ SR.ITEMS = {
   // (BasketPrice 26 dic 6:44 AM ET) e HyperX Cloud Alpha Wireless
   // sigue a $108.99 (CheckedDeals USA, datos 26 dic).
     { id: 'logitech-g305-x-superlight-negro', name: 'Mouse Logitech G305 X Superlight (negro)', tagline: '59 gramos con sensor HERO 44K', desc: 'Mouse gamer inalámbrico de solo 59 g con sensor HERO 44K, LIGHTSPEED y Bluetooth, RGB y más de 130 horas de batería recargable por USB-C.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0GVSDM5CL?tag=socialred01-20', image: 'assets/compras/logitech-g305-x-superlight-negro.jpg', hue: 190, icon: 'game', tags: ['logitech', 'mouse', 'gaming', 'inalambrico'] },
-    { id: 'sony-wh-ch730n-avena', name: 'Audífonos Sony WH-CH730N (avena)', tagline: 'Cancelación de ruido y 50 horas', desc: 'Audífonos inalámbricos de Sony con cancelación activa de ruido, solo 207 g, hasta 50 horas de batería con ANC y carga rápida de 3 minutos.', price: 98.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0HFBMXJQ9?tag=socialred01-20', image: 'assets/compras/sony-wh-ch730n-avena.jpg', hue: 35, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido', 'bluetooth'] }
+    { id: 'sony-wh-ch730n-avena', name: 'Audífonos Sony WH-CH730N (avena)', tagline: 'Cancelación de ruido y 50 horas', desc: 'Audífonos inalámbricos de Sony con cancelación activa de ruido, solo 207 g, hasta 50 horas de batería con ANC y carga rápida de 3 minutos.', price: 98.00, currency: 'USD', category: 'Audio', store: 'amazon', url: 'https://www.amazon.com/dp/B0HFBMXJQ9?tag=socialred01-20', image: 'assets/compras/sony-wh-ch730n-avena.jpg', hue: 35, icon: 'play', tags: ['sony', 'audifonos', 'cancelacion-de-ruido', 'bluetooth'] },
+  // 27 dic 2026: +2 productos. Audífonos Razer Kraken V4 X negro
+  // $59.99, ASIN B0D9ZQTZ8N, verificados HOY con bazar.earth
+  // (Checked Dec 27, 2026; 13% bajo su precio habitual, lista $79.99);
+  // corroborados por PC Gamer (Amazon $59.99 negro). Audífonos
+  // Turtle Beach Stealth 500 Xbox negro $74.99, ASIN B0CYWLSCFW,
+  // verificados HOY con bazar.earth (Checked Dec 27, 2026, variante
+  // Xbox negra); corroborados por Android Authority 21 dic ($74.86,
+  // lista $89.99). Sin rating: no hay estrellas de Amazon verificadas
+  // hoy para estos listados. Imágenes locales de tienda (GameStop /
+  // Shopify oficial Turtle Beach), convertidas a JPG. MANTENIMIENTO:
+  // Samsung S30GD sigue a $79.99 hoy (CheckedDeals USA 27 dic 1:13 AM
+  // EST, ASIN B0DK468KVS) y G502 HERO sigue ~$39.99 (Pickoryx 26 dic
+  // $39.98); sin cambios. Quedaron FUERA hoy: Sony ULT WEAR (precios
+  // en conflicto HOY: $123.99 vs $128.00) e HyperX Cloud Jet
+  // ($49.47 solo en TechDeals, sin corroboración de rastreador hoy).
+    { id: 'razer-kraken-v4-x-negro', name: 'Audífonos Razer Kraken V4 X (negro)', tagline: 'USB-C, RGB y sonido 7.1', desc: 'Audífonos gamer con cable USB-C y adaptador USB-A, drivers TriForce de 40 mm, micrófono retráctil, Chroma RGB y sonido envolvente 7.1 para PC, PS5 y Switch 2.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D9ZQTZ8N?tag=socialred01-20', image: 'assets/compras/razer-kraken-v4-x-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'rgb'] },
+    { id: 'turtle-beach-stealth-500-xbox-negro', name: 'Audífonos Turtle Beach Stealth 500 Xbox (negro)', tagline: 'Inalámbrico Xbox con 40 horas', desc: 'Audífonos gamer inalámbricos licenciados para Xbox Series X|S y Xbox One, con Bluetooth 5.2, drivers de 40 mm, micrófono flip-to-mute y hasta 40 horas de batería.', price: 74.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CYWLSCFW?tag=socialred01-20', image: 'assets/compras/turtle-beach-stealth-500-xbox-negro.jpg', hue: 150, icon: 'game', tags: ['turtle-beach', 'audifonos', 'gaming', 'xbox', 'inalambrico'] }
   ]
 };
 
