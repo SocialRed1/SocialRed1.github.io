@@ -1048,6 +1048,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "monument-valley-3-gratis-epic-duodecimo-juego-misterioso-navidad",
+ "title": "🎁 Monument Valley 3 es el duodécimo juego misterioso gratis de Epic: reclámalo antes del 28 de diciembre a las 10:00 a.m.",
+ "category": "Videojuegos",
+ "hue": 175,
+ "icon": "gamepad",
+ "date": "2026-12-27T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy 27 de diciembre su duodécimo juego misterioso de Navidad: Monument Valley 3, la aventura de puzles de ilusiones ópticas de ustwo games, normalmente USD 14.99. Está gratis para PC hasta mañana lunes 28 de diciembre a las 10:00 a.m. hora del centro de México; al reclamarlo se queda en tu biblioteca para siempre.",
+ "lead": "🎁🧩 ¡Duodécimo regalo de Epic! Arquitectura imposible, templos que se giran y un camino que aparece donde no lo había, gratis por 24 horas.",
+ "body": [
+  "¡Ya se reveló el duodécimo juego misterioso de Navidad de Epic Games Store! Hoy domingo 27 de diciembre, a las 10:00 a.m. hora del centro de México, Epic desbloqueó Monument Valley 3 como su regalo navideño del día, en reemplazo de UNBEATABLE, que venció a esa misma hora. Lo verificamos directamente en la tienda oficial de Epic, donde aparece gratis con -100% de descuento sobre su precio habitual de USD 14.99. La ventana es de solo 24 horas: la oferta termina mañana lunes 28 de diciembre a las 10:00 a.m. hora del centro de México (CST), cuando Epic revele el decimotercer juego misterioso. Si lo reclamas a tiempo, se queda en tu biblioteca para siempre, aunque lo instales después.",
+  "¿De qué va Monument Valley 3? Es la tercera entrega de la serie de ustwo games, una aventura de puzles tranquila donde la perspectiva es la herramienta: giras, deslizas y encajas construcciones imposibles hasta que dos caminos separados se convierten en uno. Guías a Noor, una joven aprendiz, por templos, ruinas y mares que suben, navegando en un pequeño bote hacia rutas escondidas. Es un juego para un jugador, sin prisas ni enemigos: ideal para una tarde de vacaciones si te gustan los acertijos visuales y el arte minimalista.",
+  "Buenas noticias para jugarlo en español: según la ficha oficial de Epic, Monument Valley 3 incluye textos en español latinoamericano y español de España, además de muchos otros idiomas. Y hay un extra: la descripción oficial menciona la expansión The Garden of Life, con cuatro capítulos nuevos, disponible gratis para todas las personas que tengan el juego, así que al reclamarlo también podrás disfrutar ese contenido adicional sin pagar más. Ojo: la oferta gratuita es solo para la edición de PC (Windows) en Epic Games Store; no incluye copias para consolas ni para otras tiendas.",
+  "Cómo reclamarlo en un minuto: entra a la Epic Games Store en tu navegador o en el Epic Games Launcher, inicia sesión con tu cuenta gratuita de Epic, busca Monument Valley 3 en la sección de juegos gratis, pulsa «Obtener» y confirma la orden con total $0. No necesitas instalarlo antes de la fecha límite: lo importante es que quede reclamado antes de mañana 28 de diciembre a las 10:00 a.m. hora del centro de México. Después podrás descargarlo cuando quieras, y mañana a la misma hora llega el siguiente juego misterioso. ¿Ya reclamaste el tuyo o vas corriendo antes de que se cierre el camino?"
+ ],
+ "facts": [
+  "Monument Valley 3 es el duodécimo juego misterioso gratis de Navidad de Epic Games Store, revelado hoy 27 de diciembre a las 10:00 a.m. hora del centro de México, en reemplazo de UNBEATABLE",
+  "Gratis para PC (Windows) hasta mañana lunes 28 de diciembre de 2026 a las 10:00 a.m. hora del centro de México (CST), según la ficha oficial; al reclamarlo se queda en tu biblioteca",
+  "Precio habitual: USD 14.99; aventura de puzles de ilusiones ópticas de ustwo games, desarrollador y editor, donde guías a la aprendiz Noor",
+  "Textos en español latinoamericano y español de España, según la ficha oficial de Epic",
+  "La expansión The Garden of Life, con cuatro capítulos nuevos, está disponible gratis para todas las personas que tengan el juego, según la descripción oficial",
+  "Cómo reclamar: Epic Games Store o Launcher, iniciar sesión, buscar Monument Valley 3, pulsar Obtener y confirmar con total $0; no hace falta instalarlo antes de la fecha límite",
+  "Mañana 28 de diciembre a las 10:00 a.m. centro de México Epic revela el decimotercer juego misterioso"
+ ],
+ "image": "assets/noticias/monument-valley-3-gratis-epic-duodecimo-juego-misterioso-navidad.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=en-US",
+ "sourceName": "Epic Games Store, ficha oficial de Monument Valley 3 y sección de juegos gratis (verificado 27 dic 2026)"
+},
+{
  "id": "ofertas-compras-tech-27-diciembre",
  "title": "🎧 Ofertas tech del 27 de diciembre: Razer Kraken V4 X a $59.99 y Turtle Beach Stealth 500 Xbox a $74.99",
  "category": "Compras",
