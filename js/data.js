@@ -1031,6 +1031,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-bloquear-ocultar-app-face-id-consejo-dia-20",
+ "title": "Consejo Apple #20: bloquea u oculta una app del iPhone con Face ID",
+ "category": "Apple",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-26T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Prestas tu iPhone un momento, pero no quieres que abran tu banco o tus chats. Mantén presionada la app y elige «Solicitar Face ID»: puedes bloquearla, o bloquearla y ocultarla de la pantalla de inicio.",
+ "lead": "🍎🔐 Tu cara es la llave: esa app privada ya no se abre sin Face ID… y si quieres, ni siquiera se ve.",
+ "body": [
+  "¿Le prestas tu iPhone a alguien para ver una foto y te preocupa que se meta a otra app? Apple tiene una función pensada justo para eso. Según Apple Support, puedes bloquear u ocultar apps concretas: bloquear una app hace que se requiera Face ID, Touch ID o tu código para abrirla, y su información no aparece en otros lados, como notificaciones, vistas previas, búsquedas, sugerencias de Siri o CarPlay.",
+  "Bloquearla toma segundos. Ve a la pantalla de inicio, mantén presionada la app hasta que se abra el menú de acciones rápidas y toca «Solicitar Face ID» (en algunos iPhone verás Touch ID o código, según el modelo y el idioma). Vuelve a tocar esa opción y autentícate. Listo: cada vez que alguien toque esa app, el iPhone pedirá tu cara, tu huella o tu código. Y ojo, abrirla una vez no la desbloquea para siempre: al cerrarla, se vuelve a bloquear sola.",
+  "¿Quieres que ni siquiera se vea? En el mismo menú elige «Ocultar y requerir Face ID», autentícate y toca «Ocultar app». La app desaparece de la pantalla de inicio, de la biblioteca de apps y de los resultados de búsqueda, y pasa a la carpeta Ocultas, al final de la biblioteca de apps, que también pide autenticación para abrirse. Para encontrarla después, desliza a la izquierda hasta la biblioteca de apps, entra a Ocultas y autentícate; también puedes ver la lista en Configuración > Apps > Apps ocultas.",
+  "Hay límites importantes que conviene saber. Las apps que ya vienen instaladas con el iPhone no se pueden ocultar: ocultar solo funciona con apps descargadas de la App Store, y tampoco se puede ocultar el navegador web predeterminado. Además, el bloqueo u ocultamiento solo aplica a ese iPhone: no se sincroniza con iCloud ni con tus otros dispositivos. Para quitarlo, mantén presionada la app y toca «No solicitar Face ID», autentícate, y vuelve a la normalidad. ¿Qué app bloquearías primero: el banco, los chats o las fotos?"
+ ],
+ "facts": [
+  "Bloquear: mantén presionada la app en la pantalla de inicio > «Solicitar Face ID» (o Touch ID o código) y autentícate (Apple Support)",
+  "Una app bloqueada no muestra su información en notificaciones, vistas previas, búsquedas, sugerencias de Siri ni CarPlay",
+  "Ocultar: «Ocultar y requerir Face ID» > autentícate > «Ocultar app»; pasa a la carpeta Ocultas de la biblioteca de apps",
+  "Solo se pueden ocultar apps descargadas de la App Store; las que vienen instaladas y el navegador predeterminado no se pueden ocultar",
+  "Abrir una app bloqueada no la desbloquea permanentemente: se vuelve a bloquear al cerrarla",
+  "El estado no se sincroniza con iCloud: solo aplica a ese iPhone. Para quitarlo: «No solicitar Face ID» y autentícate"
+ ],
+ "image": "assets/noticias/apple-bloquear-ocultar-app-face-id-consejo-dia-20.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-us/guide/iphone/iph00f208d05/ios",
+ "sourceName": "Apple Support — Bloquear u ocultar una app en el iPhone (verificado 26 dic 2026)"
+},
+{
  "id": "microsoft-controlador-nvme-nativo-windows-11-ssd",
  "title": "Microsoft llevará su controlador NVMe nativo a Windows 11: tu SSD podría ir más rápido sin comprar nada",
  "category": "Windows",
