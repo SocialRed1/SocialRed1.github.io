@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:06:40.326664Z",
+  "generated_at": "2026-12-27T16:25:42.760767Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "SdOpX-qgj8k",
+      "title": "JavaScript en 1 minuto: toSorted() ordena sin modificar el original",
+      "date": "2026-12-27T16:19:02Z",
+      "url": "https://www.youtube.com/shorts/SdOpX-qgj8k",
+      "thumbnail": "https://i4.ytimg.com/vi/SdOpX-qgj8k/hqdefault.jpg"
+    },
     {
       "id": "oDsVvZtOZU4",
       "title": "Donald Knuth: creó TeX y la biblia de los algoritmos",
@@ -699,20 +706,13 @@
       "date": "2026-12-04T14:26:54Z",
       "url": "https://www.youtube.com/watch?v=AWWuatpSRu8",
       "thumbnail": "https://i2.ytimg.com/vi/AWWuatpSRu8/hqdefault.jpg"
-    },
-    {
-      "id": "lIpw6f6SrVc",
-      "title": "🐍 Aprende PYTHON desde CERO | Cap. 1: Instalar Python + PyCharm + primer Hola Mundo",
-      "date": "2026-12-04T14:17:27Z",
-      "url": "https://www.youtube.com/watch?v=lIpw6f6SrVc",
-      "thumbnail": "https://i1.ytimg.com/vi/lIpw6f6SrVc/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 604,
-    "views": 115543,
-    "videos": 233,
-    "fetched_at": "2026-12-27T09:06:41.060123Z",
+    "views": 115840,
+    "videos": 234,
+    "fetched_at": "2026-12-27T16:25:43.516223Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
