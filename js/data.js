@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-senor-anillos-ya-en-tienda-lote-4500-pavos-27-diciembre",
+ "title": "🧙‍♂️ Fortnite: El Señor de los Anillos YA está en la tienda — lote completo por 4,500 paVos",
+ "category": "Videojuegos",
+ "hue": 35,
+ "icon": "game",
+ "date": "2026-12-27T18:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La Tierra Media ya llegó a la tienda de Fortnite esta noche del 27 de diciembre: el lote de El Señor de los Anillos cuesta 4,500 paVos e incluye 19 objetos, con Aragorn, Gandalf el Gris, Legolas, Sauron y Gollum como compañero. Gandalf suelto cuesta 1,800 paVos y Gollum 1,500.",
+ "lead": "🧙‍♂️🌋 ¡Ya es real! El Señor de los Anillos aterrizó en la tienda de Fortnite y ya tenemos precios.",
+ "body": [
+  "¡La Tierra Media ya está en Fortnite! Esta noche de domingo 27 de diciembre, con la rotación de tienda de las 6:00 p.m. hora del centro de México (7:00 p.m. del Este), la colaboración con El Señor de los Anillos apareció en vivo en la tienda del juego. Epic Games había confirmado esta mañana que los héroes y villanos llegarían esta noche, pero faltaba lo que todos esperaban para hacer cuentas: el precio. Según las capturas de la tienda en vivo compartidas por HYPEX y ShiinaBR y reportadas por The Fortnite Post, el lote completo cuesta 4,500 paVos.",
+  "El lote de El Señor de los Anillos incluye 19 objetos, entre ellos los atuendos de Aragorn, Gandalf el Gris, Legolas y Sauron, además de Gollum como compañero (sidekick) que te sigue en partida, no como atuendo jugable. En las primeras capturas de la tienda también se ven objetos como la Estrella Vespertina (Evenstar), el Ojo de Sauron, los fuegos artificiales de Gandalf y la maza de Sauron, parte del set que se había descifrado en los archivos del juego el 26 de diciembre.",
+  "Si no quieres el lote completo, también hay precios individuales visibles en las capturas: Gandalf el Gris cuesta 1,800 paVos, el compañero Gollum 1,500 paVos, el ala delta Gwaihir 1,300 paVos y la capa de Gandalf 300 paVos. No todos los precios individuales se alcanzaban a leer en las primeras imágenes, así que antes de comprar por separado revisa la tienda dentro del juego; con 19 objetos, el lote de 4,500 paVos es la opción pensada para quien quiere el set completo.",
+  "Lo que todavía no está confirmado es hasta cuándo se quedará el set en la tienda: ni Epic ni las primeras publicaciones de la tienda en vivo confirman una fecha de salida, así que no des por segura ninguna fecha que veas circular. Y recuerda que esto es solo la mitad de la colaboración: el 31 de diciembre llega el jefe Sauron a la partida, y al derrotarlo ganas el Anillo Único, como Epic confirmó el 26 de diciembre. ¿Te llevas el lote completo o solo a tu personaje favorito?"
+ ],
+ "facts": [
+  "El Señor de los Anillos ya está en vivo en la tienda de Fortnite desde hoy 27 de diciembre, rotación de las 6:00 p.m. centro de México",
+  "Lote completo: 4,500 paVos por 19 objetos (capturas de tienda en vivo vía HYPEX y ShiinaBR, reportadas por The Fortnite Post)",
+  "Atuendos de Aragorn, Gandalf el Gris, Legolas y Sauron, con Gollum como compañero (sidekick)",
+  "Precios individuales visibles: Gandalf el Gris 1,800 paVos, Gollum 1,500, ala delta Gwaihir 1,300 y capa de Gandalf 300",
+  "Fecha de salida de la tienda aún sin confirmar por Epic",
+  "El jefe Sauron y el Anillo Único llegan el 31 de diciembre (confirmado por Epic el 26 dic)"
+ ],
+ "image": "assets/noticias/fortnite-senor-anillos-ya-en-tienda-lote-4500-pavos-27-diciembre.jpg",
+ "imageCredit": "Epic Games (arte oficial de Fortnite x El Señor de los Anillos)",
+ "sourceUrl": "https://fortnitepost.com/article/283566107",
+ "sourceName": "The Fortnite Post — Lord of the Rings is live in Fortnite (27 dic 2026), con capturas de la tienda en vivo de HYPEX y ShiinaBR; confirmación oficial de Epic Games de esta mañana"
+},
+{
  "id": "monument-valley-3-gratis-epic-duodecimo-juego-misterioso-navidad",
  "title": "🎁 Monument Valley 3 es el duodécimo juego misterioso gratis de Epic: reclámalo antes del 28 de diciembre a las 10:00 a.m.",
  "category": "Videojuegos",
