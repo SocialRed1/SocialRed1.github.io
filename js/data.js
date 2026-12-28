@@ -1068,6 +1068,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "youtube-music-portada-pantalla-completa-fijar-biblioteca-28-diciembre-2026",
+ "title": "🎵 YouTube Music pone la portada a pantalla completa y ya deja fijar favoritos en tu biblioteca",
+ "category": "Apps",
+ "hue": 350,
+ "icon": "music",
+ "date": "2026-12-28T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "YouTube Music está desplegando dos cambios en Android e iOS con la versión 9.51: la portada del álbum puede llenar toda la pantalla de reproducción y ahora puedes fijar álbumes, artistas, listas y podcasts arriba de tu biblioteca. Es despliegue gradual desde los servidores de Google, así que actualizar no garantiza verlo de inmediato, y la portada completa podría estar limitada a Premium por ahora.",
+ "lead": "🎵 Tu música favorita, a pantalla completa y siempre a la mano en tu biblioteca.",
+ "body": [
+  "Si usas YouTube Music, hay dos novedades que vale la pena buscar en tu app. Según reportó 9to5Google el 23 de diciembre de 2026, Google está desplegando la portada a pantalla completa y la opción de fijar elementos en la biblioteca, en Android e iOS, asociadas a la versión 9.51 de la app.",
+  "La primera es visual: en la pantalla de reproducción, la portada del álbum ya no queda como un cuadrado con espacio alrededor, sino que se extiende de borde a borde de la pantalla y sube detrás de la barra de estado y de los controles superiores. Si prefieres el diseño anterior, un toque sobre la portada la encoge de vuelta a la vista compacta, y la app recuerda tu elección. Ojo con la letra chica: 9to5Google solo vio esta vista en cuentas con YouTube Premium o YouTube Music Premium, y sugiere que en la versión gratuita el banner de anuncios podría ser la razón; Google no lo ha confirmado oficialmente.",
+  "La segunda novedad es práctica para el día a día: en la pestaña Biblioteca aparece la opción «Fijar en la biblioteca» (Pin to Library) al final del menú de tres puntos de cada álbum, artista, lista de reproducción o podcast. Lo que fijes queda siempre arriba de tu biblioteca, sin tener que bajar entre todo lo que has guardado. No confundir con «Fijar en marcación rápida» (Pin to Speed dial), que sigue existiendo para la pestaña de inicio: son dos fijados distintos. De paso, el ícono de búsqueda de la biblioteca se movió junto al botón que cambia entre vista de cuadrícula y lista.",
+  "¿Cuándo llega a tu teléfono? El despliegue es gradual y se activa desde los servidores de Google con la versión 9.51, así que puedes tener la app actualizada y todavía no ver los cambios durante días. No hay confirmación oficial de que ya esté activo para todas las cuentas en México, así que si aún no te aparece, no es que hagas algo mal: toca esperar a que Google lo encienda en tu cuenta. Revisa que tengas la versión 9.51 o posterior y cuéntanos en los comentarios: ¿ya te llegó la portada a pantalla completa o el fijado en biblioteca?"
+ ],
+ "facts": [
+  "9to5Google reportó el 23 de diciembre de 2026 el despliegue de portada a pantalla completa y fijado en biblioteca en YouTube Music",
+  "Ambos cambios llegan por activación desde servidor con la versión 9.51, en Android e iOS",
+  "La portada se extiende de borde a borde y detrás de la barra de estado y los controles; un toque la vuelve a la vista compacta y la app recuerda la elección",
+  "La portada a pantalla completa podría estar limitada a YouTube Premium y YouTube Music Premium: 9to5Google no la vio en cuentas gratuitas y Google no lo ha confirmado",
+  "«Fijar en la biblioteca» (Pin to Library) está al final del menú de tres puntos de álbumes, artistas, listas y podcasts, y los deja arriba de la pestaña Biblioteca",
+  "«Fijar en marcación rápida» (Pin to Speed dial) sigue existiendo en la pestaña de inicio; son opciones distintas",
+  "Despliegue gradual: actualizar a la 9.51 no garantiza verlo de inmediato y no hay confirmación de disponibilidad total en México"
+ ],
+ "image": "assets/noticias/youtube-music-portada-pantalla-completa-fijar-biblioteca-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
+ "sourceName": "9to5Google, «YouTube Music rolling out fullscreen cover art, Library pinning» (23 de diciembre de 2026)"
+},
+{
  "id": "pocketnt-programas-windows-x64-android-28-diciembre-2026",
  "title": "🪟📱 PocketNT corre programas de Windows x64 en Android sin máquina virtual, y ya sumó los de 32 bits",
  "category": "Android",
