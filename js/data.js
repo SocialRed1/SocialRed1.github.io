@@ -1068,6 +1068,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "pocketnt-programas-windows-x64-android-28-diciembre-2026",
+ "title": "🪟📱 PocketNT corre programas de Windows x64 en Android sin máquina virtual, y ya sumó los de 32 bits",
+ "category": "Android",
+ "hue": 205,
+ "icon": "phone",
+ "date": "2026-12-28T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "PocketNT 0.2.0, publicado el 27 de diciembre de 2026, empezó a correr programas de Windows x64 (los de Intel y AMD) en Android usando Prism, el traductor de Windows 11 para Arm, con demos de LibreOffice y Audacity. Es un proyecto experimental e independiente, no es de Microsoft ni de Google, y ya avanzó: la 0.2.5 sumó programas de 32 bits. Probado en pocos equipos, así que tómalo como experimento, no como reemplazo de tu PC.",
+ "lead": "🪟 Tu teléfono Android corriendo LibreOffice de Windows, sin máquina virtual y sin root: eso es PocketNT.",
+ "body": [
+  "Imagina abrir en tu teléfono un programa de Windows pensado para una computadora Intel o AMD, sin emulador pesado y sin root. Eso es lo que logró PocketNT con su versión 0.2.0, publicada el 27 de diciembre de 2026, apenas días después de su primera versión pública. PocketNT es un proyecto experimental e independiente: no es de Microsoft ni de Google, y su propia documentación lo aclara. En sus demos se ven corriendo en un teléfono programas como LibreOffice (hojas de cálculo con gráficas) y Audacity reproduciendo audio, en sus versiones x64 de Windows.",
+  "¿Cómo lo hace sin máquina virtual? PocketNT implementa su propio núcleo compatible con Windows en modo usuario: carga los programas de Windows sin modificar y las bibliotecas del propio Windows dentro de procesos normales de Android, y responde a las llamadas que esos programas hacen al sistema. Los programas ARM64 corren directo en el procesador del teléfono. Para los x64 usa Prism, el traductor que ya trae Windows 11 para Arm: solo se traduce el código del programa, mientras las bibliotecas de Windows siguen siendo código ARM64, así que buena parte del trabajo corre a velocidad nativa. Desde la versión 0.2.5, publicada el 28 de diciembre, también corren programas de 32 bits (x86) y muchos instaladores, y la 0.2.6 ya suma Windows en 19 idiomas, según las notas oficiales del proyecto.",
+  "Antes de correr a instalarlo, los límites importan: el proyecto es muy joven y su autor advierte que muchos programas todavía no arrancan. Ha sido probado en un solo equipo, un Pixel 10 Pro, con Windows 11 Pro 26H2; otros teléfonos no están probados. Necesitas un teléfono o tableta ARM64 con Android 10 o posterior, unos 14 GB libres y una licencia de Windows 11: la app no contiene archivos de Windows, los descarga de los servidores de Microsoft (unos 6.4 GB) durante la instalación. Todavía no soporta apps de la Microsoft Store, impresión ni audio AAC. Y ojo con la seguridad: el proyecto advierte que no aplica las barreras internas de Windows como en una PC, así que no lo uses para abrir archivos en los que no confíes.",
+  "En resumen: PocketNT 0.2.0 fue el salto que llevó los programas x64 de Windows a Android, y en un día el proyecto ya sumó los de 32 bits. Es código abierto (GPL-3.0), gratuito y fascinante para experimentar, pero sigue siendo eso: un experimento probado en pocos equipos, no un Windows oficial para tu teléfono. ¿Qué programa de Windows te gustaría llevar en el bolsillo si esto madura? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "PocketNT 0.2.0 se publicó el 27 de diciembre de 2026 y sumó programas de Windows x64 (Intel/AMD) en Android",
+  "Usa Prism, el traductor de Windows 11 para Arm; solo se traduce el código del programa y las bibliotecas de Windows quedan ARM64",
+  "Sin máquina virtual y sin root: implementa un núcleo compatible con Windows en modo usuario sobre Android",
+  "Demos oficiales: LibreOffice y Audacity en sus versiones x64 corriendo en un Pixel 10 Pro",
+  "Desde la 0.2.5 (28 de diciembre de 2026) también corren programas de 32 bits (x86) y muchos instaladores; la 0.2.6 suma Windows en 19 idiomas",
+  "Proyecto experimental e independiente, código abierto GPL-3.0: no es de Microsoft ni de Google y no contiene código de Microsoft",
+  "Probado en un solo equipo (Pixel 10 Pro); muchos programas todavía no arrancan",
+  "Requisitos: equipo ARM64 con Android 10 o posterior, unos 14 GB libres y licencia de Windows 11; descarga unos 6.4 GB de Windows desde Microsoft",
+  "Sin soporte todavía para apps de la Microsoft Store, impresión ni audio AAC; no abras archivos no confiables, advierte el proyecto"
+ ],
+ "image": "assets/noticias/pocketnt-programas-windows-x64-android-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://github.com/everettjf/PocketNT",
+ "sourceName": "PocketNT en GitHub, notas oficiales del proyecto (everettjf/PocketNT)"
+},
+{
  "id": "windows-win-x-menu-vinculos-rapidos-consejo-windows-22",
  "title": "💡 Consejo Windows #22: Win + X abre el menú de vínculos rápidos, sin buscar en menús",
  "category": "Windows",
