@@ -980,7 +980,27 @@ SR.ITEMS = {
   // en conflicto HOY: $123.99 vs $128.00) e HyperX Cloud Jet
   // ($49.47 solo en TechDeals, sin corroboración de rastreador hoy).
     { id: 'razer-kraken-v4-x-negro', name: 'Audífonos Razer Kraken V4 X (negro)', tagline: 'USB-C, RGB y sonido 7.1', desc: 'Audífonos gamer con cable USB-C y adaptador USB-A, drivers TriForce de 40 mm, micrófono retráctil, Chroma RGB y sonido envolvente 7.1 para PC, PS5 y Switch 2.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0D9ZQTZ8N?tag=socialred01-20', image: 'assets/compras/razer-kraken-v4-x-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'rgb'] },
-    { id: 'turtle-beach-stealth-500-xbox-negro', name: 'Audífonos Turtle Beach Stealth 500 Xbox (negro)', tagline: 'Inalámbrico Xbox con 40 horas', desc: 'Audífonos gamer inalámbricos licenciados para Xbox Series X|S y Xbox One, con Bluetooth 5.2, drivers de 40 mm, micrófono flip-to-mute y hasta 40 horas de batería.', price: 74.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CYWLSCFW?tag=socialred01-20', image: 'assets/compras/turtle-beach-stealth-500-xbox-negro.jpg', hue: 150, icon: 'game', tags: ['turtle-beach', 'audifonos', 'gaming', 'xbox', 'inalambrico'] }
+    { id: 'turtle-beach-stealth-500-xbox-negro', name: 'Audífonos Turtle Beach Stealth 500 Xbox (negro)', tagline: 'Inalámbrico Xbox con 40 horas', desc: 'Audífonos gamer inalámbricos licenciados para Xbox Series X|S y Xbox One, con Bluetooth 5.2, drivers de 40 mm, micrófono flip-to-mute y hasta 40 horas de batería.', price: 74.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CYWLSCFW?tag=socialred01-20', image: 'assets/compras/turtle-beach-stealth-500-xbox-negro.jpg', hue: 150, icon: 'game', tags: ['turtle-beach', 'audifonos', 'gaming', 'xbox', 'inalambrico'] },
+  // 28 dic 2026: +2 productos. Audífonos ASUS ROG Pelta negro
+  // $64.99, ASIN B0DNTLYK6Z, verificados HOY con CheckedDeals USA
+  // (lectura 28 dic 2:27 AM EST, InStock, vendido y enviado por
+  // Amazon.com, -50% sobre lista $129.99); corroborados hoy por
+  // smarthousegears (precios Amazon.com 28 dic 3:23 AM ET, $64.99).
+  // Teclado ASUS ROG Strix Scope II 96 Wireless negro (NX Snow
+  // lineal) $109.99, ASIN B0C7KFZ5TL, verificado HOY con
+  // CheckedDeals USA (lectura 28 dic 3:16 AM EST, InStock, vendido
+  // y enviado por Amazon.com, -39% sobre lista $179.99). Sin
+  // rating: el rastreador no publica estrellas de Amazon para
+  // estos listados. Imágenes locales: fotos oficiales de Amazon
+  // (m.media-amazon.com, variante _AC_SL1000_). MANTENIMIENTO:
+  // sin cambios — Logitech G502 HERO sigue ~$39.99 hoy (gearreveal
+  // 28 dic 1:03 AM ET, $39.98), Logitech G305 LIGHTSPEED sigue a
+  // $26.99 hoy (BasketPrice 28 dic 3:10 AM ET) y Logitech G413 SE
+  // sigue a $49.98 hoy (CheckedDeals USA 28 dic); AirPods 4 y Sony
+  // WH-CH720N sin lectura única de HOY para su ASIN publicado
+  // (fuentes por variante en conflicto), así que no se tocan.
+    { id: 'asus-rog-pelta-negro', name: 'Audífonos ASUS ROG Pelta (negro)', tagline: 'Tri-modo y 70 horas a mitad de precio', desc: 'Audífonos gamer inalámbricos con Bluetooth, 2.4 GHz y USB-C, drivers de 50 mm, micrófono desmontable y hasta 70 horas de batería para PC, PS5 y Switch.', price: 64.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DNTLYK6Z?tag=socialred01-20', image: 'assets/compras/asus-rog-pelta-negro.jpg', hue: 300, icon: 'game', tags: ['asus', 'rog', 'audifonos', 'gaming', 'inalambrico'] },
+    { id: 'asus-rog-strix-scope-ii-96-negro', name: 'Teclado ASUS ROG Strix Scope II 96 Wireless (negro)', tagline: '96% con numpad y switches intercambiables', desc: 'Teclado mecánico inalámbrico 96% con teclado numérico, conexión tri-modo, switches NX Snow lineales intercambiables en caliente, keycaps PBT y RGB.', price: 109.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0C7KFZ5TL?tag=socialred01-20', image: 'assets/compras/asus-rog-strix-scope-ii-96-negro.jpg', hue: 265, icon: 'game', tags: ['asus', 'rog', 'teclado', 'gaming', 'inalambrico', 'rgb'] }
   ]
 };
 
