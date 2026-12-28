@@ -1068,6 +1068,34 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-mastery-monday-hoy-doble-xp-polvo-sprite-28-diciembre-2026",
+ "title": "⚡ Fortnite: hoy es Mastery Monday, doble XP y doble Polvo de Sprite por 24 horas",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-28T09:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "Epic confirmó que este lunes 28 de diciembre regresa Mastery Monday a Fortnite: doble XP y doble Polvo de Sprite en Battle Royale y Battle Royale en primera persona, desde las 08:00 hora del centro de México hasta mañana martes a la misma hora.",
+ "lead": "⚡ ¡A subir Sprites! Hoy lunes es el día eficiente de la semana en Fortnite.",
+ "body": [
+  "Epic Games confirmó en la cuenta oficial de Fortnite, el domingo 27 de diciembre a las 08:00 hora del centro de México (14:00 UTC), que Mastery Monday regresa hoy lunes 28 de diciembre: «Double the dust. Double the XP» («Doble polvo. Doble XP»). El bono aplica en Battle Royale y en Battle Royale en primera persona, según el anuncio oficial.",
+  "La ventana dura 24 horas: arrancó hoy lunes 28 de diciembre a las 08:00 hora del centro de México (9:00 AM ET) y termina mañana martes 29 de diciembre a las 08:00 hora del centro. Ojo, no cierra con el reinicio nocturno de la tienda ni a medianoche: si vas a aprovecharlo, planea tu sesión larga dentro de esa ventana.",
+  "¿Qué se duplica exactamente? El Polvo de Sprite que obtienes al extraer Sprites y el XP del evento. En las ediciones anteriores del 7 y el 14 de diciembre, Epic especificó que era XP de Sprite —el que sube de nivel al Sprite que llevas equipado—, así que no lo confundas con el XP de temporada del Pase de Batalla. El anuncio de esta vez tampoco promete cofres de Sprite potenciados ni más variantes raras: eso no está confirmado para hoy.",
+  "Para sacarle jugo: equipa un Sprite que aún no llegue al nivel máximo 5, súbelo durante las partidas y extráelo para avanzar en la ruta de Maestría de Sprites y cobrar el doble de polvo. Epic no ha dicho si Mastery Monday se repetirá cada lunes o en rotación, así que habrá que esperar el anuncio del próximo domingo. ¿Qué Sprite vas a llevar hoy al nivel 5?"
+ ],
+ "facts": [
+  "Mastery Monday es hoy lunes 28 de diciembre de 2026, confirmado por la cuenta oficial @Fortnite el 27 de diciembre",
+  "Doble XP y doble Polvo de Sprite en Battle Royale y Battle Royale en primera persona",
+  "Ventana de 24 horas: hoy 08:00 a mañana martes 29, 08:00 hora del centro de México",
+  "No están confirmados cofres potenciados ni variantes extra para esta edición"
+ ],
+ "image": "assets/noticias/fortnite-mastery-monday-hoy-doble-xp-polvo-sprite-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración de Social Red",
+ "sourceUrl": "http://fortnitepost.com/article/859723806",
+ "sourceName": "The Fortnite Post (anuncio oficial de Fortnite)"
+},
+{
  "id": "sk-hynix-hbm4e-produccion-masa-28-diciembre-2026",
  "title": "🧠 SK hynix ya produce en masa la memoria HBM4E: 32 GB pegados al chip de IA y más de 16 Gbps por pin",
  "category": "Inteligencia Artificial",
