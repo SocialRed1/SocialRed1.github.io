@@ -1048,6 +1048,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "registro-lineas-moviles-mexico-terminacion-9-31-diciembre-2026",
+ "title": "📱 ¿Tu número termina en 9? Tienes hasta el 31 de diciembre para registrar tu línea o te la suspenden",
+ "category": "Tech y Vida Diaria",
+ "hue": 210,
+ "icon": "phone",
+ "date": "2026-12-27T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Es el último tramo del registro obligatorio de líneas móviles en México: los números de prepago que terminan en 9 deben vincularse a más tardar el 31 de diciembre de 2026. Si no, la compañía suspenderá el servicio dentro de las siguientes 72 horas. El trámite es gratuito.",
+ "lead": "⏰ Quedan días: si tu celular termina en 9 y aún no registras tu línea, este es tu último aviso.",
+ "body": [
+  "El registro obligatorio de líneas móviles en México entró en su recta final. El calendario escalonado de la Comisión Reguladora de Telecomunicaciones (CRT) ordena los plazos según el último dígito de cada número, y el último tramo es el de la terminación 9: quienes tengan una línea de prepago que termine en 9 tienen hasta el 31 de diciembre de 2026 para vincularla. Las demás terminaciones ya vencieron su plazo entre agosto y el 15 de diciembre.",
+  "¿Qué pasa si no lo haces? Según el portal oficial de la CRT, tu compañía suspenderá temporalmente el servicio dentro de las 72 horas posteriores al vencimiento: no podrás realizar ni recibir llamadas, enviar ni recibir mensajes SMS, ni hacer recargas. Solo seguirán disponibles las llamadas de emergencia y orientación ciudadana (911, 079 y 089), la llamada a tu compañía telefónica y la recepción de la alerta máxima de sismos. La buena noticia: la suspensión no es definitiva; al completar el registro, la línea se reactiva, sin costo y sin necesidad de tener saldo.",
+  "Hacerlo es gratuito y se realiza ante tu compañía telefónica, no ante el gobierno. En línea: entra al portal de tu compañía (puedes llegar desde el sitio oficial registratulinea.crt.gob.mx para evitar páginas falsas), ingresa tu número, toma una foto de tu credencial vigente por ambos lados y valida tu identidad con la cámara de tu celular siguiendo las instrucciones en pantalla; al terminar, tu compañía te enviará un folio de confirmación por SMS. Si prefieres, también puedes acudir a un centro de atención a clientes con tu credencial vigente y ahí te apoyan con el registro. La CRT aclara que no te piden huella digital ni iris: solo una prueba de vida para verificar que eres una persona real, y esa información se desecha antes de concluir el proceso.",
+  "Algunos datos útiles: el trámite aplica a las líneas de recarga o prepago, porque las de pospago o plan de renta ya están asociadas a una persona desde la contratación. Cada persona física puede registrar hasta 10 líneas a su nombre, y puedes consultar si tienes líneas asociadas a tu CURP en la plataforma de consulta de tu compañía. Al 22 de diciembre, la CRT reportó 113 millones 73 mil 978 líneas vinculadas, el 94.2 % de la proyección nacional. Si tu número termina en 9, no esperes al último día: ¿ya registraste tu línea? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Terminación 9: fecha límite el 31 de diciembre de 2026, último tramo del calendario de la CRT",
+  "Si no registras tu línea, el servicio se suspende temporalmente dentro de las siguientes 72 horas",
+  "Durante la suspensión no hay llamadas, SMS ni recargas; sí emergencias (911, 079, 089), tu compañía y alerta sísmica",
+  "El registro es gratuito y se hace ante tu compañía telefónica, en línea o en un centro de atención",
+  "Solo necesitas tu credencial vigente; no te piden huella digital ni iris, según la CRT",
+  "Aplica a líneas de prepago; las de pospago ya están registradas desde la contratación",
+  "Cada persona física puede registrar hasta 10 líneas a su nombre",
+  "Al 22 de diciembre iban 113,073,978 líneas vinculadas, 94.2 % de la proyección (CRT)"
+ ],
+ "image": "assets/noticias/registro-lineas-moviles-mexico-terminacion-9-31-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://registratulinea.crt.gob.mx/",
+ "sourceName": "Comisión Reguladora de Telecomunicaciones (CRT), portal oficial «Registra tu línea»"
+},
+{
  "id": "fortnite-senor-anillos-ya-en-tienda-lote-4500-pavos-27-diciembre",
  "title": "🧙‍♂️ Fortnite: El Señor de los Anillos YA está en la tienda — lote completo por 4,500 paVos",
  "category": "Videojuegos",
