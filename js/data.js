@@ -1068,6 +1068,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-x-menu-vinculos-rapidos-consejo-windows-22",
+ "title": "💡 Consejo Windows #22: Win + X abre el menú de vínculos rápidos, sin buscar en menús",
+ "category": "Windows",
+ "hue": 205,
+ "icon": "windows",
+ "date": "2026-12-28T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Presiona la tecla Windows + X y aparece el menú Vínculo rápido: la misma acción que hacer clic derecho en Inicio, según Microsoft Support. Desde ahí llegas en un clic a herramientas como el Administrador de tareas, Configuración, Terminal, Ejecutar y Apagar o cerrar sesión.",
+ "lead": "💡 Un atajo, un menú escondido y cero vueltas por Inicio.",
+ "body": [
+  "Hay herramientas de Windows que usas seguido pero quedan enterradas entre menús: el Administrador de tareas cuando un programa se congela, Configuración, la Terminal, Ejecutar o apagar el equipo. Para eso existe un menú que casi nadie abre a propósito: el menú Vínculo rápido.",
+  "Se abre con dos teclas: Windows + X. Microsoft Support lo define así en su página oficial de métodos abreviados de teclado: «Abrir el menú Vínculo rápido. Este acceso directo es la misma acción que hacer clic con el botón derecho en el menú Inicio». La página aplica a Windows 11 y Windows 10, así que el atajo funciona en ambas versiones.",
+  "Al presionarlo aparece una lista junto al botón Inicio. Las opciones exactas varían según tu versión y configuración, pero suelen incluir Terminal (y Terminal como administrador), Administrador de tareas, Configuración, Explorador de archivos, Buscar, Ejecutar, Apagar o cerrar sesión y Escritorio, además de herramientas como el Administrador de dispositivos o la Administración de discos en muchos equipos.",
+  "El ejemplo práctico: un programa deja de responder. En lugar de buscar, presionas Win + X, eliges Administrador de tareas y cierras el programa trabado. O necesitas apagar rápido: Win + X → Apagar o cerrar sesión → Apagar. Todo sin soltar el teclado más que para un clic, y puedes moverte por el menú con las flechas y Enter.",
+  "Recuerda: Win + X = menú Vínculo rápido, igual que clic derecho en Inicio, en Windows 10 y 11. ¿Ya lo conocías o es la primera vez que lo abres? Cuéntanos qué opción usas más."
+ ],
+ "facts": [
+  "Windows + X abre el menú Vínculo rápido (Microsoft Support, métodos abreviados de teclado de Windows)",
+  "Es la misma acción que hacer clic con el botón derecho en el menú Inicio",
+  "La página oficial de Microsoft aplica a Windows 11 y Windows 10",
+  "Las opciones varían según versión y configuración; suelen incluir Terminal, Administrador de tareas, Configuración, Explorador de archivos, Ejecutar y Apagar o cerrar sesión",
+  "Puedes recorrer el menú con las flechas del teclado y confirmar con Enter"
+ ],
+ "image": "assets/noticias/windows-win-x-menu-vinculos-rapidos-consejo-windows-22.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/atajos-de-teclado-en-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+ "sourceName": "Microsoft Support, «Métodos abreviados de teclado de Windows» (Windows 11 y Windows 10)"
+},
+{
  "id": "hermanos-lumiere-primera-proyeccion-cine-28-diciembre-1895",
  "title": "🎬 Un 28 de diciembre de 1895 nació el cine: 33 personas pagaron un franco por ver imágenes en movimiento",
  "category": "Cultura Digital",
