@@ -1068,6 +1068,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "sk-hynix-hbm4e-produccion-masa-28-diciembre-2026",
+ "title": "🧠 SK hynix ya produce en masa la memoria HBM4E: 32 GB pegados al chip de IA y más de 16 Gbps por pin",
+ "category": "Inteligencia Artificial",
+ "hue": 260,
+ "icon": "chip",
+ "date": "2026-12-28T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "SK hynix anunció el 27 de diciembre que terminó el desarrollo de su memoria HBM4E y empezó su producción en masa adelantada: pilas 8-High de 32 GB, más de 16 Gbps por pin y más de 20% mejor eficiencia que la HBM4, según la empresa.",
+ "lead": "🧠 La carrera de la IA también se gana en la memoria: SK hynix movió ficha antes de lo previsto.",
+ "body": [
+  "SK hynix anunció el domingo 27 de diciembre de 2026 que completó el desarrollo de la HBM4E, su memoria DRAM de ultra alto rendimiento de nueva generación para inteligencia artificial, y que ya empezó su producción en masa, adelantándose a su plan original de inicios del próximo año. La versión que entra primero a producción es la 8-High: ocho chips DRAM de 32 gigabits apilados verticalmente para sumar 32 gigabytes por pila.",
+  "¿Qué es la HBM y por qué importa tanto? Piensa en el chip de IA como un cerebro que necesita datos sin parar. La memoria HBM (High Bandwidth Memory, memoria de gran ancho de banda) va pegada justo al lado de ese chip, en pilas, para alimentarlo a una velocidad que la memoria normal de una computadora no alcanza. Sin suficiente HBM, el acelerador de IA más potente se queda esperando datos: por eso esta memoria es hoy una de las piezas más peleadas de toda la industria.",
+  "Según SK hynix, la HBM4E 8-High supera los 16 gigabits por segundo por pin, entre las velocidades más altas de la industria, y mejora la eficiencia energética en más de 20% frente a la generación anterior, la HBM4. Por dentro combina chips DRAM de 32 Gb fabricados con su proceso 1c (sexta generación de la clase de 10 nanómetros), una base de 12 nanómetros y su tecnología de empaquetado Advanced MR-MUF. Son cifras de la propia empresa, todavía sin verificación independiente.",
+  "El detalle curioso es el formato: en lugar de empezar por la pila más alta, SK hynix arrancó con la de 8 capas porque, dice, la demanda de sus clientes se está moviendo hacia pilas de 32 GB. La empresa no nombró clientes, volúmenes ni fechas de envío, así que ojo: producción en masa no significa que ya haya sistemas completos a la venta, sino unidades de grado de producción para que los clientes las califiquen. Aun así, adelantarse meses en la memoria que alimenta a la IA es una ventaja que sus rivales van a tener que perseguir. ¿Crees que la memoria, y no el chip, es hoy el verdadero cuello de botella de la IA?"
+ ],
+ "facts": [
+  "SK hynix anunció el 27 de diciembre de 2026 el fin del desarrollo y el inicio de la producción en masa de la HBM4E",
+  "La primera versión es 8-High: ocho chips DRAM de 32 Gb apilados, 32 GB por pila",
+  "Más de 16 Gbps por pin y más de 20% mejor eficiencia energética que la HBM4, según SK hynix",
+  "Usa proceso 1c de clase 10 nm, base de 12 nm y empaquetado Advanced MR-MUF",
+  "La empresa no nombró clientes, volúmenes ni fechas de envío; son unidades para calificación de clientes"
+ ],
+ "image": "assets/noticias/sk-hynix-hbm4e-produccion-masa-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.morningstar.com/news/pr-newswire/20261226cn26747/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e",
+ "sourceName": "SK hynix vía PR Newswire (27 dic 2026) y The Korea Times"
+},
+{
  "id": "fortnite-street-fighter-regresa-tienda-28-diciembre-2026",
  "title": "🥊 Fortnite: Street Fighter volvió a la tienda con sus 6 luchadores clásicos, pero solo hasta el 31 de diciembre",
  "category": "Videojuegos",
