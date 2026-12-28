@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:26:36.329853Z",
+  "generated_at": "2026-12-28T07:09:48.646837Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-13ltrqt",
+      "title": "Vodafone confirma un ciberataque con acceso no autorizado a los datos de casi 25.000 clientes en el Reino Unido",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-28T06:36:00Z",
+      "author": "Eva R. de Luis",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/telecomunicaciones/vodafone-confirma-ciberataque-acceso-no-autorizado-a-datos-casi-25-000-clientes-reino-unido",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Sigue la oleada de ciberataques: Vodafone ha confirmado que el pasado 22 de diciembre detectó un acceso no autorizado a \"información limitada\" de algunos clientes, como explicaba un portavoz de la teleco y recoge ITV News . Detalla que en ese momento desconectó inmediatamente los sistemas afectados y que avisó a aquellos clientes afectados. Asimismo, asegura que no ha detectado más actividad sospechosa, que ha avisado a las autoridades y reguladores y que \"seguiremos tomando medidas para proteger a los clientes afectados\". Según A quién afecta . La \"buena\" noticia es que este acceso no autorizado a información afecta a menos 25.000 clientes en el Reino Unido y que los datos a los que tuvieron acceso los atacantes varía en función del cliente. En Reddit un cliente comparte el mensaje de la notificación de filtración de datos donde aparece la dirección de correo electrónico y otros datos d",
+      "lead": "Sigue la oleada de ciberataques: Vodafone ha confirmado que el pasado 22 de diciembre detectó un acceso no autorizado a \"información limitada\" de algunos clientes, como explicaba un portavoz de la teleco y recoge ITV News . Detalla que en ese momento desconectó inmediatamente los sistemas afectados y que avisó a aquellos clientes afectados. Asimismo, asegura que no ha detectado más actividad sospechosa, que ha avisado a las autoridades y reguladores y que \"seguiremos tomando medidas para proteger a los clientes afectados\". Según A quién afecta . La \"buena\" noticia es que este acceso no autorizado a información afecta a menos 25.000 clientes en el Reino Unido y que los datos a los que tuvieron acceso los atacantes varía en función del cliente. En Reddit un cliente comparte el mensaje de la notificación de filtración de datos donde aparece la dirección de correo electrónico y otros datos d",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/cde158/pasarela-digital-bajo-amenaza-cibernetica/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1iallva",
       "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
@@ -229,11 +249,11 @@
     },
     {
       "id": "feed-t22ncy",
-      "title": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+      "title": "El proyecto que arranca iOS en móviles Android acumula más de 530 copias en GitHub. Todo choca contra un único muro",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-27T12:30:28Z",
+      "date": "2026-12-27T12:30:00Z",
       "author": "Pepu Ricca",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/400038/photo-1749250731745-c66b6ca117e9/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1y0fzwy",
-      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-26T19:00:29Z",
-      "author": "Azucena Martín",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "A Europa se le da cada vez mejor el negocio de lanzar cohetes . Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo bastantes problemas para mantener los calendarios de lanzamiento. El aplazamiento de Ariane 6 es un buen ejemplo, no solo porque es la cuarta vez que se retrasa en menos de una semana. También porque ha generado un efecto dominó que ha causado el aplazamiento de Vega C. Si Europa quiere mejorar su cadencia de lanzamientos debe investigar por qué cuesta tanto cumplir con los calendarios, pero también sería necesario aumentar las plataformas de lanzamiento y puertos espaciales disponibles. Con solo una o unas pocas, si un cohete se queda en tierra, arrastra con él al siguiente, como ha pasado en esta ocasión. Historia de los aplazamientos . Ariane 6 iba a debutar en 2020, pero su primer vuelo se pospuso hasta 2024 . Los aplazamientos se",
-      "lead": "A Europa se le da cada vez mejor el negocio de lanzar cohetes . Hay más lanzadores europeos y se realizan más despegues al año. Sin embargo, sigue habiendo bastantes problemas para mantener los calendarios de lanzamiento. El aplazamiento de Ariane 6 es un buen ejemplo, no solo porque es la cuarta vez que se retrasa en menos de una semana. También porque ha generado un efecto dominó que ha causado el aplazamiento de Vega C. Si Europa quiere mejorar su cadencia de lanzamientos debe investigar por qué cuesta tanto cumplir con los calendarios, pero también sería necesario aumentar las plataformas de lanzamiento y puertos espaciales disponibles. Con solo una o unas pocas, si un cohete se queda en tierra, arrastra con él al siguiente, como ha pasado en esta ocasión. Historia de los aplazamientos . Ariane 6 iba a debutar en 2020, pero su primer vuelo se pospuso hasta 2024 . Los aplazamientos se",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/4189be/ariane/1024_2000.jpeg",
       "video": "",
       "external": true
     }
