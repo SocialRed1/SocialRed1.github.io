@@ -1068,6 +1068,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "nothing-phone-4c-lanzamiento-india-28-diciembre-2026",
+ "title": "📱 Nothing Phone (4c) ya es oficial en India: 23,999 rupias, pantalla de 120 Hz y batería de 5,200 mAh",
+ "category": "Celulares",
+ "hue": 20,
+ "icon": "phone",
+ "date": "2026-12-28T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nothing presentó hoy 28 de diciembre en India el Phone (4c), el primero de su serie «c» y su modelo más económico: una sola versión de 4 GB + 128 GB por 23,999 rupias (21,999 con oferta bancaria de lanzamiento), pantalla LCD de 6.67\" a 120 Hz, Dimensity 6300 y batería de 5,200 mAh. Venta en India desde el 8 de enero de 2027; sin precio ni fecha confirmados para México.",
+ "lead": "📱 Sin tapa transparente ni luces Glyph: así baja Nothing a su precio más bajo.",
+ "body": [
+  "Ya no es previa: Nothing presentó hoy, lunes 28 de diciembre de 2026, el Phone (4c) en India. Es el primer teléfono de su nueva serie «c» y, según la cobertura del lanzamiento, el modelo más económico de la marca hasta ahora. Para llegar a ese precio, la empresa dejó fuera dos de sus señas más conocidas: la parte trasera transparente y las luces Glyph. En su lugar hay una tapa de material compuesto con textura de puntos, un marco con recubrimiento metálico y el módulo de cámaras inclinado en la esquina superior izquierda. Llega en negro, blanco y azul.",
+  "El precio oficial en India es de 23,999 rupias por la única configuración: 4 GB de RAM y 128 GB de almacenamiento. Con la oferta bancaria de lanzamiento de 2,000 rupias, el precio efectivo baja a 21,999 rupias para quienes califiquen. La venta arranca el 8 de enero de 2027 en India, en Flipkart y en tiendas como Croma, Reliance Digital y Vijay Sales. Ojo: Nothing no anunció precio ni fecha para México ni para otros países; las conversiones a dólares que circulan (alrededor de 258 USD) son solo eso, una conversión del precio indio, no un precio oficial para este lado del mundo.",
+  "La ficha oficial: pantalla LCD de 6.67 pulgadas con resolución HD+ (720 × 1,600), refresco de 120 Hz y muestreo táctil de 240 Hz; procesador MediaTek Dimensity 6300 5G de 6 nm; 4 GB de RAM LPDDR4X (con RAM virtual expandible) y 128 GB de almacenamiento UFS 2.2, ampliable con microSD de hasta 2 TB en ranura híbrida. Atrás lleva cámara principal de 50 MP (f/1.8) y ultra gran angular de 5 MP con campo de 115 grados; al frente, 8 MP. La batería es de 5,200 mAh con carga por cable de 18 W, y Nothing promete hasta 22 horas de reproducción de video continuo. También conserva algo cada vez más raro: entrada de audífonos de 3.5 mm.",
+  "En software llega con Nothing OS 4.1c basado en Android 16, con promesa de dos años de actualizaciones mayores de Android y cuatro años de parches de seguridad. Un detalle a vigilar: la ficha de Nothing en India indica resistencia IP52 al polvo y salpicaduras, mientras algunas notas del lanzamiento mencionan IP54; hasta que la marca lo aclare, lo prudente es tomarlo como protección contra salpicaduras ligeras, no para sumergirlo. ¿Te gustaría que Nothing trajera esta serie «c» económica a México, o prefieres que mantenga su diseño transparente aunque cueste más? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Nothing presentó el Phone (4c) hoy 28 de diciembre de 2026 en India; es el primero de la serie «c» y su modelo más económico",
+  "Precio oficial en India: 23,999 rupias (4 GB + 128 GB, única versión); 21,999 rupias con oferta bancaria de lanzamiento de 2,000 rupias",
+  "Venta en India desde el 8 de enero de 2027 en Flipkart, Croma, Reliance Digital y Vijay Sales; colores negro, blanco y azul",
+  "Pantalla LCD de 6.67\" HD+ (720 × 1,600), 120 Hz y muestreo táctil de 240 Hz; sin tapa transparente ni luces Glyph",
+  "MediaTek Dimensity 6300 5G, 4 GB de RAM y 128 GB ampliables con microSD de hasta 2 TB (ranura híbrida)",
+  "Cámaras: 50 MP principal (f/1.8) + 5 MP ultra gran angular de 115°; frontal de 8 MP",
+  "Batería de 5,200 mAh con carga de 18 W; Nothing promete hasta 22 horas de video continuo; conserva jack de 3.5 mm",
+  "Nothing OS 4.1c con Android 16: dos años de actualizaciones mayores y cuatro de parches de seguridad",
+  "Resistencia: la ficha india indica IP52 y algunas notas IP54; sin precio ni fecha confirmados para México"
+ ],
+ "image": "assets/noticias/nothing-phone-4c-lanzamiento-india-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367",
+ "sourceName": "Gadgets 360, «Nothing Phone (4c) Launched in India» (28 dic 2026)"
+},
+{
  "id": "cpp-structured-bindings-consejo-programacion-28",
  "title": "💡 Consejo de programación #28: en C++ recorre un mapa con clave y valor ya separados",
  "category": "Programación",
