@@ -1068,6 +1068,35 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cpp-structured-bindings-consejo-programacion-28",
+ "title": "💡 Consejo de programación #28: en C++ recorre un mapa con clave y valor ya separados",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-28T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con structured bindings (desde C++17) escribes for (auto [clave, valor] : precios) y recibes cada par del mapa ya separado, sin .first ni .second. Ejemplo completo con su salida.",
+ "lead": "💡 Nada de .first y .second: en C++ la clave y el valor llegan con nombre propio.",
+ "body": [
+  "Si recorres un mapa en C++, cada elemento es un par: una clave y un valor. Antes tenías que pedirlos como .first y .second, dos nombres que no dicen nada. Desde C++17 existen los structured bindings (enlaces estructurados): según cppreference, enlazan los nombres que escribes entre corchetes con los elementos del objeto, para usarlos directamente con el nombre que tú elijas.",
+  "Mira el ejemplo de la imagen: std::map<std::string, int> precios = {{\"cafe\", 45}, {\"pan\", 30}, {\"jugo\", 38}}; y luego for (auto [clave, valor] : precios) { std::cout << clave << \": $\" << valor << \"\\n\"; }. En cada vuelta, clave recibe el nombre del producto y valor su precio, ya separados. La salida es: cafe: $45, jugo: $38, pan: $30, en ese orden porque std::map ordena sus elementos por clave.",
+  "Un detalle que vale oro: con auto [clave, valor] trabajas con una copia de cada par. Si solo vas a leer, lo recomendado es const auto& [clave, valor], que no copia nada y no deja modificar el mapa por accidente. Y si necesitas cambiar los valores dentro del bucle, usa auto& [clave, valor]: ahí valor sí toca el original (la clave de un mapa, eso sí, siempre es de solo lectura).",
+  "Recuerda: for (auto [clave, valor] : precios) separa cada par del mapa en dos nombres claros, desde C++17. Tu código se lee como lo que hace, sin descifrar .first y .second. ¿Ya usabas structured bindings o es la primera vez que los ves? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Los structured bindings llegaron en C++17 (cppreference): enlazan nombres entre corchetes con los elementos de un objeto",
+  "Ejemplo: for (auto [clave, valor] : precios) recorre un std::map recibiendo clave y valor ya separados",
+  "Salida del ejemplo: cafe: $45, jugo: $38, pan: $30 (std::map ordena por clave)",
+  "auto [clave, valor] copia cada par; const auto& [clave, valor] lee sin copiar; auto& permite modificar el valor",
+  "La clave de un std::map siempre es de solo lectura, incluso con auto&"
+ ],
+ "image": "assets/noticias/cpp-structured-bindings-consejo-programacion-28.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://en.cppreference.com/w/cpp/language/structured_binding",
+ "sourceName": "cppreference.com, «Structured binding declaration (since C++17)»"
+},
+{
  "id": "ataques-ia-empresas-pagos-china-nochebuena-caixin-28-diciembre-2026",
  "title": "🛡️ Reportan ataques asistidos por IA contra más de 50 empresas de pagos en China en Nochebuena",
  "category": "Ciberseguridad",
