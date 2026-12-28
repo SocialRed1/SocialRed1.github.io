@@ -1048,6 +1048,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-street-fighter-regresa-tienda-28-diciembre-2026",
+ "title": "🥊 Fortnite: Street Fighter volvió a la tienda con sus 6 luchadores clásicos, pero solo hasta el 31 de diciembre",
+ "category": "Videojuegos",
+ "hue": 0,
+ "icon": "game",
+ "date": "2026-12-28T06:31:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ryu, Chun-Li, Cammy, Guile, Sakura y Blanka regresaron a la tienda de Fortnite en la rotación de anoche: 1,600 paVos cada uno o 2,200 por pareja en lote. La sección está listada solo hasta el 31 de diciembre.",
+ "lead": "🥊 ¡Round 1… fight! Los luchadores clásicos de Street Fighter están de vuelta en Fortnite, y la ventana es corta.",
+ "body": [
+  "La tienda de Fortnite amaneció hoy lunes 28 de diciembre con una sorpresa que llegó en la misma rotación de anoche, domingo 27 a las 6:00 p.m. hora del centro de México: volvieron las skins clásicas de Street Fighter. Según reporta The Fortnite Post a partir de los datos de la tienda en vivo, los seis luchadores están disponibles: Ryu, Chun-Li, Cammy, Guile, Sakura y Blanka, después de unos 124 días fuera de la tienda.",
+  "Cada atuendo cuesta 1,600 paVos e incluye su accesorio mochilero. Si quieres dos, conviene el lote por pareja: Ryu y Chun-Li, Cammy y Guile, o Sakura y Blanka cuestan 2,200 paVos cada lote en lugar de 3,200 por separado, con pantalla de carga incluida. El equipo se vende aparte: el lote de equipo de Ryu y Chun-Li cuesta 1,800 paVos, y los de Cammy y Guile y de Sakura y Blanka, 1,600 paVos cada uno.",
+  "Ojo con un detalle importante: estas son las versiones clásicas de los videojuegos, no los atuendos de la película de acción real que llegaron en octubre. Son cosméticos distintos en el casillero, así que tener una versión no te da la otra. Antes de comprar, revisa bien qué atuendo estás eligiendo dentro del juego.",
+  "La prisa es real: los datos de la tienda listan la sección de Street Fighter solo hasta el jueves 31 de diciembre, saliendo en la rotación de las 6:00 p.m. centro de México de ese día, justo cuando también llega el jefe Sauron. Epic no anuncia fechas de regreso cuando un set se va, así que si te falta tu luchador favorito, esta es la ventana. ¿Te llevas a Ryu, a Chun-Li… o el lote completo de tu pareja favorita?"
+ ],
+ "facts": [
+  "Street Fighter volvió a la tienda de Fortnite en la rotación del 27 de diciembre a las 6:00 p.m. centro de México",
+  "Seis luchadores clásicos: Ryu, Chun-Li, Cammy, Guile, Sakura y Blanka, tras unos 124 días fuera",
+  "Cada atuendo cuesta 1,600 paVos con su accesorio mochilero incluido",
+  "Lotes por pareja a 2,200 paVos en lugar de 3,200; equipo aparte desde 1,600 paVos",
+  "Son las versiones clásicas de los juegos, distintas a las de la película de octubre",
+  "La sección está listada solo hasta el 31 de diciembre, rotación de las 6:00 p.m. centro de México"
+ ],
+ "image": "assets/noticias/fortnite-street-fighter-regresa-tienda-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://fortnitepost.com/article/408801674",
+ "sourceName": "The Fortnite Post — Street Fighter is live in Fortnite (28 dic 2026), con datos de la tienda en vivo"
+},
+{
  "id": "registro-lineas-moviles-mexico-terminacion-9-31-diciembre-2026",
  "title": "📱 ¿Tu número termina en 9? Tienes hasta el 31 de diciembre para registrar tu línea o te la suspenden",
  "category": "Tech y Vida Diaria",
