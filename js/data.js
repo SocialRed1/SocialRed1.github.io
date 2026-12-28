@@ -1068,6 +1068,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-28-diciembre-2026-asus-rog-pelta-scope-ii",
+ "title": "🛒 Ofertas tech del 28 de diciembre: audífonos ASUS ROG Pelta a $64.99 y teclado ROG Strix Scope II 96 a $109.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-28T17:27:10-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos periféricos gamer de ASUS ROG con descuento fuerte hoy en Amazon Estados Unidos: los audífonos inalámbricos ROG Pelta (negro) a $64.99 USD, 50% menos que su precio de lista de $129.99, y el teclado mecánico ROG Strix Scope II 96 Wireless (negro, switches NX Snow) a $109.99 USD, 39% menos que los $179.99 de lista. Precios en USD leídos hoy 28 de diciembre de 2026; pueden cambiar en Amazon.",
+ "lead": "🎧⌨️ Setup gamer ROG a precio recortado: audífonos a mitad de precio y teclado 96% con numpad.",
+ "body": [
+  "Hoy, 28 de diciembre de 2026, verificamos dos ofertas de periféricos ASUS ROG en Amazon Estados Unidos, ambas vendidas y enviadas por Amazon.com según la lectura de hoy. Los precios están en dólares (USD), fueron leídos hoy y pueden cambiar o agotarse en Amazon en cualquier momento, así que confirma el precio final antes de pagar.",
+  "🎧 Audífonos ASUS ROG Pelta (negro) — $64.99 USD, 50% menos que su precio de lista de $129.99. Son inalámbricos tri-modo: Bluetooth, 2.4 GHz y USB-C, así que sirven para PC, PS5 y Switch sin cambiar de audífonos. Traen drivers de 50 mm, micrófono desmontable para cuando no juegas en equipo y hasta 70 horas de batería por carga. Cómpralos aquí: https://www.amazon.com/dp/B0DNTLYK6Z?tag=socialred01-20",
+  "⌨️ Teclado ASUS ROG Strix Scope II 96 Wireless (negro, switches NX Snow lineales) — $109.99 USD, 39% menos que su precio de lista de $179.99. Es un teclado 96%: compacto, pero conserva el teclado numérico que muchos extrañan para trabajo y hojas de cálculo. Tiene conexión tri-modo, switches NX Snow intercambiables en caliente (puedes cambiarlos sin soldar), keycaps PBT e iluminación RGB. Cómpralo aquí: https://www.amazon.com/dp/B0C7KFZ5TL?tag=socialred01-20",
+  "⚠️ Aviso de afiliado: Social Red participa en el programa de afiliados de Amazon y puede ganar una comisión por las compras que hagas con estos enlaces, sin costo extra para ti. El precio que pagas es el mismo. Recuerda: precios en USD leídos hoy 28 de diciembre de 2026 en Amazon Estados Unidos; pueden cambiar, y el envío e impuestos a tu país se calculan al pagar. ¿Cuál te llevarías, los Pelta o el Scope II 96? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Audífonos ASUS ROG Pelta (negro): $64.99 USD hoy 28 de diciembre de 2026, -50% sobre lista de $129.99, en Amazon Estados Unidos",
+  "ROG Pelta: tri-modo Bluetooth / 2.4 GHz / USB-C, drivers de 50 mm, micrófono desmontable, hasta 70 horas de batería, para PC, PS5 y Switch",
+  "Teclado ASUS ROG Strix Scope II 96 Wireless (negro, NX Snow lineal): $109.99 USD hoy, -39% sobre lista de $179.99",
+  "Scope II 96: formato 96% con teclado numérico, conexión tri-modo, switches NX Snow intercambiables en caliente, keycaps PBT y RGB",
+  "Precios en USD leídos hoy 28 de diciembre de 2026; pueden cambiar o agotarse en Amazon",
+  "Aviso de afiliado: Social Red puede ganar una comisión por compras con estos enlaces, sin costo extra para el comprador"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-28-diciembre-2026-asus-rog.jpg",
+ "imageCredit": "Imágenes de producto: ASUS / Amazon · Composición: Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=socialred01-20",
+ "sourceName": "Amazon Estados Unidos (precios leídos el 28 de diciembre de 2026)"
+},
+{
  "id": "youtube-music-portada-pantalla-completa-fijar-biblioteca-28-diciembre-2026",
  "title": "🎵 YouTube Music pone la portada a pantalla completa y ya deja fijar favoritos en tu biblioteca",
  "category": "Apps",
