@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:09:49.533684Z",
+  "generated_at": "2026-12-28T17:59:42.262540Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,62 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "yWPbnAnkvoc",
+      "title": "JavaScript en 1 minuto: structuredClone() copia profunda sin tocar el original",
+      "date": "2026-12-28T16:23:55Z",
+      "url": "https://www.youtube.com/shorts/yWPbnAnkvoc",
+      "thumbnail": "https://i2.ytimg.com/vi/yWPbnAnkvoc/hqdefault.jpg"
+    },
+    {
+      "id": "Be06VS4q4V4",
+      "title": "🚀 PUBLICA tu PRIMERA PÁGINA WEB en INTERNET | Cap. 6: Proyecto Final Paso a Paso",
+      "date": "2026-12-28T16:15:27Z",
+      "url": "https://www.youtube.com/watch?v=Be06VS4q4V4",
+      "thumbnail": "https://i3.ytimg.com/vi/Be06VS4q4V4/hqdefault.jpg"
+    },
+    {
+      "id": "120WZmj0lb8",
+      "title": "☁️ ¿QUÉ es CLOUD COMPUTING? | Cap. 5: Aprende IaaS, PaaS y SaaS desde CERO",
+      "date": "2026-12-28T16:00:11Z",
+      "url": "https://www.youtube.com/watch?v=120WZmj0lb8",
+      "thumbnail": "https://i2.ytimg.com/vi/120WZmj0lb8/hqdefault.jpg"
+    },
+    {
+      "id": "b2JIPHmIN08",
+      "title": "🔥 CREA tu PRIMER SERVIDOR WEB desde CERO | Cap. 4: Configura y Ejecuta un Servidor Local",
+      "date": "2026-12-28T15:45:28Z",
+      "url": "https://www.youtube.com/watch?v=b2JIPHmIN08",
+      "thumbnail": "https://i3.ytimg.com/vi/b2JIPHmIN08/hqdefault.jpg"
+    },
+    {
+      "id": "lR8jiv8Ybl0",
+      "title": "🖥️ ¿QUÉ es un SERVIDOR y Para Qué Sirve? | Cap. 3: Aprende desde CERO",
+      "date": "2026-12-28T15:30:38Z",
+      "url": "https://www.youtube.com/watch?v=lR8jiv8Ybl0",
+      "thumbnail": "https://i1.ytimg.com/vi/lR8jiv8Ybl0/hqdefault.jpg"
+    },
+    {
+      "id": "II5TOEBSxvk",
+      "title": "📡 ¿Cómo VIAJAN los DATOS por INTERNET? | Cap. 2: DNS, HTTP y Paquetes de Datos",
+      "date": "2026-12-28T15:15:37Z",
+      "url": "https://www.youtube.com/watch?v=II5TOEBSxvk",
+      "thumbnail": "https://i2.ytimg.com/vi/II5TOEBSxvk/hqdefault.jpg"
+    },
+    {
+      "id": "JFo0uo9vUGU",
+      "title": "🌐 Aprende REDES desde CERO | Cap. 1: ¿Qué es una RED y Cómo Funciona Internet?",
+      "date": "2026-12-28T15:00:33Z",
+      "url": "https://www.youtube.com/watch?v=JFo0uo9vUGU",
+      "thumbnail": "https://i3.ytimg.com/vi/JFo0uo9vUGU/hqdefault.jpg"
+    },
+    {
+      "id": "v6ROKmCh2oU",
+      "title": "Vint Cerf: co-creó TCP/IP, el lenguaje de internet",
+      "date": "2026-12-28T01:09:44Z",
+      "url": "https://www.youtube.com/shorts/v6ROKmCh2oU",
+      "thumbnail": "https://i3.ytimg.com/vi/v6ROKmCh2oU/hqdefault.jpg"
+    },
     {
       "id": "SdOpX-qgj8k",
       "title": "JavaScript en 1 minuto: toSorted() ordena sin modificar el original",
@@ -650,69 +706,13 @@
       "date": "2026-12-04T14:50:16Z",
       "url": "https://www.youtube.com/watch?v=401eZOSjwnA",
       "thumbnail": "https://i1.ytimg.com/vi/401eZOSjwnA/hqdefault.jpg"
-    },
-    {
-      "id": "wUm3eJX4jI8",
-      "title": "🧬 Aprende PYTHON desde CERO | Cap. 9: HERENCIA en Python Explicada Fácil (POO)",
-      "date": "2026-12-04T14:48:09Z",
-      "url": "https://www.youtube.com/watch?v=wUm3eJX4jI8",
-      "thumbnail": "https://i4.ytimg.com/vi/wUm3eJX4jI8/hqdefault.jpg"
-    },
-    {
-      "id": "8HE48XABJ_E",
-      "title": "🏗️ Aprende PYTHON desde CERO | Cap. 8: CLASES y OBJETOS Explicados Fácil (POO)",
-      "date": "2026-12-04T14:45:51Z",
-      "url": "https://www.youtube.com/watch?v=8HE48XABJ_E",
-      "thumbnail": "https://i1.ytimg.com/vi/8HE48XABJ_E/hqdefault.jpg"
-    },
-    {
-      "id": "bRPRkA-nQ6w",
-      "title": "⚙️ Aprende PYTHON desde CERO | Cap. 7: FUNCIONES en Python Explicadas Fácil",
-      "date": "2026-12-04T14:43:17Z",
-      "url": "https://www.youtube.com/watch?v=bRPRkA-nQ6w",
-      "thumbnail": "https://i3.ytimg.com/vi/bRPRkA-nQ6w/hqdefault.jpg"
-    },
-    {
-      "id": "T1iNyyis2Es",
-      "title": "📦 Aprende PYTHON desde CERO | Cap. 6: LISTAS y DICCIONARIOS Explicados Fácil",
-      "date": "2026-12-04T14:41:06Z",
-      "url": "https://www.youtube.com/watch?v=T1iNyyis2Es",
-      "thumbnail": "https://i1.ytimg.com/vi/T1iNyyis2Es/hqdefault.jpg"
-    },
-    {
-      "id": "yyOFhcw5hdY",
-      "title": "🔁 Aprende PYTHON desde CERO | Cap. 5: BUCLES FOR y WHILE Explicados Fácil",
-      "date": "2026-12-04T14:37:36Z",
-      "url": "https://www.youtube.com/watch?v=yyOFhcw5hdY",
-      "thumbnail": "https://i2.ytimg.com/vi/yyOFhcw5hdY/hqdefault.jpg"
-    },
-    {
-      "id": "wm4V9JpuZR4",
-      "title": "🧠 Aprende PYTHON desde CERO | Cap. 4: CONDICIONALES IF, ELIF y ELSE Paso a Paso",
-      "date": "2026-12-04T14:35:13Z",
-      "url": "https://www.youtube.com/watch?v=wm4V9JpuZR4",
-      "thumbnail": "https://i4.ytimg.com/vi/wm4V9JpuZR4/hqdefault.jpg"
-    },
-    {
-      "id": "p8RLPEkl5fE",
-      "title": "⌨️ Aprende PYTHON desde CERO | Cap. 3: Cómo Usar INPUT() para Capturar Datos",
-      "date": "2026-12-04T14:30:52Z",
-      "url": "https://www.youtube.com/watch?v=p8RLPEkl5fE",
-      "thumbnail": "https://i1.ytimg.com/vi/p8RLPEkl5fE/hqdefault.jpg"
-    },
-    {
-      "id": "AWWuatpSRu8",
-      "title": "🐍 Aprende PYTHON desde CERO | Cap. 2: VARIABLES y TIPOS DE DATOS Explicados Fácil",
-      "date": "2026-12-04T14:26:54Z",
-      "url": "https://www.youtube.com/watch?v=AWWuatpSRu8",
-      "thumbnail": "https://i2.ytimg.com/vi/AWWuatpSRu8/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 608,
-    "views": 116724,
-    "videos": 235,
-    "fetched_at": "2026-12-28T07:09:50.154674Z",
+    "subscribers": 609,
+    "views": 116941,
+    "videos": 242,
+    "fetched_at": "2026-12-28T17:59:42.920449Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
