@@ -1068,6 +1068,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ataques-ia-empresas-pagos-china-nochebuena-caixin-28-diciembre-2026",
+ "title": "🛡️ Reportan ataques asistidos por IA contra más de 50 empresas de pagos en China en Nochebuena",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-28T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Caixin reportó el 26 de diciembre, citando fuentes del sector, que atacantes con herramientas de IA comprometieron cuentas de liquidación vinculadas a más de 50 empresas de pagos de terceros en China, con la oleada más reciente la noche del 24 de diciembre; una empresa habría perdido varios millones de yuanes. No hay confirmación oficial pública de reguladores, bancos o empresas afectadas.",
+ "lead": "🛡️💳 La noche más tranquila del año, según el reporte, fue la elegida para mover dinero ajeno.",
+ "body": [
+  "Lo primero, con la etiqueta correcta: esto es un reporte, no un hecho confirmado oficialmente. El medio financiero chino Caixin publicó el 26 de diciembre, citando fuentes del sector de pagos, que atacantes que usaban herramientas de inteligencia artificial comprometieron cuentas de liquidación vinculadas a servicios de pago de terceros de más de 50 instituciones en China. Reuters y Bloomberg retomaron el reporte el 27 de diciembre. Hasta ahora no se ha publicado una confirmación oficial de reguladores, bancos o empresas afectadas, ni la lista de instituciones alcanzadas.",
+  "Según Caixin, la oleada más reciente ocurrió la noche del 24 de diciembre, Nochebuena. Los atacantes habrían explotado debilidades en los sistemas internos de gestión de las empresas —software ERP (planificación de recursos empresariales) y de automatización de oficina—, modificado código y enviado órdenes de transferencia a los bancos a través de las conexiones directas entre las empresas y la banca en línea. Es decir, no habrían «hackeado el banco»: habrían entrado por el software que las empresas usan para ordenarle pagos al banco.",
+  "La mayoría de esas conexiones entre empresas y banca en línea usan software de gestión de proveedores chinos como Kingdee International Software Group y Yonyou Network Technology, según el reporte. Eso no demuestra que el fallo estuviera en esos productos: las fuentes citadas no han establecido si se explotó una vulnerabilidad del ERP en sí, una configuración débil o credenciales comprometidas, y las empresas mencionadas no habían comentado públicamente al momento de los reportes. Otros medios que retomaron la historia señalan que Kingdee y Yonyou enviaron avisos urgentes a clientes el 25 de diciembre, recomendando medidas como aprobación secundaria de transferencias y pausar pagos directos conectados al banco hasta reforzar la verificación.",
+  "Sobre el dinero: una fuente del sector dijo a Caixin que una empresa perdió varios millones de yuanes (cientos de miles de dólares). El alcance total de las pérdidas no se ha establecido públicamente, y tampoco qué papel exacto jugó la IA: los resúmenes publicados no aclaran si ayudó a encontrar las debilidades, a modificar el código, a automatizar las transferencias o solo a preparar el engaño. Caixin lo describe como el primer caso reportado en China continental dentro de una oleada de ataques asistidos por IA contra sistemas financieros en el mundo desde finales de septiembre, y otra fuente afirmó que los reguladores financieros emitieron una advertencia el 26 de diciembre para reforzar defensas; también eso viene de fuentes citadas, no de un comunicado público.",
+  "¿Qué te deja esto como usuario común? Que el eslabón débil suele ser el software conectado, no la bóveda. Activa alertas de movimientos en tu app bancaria, usa verificación en dos pasos (2FA) o llaves de acceso donde se pueda, revisa tus estados de cuenta en estas fechas —los ataques en días festivos aprovechan que hay menos personal vigilando— y desconfía de cualquier «aviso urgente» que te pida mover dinero. Si ves un cargo que no reconoces, repórtalo de inmediato a tu banco. ¿Tienes activadas las alertas de cada movimiento en tu cuenta?"
+ ],
+ "facts": [
+  "Caixin reportó el 26 de diciembre de 2026, citando fuentes del sector, ataques con herramientas de IA contra cuentas de liquidación de más de 50 empresas de pagos de terceros en China",
+  "La oleada más reciente habría sido la noche del 24 de diciembre (Nochebuena); una empresa habría perdido varios millones de yuanes",
+  "El método reportado: explotar sistemas internos ERP y de oficina, modificar código y enviar órdenes de transferencia por la conexión directa empresa-banco",
+  "La mayoría de las conexiones usarían software de Kingdee y Yonyou según Caixin, sin que esté establecido que el fallo fuera de esos productos",
+  "No hay confirmación oficial pública de reguladores, bancos o empresas afectadas, ni lista de instituciones; el papel exacto de la IA no está aclarado",
+  "Caixin lo presenta como primer caso reportado en China continental de una oleada global de ataques asistidos por IA contra finanzas desde finales de septiembre",
+  "Defensa práctica: alertas de movimientos, 2FA o llaves de acceso y revisión de estados de cuenta en días festivos"
+ ],
+ "image": "assets/noticias/ataques-ia-empresas-pagos-china-nochebuena-caixin-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://WWW.STRAITSTIMES.COM/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+ "sourceName": "The Straits Times / Reuters — AI-powered hack hits over 50 Chinese payment firms, Caixin reports (27 de diciembre de 2026), sobre el reporte original de Caixin del 26 de diciembre"
+},
+{
  "id": "fortnite-mastery-monday-hoy-doble-xp-polvo-sprite-28-diciembre-2026",
  "title": "⚡ Fortnite: hoy es Mastery Monday, doble XP y doble Polvo de Sprite por 24 horas",
  "category": "Videojuegos",
