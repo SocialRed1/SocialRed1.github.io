@@ -1068,6 +1068,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "hermanos-lumiere-primera-proyeccion-cine-28-diciembre-1895",
+ "title": "🎬 Un 28 de diciembre de 1895 nació el cine: 33 personas pagaron un franco por ver imágenes en movimiento",
+ "category": "Cultura Digital",
+ "hue": 35,
+ "icon": "history",
+ "date": "2026-12-28T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 28 de diciembre de 1895, Auguste y Louis Lumière hicieron en el sótano del Grand Café de París la primera proyección pública comercial de cine: 33 espectadores pagaron un franco por ver diez cortos de menos de un minuto con su cinematógrafo. Hoy llevas esa misma idea —grabar y reproducir video— en el bolsillo.",
+ "lead": "🎬 Todo el video que ves hoy en tu teléfono empezó una noche de diciembre en un café de París.",
+ "body": [
+  "Un día como hoy, 28 de diciembre, pero de 1895, ocurrió algo que hoy parece normal y entonces era casi magia: un grupo de personas pagó por sentarse a ver imágenes en movimiento proyectadas en una pantalla. Fue en el Salón Indio, una sala en el sótano del Grand Café, en el número 14 del bulevar des Capucines de París. Según el Institut Lumière, asistieron 33 espectadores y cada uno pagó un franco de entrada. Esa sesión se considera la primera proyección pública comercial de cine de la historia, y por eso el 28 de diciembre se recuerda como el cumpleaños del cine.",
+  "Los protagonistas fueron los hermanos Auguste y Louis Lumière, de Lyon, y su invento: el cinematógrafo, patentado el 13 de febrero de 1895. La gracia del aparato es que hacía tres trabajos en uno: era cámara para filmar, servía para imprimir copias y también era el proyector. Funcionaba con manivela, usaba película de 35 milímetros y avanzaba a unos 16 fotogramas por segundo. La diferencia clave frente al quinetoscopio de Edison, donde una sola persona miraba por una mirilla, es que el cinematógrafo proyectaba para toda una sala a la vez: nació así la experiencia de ver video en grupo, la misma de una sala de cine o de enseñar un video a tus amigos.",
+  "El programa de esa noche duró unos veinte minutos e incluyó diez cortos de unos 50 segundos cada uno. El primero fue «La salida de la fábrica Lumière en Lyon», con los obreros saliendo del trabajo, y también se vieron escenas como «La comida del bebé» y «El jardinero» (el famoso regador regado). Dato curioso: la escena más famosa de los Lumière, el tren llegando a la estación de La Ciotat, no formó parte de esa primera sesión; se proyectó después, y la historia de los espectadores huyendo asustados de la locomotora no tiene un testimonio contemporáneo sólido que la respalde.",
+  "La primera noche la taquilla fue modesta, pero en pocos días las filas crecían y las sesiones se repetían cada media hora. Entre los primeros espectadores estuvo el mago Georges Méliès, que quiso comprar un cinematógrafo, no se lo vendieron, y terminó creando su propio equipo y los primeros efectos especiales del cine. Piensa en el salto: en 1895 hacían falta una caja de madera con manivela y una sala oscura para ver 50 segundos de video; hoy tu teléfono graba, edita y comparte video en 4K con un toque. ¿Cuál fue la primera película que recuerdas haber visto en una sala de cine? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El 28 de diciembre de 1895 se hizo en París la primera proyección pública comercial de cine, en el Salón Indio del Grand Café (14, bulevar des Capucines)",
+  "Según el Institut Lumière, asistieron 33 espectadores y la entrada costó un franco",
+  "El programa incluyó diez cortos de unos 50 segundos cada uno, en una sesión de unos veinte minutos",
+  "El cinematógrafo de Auguste y Louis Lumière fue patentado el 13 de febrero de 1895: era cámara, copiadora y proyector en un solo aparato con manivela",
+  "A diferencia del quinetoscopio de Edison (una persona por mirilla), el cinematógrafo proyectaba para toda una sala a la vez",
+  "El primer corto de la sesión fue «La salida de la fábrica Lumière en Lyon»; el tren de La Ciotat no estuvo en ese programa, se proyectó después",
+  "Georges Méliès estuvo entre los primeros espectadores; al no poder comprar el aparato, creó el suyo y pionero de los efectos especiales"
+ ],
+ "image": "assets/noticias/hermanos-lumiere-primera-proyeccion-cine-28-diciembre-1895.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.sortiraparis.com/es/que-visitar-en-paris/historia-patrimonio/articles/354256-efemeride-del-28-de-diciembre-en-paris-los-hermanos-lumiere-organizan-la-primera-sesion-de-cine-de-pago",
+ "sourceName": "Sortir à Paris, «Efemérides del 28 de diciembre en París: los hermanos Lumière organizan la primera sesión de cine de pago» (datos del Institut Lumière)"
+},
+{
  "id": "nothing-phone-4c-lanzamiento-india-28-diciembre-2026",
  "title": "📱 Nothing Phone (4c) ya es oficial en India: 23,999 rupias, pantalla de 120 Hz y batería de 5,200 mAh",
  "category": "Celulares",
