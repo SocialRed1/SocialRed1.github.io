@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:57:08.380141Z",
+  "generated_at": "2026-12-29T16:55:54.584224Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "yY5k287O91Q",
+      "title": "JavaScript en 1 minuto: Object.hasOwn() distingue lo propio de lo heredado",
+      "date": "2026-12-29T16:11:40Z",
+      "url": "https://www.youtube.com/shorts/yY5k287O91Q",
+      "thumbnail": "https://i2.ytimg.com/vi/yY5k287O91Q/hqdefault.jpg"
+    },
     {
       "id": "tSSOQQ_q-5I",
       "title": "Douglas Engelbart: la Madre de todas las demos (1968)",
@@ -699,20 +706,13 @@
       "date": "2026-12-05T01:20:45Z",
       "url": "https://www.youtube.com/shorts/fLfT0LpgOPg",
       "thumbnail": "https://i3.ytimg.com/vi/fLfT0LpgOPg/hqdefault.jpg"
-    },
-    {
-      "id": "8J7ooxgpfOY",
-      "title": "JavaScript en 1 minuto: const y let",
-      "date": "2026-12-04T16:09:26Z",
-      "url": "https://www.youtube.com/shorts/8J7ooxgpfOY",
-      "thumbnail": "https://i1.ytimg.com/vi/8J7ooxgpfOY/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 612,
-    "views": 117281,
-    "videos": 243,
-    "fetched_at": "2026-12-29T08:57:08.925765Z",
+    "subscribers": 613,
+    "views": 117556,
+    "videos": 244,
+    "fetched_at": "2026-12-29T16:55:55.324483Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
