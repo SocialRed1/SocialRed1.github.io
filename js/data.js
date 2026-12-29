@@ -1068,6 +1068,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "roblox-75-millones-texas-seguridad-infantil-28-diciembre-2026",
+ "title": "🎮 Roblox pagará 75 millones de dólares a Texas y reforzará la seguridad infantil",
+ "category": "Videojuegos",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-28T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Roblox acordó pagar 75 millones de dólares a Texas en cinco pagos para cerrar la demanda estatal de seguridad infantil anunciada el 23 de diciembre de 2026. El acuerdo exige verificaciones de edad, límites a la comunicación entre adultos y menores, controles parentales más amplios y evaluaciones independientes; Roblox niega las acusaciones y no admite responsabilidad.",
+ "lead": "🎮 El dinero es solo una parte: Roblox también tendrá que cambiar cómo protege a los menores en su plataforma.",
+ "body": [
+  "Roblox pagará 75 millones de dólares al estado de Texas para cerrar la demanda de seguridad infantil que el fiscal general Ken Paxton presentó en noviembre de 2025. La oficina del fiscal anunció el acuerdo el 23 de diciembre de 2026. Texas acusaba a la empresa de presentar la plataforma como segura para niños mientras, según la demanda, exageraba la eficacia de sus protecciones y no advertía suficientemente el riesgo de contacto con depredadores. Roblox niega las acusaciones, niega haber violado la ley y el acuerdo se alcanzó sin juicio y sin admisión de responsabilidad.",
+  "El pago no será de una sola vez: serán cinco pagos iguales de 15 millones de dólares a la oficina del fiscal general de Texas. El primero vence a más tardar el 3 de febrero de 2027 y los otros cuatro el 1 de septiembre de 2027, 2028, 2029 y 2030. No es un fondo de reembolso para familias ni jugadores: el dinero va a la oficina del fiscal, y una parte financiará una campaña de concientización sobre seguridad infantil en línea.",
+  "Lo más importante para las familias son los cambios obligatorios. Roblox deberá reforzar la verificación de edad —incluido el acceso al chat—, restringir la comunicación entre adultos y menores, mejorar las protecciones contra el acoso sexual y el contenido inapropiado, ampliar los controles parentales, establecer límites de tiempo de pantalla predeterminados para menores de 13 años y avisar a los padres de interacciones potencialmente peligrosas. También deberá cooperar más con las autoridades y someterse a evaluaciones independientes de cumplimiento.",
+  "Ojo: este acuerdo con Texas es distinto del caso federal de la FTC del que hablamos el Día 47; son procesos separados y cerrar uno no cierra automáticamente el otro. Si tus hijos juegan en Roblox, este es buen momento para revisar los controles parentales, el chat y la lista de amigos de su cuenta. ¿Crees que estos cambios llegan a tiempo o debieron existir desde el principio? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Roblox acordó pagar 75 millones de dólares a Texas; el fiscal general Ken Paxton anunció el acuerdo el 23 de diciembre de 2026",
+  "Serán cinco pagos de 15 millones: el primero a más tardar el 3 de febrero de 2027 y los demás el 1 de septiembre de 2027, 2028, 2029 y 2030",
+  "Roblox niega las acusaciones y el acuerdo no incluye admisión de responsabilidad",
+  "El acuerdo exige verificación de edad reforzada, restricciones a la comunicación entre adultos y menores y protecciones contra acoso y contenido inapropiado",
+  "También exige controles parentales ampliados, límites de pantalla predeterminados para menores de 13 años y avisos a los padres",
+  "Habrá evaluaciones independientes de cumplimiento y mayor cooperación con las autoridades",
+  "Es un caso distinto del proceso federal de la FTC publicado el Día 47"
+ ],
+ "image": "assets/noticias/roblox-75-millones-texas-seguridad-infantil-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+ "sourceName": "Oficina del Fiscal General de Texas, anuncio del acuerdo con Roblox (23 de diciembre de 2026)"
+},
+{
  "id": "google-gemini-carbon-neon-barandillas-criptoanalisis-28-diciembre-2026",
  "title": "🔐 Google pone barandillas a Gemini: Carbon y Neon no servirán para romper el cifrado de uso común",
  "category": "Inteligencia Artificial",
