@@ -1078,6 +1078,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "china-primera-ley-ia-primera-lectura-81-articulos-29-diciembre-2026",
+ "title": "🇨🇳 China lleva su primera ley integral de IA al Congreso: 81 artículos en primera lectura, todavía no aprobada",
+ "category": "Inteligencia Artificial",
+ "hue": 0,
+ "icon": "brain",
+ "date": "2026-12-29T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El 28 de diciembre de 2026, China presentó ante el Comité Permanente de la Asamblea Popular Nacional el proyecto de su primera ley integral de inteligencia artificial: seis capítulos y 81 artículos, según informó la agencia estatal Xinhua. Ojo: es un borrador en primera lectura, no una ley aprobada. El texto completo no se ha publicado; lo que se conoce es el resumen oficial.",
+ "lead": "🇨🇳🤖 China quiere ponerle reglas generales a la IA en una sola ley. El trámite apenas empezó.",
+ "body": [
+  "China dio el 28 de diciembre de 2026 un paso que llevaba años preparando: el proyecto de su primera ley integral de inteligencia artificial entró a primera lectura en el Comité Permanente de la Asamblea Popular Nacional, su máximo órgano legislativo, según informó la agencia estatal Xinhua. La sesión es la número 26 del Comité Permanente de la XIV Asamblea y se celebra del lunes 28 al jueves 31 de diciembre. Conviene decirlo claro desde el principio: no es una ley aprobada ni en vigor, es un borrador que empieza su examen legislativo y puede cambiar en el camino.",
+  "Según el resumen oficial de Xinhua, el proyecto tiene seis capítulos y 81 artículos y está diseñado como la legislación «fundamental e integral» del país en materia de IA. Cubre el desarrollo de la tecnología, su gobernanza y la cooperación internacional, dejando espacio para que cada industria tenga después sus propias reglas de aplicación. La idea central que repite el resumen es equilibrar dos cosas que suelen chocar: impulsar el desarrollo de la IA y, al mismo tiempo, mantener salvaguardas de seguridad, con una IA «centrada en las personas», orientada al bien común y con beneficios para la humanidad.",
+  "¿Qué regularía según lo reportado? El borrador plantea un mecanismo nacional de coordinación para guiar el sector, un sistema de innovación más eficiente y coordinado, y un sistema integral para prevenir y atender riesgos de seguridad durante todo el ciclo de vida de la IA: desde que se entrena un modelo hasta que se usa en un producto. En gobernanza propone un esquema por niveles y categorías —no todo se regularía igual—, un sistema regulatorio adaptable a los cambios, principios básicos de ética y seguridad, y reglas específicas para las tecnologías de IA clave. También prevé evaluar el impacto social de la IA y responder de forma anticipada, además de fortalecer la innovación en toda la cadena industrial.",
+  "El proyecto también mira hacia afuera: incluye la participación de China en la gobernanza global de la IA, con un marco internacional «justo y equitativo» y amplia participación de los países, según Xinhua, y define responsabilidades legales por incumplir obligaciones de seguridad, crear riesgos de seguridad o consecuencias graves, y amenazar la seguridad de los sistemas de IA. Lo que todavía no se sabe es igual de importante: el texto completo de los 81 artículos no se ha publicado, así que no se conocen las definiciones exactas, qué sistemas contarán como «IA clave», ni los montos de las sanciones. Todo lo público por ahora es el resumen oficial.",
+  "¿Por qué importa fuera de China? Porque muchas de las apps, modelos y dispositivos que usamos a diario se desarrollan o fabrican ahí, y una ley general china puede influir en cómo se entrenan modelos, cómo se manejan los datos y qué controles de seguridad traen los productos que llegan a México y al resto del mundo. Hasta ahora China regulaba la IA con reglas por temas y por dependencias; una ley única sería un cambio de escala, parecido en espíritu —aunque distinto en enfoque— a la ley de IA de la Unión Europea. Falta camino legislativo: tras la primera lectura suelen venir revisiones y rondas de comentarios antes de cualquier votación, sin fecha anunciada. ¿Crees que México debería tener también una ley general de IA? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El proyecto de la primera ley integral de IA de China entró a primera lectura el 28 de diciembre de 2026 (Xinhua)",
+  "Se examina en la 26ª sesión del Comité Permanente de la XIV Asamblea Popular Nacional, del 28 al 31 de diciembre",
+  "Tiene seis capítulos y 81 artículos, según el resumen oficial de Xinhua",
+  "Es un borrador en discusión, no una ley aprobada ni en vigor; el texto completo no se ha publicado",
+  "Cubriría desarrollo, gobernanza y cooperación internacional, con espacio para reglas por industria",
+  "Plantea coordinación nacional, prevención de riesgos en todo el ciclo de vida de la IA y gobernanza por niveles y categorías",
+  "Incluye principios de ética y seguridad, reglas para tecnologías de IA clave y responsabilidades legales por incumplir obligaciones de seguridad",
+  "Sin fecha anunciada de votación ni de entrada en vigor"
+ ],
+ "image": "assets/noticias/china-primera-ley-ia-primera-lectura-81-articulos-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html",
+ "sourceName": "Xinhua — China's top legislature mulls draft AI law (28 de diciembre de 2026)"
+},
+{
  "id": "windows-win-p-proyectar-consejo-windows-23",
  "title": "💡 Consejo Windows #23: Win + P proyecta tu pantalla sin entrar a Configuración",
  "category": "Windows",
