@@ -1068,6 +1068,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-gemini-carbon-neon-barandillas-criptoanalisis-28-diciembre-2026",
+ "title": "🔐 Google pone barandillas a Gemini: Carbon y Neon no servirán para romper el cifrado de uso común",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "shield",
+ "date": "2026-12-28T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google DeepMind anunció el 27 de diciembre de 2026 que empezó a desplegar salvaguardas específicas de criptoanálisis en sus modelos Gemini más recientes, por ahora Carbon y Neon: la idea es impedir que se usen para romper esquemas criptográficos muy usados. La seguridad defensiva, la migración a criptografía poscuántica y el estudio educativo siguen permitidos.",
+ "lead": "🔐 Gemini podrá ayudar a defender el cifrado, pero no a romperlo.",
+ "body": [
+  "Google DeepMind anunció el 27 de diciembre de 2026, en su blog oficial, que empezó a desplegar salvaguardas dedicadas de criptoanálisis en sus modelos Gemini más recientes, por ahora Carbon y Neon. El criptoanálisis es el campo que estudia cómo atacar los esquemas criptográficos, es decir, el cifrado que protege comunicaciones privadas, sistemas financieros, actualizaciones de software e infraestructura en la nube.",
+  "Según Google, los avances recientes en ese campo muestran que algunos esquemas muy extendidos no son tan seguros como se pensaba frente a un atacante que use IA o una computadora cuántica, y que el uso de IA en criptoanálisis está acelerando rápidamente el riesgo. Por eso, además de las salvaguardas en los modelos, Google actualizará su Política de Uso Prohibido de IA Generativa para dejar todavía más explícito que usar sus modelos para reducir la seguridad de la criptografía de uso amplio está prohibido.",
+  "Las nuevas barandillas buscan impedir tres tipos de uso: romper esquemas criptográficos de uso amplio, debilitar los supuestos de dificultad matemática en los que se apoya la criptografía y reducir la brecha entre clases de complejidad computacional de maneras que afecten a la criptografía. Ojo con el alcance real: Google dice que el despliegue ha empezado en Carbon y Neon, espera que afecte a un número limitado de peticiones muy específicas y reconoce que puede haber rechazos innecesarios mientras afina las salvaguardas para reducir falsos positivos. El anuncio no afirma que Gemini haya roto ningún cifrado.",
+  "Lo defensivo sigue abierto: quienes trabajan en ciberseguridad pueden seguir usando Gemini para migrar su código a criptografía poscuántica, proteger software con bibliotecas criptográficas, hacer revisiones de seguridad, reescribir partes de un sistema para reforzarlo y realizar operaciones defensivas. En investigación, Google dice que continúa el apoyo al estudio educativo y de libro de texto de la criptografía y de los algoritmos de criptoanálisis, así como a generar y comprobar pruebas matemáticas. El contexto: el 2 de diciembre, la NSA, la CISA y la Oficina del Director Nacional de Ciberseguridad de EE. UU. pidieron acelerar la migración a cifrado poscuántico, y Google se sumó junto a otros siete laboratorios y empresas de internet a apoyar esa transición. ¿Te parece bien que las IA pongan este candado o limita demasiado la investigación? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Google DeepMind lo anunció el 27 de diciembre de 2026 en su blog oficial «Dedicated cryptanalysis safeguards for Gemini»",
+  "El despliegue de salvaguardas ha empezado en los modelos Gemini más recientes: por ahora Carbon y Neon",
+  "Buscan impedir romper esquemas criptográficos de uso amplio, debilitar sus supuestos de dificultad matemática y reducir brechas de complejidad que afecten a la criptografía",
+  "Google actualizará su Política de Uso Prohibido de IA Generativa para explicitar que reducir la seguridad de la criptografía de uso amplio está prohibido",
+  "Siguen permitidos la migración a criptografía poscuántica, las revisiones de seguridad, las operaciones defensivas y el estudio educativo",
+  "Google espera que afecte a pocas peticiones muy específicas y admite posibles rechazos innecesarios mientras reduce falsos positivos",
+  "El anuncio no afirma que Gemini haya roto ningún cifrado de uso común"
+ ],
+ "image": "assets/noticias/google-gemini-carbon-neon-barandillas-criptoanalisis-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+ "sourceName": "Google DeepMind, «Dedicated cryptanalysis safeguards for Gemini» (27 de diciembre de 2026)"
+},
+{
  "id": "whatsapp-nieve-emoji-copo-nieve-chats-28-diciembre-2026",
  "title": "❄️ WhatsApp hace nevar en tus chats: envía el emoji de copo de nieve y mira la pantalla",
  "category": "Apps",
