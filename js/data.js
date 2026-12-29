@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "samsung-isocell-hpu-sensor-200mp-29-diciembre-2026",
+ "title": "📸 Samsung presenta el ISOCELL HPU: su sensor de 200 MP más grande, y debutaría en un teléfono de otra marca",
+ "category": "Tecnología",
+ "hue": 220,
+ "icon": "camera",
+ "date": "2026-12-29T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Samsung publicó el 28 de diciembre de 2026 la ficha oficial del ISOCELL HPU, un sensor móvil de 200 megapíxeles en formato óptico 1/1.1\" con píxeles de 0.7 µm, 36 % más sensibilidad que el ISOCELL HPC según pruebas internas, zoom continuo dentro del sensor de 1x a 4x y video 4K hasta 180 fps. Samsung no ha anunciado qué teléfonos lo usarán; reportes y filtraciones apuntan a que su debut sería en un equipo de otra marca, no en un Galaxy.",
+ "lead": "📸🔍 Más megapíxeles no siempre significa mejores fotos de noche. Este sensor ataca justo eso: píxeles más grandes.",
+ "body": [
+  "Samsung Semiconductor publicó el 28 de diciembre de 2026 la página oficial del ISOCELL HPU, su nuevo sensor de imagen para teléfonos. Es un sensor de 200 megapíxeles en un formato óptico de 1/1.1 pulgadas —casi una pulgada, un tamaño enorme para un celular— y medios especializados como Android Authority y SamMobile lo describen como el sensor móvil más grande que Samsung ha presentado hasta ahora. Según Android Authority, ya está en producción en masa.",
+  "La clave no es solo la resolución, sino el tamaño de cada píxel: 0.7 micrómetros (µm), frente a los 0.6 µm del ISOCELL HPC que Samsung presentó en agosto. Con píxeles más grandes, cada uno capta más luz. Samsung afirma, con base en sus pruebas internas, un 36 % más de sensibilidad que el HPC y una capacidad de carga por píxel (full well capacity) de hasta 180 ke⁻, un 12.5 % más que los 160 ke⁻ del HPC. En la práctica, eso debería traducirse en fotos nocturnas más limpias y en menos zonas «quemadas» a blanco en escenas a contraluz, aunque el resultado real dependerá del teléfono y su procesamiento.",
+  "El resto de la ficha oficial: tecnología DeepPix heredada del HPC, zoom continuo dentro del sensor de 1x a 4x (recorta sobre los 200 MP sin cambiar de cámara, una mejora frente al 3x de sensores anteriores de Samsung), video 4K hasta 180 fps en condiciones de detección de fase parcial o 4K a 120 fps con enfoque de todos los píxeles, y grabación 8K a 30 fps como máximo. También soporta salida RAW de hasta 16 bits y agrupación de píxeles Tetra2 para fotos de 12.5 MP con píxeles efectivos mucho más grandes en poca luz.",
+  "¿Y en qué teléfono debuta? Aquí hay que separar lo confirmado de lo filtrado: Samsung no ha anunciado qué marcas o modelos usarán el HPU. Lo que sí reportan Android Authority y SamMobile, citando filtraciones, es que el próximo Galaxy S27 Ultra usaría otro sensor de 200 MP (un supuesto ISOCELL HP6) en lugar del HPU, y Notebookcheck señala que el debut esperado sería en un teléfono de otra marca —se menciona un futuro modelo Ultra de vivo, sin confirmación oficial—. Es decir: el sensor más grande de Samsung probablemente se estrenaría fuera de los Galaxy.",
+  "Para ti como usuario, la lección es la de siempre: no te dejes llevar solo por el número de megapíxeles. Un sensor físicamente más grande con píxeles mayores suele importar más de noche que pasar de 50 a 200 MP en un sensor pequeño. Cuando lleguen los primeros teléfonos con el HPU habrá que ver pruebas reales de cámara, precio y si esos modelos se venden en México: hoy no hay modelo, precio ni fecha confirmados para nuestro país. ¿Prefieres más megapíxeles o un sensor más grande para la noche?"
+ ],
+ "facts": [
+  "Samsung Semiconductor publicó la ficha oficial del ISOCELL HPU el 28 de diciembre de 2026; según Android Authority ya está en producción en masa",
+  "200 MP en formato óptico 1/1.1\", píxeles de 0.7 µm (frente a 0.6 µm del ISOCELL HPC de agosto)",
+  "Samsung afirma 36 % más sensibilidad que el HPC y capacidad por píxel de hasta 180 ke⁻ (+12.5 %), según sus pruebas internas",
+  "Zoom continuo dentro del sensor de 1x a 4x, video 4K hasta 180 fps (120 fps con enfoque de todos los píxeles) y 8K a 30 fps",
+  "Tecnología DeepPix, agrupación Tetra2 a 12.5 MP y salida RAW de hasta 16 bits",
+  "Samsung no ha anunciado qué teléfonos lo usarán; filtraciones citadas por Android Authority y SamMobile apuntan a que el Galaxy S27 Ultra usaría otro sensor y el debut sería en un equipo de otra marca, sin confirmación oficial",
+  "Sin modelo, precio ni fecha para México confirmados"
+ ],
+ "image": "assets/noticias/samsung-isocell-hpu-sensor-200mp-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://semiconductor.samsung.com/image-sensor/mobile-image-sensor/isocell-hpu",
+ "sourceName": "Samsung Semiconductor — ISOCELL HPU (ficha oficial, 28 de diciembre de 2026); Android Authority — Samsung ISOCELL HPU announced (28 de diciembre de 2026)"
+},
+{
  "id": "java-list-of-consejo-programacion-29",
  "title": "💡 Consejo de programación #29: en Java crea una lista inmutable en una línea con List.of()",
  "category": "Programación",
