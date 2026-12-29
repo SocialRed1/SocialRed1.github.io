@@ -1078,6 +1078,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cinco-ceo-ia-congreso-eeuu-9-febrero-2027-29-diciembre-2026",
+ "title": "🚨 Los cinco jefes de la IA, juntos ante el Congreso: Altman, Musk, Zuckerberg, Pichai y Amodei comparecerán el 9 de febrero",
+ "category": "Inteligencia Artificial",
+ "hue": 265,
+ "icon": "brain",
+ "date": "2026-12-29T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Sam Altman (OpenAI), Elon Musk (SpaceX), Mark Zuckerberg (Meta), Sundar Pichai (Alphabet/Google) y Dario Amodei (Anthropic) comparecerán el 9 de febrero de 2027 ante la Comisión de Energía y Comercio de la Cámara de Representantes de EE. UU., anunció este martes su futuro presidente, Frank Pallone Jr., según Reuters. Será una de las primeras audiencias del nuevo Congreso.",
+ "lead": "🚨🏛️ Nunca habían estado los cinco en la misma mesa. El 9 de febrero, la IA se sienta frente al Congreso.",
+ "body": [
+  "Los directores ejecutivos de las principales empresas de inteligencia artificial de Estados Unidos comparecerán juntos ante el Congreso el próximo 9 de febrero de 2027. Así lo anunció este martes 29 de diciembre Frank Pallone Jr., futuro presidente de la Comisión de Energía y Comercio de la Cámara de Representantes, según informó Reuters. La lista reúne a Sam Altman, de OpenAI; Elon Musk, de SpaceX; Mark Zuckerberg, de Meta; Sundar Pichai, de Alphabet, la matriz de Google; y Dario Amodei, de Anthropic. Será una de las primeras audiencias que celebre el nuevo Congreso.",
+  "El contexto político es clave: los demócratas arrasaron en las elecciones legislativas de noviembre tras basar buena parte de su campaña en una regulación más estricta de la inteligencia artificial, y se preparan para asumir el control de la Cámara en enero. Hasta ahora, según Reuters, el Congreso había dejado en gran medida sin regular este sector de rápida evolución, con una supervisión federal relativamente escasa, mientras el presidente Donald Trump ha defendido un enfoque poco intervencionista y se ha opuesto a las leyes estatales sobre IA. La audiencia del 9 de febrero será una primera prueba de hasta qué punto la nueva mayoría quiere regular el sector.",
+  "Pallone lo planteó en términos directos: «El pueblo estadounidense quiere que el Congreso establezca unas normas de funcionamiento para la IA, y estamos preparados para establecer medidas de protección sólidas y aplicables». El anuncio llega con la opinión pública en contra de las empresas de IA: siete de cada diez estadounidenses creen que la IA podría desencadenar un evento apocalíptico en el país en menos de una década, según una encuesta del Washington Post e Ipsos citada por Reuters. Las empresas cuyos CEO comparecerán no respondieron de inmediato a las solicitudes de comentarios, según la agencia.",
+  "Analistas citados por Reuters esperan que el Congreso intente aumentar la regulación como consecuencia del mandato recibido en noviembre, y que los líderes del sector traten de influir en cómo se diseñen esas normas para que el desarrollo de la IA no se frene. Es decir, no será solo una sesión de preguntas: lo que se discuta ahí puede marcar las reglas con las que operen ChatGPT, Claude, Gemini y los modelos de Meta y xAI, y con ellas, buena parte de las herramientas que usamos a diario también en México.",
+  "Todavía no hay un proyecto de ley concreto asociado a la audiencia ni se conocen las preguntas que harán los legisladores, así que conviene no adelantarse: lo confirmado hoy es la fecha, la comisión y los cinco comparecientes. Pero el simple hecho de sentar en una misma mesa a los jefes de OpenAI, SpaceX, Meta, Alphabet y Anthropic convierte el 9 de febrero en una fecha para marcar en el calendario tecnológico de 2027. ¿Crees que la IA necesita reglas más estrictas o que regularla frenaría su avance? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Altman (OpenAI), Musk (SpaceX), Zuckerberg (Meta), Pichai (Alphabet) y Amodei (Anthropic) comparecerán el 9 de febrero de 2027",
+  "La audiencia será ante la Comisión de Energía y Comercio de la Cámara de Representantes de EE. UU.",
+  "Lo anunció este martes 29 de diciembre Frank Pallone Jr., futuro presidente de la comisión (Reuters)",
+  "Será una de las primeras audiencias del nuevo Congreso, con mayoría demócrata desde enero",
+  "Pallone promete «medidas de protección sólidas y aplicables» para la IA",
+  "7 de cada 10 estadounidenses temen un evento apocalíptico por la IA en menos de una década (Washington Post/Ipsos, vía Reuters)",
+  "Las empresas no respondieron de inmediato a las solicitudes de comentarios, según Reuters",
+  "Aún no hay un proyecto de ley concreto ligado a la audiencia"
+ ],
+ "image": "assets/noticias/cinco-ceo-ia-congreso-eeuu-9-febrero-2027-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.reuters.com/es/tecnologia/OTS3QQT7X5NX7JG2KOHYKY64QY-2026-12-29/",
+ "sourceName": "Reuters — Musk y Altman, entre los jefes del sector de la IA que comparecerán en el Congreso de EEUU (29 de diciembre de 2026)"
+},
+{
  "id": "china-primera-ley-ia-primera-lectura-81-articulos-29-diciembre-2026",
  "title": "🇨🇳 China lleva su primera ley integral de IA al Congreso: 81 artículos en primera lectura, todavía no aprobada",
  "category": "Inteligencia Artificial",
