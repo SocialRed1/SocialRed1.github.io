@@ -1078,6 +1078,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "java-list-of-consejo-programacion-29",
+ "title": "💡 Consejo de programación #29: en Java crea una lista inmutable en una línea con List.of()",
+ "category": "Programación",
+ "hue": 25,
+ "icon": "code",
+ "date": "2026-12-29T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con List.of() (desde Java 9) escribes var dias = List.of(\"lun\", \"mar\", \"mié\") y obtienes una lista que nadie puede modificar por accidente. No admite null. Ejemplo completo con su salida.",
+ "lead": "💡 Una línea, cero vueltas: tu lista queda creada y protegida contra cambios.",
+ "body": [
+  "¿Necesitas en Java una lista fija, por ejemplo los días de la semana o los niveles de un juego? Antes tocaba crear un ArrayList, agregar elemento por elemento y, si querías protegerla, envolverla con Collections.unmodifiableList(...). Desde Java 9, según la documentación oficial de Oracle, los métodos fábrica estáticos List.of() crean listas no modificables de forma directa: una colección se considera no modificable cuando sus elementos no se pueden agregar, quitar ni reemplazar.",
+  "Mira el ejemplo de la imagen: var dias = List.of(\"lun\", \"mar\", \"mié\"); y luego System.out.println(dias);. La salida es [lun, mar, mié], en el mismo orden en que escribiste los elementos. La lista sí permite elementos repetidos, como toda lista en Java. Ojo con un detalle: List.of() existe desde Java 9, pero la palabra var para inferir el tipo llegó en Java 10; si tu proyecto usa Java 9, declara el tipo completo: List<String> dias = List.of(\"lun\", \"mar\", \"mié\");.",
+  "¿Y si alguien intenta cambiarla? dias.add(\"jue\"); lanza UnsupportedOperationException, igual que set o remove. Eso es justo lo valioso: si tu lista representa datos que no deben cambiar, cualquier modificación accidental truena de inmediato en vez de colarse en silencio. Otro detalle importante: List.of() no admite null; si pasas un elemento null, la creación lanza NullPointerException, así que revisa tus datos antes si vienen de fuera de tu programa.",
+  "¿Cuándo usarla y cuándo no? Úsala para constantes conocidas al escribir el programa o datos que se fijan al inicio y ya no cambian. Si después necesitas agregar o quitar elementos, crea una copia modificable: var diasEditables = new ArrayList<>(List.of(\"lun\", \"mar\", \"mié\"));. Recuerda: List.of() crea en una línea una lista inmutable, sin null y en el orden que escribas. ¿Ya la usabas o seguías con el ArrayList de siempre? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "List.of() existe desde Java 9 (documentación oficial de Oracle): crea listas no modificables en una línea",
+  "Ejemplo: var dias = List.of(\"lun\", \"mar\", \"mié\"); imprime [lun, mar, mié], en el orden escrito y permitiendo repetidos",
+  "Agregar, quitar o reemplazar elementos lanza UnsupportedOperationException",
+  "No admite null: un elemento null lanza NullPointerException al crear la lista",
+  "var llegó en Java 10; en Java 9 declara el tipo completo, por ejemplo List<String>",
+  "Si necesitas modificarla después, copia a un ArrayList: new ArrayList<>(List.of(...))"
+ ],
+ "image": "assets/noticias/java-list-of-consejo-programacion-29.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://docs.oracle.com/en/java/javase/27/core/creating-immutable-lists-sets-and-maps.html",
+ "sourceName": "Oracle, documentación oficial de Java: «Creating Unmodifiable Lists, Sets, and Maps»"
+},
+{
  "id": "anthropic-umber-finch-claude-desktop-29-diciembre-2026",
  "title": "🔐 Anthropic apaga «Umber Finch», el módulo oculto que revisaba tu equipo en Claude Desktop",
  "category": "Ciberseguridad",
