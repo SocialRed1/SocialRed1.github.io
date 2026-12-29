@@ -1078,6 +1078,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-29-diciembre-2026-razer-barracuda-pro-asus-rog-harpe-ace-mini",
+ "title": "🛒 Ofertas tech del 29 de diciembre: audífonos Razer Barracuda Pro a $129.99 y mouse ASUS ROG Harpe Ace Mini a $59.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-29T17:27:31-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos periféricos gamer verificados hoy en Amazon Estados Unidos: los audífonos Razer Barracuda Pro (negro) a $129.99 USD, con cancelación híbrida de ruido, y el mouse ASUS ROG Harpe Ace Mini (negro) a $59.99 USD, compacto de solo 49 gramos. Precios en USD verificados hoy 29 de diciembre de 2026; pueden cambiar en Amazon.",
+ "lead": "🎧🖱️ Audio con ANC para jugar y salir, y un mouse esports de 49 gramos para apuntar rápido.",
+ "body": [
+  "Hoy, 29 de diciembre de 2026, verificamos dos productos gamer en Amazon Estados Unidos. Los precios están en dólares (USD), fueron verificados hoy 29 de diciembre de 2026 y pueden cambiar o agotarse en Amazon en cualquier momento, así que confirma el precio final antes de pagar.",
+  "🎧 Audífonos Razer Barracuda Pro (negro) — $129.99 USD. Traen cancelación híbrida de ruido (ANC) para aislarte del entorno, conexión inalámbrica de 2.4 GHz para jugar sin latencia y Bluetooth para el celular, drivers de 50 mm y hasta 40 horas de batería por carga. Es un modelo pensado tanto para el escritorio como para salir a la calle sin cambiar de audífonos. Cómpralos aquí: https://www.amazon.com/dp/B09Z1KLJ7L?tag=socialred01-20",
+  "🖱️ Mouse ASUS ROG Harpe Ace Mini (negro) — $59.99 USD. Es un mouse esports inalámbrico compacto de solo 49 gramos, con forma para diestros, pensado para manos pequeñas o agarre de garra. Tiene conexión tri-modo, sensor de 36K DPI y hasta 105 horas de batería, y funciona en PC y Mac. Cómpralo aquí: https://www.amazon.com/dp/B0DG6DQ2DP?tag=socialred01-20",
+  "⚠️ Aviso de afiliado: los enlaces de este artículo son enlaces de afiliado de Amazon con la etiqueta socialred01-20. Social Red puede ganar una comisión por las compras que hagas con estos enlaces, sin costo extra para ti: el precio que pagas es el mismo. Recuerda: precios en USD verificados hoy 29 de diciembre de 2026 en Amazon Estados Unidos; pueden cambiar, y el envío e impuestos a tu país se calculan al pagar. ¿Cuál te llevarías, los Barracuda Pro o el Harpe Ace Mini? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Audífonos Razer Barracuda Pro (negro): $129.99 USD, precio verificado hoy 29 de diciembre de 2026 en Amazon Estados Unidos",
+  "Razer Barracuda Pro: cancelación híbrida de ruido (ANC), conexión 2.4 GHz y Bluetooth, drivers de 50 mm, hasta 40 horas de batería",
+  "Mouse ASUS ROG Harpe Ace Mini (negro): $59.99 USD, precio verificado hoy 29 de diciembre de 2026",
+  "ASUS ROG Harpe Ace Mini: 49 gramos, compacto para diestros, conexión tri-modo, sensor de 36K DPI, hasta 105 horas de batería, PC y Mac",
+  "Precios en USD verificados hoy 29 de diciembre de 2026; pueden cambiar o agotarse en Amazon",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión sin costo extra para quien compra"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-29-diciembre-2026-razer-asus.jpg",
+ "imageCredit": "Imágenes de producto: Razer / ASUS vía Amazon · Composición: Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B09Z1KLJ7L?tag=socialred01-20",
+ "sourceName": "Amazon Estados Unidos (precios verificados el 29 de diciembre de 2026)"
+},
+{
  "id": "chatgpt-codex-cloud-vista-previa-iphone-ipad-29-diciembre-2026",
  "title": "📱 ChatGPT ya prueba apps de iPhone en vivo desde el chat, sin instalar Xcode",
  "category": "Apps y Herramientas",
