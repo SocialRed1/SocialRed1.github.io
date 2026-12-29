@@ -1078,6 +1078,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "sony-playstation-politica-privacidad-ia-datos-jugadores-29-diciembre-2026",
+ "title": "🎮 Sony podrá entrenar su IA con datos de jugadores de PlayStation, sin un interruptor para negarte",
+ "category": "Videojuegos",
+ "hue": 220,
+ "icon": "shield",
+ "date": "2026-12-29T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La política de privacidad global de PlayStation, en vigor desde el 29 de septiembre de 2026 y avisada a los jugadores a finales de diciembre, dice que Sony puede usar información personal para desarrollar y entrenar modelos de IA. Según lo reportado, no hay un ajuste específico para excluirse de ese entrenamiento.",
+ "lead": "🎮 El cambio ya estaba en vigor cuando llegó el aviso: Sony lo notificó casi tres meses después.",
+ "body": [
+  "Sony Interactive Entertainment actualizó la política de privacidad de PlayStation y ahora el texto oficial dice, tal cual, que puede «utilizar Información personal para desarrollar y optimizar las interfaces de usuario, el rendimiento de los juegos o nuevas tecnologías, lo que incluye el desarrollo y entrenamiento de modelos de inteligencia artificial y aprendizaje automático». Esa frase está en la sección de Servicios de la política completa publicada en playstation.com. Ojo con el verbo: la política dice que Sony *puede* usar así la información; no confirma que ya esté entrenando modelos con datos de jugadores, y Sony no ha especificado qué datos entrarían en ese entrenamiento.",
+  "El detalle que encendió la polémica es el calendario. Según el correo que Sony envió a los jugadores a finales de diciembre —reportado el 28 de diciembre de 2026 por medios como Polygon—, la nueva política global entró en vigor el 29 de septiembre de 2026, casi tres meses antes del aviso, y el mensaje decía que no hacía falta ninguna acción para que los cambios surtieran efecto. La nueva versión unifica las políticas que antes eran por región en un solo documento global.",
+  "¿Qué datos cubre la política en general? La lista de información personal que Sony dice recopilar es amplia: datos de contacto y de la cuenta, mensajes de voz y texto (incluido su contenido), contenido generado por el usuario, grabaciones de gameplay, acciones dentro del juego, trofeos, compras en PlayStation Store y capturas o videos de errores, entre otros. Pero que un dato esté en esa lista general no significa que Sony lo use para entrenar IA: la cláusula no detalla categorías, modelos ni funciones concretas, y hasta ahora la compañía no ha dado esa explicación.",
+  "¿Y puedes negarte? Según lo reportado, no hay un interruptor específico para excluir tus datos del entrenamiento de IA. Los ajustes de privacidad de PlayStation sí permiten limitar anuncios personalizados, recomendaciones de compra, ciertos datos del dispositivo, correos de marketing y la transcripción de voz del chat, pero ninguno de esos controles apaga el uso para IA. Mientras Sony no aclare más, lo práctico es revisar tus ajustes de privacidad en la cuenta y pensar qué compartes en mensajes y contenido público. ¿Te parece justo que un cambio así se avise meses después de entrar en vigor? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El texto oficial dice que Sony puede usar información personal para «el desarrollo y entrenamiento de modelos de inteligencia artificial y aprendizaje automático»",
+  "La política global entró en vigor el 29 de septiembre de 2026, según el correo de Sony reportado el 28 de diciembre de 2026",
+  "El aviso a los jugadores llegó a finales de diciembre, casi tres meses después, y decía que no hacía falta ninguna acción",
+  "La cláusula no especifica qué datos, modelos ni funciones cubre; Sony no ha confirmado que ya entrene IA con datos de jugadores",
+  "La lista general de datos incluye mensajes de voz y texto, grabaciones de gameplay, acciones en el juego, trofeos y compras",
+  "Según lo reportado, no hay un ajuste específico para excluirse del entrenamiento de IA",
+  "Sí puedes limitar anuncios personalizados, recomendaciones de compra, datos del dispositivo y transcripción de voz del chat"
+ ],
+ "image": "assets/noticias/sony-playstation-politica-privacidad-ia-datos-jugadores-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.playstation.com/es-ec/legal/privacy-policy/",
+ "sourceName": "PlayStation, Política de privacidad completa (texto oficial); Polygon, 28 de diciembre de 2026"
+},
+{
  "id": "roblox-75-millones-texas-seguridad-infantil-28-diciembre-2026",
  "title": "🎮 Roblox pagará 75 millones de dólares a Texas y reforzará la seguridad infantil",
  "category": "Videojuegos",
