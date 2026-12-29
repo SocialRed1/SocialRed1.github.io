@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "como-nacio-codigo-qr-1994-denso-wave-29-diciembre-2026",
+ "title": "⬛ Cómo nació el código QR: se inventó en 1994 para rastrear piezas de autos y hoy paga tu comida",
+ "category": "Historia Tech",
+ "hue": 200,
+ "icon": "qr",
+ "date": "2026-12-29T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El código QR nació en 1994 en Japón, en DENSO —hoy DENSO WAVE—, de la mano del ingeniero Masahiro Hara: las fábricas de piezas de automóvil necesitaban leer más datos y más rápido que con el código de barras. QR viene de Quick Response, «respuesta rápida». La empresa abrió la especificación y no cobra por usarlo, y por eso hoy está en menús, pagos y boletos en México y en todo el mundo.",
+ "lead": "⬛📱 Lo escaneas para ver el menú, pagar o entrar a un concierto… pero nació entre cajas de piezas de coche.",
+ "body": [
+  "Cada día apuntas la cámara de tu teléfono a un cuadradito blanco y negro y algo pasa: se abre un menú, se confirma un pago, entras con tu boleto. Ese cuadradito es el código QR, y su historia no empieza en un restaurante ni en un banco, sino en una fábrica japonesa de piezas de automóvil. Según la Oficina de Patentes de Japón (JPO), los códigos QR se inventaron en Japón en 1994: los creó una división de DENSO CORPORATION, fabricante de piezas para autos, y el proyecto pasó después a DENSO WAVE INCORPORATED.",
+  "El problema era muy concreto. En las plantas de manufactura, cada caja de piezas llevaba etiquetas con códigos de barras de una sola dimensión: guardaban pocos datos y había que escanearlas una por una, en la orientación correcta. El ingeniero Masahiro Hara, que trabajaba en escáneres de códigos de barras y reconocimiento óptico de caracteres, vio que ese sistema llegaría a su límite y propuso un código bidimensional que se leyera a gran velocidad y guardara mucha más información en el mismo espacio, incluidos caracteres japoneses como los kanji.",
+  "La pieza clave del diseño son los tres cuadrados grandes de las esquinas, los patrones de detección de posición: le dicen al escáner dónde está el código y en qué orientación, así que se puede leer desde cualquier ángulo. Para que ningún impreso común se confundiera con ese patrón, Hara revisó todo tipo de material impreso —revistas, volantes, cajas— buscando la proporción de blanco y negro que menos aparecía, y dio con la relación 1:1:3:1:1, la que hoy ves en las esquinas de cada QR. El nombre también cuenta su propósito: QR viene de Quick Response, «respuesta rápida», por su velocidad de lectura.",
+  "¿Por qué se extendió por todo el mundo en vez de quedarse en las fábricas? Porque DENSO hizo abierta la especificación y permitió que cualquiera usara la tecnología: la JPO lo señala como un factor decisivo de su difusión. DENSO WAVE conserva los derechos de patente y la marca «QR Code», pero declaró que no ejercerá las patentes para los códigos que sigan el estándar, así que crear y leer códigos QR no requiere licencia ni pago. En junio de 2000 el QR se convirtió además en estándar internacional ISO/IEC 18004.",
+  "Tres décadas después, aquel invento para rastrear piezas de autos vive en tu bolsillo: en México lo usas en menús de restaurantes, en pagos y transferencias, en boletos de cine, conciertos y transporte, en la factura electrónica y hasta para conectarte a una red Wi-Fi sin teclear la contraseña. Un consejo de seguridad que nunca sobra: antes de confirmar un pago o descargar algo desde un QR pegado en la calle, revisa la dirección que abre tu teléfono, porque un código falso puede llevarte a una página de fraude. ¿Recuerdas la primera vez que escaneaste un código QR? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El código QR se inventó en Japón en 1994, en una división de DENSO CORPORATION; el proyecto pasó luego a DENSO WAVE (Oficina de Patentes de Japón)",
+  "Lo lideró el ingeniero Masahiro Hara, que trabajaba en escáneres de códigos de barras y reconocimiento óptico",
+  "Nació para rastrear piezas de automóvil: el código de barras guardaba pocos datos y se leía lento, caja por caja",
+  "QR viene de Quick Response («respuesta rápida»); los tres cuadrados de las esquinas usan la proporción 1:1:3:1:1, la menos común en impresos, para detectarse desde cualquier ángulo",
+  "DENSO abrió la especificación y DENSO WAVE declaró que no ejercerá sus patentes para códigos que sigan el estándar: usarlo no requiere licencia ni pago",
+  "En junio de 2000 se convirtió en estándar internacional ISO/IEC 18004",
+  "Hoy se usa en menús, pagos, boletos y facturas; revisa siempre la dirección que abre un QR antes de pagar"
+ ],
+ "image": "assets/noticias/como-nacio-codigo-qr-1994-denso-wave-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html",
+ "sourceName": "Japan Patent Office — QR Code (DENSO WAVE INCORPORATED), historia oficial del invento"
+},
+{
  "id": "samsung-isocell-hpu-sensor-200mp-29-diciembre-2026",
  "title": "📸 Samsung presenta el ISOCELL HPU: su sensor de 200 MP más grande, y debutaría en un teléfono de otra marca",
  "category": "Tecnología",
