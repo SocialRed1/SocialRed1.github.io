@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:59:41.152293Z",
+  "generated_at": "2026-12-29T01:35:37.166944Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1vfwo4f",
+      "title": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-28T20:00:45Z",
+      "author": "Carlos Prego",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Hablar de calidad tiene siempre un componente subjetivo, uno que se vuelve especialmente delicado cuando afrontamos realidades tan poliédricas como una ciudad. ¿Es posible medir la calidad de un barrio? Y si la respuesta es ‘sí’, ¿cómo hacerlo, en qué fijarse? ¿Qué parámetros valorar y cómo encajarlos entre sí? Esas son las preguntas sobre las que se ha creado MACA ( Mapa de Calidad ), una herramienta diseñada para analizar y medir la calidad urbana de la Comunidad de Madrid basándose en más de 200 “métricas esenciales” y 30 “indicadores” y que tiene detrás la firma catalana 300.000 km/s y el grupo Madrid2050 , un think tank ligado al Colegio Oficial de Arquitectos de Madrid (COAM). Su puesta de largo se celebró hace poco, durante el 2 Madrid Foro Urbano Internacional , y ha servido para algo más que presentar las ventajas de MACA como una plataforma profesional diseñada para tomar decis",
+      "lead": "Hablar de calidad tiene siempre un componente subjetivo, uno que se vuelve especialmente delicado cuando afrontamos realidades tan poliédricas como una ciudad. ¿Es posible medir la calidad de un barrio? Y si la respuesta es ‘sí’, ¿cómo hacerlo, en qué fijarse? ¿Qué parámetros valorar y cómo encajarlos entre sí? Esas son las preguntas sobre las que se ha creado MACA ( Mapa de Calidad ), una herramienta diseñada para analizar y medir la calidad urbana de la Comunidad de Madrid basándose en más de 200 “métricas esenciales” y 30 “indicadores” y que tiene detrás la firma catalana 300.000 km/s y el grupo Madrid2050 , un think tank ligado al Colegio Oficial de Arquitectos de Madrid (COAM). Su puesta de largo se celebró hace poco, durante el 2 Madrid Foro Urbano Internacional , y ha servido para algo más que presentar las ventajas de MACA como una plataforma profesional diseñada para tomar decis",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/2ad34d/maca/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-r1l62z",
       "title": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
@@ -109,11 +129,11 @@
     },
     {
       "id": "feed-ly3qk",
-      "title": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+      "title": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-28T15:30:47Z",
+      "date": "2026-12-28T15:30:00Z",
       "author": "Iván Linares",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
@@ -229,11 +249,11 @@
     },
     {
       "id": "feed-c28dng",
-      "title": "Cada vez que grabas un vídeo puedes estar dejando una pista invisible sobre cuándo lo hiciste. Esta aplicación promete averiguarlo",
+      "title": "He probado un programa que mira la luz de casa para saber cuándo grabaste un vídeo. Con algunos clavó hasta la hora",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-28T13:00:52Z",
+      "date": "2026-12-28T13:00:00Z",
       "author": "Iván Linares",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/aplicaciones/cada-vez-que-grabas-video-puedes-estar-dejando-pista-invisible-cuando-hiciste-esta-aplicacion-promete-averiguarlo",
@@ -389,11 +409,11 @@
     },
     {
       "id": "feed-6cqpks",
-      "title": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+      "title": "Claude le cerró las cuentas y quiso saber por qué. Dentro de la app había un vigilante del que nadie avisó",
       "category": "Tecnología",
       "hue": 195,
       "icon": "news",
-      "date": "2026-12-28T09:30:33Z",
+      "date": "2026-12-28T09:30:00Z",
       "author": "Iván Linares",
       "sourceName": "Xataka",
       "sourceUrl": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
@@ -424,26 +444,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/b87d9b/jose-maria-lassalle-sobre-la-ia-22es-una-mediocridad-excelente-22/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1vyq8pp",
-      "title": "Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-28T08:39:24Z",
-      "author": "José A. Lizana",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/medicina-y-salud/cientificos-franceses-apuntan-a-que-azucar-fundamental-para-consolidar-recuerdos-demuestra-que-hambre-memoria-estan-conectados",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "Generar nuevos recuerdos no es algo que salga completamente gratis, puesto que consolidar una memoria a largo plazo exige al cerebro sintetizar proteínas, reforzar conexiones y quemar una cantidad considerable de energía. Y cuando el combustible escasea, el organismo tiene que decidir si merece la pena invertir recursos en archivar una experiencia o si es mejor ahorrar para sobrevivir a largo plazo. Se ha investigado. A principios de este año, un grupo de investigadores franceses de la ESPCI Paris-PSL describió en Nature el engranaje exacto que une esa contabilidad energética con el aprendizaje. En sus conclusiones apuntaban que, al menos en la mosca de la fruta , la memoria aversiva a largo plazo literalmente \"secuestra\" el sensor cerebral de azúcar para asegurarse de que hay gasolina suficiente antes de fijar el recuerdo. En Xataka Han estudiado el efecto de los edulcorantes a largo pl",
-      "lead": "Generar nuevos recuerdos no es algo que salga completamente gratis, puesto que consolidar una memoria a largo plazo exige al cerebro sintetizar proteínas, reforzar conexiones y quemar una cantidad considerable de energía. Y cuando el combustible escasea, el organismo tiene que decidir si merece la pena invertir recursos en archivar una experiencia o si es mejor ahorrar para sobrevivir a largo plazo. Se ha investigado. A principios de este año, un grupo de investigadores franceses de la ESPCI Paris-PSL describió en Nature el engranaje exacto que une esa contabilidad energética con el aprendizaje. En sus conclusiones apuntaban que, al menos en la mosca de la fruta , la memoria aversiva a largo plazo literalmente \"secuestra\" el sensor cerebral de azúcar para asegurarse de que hay gasolina suficiente antes de fijar el recuerdo. En Xataka Han estudiado el efecto de los edulcorantes a largo pl",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/344bd0/azucarr/1024_2000.jpeg",
       "video": "",
       "external": true
     },

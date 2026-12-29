@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:59:42.262540Z",
+  "generated_at": "2026-12-29T01:35:38.313860Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "tSSOQQ_q-5I",
+      "title": "Douglas Engelbart: la Madre de todas las demos (1968)",
+      "date": "2026-12-29T01:08:49Z",
+      "url": "https://www.youtube.com/shorts/tSSOQQ_q-5I",
+      "thumbnail": "https://i1.ytimg.com/vi/tSSOQQ_q-5I/hqdefault.jpg"
+    },
     {
       "id": "yWPbnAnkvoc",
       "title": "JavaScript en 1 minuto: structuredClone() copia profunda sin tocar el original",
@@ -699,20 +706,13 @@
       "date": "2026-12-04T16:09:26Z",
       "url": "https://www.youtube.com/shorts/8J7ooxgpfOY",
       "thumbnail": "https://i1.ytimg.com/vi/8J7ooxgpfOY/hqdefault.jpg"
-    },
-    {
-      "id": "401eZOSjwnA",
-      "title": "🚀 Aprende PYTHON desde CERO | Cap. 10: PROYECTO FINAL ¡Pon a Prueba lo Aprendido!",
-      "date": "2026-12-04T14:50:16Z",
-      "url": "https://www.youtube.com/watch?v=401eZOSjwnA",
-      "thumbnail": "https://i1.ytimg.com/vi/401eZOSjwnA/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 609,
+    "subscribers": 611,
     "views": 116941,
-    "videos": 242,
-    "fetched_at": "2026-12-28T17:59:42.920449Z",
+    "videos": 243,
+    "fetched_at": "2026-12-29T01:35:39.137956Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
