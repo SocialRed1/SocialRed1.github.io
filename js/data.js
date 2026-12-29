@@ -1068,6 +1068,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-nieve-emoji-copo-nieve-chats-28-diciembre-2026",
+ "title": "❄️ WhatsApp hace nevar en tus chats: envía el emoji de copo de nieve y mira la pantalla",
+ "category": "Apps",
+ "hue": 140,
+ "icon": "phone",
+ "date": "2026-12-28T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "WhatsApp está desplegando un efecto festivo de temporada: al enviar el emoji de copo de nieve ❄️, cae nieve a pantalla completa sobre la conversación y lo ven todas las personas del chat. WABetaInfo lo reportó el 25 de diciembre de 2026 en Android e iPhone, con despliegue gradual por cuenta, así que puede tardar en llegarte y desaparecerá cuando terminen las fiestas.",
+ "lead": "❄️ Un solo emoji y tu chat entero queda bajo la nieve.",
+ "body": [
+  "WhatsApp sumó un detalle de temporada para cerrar el año: si envías el emoji de copo de nieve ❄️ en una conversación, una animación de nieve cae desde la parte superior y cubre toda la pantalla del chat por unos segundos. No es un tema ni un fondo que tengas que instalar: el efecto se activa solo con enviar ese emoji como mensaje.",
+  "Lo reportó WABetaInfo, el sitio que sigue las versiones de prueba de WhatsApp, el 25 de diciembre de 2026: primero en la beta de Android 2.27.1.8 y después en la beta de iPhone 26.49.10.71. Según esa fuente, la animación la ven tanto quien envía el emoji como quienes lo reciben, en chats individuales y en grupos. De paso, WhatsApp devolvió el emoji de confeti 🎉 a la bandeja de reacciones rápidas para encontrarlo sin buscarlo entre todos los emojis.",
+  "Ojo: el despliegue es gradual y se activa por cuenta, así que actualizar WhatsApp desde Google Play o la App Store no garantiza verlo de inmediato; puede llegarte días después que a tus contactos, y también puede aparecer en la versión estable, no solo en la beta. Si envías el copo y no nieva, lo más probable es que tu cuenta todavía está en la fila: mantén la app actualizada y vuelve a intentarlo en uno o dos días. No instales versiones «con nieve» fuera de las tiendas oficiales ni sigas enlaces que prometan activarla.",
+  "Y aprovéchalo mientras dure: es un extra de temporada y WABetaInfo señala que WhatsApp lo retirará cuando termine el periodo festivo, sin fecha exacta anunciada. ¿Ya te nevó en algún chat o todavía estás esperando? Cuéntanos en los comentarios y mándale el copo a tu grupo familiar para probarlo."
+ ],
+ "facts": [
+  "Al enviar el emoji de copo de nieve ❄️, WhatsApp muestra una animación de nieve a pantalla completa sobre la conversación",
+  "WABetaInfo lo reportó el 25 de diciembre de 2026 en la beta de Android 2.27.1.8 y en la beta de iPhone 26.49.10.71",
+  "La animación la ven quien envía y quienes reciben, en chats individuales y en grupos",
+  "El emoji de confeti 🎉 volvió a la bandeja de reacciones rápidas como parte del paquete festivo",
+  "Despliegue gradual por cuenta: actualizar la app no garantiza verlo de inmediato y puede aparecer también en la versión estable",
+  "Es un efecto temporal de temporada: se retirará cuando terminen las fiestas, sin fecha exacta anunciada"
+ ],
+ "image": "assets/noticias/whatsapp-nieve-emoji-copo-nieve-chats-28-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/",
+ "sourceName": "WABetaInfo, «WhatsApp launches a festive look for chats on Android» (25 de diciembre de 2026) y «WhatsApp introduces festive updates for the chat interface on iOS» (25 de diciembre de 2026)"
+},
+{
  "id": "ofertas-compras-tech-28-diciembre-2026-asus-rog-pelta-scope-ii",
  "title": "🛒 Ofertas tech del 28 de diciembre: audífonos ASUS ROG Pelta a $64.99 y teclado ROG Strix Scope II 96 a $109.99",
  "category": "Compras",
