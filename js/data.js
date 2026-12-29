@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "anthropic-umber-finch-claude-desktop-29-diciembre-2026",
+ "title": "🔐 Anthropic apaga «Umber Finch», el módulo oculto que revisaba tu equipo en Claude Desktop",
+ "category": "Ciberseguridad",
+ "hue": 28,
+ "icon": "shield",
+ "date": "2026-12-29T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Anthropic confirmó que entre el 15 y el 27 de diciembre de 2026 probó en secreto una revisión del equipo en Claude Desktop, en menos del 10 % de las cuentas personales Free, Pro, Max y Ultra. La prueba ya está apagada, los datos recopilados se están borrando y la versión 20.3155.2 retira el código inactivo.",
+ "lead": "🔐 No lo anunció: lo descubrieron desarrolladores externos y Anthropic tuvo que explicarlo después.",
+ "body": [
+  "Anthropic confirmó en su centro de ayuda, en una página actualizada el 29 de diciembre de 2026, que desactivó «Umber Finch», un módulo de revisión del equipo incluido en Claude Desktop. Según la empresa, fue una prueba contra el fraude que corrió del 15 al 27 de diciembre en menos del 10 % de las cuentas personales Free, Pro, Max y Ultra que usan la app de escritorio. Nunca se aplicó, asegura, a cuentas Team o Enterprise, cuentas de API ni a Claude Code en terminal, aunque una cuenta personal usada en un equipo de trabajo sí pudo entrar en la prueba. El objetivo declarado era detectar granjas de cuentas falsas y la reventa de acceso a personas vetadas o en regiones no compatibles.",
+  "El módulo no se anunció antes de activarse: salió a la luz cuando desarrolladores externos lo encontraron cifrado dentro de la app (el archivo umber-finch.bin) y lo analizaron. En una prueba sin conexión en Windows, según lo reportado por CNBC TV18 a partir de ese análisis, el módulo hizo 153 consultas al sistema y armó un informe de 136 campos, con datos como identificadores de hardware, claves TPM, antivirus, BitLocker, puertos de red activos y si el equipo usaba máquina virtual o proxy; también contaba actividad de teclado y ratón durante cinco segundos, sin registrar las teclas presionadas. Ojo con ese número: es lo que el código podía preguntar en esa prueba, no la prueba de que a cada usuario se le enviaran los 136 campos.",
+  "Lo confirmado por Anthropic es más acotado, y conviene separar ambas cosas. La empresa dice que no leyó chats, documentos ni nada de lo tecleado, que la revisión no podía controlar la computadora y que está borrando los datos recopilados, salvo lo que deba conservar por obligación legal. Pero también admitió algo clave: el código «era más amplio de lo que la prueba requería y pudo haber permitido el acceso a datos que no recopilamos», y prometió más transparencia en pruebas futuras. Además, las apps de iOS y Android incluían código de una prueba similar, ya apagada y con sus datos en borrado; el código móvil se retirará en próximas actualizaciones. Ver un archivo llamado Umber Finch, aclara Anthropic, no significa que la revisión se haya ejecutado ni que se hayan recopilado datos.",
+  "¿Qué debes hacer? Actualiza Claude Desktop: la versión 20.3155.2 del canal estable (el predeterminado) retira el código inactivo; en el canal «latest» se necesita la 20.9373.0 o superior y en el «staggered» la 19.39161.8 o superior. La app se actualiza sola salvo en Linux o si tu organización gestiona las actualizaciones; en Linux con apt toca ejecutar la actualización del sistema, y si es equipo de trabajo, pide a tu área de sistemas que instale la nueva versión. De paso, revisa los permisos que le das a cualquier app de IA en tu computadora y mantén activadas las actualizaciones automáticas. ¿Te parece aceptable una prueba así sin aviso previo si es contra el fraude? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Anthropic lo confirmó en su centro de ayuda, página actualizada el 29 de diciembre de 2026",
+  "La prueba corrió del 15 al 27 de diciembre de 2026 en menos del 10 % de cuentas Free, Pro, Max y Ultra en Claude Desktop",
+  "Según Anthropic, nunca se aplicó a Team, Enterprise, API ni Claude Code en terminal; una cuenta personal en equipo de trabajo sí pudo entrar",
+  "En una prueba sin conexión, el análisis externo contó 153 consultas y un informe de 136 campos: es la capacidad del código, no lo enviado por cada usuario",
+  "Anthropic dice que no leyó chats, documentos ni lo tecleado, y que está borrando los datos recopilados salvo obligación legal",
+  "La empresa admitió que el código era más amplio de lo requerido y pudo permitir acceso a datos que afirma no haber recopilado",
+  "La versión 20.3155.2 (canal estable) retira el código inactivo; también hubo código similar en iOS y Android, ya apagado",
+  "Ver un archivo Umber Finch no prueba que la revisión se ejecutó ni que se recopilaron datos, según Anthropic"
+ ],
+ "image": "assets/noticias/anthropic-umber-finch-claude-desktop-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+ "sourceName": "Anthropic, Centro de ayuda de Claude (actualizado el 29 de diciembre de 2026); CNBC TV18, 29 de diciembre de 2026"
+},
+{
  "id": "google-gemini-4-codigo-robado-hydrogen-carbon-29-diciembre-2026",
  "title": "🚨 Google confirma que robaron código de Gemini 4 Hydrogen y Carbon en Navidad",
  "category": "Inteligencia Artificial",
