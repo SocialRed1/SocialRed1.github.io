@@ -1078,6 +1078,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "chatgpt-codex-cloud-vista-previa-iphone-ipad-29-diciembre-2026",
+ "title": "📱 ChatGPT ya prueba apps de iPhone en vivo desde el chat, sin instalar Xcode",
+ "category": "Apps y Herramientas",
+ "hue": 160,
+ "icon": "app",
+ "date": "2026-12-29T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OpenAI sumó a Codex Cloud la vista previa en vivo de apps de iPhone y iPad: describes la app en el chat, la pruebas junto a la conversación y pides cambios en palabras normales, sin configurar Xcode. Está en los planes ChatGPT Plus, Pro y Business con acceso a Codex Cloud. Ojo: la vista previa corre en el navegador y no instala nada; para compilar, firmar e instalar la app real sigue haciendo falta una Mac con Xcode.",
+ "lead": "📱🤖 Imagina describir una app, verla funcionar al lado del chat y tocar sus botones antes de tener una Mac.",
+ "body": [
+  "Crear una app de iPhone siempre tuvo una primera barrera: necesitar una Mac con Xcode instalado y configurado. OpenAI acaba de bajar esa barrera para la etapa de prueba. El 28 de diciembre de 2026, la cuenta oficial de OpenAI Developers anunció que ya puedes crear y previsualizar apps de iPhone desde tu propio iPhone con Codex Cloud, el servicio que ejecuta las tareas de programación de Codex en computadoras de OpenAI en la nube, en escritorio o en móvil, con una vista previa en vivo junto al chat y sin configurar Xcode.",
+  "El centro de ayuda oficial de OpenAI explica cómo funciona: si tienes acceso a Codex Cloud en ChatGPT Plus, Pro o Business, puedes probar una app de iPhone o iPad en tu navegador sin configurar Xcode. En una tarea en la nube describes la app que quieres crear y le pides a Codex que te muestre una vista previa; pruebas los controles y le dices qué cambiar. Para probarla en tu teléfono, inicias sesión con la cuenta dueña del entorno en la nube y abres el enlace privado desde el chat.",
+  "Conviene tener claros los límites, porque la propia OpenAI los marca. La vista previa admite desarrollo de apps para iPhone y iPad, pero no hay vista previa para Android ni para Apple Watch. Según reportó 9to5Mac el 28 de diciembre a partir del documento de soporte de OpenAI, la vista previa en el navegador admite solo una parte de SwiftUI, el kit de Apple para crear interfaces, así que una app con funciones muy avanzadas podría no verse completa en la prueba.",
+  "Y el punto más importante: abrir el enlace no instala la app en tu teléfono. OpenAI lo dice sin rodeos en su ayuda oficial: para compilar, firmar e instalar la app nativa necesitas una Mac con Xcode. Es decir, ChatGPT te ayuda a diseñar, probar e iterar la idea desde el chat, pero el paso final de publicar en la App Store sigue pasando por el camino tradicional de Apple.",
+  "¿Y en México? OpenAI no anunció una lista de países para esta función ni confirmó disponibilidad específica para México: el acceso depende de tu plan (Plus, Pro o Business) y de tener Codex Cloud habilitado en tu cuenta o espacio de trabajo. Si ya pagas uno de esos planes, vale la pena revisar si la opción te aparece; si no, no hay fecha confirmada. ¿Qué app crearías primero si pudieras probarla así, en vivo desde el chat? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "OpenAI anunció el 28 de diciembre de 2026 la vista previa en vivo de apps de iPhone en Codex Cloud, desde escritorio o móvil y sin configurar Xcode (OpenAI Developers)",
+  "Está disponible para ChatGPT Plus, Pro y Business con acceso a Codex Cloud, según el centro de ayuda oficial de OpenAI",
+  "Describes la app en una tarea en la nube, pides la vista previa, pruebas los controles y pides cambios; en el teléfono abres un enlace privado tras iniciar sesión",
+  "La vista previa corre en el navegador y no instala la app: para compilar, firmar e instalar la app nativa sigue haciendo falta una Mac con Xcode",
+  "No hay vista previa para Android ni Apple Watch, y según 9to5Mac solo admite una parte de SwiftUI",
+  "OpenAI no confirmó disponibilidad específica para México: depende del plan y del acceso a Codex Cloud de cada cuenta"
+ ],
+ "image": "assets/noticias/chatgpt-codex-cloud-vista-previa-iphone-ipad-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración generada para Social Red",
+ "sourceUrl": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+ "sourceName": "OpenAI Help Center — Using Codex Cloud (vista previa de apps de iPhone/iPad)"
+},
+{
  "id": "cinco-ceo-ia-congreso-eeuu-9-febrero-2027-29-diciembre-2026",
  "title": "🚨 Los cinco jefes de la IA, juntos ante el Congreso: Altman, Musk, Zuckerberg, Pichai y Amodei comparecerán el 9 de febrero",
  "category": "Inteligencia Artificial",
