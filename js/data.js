@@ -1078,6 +1078,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-p-proyectar-consejo-windows-23",
+ "title": "💡 Consejo Windows #23: Win + P proyecta tu pantalla sin entrar a Configuración",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "monitor",
+ "date": "2026-12-29T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Presiona Win + P y elige cómo usar tu segunda pantalla o proyector: solo la pantalla del PC, duplicar, extender o solo la segunda pantalla. Según Microsoft Support, funciona en Windows 10 y Windows 11, sin buscar en Configuración.",
+ "lead": "💡🖥️ Conectaste el proyector o el monitor… ¿y ahora qué? Un atajo y listo.",
+ "body": [
+  "Llegas a una clase, una junta o a conectar tu laptop a la tele y Windows no muestra lo que esperabas: o se ve solo en tu equipo, o la segunda pantalla queda en negro, o todo aparece repetido cuando querías más espacio. Antes de abrir Configuración y perderte en menús, prueba el atajo que Microsoft recomienda para esto: presiona la tecla Windows + P. Se abre el menú para elegir qué se muestra en tus pantallas, según la guía oficial de Microsoft Support «Cómo usar varios monitores en Windows», que aplica a Windows 10 y Windows 11.",
+  "El menú tiene cuatro opciones, y cada una sirve para algo distinto. Solo la pantalla del PC: todo se ve en una sola pantalla, útil si quieres apagar el monitor externo sin desconectar el cable. Duplicar: ves lo mismo en todas las pantallas, ideal para presentar en un proyector porque tú ves exactamente lo que ve el público. Extender: el escritorio se reparte entre varias pantallas y puedes mover ventanas de una a otra, perfecto para trabajar con el documento en una y tus notas o el navegador en la otra. Solo la segunda pantalla: todo se ve únicamente en el monitor o proyector conectado, útil si usas la laptop como computadora de escritorio con una pantalla grande.",
+  "Un ejemplo rápido: para una presentación elige Duplicar; para trabajar con dos pantallas elige Extender; y si al terminar quieres volver a tu laptop, Win + P y Solo la pantalla del PC. No necesitas entrar a Configuración para cambiar de modo, aunque ahí —en Sistema > Pantalla— sí puedes acomodar el orden de las pantallas, identificar cuál es cuál o detectar una que no aparezca, como explica la misma guía de Microsoft.",
+  "Ojo con un detalle: Win + P elige el modo de pantalla una vez que el monitor o proyector ya está conectado; no sustituye la conexión. Revisa que el cable HDMI esté bien puesto y que la tele o el proyector estén en la entrada correcta. Recuerda: Win + P, cuatro opciones, cero vueltas en Configuración. ¿Tú usas Duplicar o Extender? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Win + P abre el menú para elegir qué se muestra en tus pantallas (Microsoft Support)",
+  "Funciona en Windows 10 y Windows 11, según la guía oficial «Cómo usar varios monitores en Windows»",
+  "Solo la pantalla del PC: todo en una sola pantalla",
+  "Duplicar: lo mismo en todas las pantallas, ideal para proyectar en clase o junta",
+  "Extender: el escritorio se reparte entre varias pantallas y puedes mover ventanas entre ellas",
+  "Solo la segunda pantalla: todo únicamente en el monitor o proyector conectado",
+  "Win + P elige el modo; la pantalla debe estar conectada y en la entrada correcta (por ejemplo, HDMI)"
+ ],
+ "image": "assets/noticias/windows-win-p-proyectar-consejo-windows-23.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows",
+ "sourceName": "Microsoft Support — Cómo usar varios monitores en Windows (Windows 10 y 11)"
+},
+{
  "id": "como-nacio-codigo-qr-1994-denso-wave-29-diciembre-2026",
  "title": "⬛ Cómo nació el código QR: se inventó en 1994 para rastrear piezas de autos y hoy paga tu comida",
  "category": "Historia Tech",
