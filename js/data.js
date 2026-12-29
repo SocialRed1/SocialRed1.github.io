@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "google-gemini-4-codigo-robado-hydrogen-carbon-29-diciembre-2026",
+ "title": "🚨 Google confirma que robaron código de Gemini 4 Hydrogen y Carbon en Navidad",
+ "category": "Inteligencia Artificial",
+ "hue": 265,
+ "icon": "shield",
+ "date": "2026-12-29T09:31:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google confirmó este 29 de diciembre de 2026 que un atacante entró el 24 y 25 de diciembre a un entorno de pruebas en la nube y copió código de Gemini 4 Hydrogen y Gemini 4 Carbon. La empresa dice que no hay señales de acceso a datos de clientes, usuarios o entrenamiento, ni de modelos alterados.",
+ "lead": "🚨 No fue una filtración de usuarios: según Google, el botín fue código de dos de sus modelos de IA más importantes.",
+ "body": [
+  "Google confirmó este martes 29 de diciembre de 2026 que un atacante se coló durante los festivos de Navidad en un entorno de pruebas en la nube que alojaba sus modelos Gemini y robó copias del código de dos modelos ampliamente disponibles: Gemini 4 Hydrogen y Gemini 4 Carbon. La información viene de la propia compañía, en una entrada de blog citada por Reuters, y Alphabet, su empresa matriz, también reportó el incidente ante la Comisión de Bolsa y Valores de Estados Unidos (SEC) como un incidente de ciberseguridad material, según reportó BleepingComputer.",
+  "¿Cómo entró? Google explicó que el atacante aprovechó una vulnerabilidad «relacionada con las credenciales de un empleado» para acceder a ese entorno de pruebas independiente el 24 y 25 de diciembre. La empresa no detalló qué vulnerabilidad fue, cómo se comprometió la credencial, cuánto código se copió ni si las copias incluían los pesos del modelo, es decir, los valores entrenados que hacen funcionar a una IA. Sus equipos de seguridad bloquearon el acceso del atacante a ese entorno.",
+  "Lo que Google dice que NO pasó también importa: según la compañía, no hay señales de manipulación de los modelos, de participación de alguien interno ni de acceso no autorizado a datos de clientes, usuarios o de entrenamiento, y tampoco indicios de que el atacante llegara a otros modelos, incluidos los de próxima generación aún no lanzados. Google afirma que sus productos y operaciones siguen funcionando con normalidad. Ojo: esas son las conclusiones de la propia empresa mientras la investigación sigue abierta; no hay, por ahora, una confirmación independiente de cada punto.",
+  "La empresa señaló además que la intrusión ocurrió en medio de «una serie de intentos» de acceder, sustraer o deducir el código de los modelos de IA de Google «así como de otras empresas de IA», y que colabora con las fuerzas del orden para investigar e identificar al atacante, cuyo nombre no se ha dado a conocer. Para ti como usuario, Google no ha pedido ninguna acción: no se ha reportado exposición de cuentas, contraseñas ni conversaciones. Aun así, es buen momento para revisar que tu cuenta tenga verificación en dos pasos. ¿Crees que las grandes empresas de IA están protegiendo bien su tecnología? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Google lo confirmó el 29 de diciembre de 2026 en una entrada de blog citada por Reuters",
+  "La intrusión ocurrió el 24 y 25 de diciembre de 2026 en un entorno de pruebas en la nube",
+  "El atacante copió código de Gemini 4 Hydrogen y Gemini 4 Carbon, dos modelos ampliamente disponibles",
+  "La vía de entrada fue una vulnerabilidad «relacionada con las credenciales de un empleado», según Google",
+  "Alphabet reportó el incidente a la SEC como incidente de ciberseguridad material, según BleepingComputer",
+  "Google dice que no hay señales de acceso a datos de clientes, usuarios o entrenamiento, ni de modelos alterados",
+  "No se sabe cuánto código se copió ni si incluía los pesos del modelo; el atacante no ha sido identificado",
+  "Google colabora con las fuerzas del orden y no ha pedido ninguna acción a los usuarios"
+ ],
+ "image": "assets/noticias/google-gemini-4-codigo-robado-hydrogen-carbon-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.reuters.com/es/tecnologia/JPJCZYKT2NOHBI5SONLBXR5HAI-2026-12-29/",
+ "sourceName": "Reuters, 29 de diciembre de 2026; BleepingComputer, 29 de diciembre de 2026"
+},
+{
  "id": "sony-playstation-politica-privacidad-ia-datos-jugadores-29-diciembre-2026",
  "title": "🎮 Sony podrá entrenar su IA con datos de jugadores de PlayStation, sin un interruptor para negarte",
  "category": "Videojuegos",
