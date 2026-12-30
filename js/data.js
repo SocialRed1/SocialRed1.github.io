@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "robbyant-ant-group-6000-millones-yuanes-serie-a-30-diciembre-2026",
+ "title": "🤖 Robbyant, la IA robótica de Ant Group, capta 6.000 millones de yuanes en su serie A",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-30T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Robbyant, la empresa china de inteligencia artificial para robots fundada por Ant Group, anunció el 29 de diciembre de 2026 que captó 6.000 millones de yuanes en una ronda serie A —unos 840 millones de dólares según Reuters— con más de 20 inversores estratégicos y financieros. El dinero irá a sus modelos fundacionales para robots y a acelerar su despliegue comercial.",
+ "lead": "🤖💰 La carrera por el «cerebro» de los robots suma un jugador con mucho músculo financiero: Robbyant, nacida dentro de Ant Group, acaba de cerrar una de las rondas grandes del año en IA robótica.",
+ "body": [
+  "Robbyant, empresa china de inteligencia artificial fundada por Ant Group —la firma fintech detrás de Alipay—, anunció el martes 29 de diciembre de 2026 que captó 6.000 millones de yuanes en una financiación serie A. Reuters estima esa cifra en unos 840 millones de dólares. Según el comunicado de la compañía, en la ronda participaron más de 20 inversores estratégicos y financieros, sin que se revelaran oficialmente sus nombres.",
+  "¿A qué se dedica Robbyant? Fundada en diciembre de 2024, la empresa se enfoca en construir inteligencia de propósito general para robots: en lugar de fabricar un solo modelo de robot, desarrolla modelos fundacionales «nativos incorporados» (embodied-native), es decir, la IA que permite a un robot percibir su entorno, entender instrucciones y actuar en el mundo físico. También busca crear un ecosistema abierto con socios de la industria, para que esa inteligencia pueda usarse en distintos tipos de robots.",
+  "El capital captado se usará principalmente para seguir desarrollando esos modelos fundacionales y acelerar su despliegue comercial, según dijo la propia empresa. Reuters, citando a dos personas con conocimiento del asunto, reportó que entre los inversores estarían Lens Technology (fabricante de componentes para teléfonos y relojes), Legend Capital, Primavera Capital Group y Cathay Capital, y que la valoración de Robbyant habría superado los 20.000 millones de yuanes al cierre de la ronda. Ojo: la compañía no divulgó oficialmente ni los nombres ni la valoración, así que esos datos son reportes de fuentes, no cifras confirmadas por Robbyant.",
+  "El movimiento encaja en una tendencia clara de 2026: la inversión en IA ya no va solo a chatbots y modelos de lenguaje, sino a la llamada IA incorporada, la que vive dentro de robots que trabajan en fábricas, almacenes y servicios. Que una empresa con apenas dos años de fundada capte una suma así muestra cuánto apuestan los inversores por que el próximo gran salto de la IA sea físico, no solo digital.",
+  "Por ahora no hay anuncio de productos para el público general ni de llegada a México: es una ronda de financiación para desarrollar tecnología y llevarla a despliegues comerciales con socios. ¿Crees que los robots con IA llegarán primero a las fábricas o a las casas? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Robbyant anunció el 29 de diciembre de 2026 una serie A de 6.000 millones de yuanes (Reuters estima ~840 millones USD)",
+  "Más de 20 inversores estratégicos y financieros participaron, según la empresa",
+  "Fundada en diciembre de 2024 por Ant Group, la fintech detrás de Alipay",
+  "Desarrolla modelos fundacionales de IA incorporada e inteligencia general para robots",
+  "El capital irá a desarrollar esos modelos y acelerar su despliegue comercial",
+  "Reuters reporta, vía fuentes, una valoración superior a 20.000 millones de yuanes; la empresa no la divulgó",
+  "Sin anuncio de productos para el público ni de llegada a México"
+ ],
+ "image": "assets/noticias/robbyant-ant-group-6000-millones-yuanes-serie-a-30-diciembre-2026.jpg",
+ "imageCredit": "Imagen de ejemplo creada para Social Red",
+ "sourceUrl": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536",
+ "sourceName": "Reuters vía Channel News Asia — Ant Group-founded AI firm Robbyant raises $840 million in funding round (29 dic 2026)"
+},
+{
  "id": "satya-nadella-agentes-ia-controles-freno-emergencia-29-diciembre-2026",
  "title": "🛑 Satya Nadella pide freno de emergencia para los agentes de IA: «No podemos delegar la responsabilidad»",
  "category": "Inteligencia Artificial",
