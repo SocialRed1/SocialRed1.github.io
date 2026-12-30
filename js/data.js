@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "samsung-odyssey-g6-1100hz-27-pulgadas-29-diciembre-2026",
+ "title": "🖥️ Samsung Odyssey G6: el primer monitor gaming de 1,100 Hz llega a Taiwán en enero de 2027",
+ "category": "Hardware",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-29T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Samsung anunció el Odyssey G6 (G60H) de 27 pulgadas, el primer monitor gaming que alcanza hasta 1,100 Hz en HD, con modo dual QHD a 600 Hz. Su lanzamiento en Taiwán está previsto para el 4 de enero de 2027, según lo reportado el 28 de diciembre; Samsung no ha anunciado precio ni llegada a México.",
+ "lead": "🖥️⚡ 1,100 Hz: la pantalla se actualiza más de mil veces por segundo. Así es el nuevo Odyssey G6 de Samsung.",
+ "body": [
+  "Samsung Electronics anunció el Odyssey G6 (G60H), un monitor gaming de 27 pulgadas que la compañía presenta como el primero en soportar una frecuencia de actualización de hasta 1,100 Hz en resolución HD. Según lo reportado el 28 de diciembre de 2026, su lanzamiento en Taiwán está previsto para el 4 de enero de 2027. Ojo: Samsung advierte que la disponibilidad, el precio y las fechas varían según el mercado, y no ha anunciado precio ni llegada a México.",
+  "¿Qué significa 1,100 Hz? Los hercios miden cuántas veces por segundo la pantalla redibuja la imagen. Un monitor común de oficina trabaja a 60 Hz; uno gaming típico, a 144 o 240 Hz. A 1,100 Hz la imagen se refresca cada 0.9 milisegundos aproximadamente, lo que en teoría reduce el desenfoque de movimiento y hace que seguir objetos rápidos se sienta más claro. Para aprovecharlo, eso sí, tu PC tendría que generar una cantidad enorme de cuadros por segundo, algo que solo ocurre en juegos competitivos ligeros con hardware muy potente.",
+  "El truco está en su modo dual (Dual Mode): puedes elegir entre HD a hasta 1,100 Hz, pensado para shooters competitivos donde importa la velocidad, o QHD (2,560 × 1,440) a hasta 600 Hz, con imagen más nítida para juegos de mundo abierto. El panel es Fast IPS con tiempo de respuesta de 1 ms gris a gris (GtG), según el comunicado oficial de Samsung.",
+  "Samsung suma Odyssey Clear Motion, una función que reduce el desenfoque de movimiento para ver la acción rápida con más claridad, además de HDR10+ GAMING, Black Equalizer para distinguir detalles en escenas oscuras, y compatibilidad con NVIDIA G-SYNC y AMD FreeSync Premium para reducir cortes y tirones de imagen con tarjetas gráficas compatibles.",
+  "En conexiones trae un puerto DisplayPort 2.1 y dos HDMI 2.1, con Auto Source Switch+ para detectar una fuente nueva sin cambiar la entrada a mano. El diseño permite ajustar giro, inclinación, pivote y altura. Un detalle del comunicado: en macOS no se soporta el modo dual ni la frecuencia máxima nativa de 600 Hz.",
+  "En resumen: es un monitor pensado para esports y jugadores competitivos que buscan cada milisegundo, no una necesidad para jugar en casa. Por ahora el lanzamiento confirmado es Taiwán en enero de 2027; si llega a México y a qué precio, todavía no está anunciado. ¿Tú notas diferencia entre 144 Hz y 240 Hz, o ya es puro número? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Odyssey G6 (G60H) de 27 pulgadas: primer monitor gaming de hasta 1,100 Hz en HD, según Samsung",
+  "Modo dual: HD a 1,100 Hz o QHD 2,560 × 1,440 a 600 Hz",
+  "Panel Fast IPS con 1 ms GtG, Odyssey Clear Motion y HDR10+ GAMING",
+  "Compatibilidad NVIDIA G-SYNC y AMD FreeSync Premium; DisplayPort 2.1 y dos HDMI 2.1",
+  "Lanzamiento en Taiwán previsto el 4 de enero de 2027, según lo reportado el 28 de diciembre de 2026",
+  "Samsung no ha anunciado precio ni llegada a México; disponibilidad y fechas varían por mercado"
+ ],
+ "image": "assets/noticias/samsung-odyssey-g6-1100hz-27-pulgadas-29-diciembre-2026.jpg",
+ "imageCredit": "Imagen: Samsung Newsroom",
+ "sourceUrl": "https://news.samsung.com/my/samsung-launches-odyssey-g6-the-worlds-first-1100hz-gaming-monitor",
+ "sourceName": "Samsung Newsroom, comunicado oficial del Odyssey G6 (G60H)"
+},
+{
  "id": "gmail-deja-traer-correos-otras-cuentas-enero-2027-29-diciembre-2026",
  "title": "📧 Gmail dejará de traer correos de otras cuentas en enero de 2027: qué hacer si lees otro correo ahí",
  "category": "Tech y Vida Diaria",
