@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "csharp-isnullorwhitespace-consejo-programacion-30",
+ "title": "💡 Consejo de programación #30: en C# detecta texto vacío en una llamada con string.IsNullOrWhiteSpace()",
+ "category": "Programación",
+ "hue": 265,
+ "icon": "code",
+ "date": "2026-12-30T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "string.IsNullOrWhiteSpace() devuelve True si un texto es null, está vacío (\"\") o solo tiene espacios en blanco. Una sola llamada para validar formularios sin que se cuele un nombre de puros espacios. Ejemplo completo con su salida.",
+ "lead": "💡 Un campo con tres espacios no está vacío para la computadora… pero para tu programa sí debería estarlo. Este método lo detecta en una llamada.",
+ "body": [
+  "Validar texto en C# parece fácil hasta que llega el caso tramposo: el usuario deja un campo en blanco, pero con espacios. Comparar contra \"\" no lo detecta, porque \"   \" tiene longitud 3, y revisar null por separado obliga a escribir varias condiciones. Para eso existe string.IsNullOrWhiteSpace(): según la documentación oficial de Microsoft, indica si una cadena especificada es null, vacía o solo consta de caracteres de espacio en blanco, y devuelve true en cualquiera de esos tres casos.",
+  "Mira el ejemplo de la imagen: string nombre = \"   \"; y luego Console.WriteLine(string.IsNullOrWhiteSpace(nombre));. La salida es True. Lo mismo pasa si nombre vale null o si vale \"\" (cadena vacía): los tres casos dan True. En cambio, string.IsNullOrWhiteSpace(\"Ana\") devuelve False, porque hay texto real. Ojo: si el texto trae espacios alrededor pero también letras, como \" Ana \", devuelve False; el método no recorta nada, solo comprueba.",
+  "¿En qué se diferencia de su hermano string.IsNullOrEmpty()? Ese solo detecta null y la cadena vacía \"\"; una cadena de puros espacios le parece válida y devuelve False. Microsoft lo explica así: IsNullOrWhiteSpace es un método de conveniencia similar a combinar IsNullOrEmpty(value) || value.Trim().Length == 0, pero con mejor rendimiento. Además, los caracteres de espacio en blanco se definen según el estándar Unicode: no solo el espacio normal, también tabulaciones y saltos de línea cuentan.",
+  "¿Cuándo usarlo? Cada vez que valides datos que vienen de una persona: nombres, correos, comentarios o campos de un formulario. El patrón típico es if (string.IsNullOrWhiteSpace(nombre)) { /* pedir el dato de nuevo */ }. Recuerda: una sola llamada cubre null, vacío y puros espacios, sin riesgo de que se te olvide un caso. ¿Ya lo usabas o seguías comparando contra \"\"? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "string.IsNullOrWhiteSpace() devuelve True si el texto es null, vacío (\"\") o solo espacios en blanco (Microsoft Learn)",
+  "Ejemplo: con nombre = \"   \", Console.WriteLine(string.IsNullOrWhiteSpace(nombre)); imprime True",
+  "Con texto real, como \"Ana\" o \" Ana \", devuelve False; el método no recorta el texto",
+  "string.IsNullOrEmpty() NO detecta puros espacios: para eso está IsNullOrWhiteSpace()",
+  "Equivale a IsNullOrEmpty(value) || value.Trim().Length == 0, pero con mejor rendimiento según Microsoft",
+  "Espacio en blanco según Unicode: incluye espacios, tabulaciones y saltos de línea",
+  "Ideal para validar formularios: if (string.IsNullOrWhiteSpace(nombre)) { ... }"
+ ],
+ "image": "assets/noticias/csharp-isnullorwhitespace-consejo-programacion-30.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://learn.microsoft.com/es-es/dotnet/api/system.string.isnullorwhitespace?view=net-8.0",
+ "sourceName": "Microsoft Learn, documentación oficial: «String.IsNullOrWhiteSpace(String) Método (System)»"
+},
+{
  "id": "cloverworm-reuniones-falsas-teams-zoom-robar-contrasenas-cripto-30-diciembre-2026",
  "title": "🛡️ «Cloverworm»: reuniones falsas de Teams y Zoom para robar contraseñas y billeteras cripto",
  "category": "Ciberseguridad",
