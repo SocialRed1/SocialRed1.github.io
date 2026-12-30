@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-another-crabs-treasure-gratis-30-diciembre-2026",
+ "title": "🦀 ¡GRATIS por 24 horas! Another Crab's Treasure es el juego misterioso de hoy en Epic Games Store",
+ "category": "Videojuegos",
+ "hue": 190,
+ "icon": "game",
+ "date": "2026-12-30T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy su decimoquinto juego misterioso de Navidad: Another Crab's Treasure, la aventura soulslike submarina de Aggro Crab, gratis para reclamar hasta el jueves 31 de diciembre a las 10:00 a.m. hora del centro de México. Su precio regular en la tienda es USD 29.99.",
+ "lead": "🎁 Un cangrejo ermitaño sin caparazón, un océano contaminado y combates estilo soulslike: el regalo de hoy en Epic es de los buenos, pero solo tienes 24 horas para reclamarlo.",
+ "body": [
+  "Epic Games Store reveló este miércoles 30 de diciembre a las 10:00 a.m. hora del centro de México su decimoquinto juego misterioso gratis de Navidad, y el elegido es Another Crab's Treasure, desarrollado y publicado por el estudio independiente Aggro Crab. Lo verificamos directamente en la ficha oficial de la tienda, donde aparece con descuento del 100%: su precio regular mostrado es USD 29.99 y hoy cuesta cero.",
+  "La ventana es corta: puedes reclamarlo gratis desde hoy 30 de diciembre y hasta mañana jueves 31 de diciembre a las 10:00 a.m. hora del centro de México (GMT-6), según indica la propia tienda. Después de esa hora volverá a su precio normal y entrará el siguiente juego misterioso, programado del 31 de diciembre al 7 de enero. Como siempre en Epic, si lo reclamas dentro del plazo queda en tu biblioteca para siempre, aunque lo instales después.",
+  "¿De qué trata? La descripción oficial lo resume así: una aventura soulslike ambientada en un mundo submarino que se cae a pedazos. Juegas como Kril, un cangrejo ermitaño al que le embargaron el caparazón, y debes explorar un reino oceánico contaminado buscando un tesoro para recuperarlo. En el camino usas la basura del fondo marino —latas, frascos y otros objetos— como caparazones improvisados que te protegen de enemigos mucho más grandes, en combates exigentes inspirados en los juegos de FromSoftware pero con un tono colorido y humorístico.",
+  "El juego se lanzó originalmente en 2024 y fue una de las sorpresas indie de ese año, con muy buenas reseñas de la comunidad. Tiene clasificación ESRB Teen (T), para mayores de 13 años, por violencia de fantasía, referencias a alcohol y tabaco y lenguaje. Es para un jugador y se reclama para PC con tu cuenta de Epic.",
+  "Para reclamarlo: entra a la Epic Games Store con tu cuenta, abre la ficha de Another Crab's Treasure, pulsa «Obtener» y confirma el pedido en $0. No necesitas suscripción ni pagar nada. Hazlo hoy mismo, porque mañana a las 10:00 a.m. centro de México se acaba.",
+  "¿Lo vas a reclamar o ya lo tenías? Cuéntanos en los comentarios y etiqueta a ese amigo que nunca se entera de los juegos gratis."
+ ],
+ "facts": [
+  "Juego: Another Crab's Treasure, decimoquinto juego misterioso gratis de Navidad de Epic Games Store",
+  "Verificado en la tienda oficial de Epic: precio regular USD 29.99, hoy gratis con -100%",
+  "Ventana: del miércoles 30 de diciembre de 2026 a las 10:00 a.m. al jueves 31 de diciembre a las 10:00 a.m. hora del centro de México (GMT-6)",
+  "Desarrollador y editor: Aggro Crab; aventura soulslike submarina para un jugador",
+  "Protagonista: Kril, un cangrejo ermitaño que busca un tesoro para recuperar su caparazón embargado",
+  "Clasificación ESRB Teen (T): violencia de fantasía, referencias a alcohol y tabaco y lenguaje",
+  "Al reclamarlo dentro del plazo queda en tu biblioteca de Epic para siempre; el siguiente juego misterioso llega el 31 de diciembre"
+ ],
+ "image": "assets/noticias/epic-another-crabs-treasure-gratis-30-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+ "sourceName": "Epic Games Store (ficha oficial verificada el 30 de diciembre de 2026)"
+},
+{
  "id": "ofertas-compras-tech-30-diciembre-2026-razer-barracuda-x-redragon-k552",
  "title": "🛒 Ofertas tech del 30 de diciembre: audífonos Razer Barracuda X a $68.99 y teclado mecánico Redragon K552 a $29.99",
  "category": "Compras",
