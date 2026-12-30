@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "snapchat-acuerdo-estados-limite-90-minutos-menores-30-diciembre-2026",
+ "title": "👻 Snapchat tendrá límite de 90 minutos al día para menores en EE. UU. tras un acuerdo de 337 millones de dólares",
+ "category": "Redes Sociales",
+ "hue": 50,
+ "icon": "news",
+ "date": "2026-12-30T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Snap, la empresa detrás de Snapchat, llegó a un acuerdo con fiscales de 38 estados y territorios de EE. UU.: pagará 337 millones de dólares —hasta 500 millones si se suman más estados— y, si un juez lo aprueba, los menores de 18 años tendrán un límite diario predeterminado de 90 minutos, bloqueo nocturno y menos notificaciones en horario escolar.",
+ "lead": "👻⏰ Snapchat se suma a la ola de límites para adolescentes: 90 minutos al día, pausa obligatoria y bloqueo de noche en los estados que firmaron el acuerdo.",
+ "body": [
+  "Snap Inc., la empresa matriz de Snapchat, anunció este miércoles 30 de diciembre de 2026 un acuerdo con los fiscales generales de 38 estados y territorios de Estados Unidos que la habían demandado por, según la acusación, diseñar su plataforma para enganchar a los jóvenes y engañar al público sobre su seguridad. Reuters reportó el acuerdo y señaló que Snap es la segunda empresa de redes sociales en cerrar un pacto amplio de este tipo con los estados, después de Meta en agosto de 2026. El acuerdo fue presentado ante un tribunal de San Francisco y todavía necesita la aprobación de un juez, así que los cambios no entran en vigor de inmediato.",
+  "En dinero, la oficina del fiscal general de California informó que Snap pagará 337 millones de dólares a los estados participantes, de los cuales unos 49 millones corresponderán a California. Según un reporte del Los Angeles Times citado por MyNewsLA, la cifra podría subir hasta 500 millones de dólares si otros estados se suman al pacto. Es importante aclararlo: ese dinero va a los gobiernos estatales, no es un pago directo a las familias ni a los usuarios de Snapchat.",
+  "El cambio que más notarán los adolescentes es el tiempo. Según la oficina del fiscal general de California, las cuentas de menores de 18 años tendrán un límite diario predeterminado de 90 minutos de uso, y ese límite podría bajar a 60 minutos si otras plataformas sociales aceptan restricciones similares. Además habrá un bloqueo de uso durante la noche para menores, bloqueo de notificaciones en horario escolar y en horas nocturnas, prohibición de mostrar el número de «me gusta» o reacciones en contenido de menores y prohibición de filtros cosméticos en fotos publicadas por menores de 18 años.",
+  "El acuerdo también pide reforzar la identificación de usuarios menores de edad, mejorar las medidas de seguridad del contenido para adolescentes y limitar la capacidad de los adultos para conectar y agregar como amigos a menores de 18 años. Snap, por su parte, dijo que el acuerdo introduce protecciones más fuertes para los adolescentes y más control para los padres, y que seguirá trabajando con estados adicionales en el nuevo año para extender estas protecciones a todo el país.",
+  "Ojo con el alcance: es un acuerdo de Estados Unidos, para los estados y territorios que firmaron, y aún espera aprobación judicial; no hay anuncio de que estos límites lleguen a México ni a otros países. Aun así, marca una tendencia clara: tras Meta y ahora Snap, los límites de tiempo para menores dejan de ser solo una opción de los padres y empiezan a ser una obligación legal. ¿Crees que 90 minutos al día es un límite justo para un adolescente? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Snap anunció el 30 de diciembre de 2026 un acuerdo con fiscales de 38 estados y territorios de EE. UU. (Reuters)",
+  "Pago de 337 millones de dólares a los estados participantes; unos 49 millones para California",
+  "La cifra podría subir a 500 millones si más estados se suman, según el Los Angeles Times citado por MyNewsLA",
+  "El acuerdo aún necesita aprobación de un juez en San Francisco; no entra en vigor de inmediato",
+  "Menores de 18 años: límite diario predeterminado de 90 minutos, que podría bajar a 60 si otras plataformas aceptan lo mismo",
+  "También: bloqueo nocturno, sin notificaciones en horario escolar ni de noche, sin conteo de «me gusta» ni filtros cosméticos para menores",
+  "Límites para que adultos conecten con menores y refuerzo de la identificación de edad",
+  "Es un acuerdo de EE. UU.; no hay anuncio de estos límites para México"
+ ],
+ "image": "assets/noticias/snapchat-acuerdo-estados-limite-90-minutos-menores-30-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/",
+ "sourceName": "Reuters — Snapchat parent settles with states over claims of harm to teen mental health (30 dic 2026); términos según la oficina del fiscal general de California vía MyNewsLA"
+},
+{
  "id": "motorola-qira-21-telefonos-android-17-30-diciembre-2026",
  "title": "📱 Motorola llevará su asistente de IA Qira a 21 teléfonos con Android 17: revisa si el tuyo está en la lista",
  "category": "Celulares",
