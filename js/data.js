@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "warhammer-40000-dark-heresy-retraso-25-febrero-2027",
+ "title": "⚔️ Warhammer 40,000: Dark Heresy se retrasa al 25 de febrero de 2027",
+ "category": "Videojuegos",
+ "hue": 0,
+ "icon": "news",
+ "date": "2026-12-30T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Owlcat Games anunció el 29 de diciembre de 2026 que su RPG por turnos pasa del 28 de enero al 25 de febrero de 2027 en PS5, Xbox Series y PC; la versión de Switch 2 llegará después.",
+ "lead": "🕯️ El camino al Sector Calixis tomará un poco más: Owlcat Games quiere «un poco más de tiempo en el horno» para que Dark Heresy salga en el mejor estado posible.",
+ "body": [
+  "Owlcat Games anunció el 29 de diciembre de 2026 un retraso de cuatro semanas para Warhammer 40,000: Dark Heresy. El RPG de rol por turnos, centrado en la historia y en un grupo de personajes, estaba previsto para el 28 de enero de 2027 y ahora llegará el 25 de febrero de 2027.",
+  "El estudio explicó el motivo con una frase breve: el juego «necesita un poco más de tiempo en el horno para asegurarse de que salga en el mejor estado posible». Owlcat no detalló problemas concretos, así que cualquier otra explicación sería especulación.",
+  "La nueva fecha aplica a PlayStation 5, Xbox Series y PC, donde se venderá en Steam, Epic Games Store y GOG. La versión de Nintendo Switch 2 sigue prevista para una fecha posterior, sin día anunciado en esta actualización.",
+  "El retraso también mueve dos fechas para los fans más tempranos: los Founder's Packs podrán comprarse hasta el 4 de febrero de 2027 y la beta, abierta actualmente para todos los fundadores, cerrará el 11 de febrero de 2027, dos semanas antes del lanzamiento.",
+  "En Dark Heresy encarnarás a un acólito de la Inquisición en el universo grimdark de Warhammer 40,000: investigarás herejías, comandarás una banda de guerra diversa y darás forma al destino del Sector Calixis, con combate táctico por turnos y diálogos totalmente doblados, según la descripción oficial de Owlcat.",
+  "¿Prefieres que un juego se retrase un mes para pulirlo o te molesta esperar? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Anuncio: 29 de diciembre de 2026, por Owlcat Games",
+  "Nueva fecha: 25 de febrero de 2027 (antes: 28 de enero de 2027)",
+  "Plataformas en esa fecha: PlayStation 5, Xbox Series y PC (Steam, Epic Games Store y GOG)",
+  "Nintendo Switch 2: llegará después, sin fecha en este anuncio",
+  "Motivo oficial: «un poco más de tiempo en el horno» para salir en el mejor estado posible",
+  "Founder's Packs a la venta hasta el 4 de febrero de 2027; la beta de fundadores cierra el 11 de febrero de 2027"
+ ],
+ "image": "assets/noticias/warhammer-40000-dark-heresy-retraso-25-febrero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+ "sourceName": "Gematsu, con el anuncio de Owlcat Games (29 de diciembre de 2026)"
+},
+{
  "id": "windows-win-g-game-bar-consejo-windows-24",
  "title": "💡 Consejo Windows #24: Win + G abre la Game Bar de Xbox para grabar, capturar y ver el rendimiento",
  "category": "Windows",
