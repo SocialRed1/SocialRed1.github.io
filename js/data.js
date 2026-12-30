@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "gmail-deja-traer-correos-otras-cuentas-enero-2027-29-diciembre-2026",
+ "title": "📧 Gmail dejará de traer correos de otras cuentas en enero de 2027: qué hacer si lees otro correo ahí",
+ "category": "Tech y Vida Diaria",
+ "hue": 5,
+ "icon": "news",
+ "date": "2026-12-29T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google confirmó en su ayuda oficial, actualizada el 16 de diciembre de 2026, que en enero de 2027 Gmail en la web dejará de traer correos de cuentas de terceros: terminan Gmailify y «Consultar el correo de otras cuentas» por POP, sin día exacto anunciado. Los correos ya importados se quedan y «Enviar como» se mantiene. Si usas Gmail para leer tu Hotmail, Yahoo u otro correo, estas son tus opciones.",
+ "lead": "📧⏰ Si tu Gmail recoge el correo de otra cuenta, en enero cambia la forma de leerlo.",
+ "body": [
+  "Google lo confirmó en su página oficial de ayuda, actualizada el 16 de diciembre de 2026: en enero de 2027, Gmail en la web dejará de traer correos de cuentas de terceros. Google no anunció un día exacto, solo el mes, así que no hay una fecha concreta que marcar en el calendario. La compañía dice que se concentra en formas modernas y estándar de acceder a cuentas de terceros y retira funciones de sincronización más antiguas.",
+  "Son dos funciones las que terminan en el navegador. La primera es Gmailify, que aplicaba a tu otra cuenta ventajas de Gmail como la protección contra spam y la organización de la bandeja de entrada. La segunda es «Consultar el correo de otras cuentas», la opción que usa el protocolo POP para que Gmail vaya por los mensajes nuevos de otro proveedor y los traiga a tu bandeja. Desde enero de 2026 ya no se pueden crear configuraciones nuevas de este tipo; las que ya tenías siguen funcionando hasta enero de 2027.",
+  "Lo que no cambia también importa. Los correos que Gmail ya importó no se borran: se quedan en tu bandeja de entrada; solo deja de sincronizar los mensajes nuevos por esa vía en la web. Y «Enviar como» se queda: tras escuchar a sus usuarios, Google confirmó que podrás seguir enviando desde otra dirección tuya en Gmail, en web y en móvil, sin hacer nada si ya lo tienes configurado. En la app de Gmail para Android, iPhone y iPad podrás seguir agregando cuentas de terceros como cuentas separadas por IMAP, o por POP en Android, aunque sin las funciones de Gmailify.",
+  "¿Te afecta? Revisa así: abre Gmail en la computadora, entra a Configuración y luego a «Ver todos los ajustes», ve a la pestaña «Cuentas e importación» y busca «Consultar el correo de otras cuentas». Si ahí aparece una dirección, esa es la que dejará de llegar a Gmail por POP en enero de 2027. Si no aparece ninguna, este cambio no te toca.",
+  "Si sí te afecta, Google recomienda cuatro salidas. Una: leer y enviar desde la web o la app de tu proveedor, por ejemplo Outlook o Yahoo. Dos: usar un programa de correo en la computadora, como Outlook, Apple Mail o Thunderbird, conectado por IMAP para juntar varias cuentas. Tres: agregar esa cuenta por separado en la app de Gmail del celular. Y cuatro, la más parecida a lo que tenías: activar el reenvío automático en tu otro proveedor para que los mensajes nuevos lleguen a tu Gmail; podrás seguir respondiendo con «Enviar como», aunque lo que leas o borres en Gmail no se sincronizará de vuelta con el otro proveedor.",
+  "El consejo práctico: no esperes a enero. Si Gmail recoge tu otro correo, elige tu salida esta semana y pruébala unos días con ambas vías activas, para confirmar que los mensajes nuevos llegan bien antes de que se corte la importación. ¿Tú lees otro correo dentro de Gmail o cada cuenta por su lado? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Google confirmó el cambio en su ayuda oficial actualizada el 16 de diciembre de 2026",
+  "En enero de 2027 terminan Gmailify y «Consultar el correo de otras cuentas» por POP en Gmail web, sin día exacto anunciado",
+  "Los correos ya importados a Gmail no se borran; solo deja de sincronizar mensajes nuevos por esa vía",
+  "«Enviar como» se mantiene para direcciones de terceros y dominios personalizados, en web y móvil",
+  "En la app de Gmail podrás seguir agregando cuentas de terceros por IMAP, o por POP en Android, sin funciones Gmailify",
+  "Opciones recomendadas por Google: web/app del proveedor, programa de correo por IMAP, app de Gmail en el celular o reenvío automático a Gmail"
+ ],
+ "image": "assets/noticias/gmail-deja-traer-correos-otras-cuentas-enero-2027-29-diciembre-2026.jpg",
+ "imageCredit": "Ilustración: Social Red",
+ "sourceUrl": "https://support.google.com/mail/answer/17101213?hl=en",
+ "sourceName": "Ayuda oficial de Gmail, Google (actualizada el 16 de diciembre de 2026)"
+},
+{
  "id": "fortnite-gotham-city-batman-lola-bunny-tienda-29-diciembre-2026",
  "title": "🦇 Fortnite: Gotham City regresa a la tienda con Batman, el Joker, Catwoman y el Batimóvil de 1989, y vuelven Lola Bunny y el Pato Lucas",
  "category": "Videojuegos",
