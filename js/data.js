@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "motorola-qira-21-telefonos-android-17-30-diciembre-2026",
+ "title": "📱 Motorola llevará su asistente de IA Qira a 21 teléfonos con Android 17: revisa si el tuyo está en la lista",
+ "category": "Celulares",
+ "hue": 265,
+ "icon": "news",
+ "date": "2026-12-30T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Motorola confirmó 21 teléfonos que recibirán Qira, su asistente de IA creado con Lenovo, junto con la actualización a Android 17: 2 Signature, 12 Edge y 7 Razr. Ningún Moto G entró en la lista y el despliegue es gradual, sin fecha única ni confirmación para México.",
+ "lead": "🤖📲 Qira no llega como una app más: llega con Android 17 y solo a 21 modelos Signature, Edge y Razr. Si tienes un Moto G, por ahora te quedas fuera.",
+ "body": [
+  "Motorola confirmó la lista oficial de 21 teléfonos que recibirán Qira, su asistente de inteligencia artificial desarrollado junto con Lenovo, como parte de la actualización a Android 17. La relación se publicó en la sala de prensa de Motorola Brasil y reúne modelos de las familias Signature, Edge y Razr lanzados desde 2024. Ojo con la fecha: aunque la noticia volvió a circular a finales de diciembre, la lista se dio a conocer a finales de noviembre de 2026; no es un anuncio nuevo de esta semana, sino la lista oficial vigente.",
+  "La lista completa es esta. Signature (2): Motorola Signature y Motorola Signature 27. Edge (12): Edge 70, Edge 70 Fusion, Edge 70 Fusion+, Edge 70 Pro, Edge 60, Edge 60 Neo, Edge 60 Fusion, Edge 60 Pro, Edge 50 Neo, Edge 50 Fusion, Edge 50 Pro y Edge 50 Ultra. Razr (7): Razr 70, Razr 70 Ultra, Razr 60, Razr 60 Ultra, Razr 50, Razr 50 Ultra y Razr Fold. El Signature 27 es el único que ya sale de fábrica con Android 17 y Qira instalados; en los demás, el asistente aparece cuando llega la actualización.",
+  "¿Qué hace Qira? Fue presentado por Motorola y Lenovo en el CES 2026, en enero, como un asistente que mantiene el contexto de tus tareas entre el teléfono Motorola y una computadora Lenovo: puedes empezar a planear algo en el celular y seguir en la laptop sin repetir todo. Se activa con el comando de voz «Hey Qira», con accesos en pantalla o con la tecla de IA en los modelos que la tienen. Entre sus funciones reportadas están grabar, transcribir, resumir y traducir reuniones, resumir las notificaciones que te perdiste, sugerir el siguiente paso según lo que estás haciendo y crear imágenes, stickers y fondos desde comandos de voz o texto. Tras actualizar, el teléfono muestra una notificación para configurar el asistente.",
+  "La ausencia que más ruido hizo: ningún Moto G aparece en la lista, aunque nueve modelos de esa línea sí están en el calendario de Android 17. Motorola no ha explicado oficialmente el motivo. Y dos advertencias importantes: el despliegue es gradual, por modelo y por país, sin una fecha única para todos —Android 17 empezó a llegar en noviembre a los primeros modelos, como el Signature, varios Edge 70 y algunos Razr—, y como la lista salió de Motorola Brasil, la selección exacta puede variar en otros mercados. Social Red no puede confirmar todavía fechas ni disponibilidad de Qira para México: si tu modelo está en la lista, revisa en Ajustes > Sistema > Actualizaciones del sistema y espera la actualización oficial de tu región.",
+  "¿Tu Motorola está entre los 21? Cuéntanos en los comentarios qué modelo tienes y si ya te llegó Android 17."
+ ],
+ "facts": [
+  "21 teléfonos recibirán Qira con Android 17: 2 Signature, 12 Edge y 7 Razr (lista de Motorola Brasil)",
+  "Signature: Motorola Signature y Signature 27; este último ya trae Qira de fábrica",
+  "Edge: 70, 70 Fusion, 70 Fusion+, 70 Pro, 60, 60 Neo, 60 Fusion, 60 Pro, 50 Neo, 50 Fusion, 50 Pro y 50 Ultra",
+  "Razr: 70, 70 Ultra, 60, 60 Ultra, 50, 50 Ultra y Razr Fold",
+  "Ningún Moto G está en la lista, aunque varios sí recibirán Android 17; Motorola no explicó el motivo",
+  "Qira se activa con «Hey Qira» y mantiene contexto entre el teléfono Motorola y computadoras Lenovo",
+  "Despliegue gradual por modelo y país, sin fecha única; disponibilidad en México aún sin confirmar"
+ ],
+ "image": "assets/noticias/motorola-qira-21-telefonos-android-17-30-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.mundoconectado.com.br/smartphones/motorola-qira-21-celulares-compativeis-android-17-lista/",
+ "sourceName": "Mundo Conectado, con la lista oficial de la sala de prensa de Motorola Brasil: «Motorola confirma 21 celulares que receberão nova IA com Android 17»"
+},
+{
  "id": "csharp-isnullorwhitespace-consejo-programacion-30",
  "title": "💡 Consejo de programación #30: en C# detecta texto vacío en una llamada con string.IsNullOrWhiteSpace()",
  "category": "Programación",
