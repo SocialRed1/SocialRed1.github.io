@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "cloverworm-reuniones-falsas-teams-zoom-robar-contrasenas-cripto-30-diciembre-2026",
+ "title": "🛡️ «Cloverworm»: reuniones falsas de Teams y Zoom para robar contraseñas y billeteras cripto",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "news",
+ "date": "2026-12-30T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Symantec reportó una campaña de Cloverworm, grupo vinculado a Corea del Norte, con reuniones falsas de Microsoft Teams y Zoom: más de 1.900 víctimas en más de dos docenas de países. El truco pide pegar un comando para «actualizar» y así roba contraseñas y billeteras cripto.",
+ "lead": "🎥⚠️ Si una reunión te pide pegar un comando para poder entrar, no es una reunión: es la trampa. Así operaba Cloverworm según Symantec.",
+ "body": [
+  "El equipo Threat Hunter de Symantec (Broadcom) reportó a finales de diciembre de 2026 una campaña del grupo Cloverworm —también conocido como BlueNoroff, Sapphire Sleet o APT38 y vinculado a actores de Corea del Norte— centrada en criptomonedas y Web3, activa desde al menos noviembre de 2025 y con actividad hasta al menos noviembre de 2026. Según el reporte, más de 1.900 víctimas fueron comprometidas en más de dos docenas de países de Norteamérica, Europa, Asia, África, Medio Oriente y América Latina.",
+  "Entre las víctimas había operadores de Bitcoin, desarrolladores Web3, directivos de finanzas, inversores de capital de riesgo y personal de al menos 11 casas de cambio y plataformas de trading de criptomonedas. Los atacantes se hacían pasar por reclutadores, inversores o contactos de negocio —a veces desde una cuenta de Telegram comprometida de un conocido— y enviaban invitaciones falsas a reuniones de Microsoft Teams, Zoom o Calendly en dominios que imitan a los reales: Symantec cita un dominio falso de Teams y más de 280 dominios parecidos a Zoom.",
+  "La página falsa copiaba la pantalla real para unirse a la reunión. Después de una breve espera aparecía un aviso estilo «actualización» que pedía ejecutar un comando para actualizar un supuesto SDK: es la técnica ClickFix. En Windows, el comando que se copiaba al portapapeles no era el que se veía en pantalla y descargaba y ejecutaba código malicioso en memoria; en macOS se descargaba un archivo AppleScript que instalaba un programa ladrón. También se usó un instalador falso de un asistente de IA para programadores dirigido a desarrolladores en Mac.",
+  "Lo robado, según Symantec, incluyó billeteras de criptomonedas, documentos de identidad, sesiones de Telegram, claves SSH de empresas y otros datos sensibles que pueden usarse para vaciar billeteras, suplantar a la víctima o entrar a su organización. El reporte también señala que los atacantes usaron herramientas comerciales de IA para investigar técnicas y clasificar los datos robados. Social Red no da por confirmada ninguna cifra total de pérdidas económicas: el reporte de Symantec no establece un monto único verificado.",
+  "Consejo práctico para ti: desconfía de invitaciones inesperadas a reuniones, aunque parezcan venir de un conocido; verifica por otro canal antes de entrar. Revisa que la dirección sea el dominio oficial de Teams o Zoom. Y la regla de oro: nunca pegues ni ejecutes comandos que te pida una página de reunión para «actualizar» o «arreglar» algo. Ninguna reunión legítima necesita eso. ¿Te ha llegado alguna invitación rara a una videollamada? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Symantec reportó la campaña de Cloverworm a finales de diciembre de 2026",
+  "Más de 1.900 víctimas en más de dos docenas de países, incluida América Latina",
+  "Grupo vinculado a Corea del Norte; también conocido como BlueNoroff / APT38",
+  "Invitaciones falsas a Teams, Zoom o Calendly en dominios imitadores (280+ parecidos a Zoom)",
+  "Técnica ClickFix: la página pide pegar un comando de supuesta actualización",
+  "Robo de billeteras cripto, contraseñas, sesiones de Telegram y claves SSH",
+  "Sin cifra total de pérdidas confirmada en el reporte de Symantec",
+  "Consejo: nunca pegar comandos que pida una página de reunión"
+ ],
+ "image": "assets/noticias/cloverworm-reuniones-falsas-teams-zoom-robar-contrasenas-cripto-30-diciembre-2026.jpg",
+ "imageCredit": "Imagen de ejemplo creada para Social Red",
+ "sourceUrl": "https://www.security.com/blog-post/cloverworm-crypto-north-korea-ai",
+ "sourceName": "Symantec / Broadcom (security.com) — Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims"
+},
+{
  "id": "robbyant-ant-group-6000-millones-yuanes-serie-a-30-diciembre-2026",
  "title": "🤖 Robbyant, la IA robótica de Ant Group, capta 6.000 millones de yuanes en su serie A",
  "category": "Inteligencia Artificial",
