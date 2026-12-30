@@ -1078,6 +1078,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "apple-resumen-programado-notificaciones-iphone-consejo-apple-23",
+ "title": "💡 Consejo Apple #23: el resumen programado junta tus notificaciones y deja de interrumpirte",
+ "category": "Consejos Apple",
+ "hue": 210,
+ "icon": "apple",
+ "date": "2026-12-29T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Con el resumen programado del iPhone, las notificaciones de las apps que elijas dejan de llegar una por una y se entregan juntas a las horas que tú programes. Se activa en Ajustes > Notificaciones > Resumen programado, existe desde iOS 15 y tú decides qué apps entran y cuáles siguen llegando al instante.",
+ "lead": "📱🔕 ¿Te interrumpen todo el día los avisos de correo, redes y noticias? Tu iPhone puede juntarlos y entregártelos solo a la hora que tú digas.",
+ "body": [
+  "El resumen programado es una función del iPhone pensada justo para eso: en vez de que cada app te interrumpa en el momento, sus notificaciones se guardan y llegan todas juntas, en un solo resumen, a las horas que tú programes. Apple lo explica así en su guía oficial: para reducir las interrupciones a lo largo del día, puedes programar un resumen que incluya notificaciones de varias apps a la vez. La función llegó con iOS 15, así que está disponible en prácticamente cualquier iPhone actualizado.",
+  "Activarlo toma menos de un minuto. Según Apple Support: abre la app Ajustes, toca Notificaciones y luego Resumen programado. Activa el interruptor y toca Continuar si aparece. Después programa las horas a las que quieres recibir el resumen: puedes poner una sola, por ejemplo a las 8:00 de la mañana, o varias a lo largo del día, como 8:00 y 18:00. Por último, toca A-Z y activa las apps que quieras incluir en el resumen.",
+  "La clave está en elegir bien qué apps entran. Lo ideal es meter las que no son urgentes: correo, redes sociales, noticias, compras o promociones. Las apps de mensajería con tu familia, el banco o las que uses para trabajo urgente déjalas fuera, para que sigan llegando al instante. De hecho, Apple permite ajustar cada app por separado: en Ajustes > Notificaciones, al tocar una app puedes elegir, en Entrega de notificaciones, entre Entrega inmediata o Resumen programado.",
+  "Un detalle útil: si una app que quieres incluir no aparece en la lista A-Z, probablemente tiene las notificaciones desactivadas. Activa Permitir notificaciones para esa app en Ajustes > Notificaciones y volverá a aparecer como opción. También puedes decidir cuándo se muestran las previsualizaciones del resumen, por si prefieres que el contenido solo se vea con el iPhone desbloqueado.",
+  "No confundas esta función con los modos de concentración: esos silencian avisos según lo que estés haciendo (trabajo, dormir, manejar), mientras que el resumen programado ordena el flujo de notificaciones por horarios fijos. Puedes usar ambos a la vez. ¿A qué hora pondrías tu resumen: una vez al día o dos? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El resumen programado entrega juntas, a las horas que elijas, las notificaciones de las apps que incluyas (Apple Support)",
+  "Se activa en Ajustes > Notificaciones > Resumen programado: activas el interruptor, programas las horas y en A-Z eliges las apps",
+  "La función llegó con iOS 15, según las novedades oficiales de Apple para esa versión",
+  "Cada app puede ajustarse por separado: Entrega inmediata o Resumen programado, en Ajustes > Notificaciones",
+  "Si una app no aparece en la lista A-Z, activa Permitir notificaciones para esa app",
+  "Ideal para correo, redes, noticias y compras; deja fuera mensajería y banco para que lleguen al instante"
+ ],
+ "image": "assets/noticias/apple-resumen-programado-notificaciones-iphone-consejo-apple-23.jpg",
+ "imageCredit": "Imagen de ejemplo creada para Social Red",
+ "sourceUrl": "https://support.apple.com/es-es/guide/iphone/iph7c3d96bab/ios",
+ "sourceName": "Apple Support — Cambiar los ajustes de las notificaciones en el iPhone"
+},
+{
  "id": "samsung-odyssey-g6-1100hz-27-pulgadas-29-diciembre-2026",
  "title": "🖥️ Samsung Odyssey G6: el primer monitor gaming de 1,100 Hz llega a Taiwán en enero de 2027",
  "category": "Hardware",
