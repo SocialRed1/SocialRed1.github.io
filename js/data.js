@@ -1078,6 +1078,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "satya-nadella-agentes-ia-controles-freno-emergencia-29-diciembre-2026",
+ "title": "🛑 Satya Nadella pide freno de emergencia para los agentes de IA: «No podemos delegar la responsabilidad»",
+ "category": "Inteligencia Artificial",
+ "hue": 210,
+ "icon": "news",
+ "date": "2026-12-29T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "En un ensayo publicado el 27 de diciembre de 2026, Satya Nadella, CEO de Microsoft, propuso tratar a los agentes de IA como un posible riesgo interno: identidad propia, acceso limitado a la tarea, registro legible de lo que hacen y un freno de emergencia que una persona autorizada pueda activar. Es una reflexión, no el anuncio de un producto.",
+ "lead": "🤖🛑 El jefe de Microsoft no pide frenar la IA: pide que cada agente tenga identidad, límites, registro… y un botón de parada humano.",
+ "body": [
+  "Satya Nadella, CEO de Microsoft, publicó el 27 de diciembre de 2026 un ensayo titulado «A Golden Age for the Living» («Una edad de oro para los vivos»). Entre sus reflexiones sobre el futuro de la inteligencia artificial, una idea llamó la atención: los agentes de IA —programas que no solo responden, sino que actúan por su cuenta abriendo archivos, enviando mensajes o ejecutando tareas— deberían tratarse como un posible riesgo interno dentro de una empresa, parecido a un empleado con acceso a sistemas sensibles que puede equivocarse o ser comprometido.",
+  "Su propuesta es concreta: los controles deben estar fuera del modelo, no depender de que la IA «se porte bien». Cada agente debería tener su propia identidad, para distinguir sus acciones de las de las personas y de otros agentes. Su acceso debería limitarse solo a lo que la tarea requiere, nada más. Debe dejar un registro legible para humanos de todo lo que hizo. Y debe existir un freno de emergencia que cualquier persona autorizada pueda activar para detenerlo.",
+  "La frase que resume su postura es directa: «No podemos delegar la responsabilidad de lo que la inteligencia hace en nuestro nombre» («We can't outsource responsibility for what intelligence does on our behalf»). Es decir, aunque la IA ejecute la tarea, la responsabilidad sigue siendo de las personas y de la organización que la puso a trabajar.",
+  "Ojo con el contexto: es un ensayo de opinión, no el anuncio de un producto nuevo de Microsoft ni de una fecha de lanzamiento. Nadella tampoco detalla quién debería poder activar ese freno, qué tan rápido debe detenerse un agente o qué pasa con el trabajo a medias. La idea continúa una línea que ya había planteado en octubre de 2026, cuando argumentó que los modelos deben contenerse y gobernarse en lugar de confiar ciegamente en ellos.",
+  "El ensayo, en realidad, no es un llamado a frenar la IA: Nadella defiende que sus beneficios se difundan más rápido, pero con la autoridad siempre en manos humanas y midiendo el éxito por resultados reales para las personas, no solo por marcas técnicas. ¿Tú le darías a un agente de IA acceso a tu correo o tus archivos sin un botón de parada? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Ensayo «A Golden Age for the Living» de Satya Nadella, publicado el 27 de diciembre de 2026",
+  "Propone tratar a los agentes de IA como posible riesgo interno de la empresa",
+  "Controles fuera del modelo: identidad propia por agente y acceso limitado a la tarea",
+  "Registro legible para humanos de lo que hizo cada agente",
+  "Freno de emergencia que una persona autorizada pueda activar",
+  "«No podemos delegar la responsabilidad de lo que la inteligencia hace en nuestro nombre»",
+  "Es una reflexión de opinión, no el anuncio de un producto ni de una fecha"
+ ],
+ "image": "assets/noticias/satya-nadella-agentes-ia-controles-freno-emergencia-29-diciembre-2026.jpg",
+ "imageCredit": "Imagen de ejemplo creada para Social Red",
+ "sourceUrl": "https://softwaredevelopment.hu/articles/nadella-ai-agents-emergency-brake/",
+ "sourceName": "SoftwareDevelopment.hu — Microsoft chief Satya Nadella wants an emergency brake for every AI agent (29 dic 2026)"
+},
+{
  "id": "apple-resumen-programado-notificaciones-iphone-consejo-apple-23",
  "title": "💡 Consejo Apple #23: el resumen programado junta tus notificaciones y deja de interrumpirte",
  "category": "Consejos Apple",
