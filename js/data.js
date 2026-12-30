@@ -1099,6 +1099,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-30-diciembre-2026-razer-barracuda-x-redragon-k552",
+ "title": "🛒 Ofertas tech del 30 de diciembre: audífonos Razer Barracuda X a $68.99 y teclado mecánico Redragon K552 a $29.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-30T17:27:30-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos periféricos gamer verificados hoy en Amazon.com: los audífonos Razer Barracuda X (negro) a $68.99 USD, inalámbricos y ligeros con hasta 50 horas de batería, y el teclado mecánico Redragon K552 (negro) a $29.99 USD, compacto de 87 teclas con switches rojos. Precios en USD leídos hoy 30 de diciembre de 2026; pueden cambiar en Amazon.",
+ "lead": "🎧⌨️ Audio inalámbrico ligero para jugar en todo, y un teclado mecánico compacto por menos de $30.",
+ "body": [
+  "Hoy, 30 de diciembre de 2026, verificamos dos productos gamer en Amazon.com. Los precios están en dólares (USD), fueron leídos hoy 30 de diciembre de 2026 y pueden cambiar o agotarse en Amazon en cualquier momento, así que confirma el precio final antes de pagar. Ambos productos ya están también en nuestra sección de Compras: https://socialred1.github.io/#/compras",
+  "🎧 Audífonos Razer Barracuda X (negro) — $68.99 USD. Son audífonos gamer inalámbricos de solo 250 gramos, con conexión de 2.4 GHz para jugar sin latencia y Bluetooth para el celular, drivers TriForce de 40 mm, micrófono desmontable y hasta 50 horas de batería por carga. Sirven para PC, PS5, Switch y celular, así que un solo par te cubre el escritorio y la calle. Cómpralos aquí: https://www.amazon.com/dp/B09XZZQK6Q?tag=socialred01-20",
+  "⌨️ Teclado mecánico Redragon K552 (negro) — $29.99 USD. Es un teclado mecánico compacto de 87 teclas, sin teclado numérico para dejar más espacio al mouse, con switches rojos lineales suaves al teclear, retroiluminación LED arcoíris, placa superior de metal y cable USB trenzado. Una puerta de entrada barata al mundo mecánico para jugar y escribir. Cómpralo aquí: https://www.amazon.com/dp/B016MAK38U?tag=socialred01-20",
+  "⚠️ Aviso de afiliado: los enlaces de este artículo son enlaces de afiliado de Amazon con la etiqueta socialred01-20. Social Red puede ganar una comisión por las compras calificadas que hagas con estos enlaces, sin costo extra para ti: el precio que pagas es el mismo. Recuerda: precios en USD leídos hoy 30 de diciembre de 2026 en Amazon.com; pueden cambiar, y el envío e impuestos a tu país se calculan al pagar. ¿Cuál te llevarías, los Barracuda X o el Redragon K552? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Audífonos Razer Barracuda X (negro): $68.99 USD, precio leído hoy 30 de diciembre de 2026 en Amazon.com",
+  "Razer Barracuda X: 250 g, conexión 2.4 GHz y Bluetooth, drivers TriForce de 40 mm, micrófono desmontable, hasta 50 horas de batería, para PC, PS5, Switch y celular",
+  "Teclado mecánico Redragon K552 (negro): $29.99 USD, precio leído hoy 30 de diciembre de 2026 en Amazon.com",
+  "Redragon K552: 87 teclas, switches rojos lineales, retroiluminación LED arcoíris, placa superior de metal y cable USB trenzado",
+  "Precios en USD leídos hoy 30 de diciembre de 2026; pueden cambiar o agotarse en Amazon",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión por compras calificadas sin costo extra para quien compra"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-30-diciembre-2026-razer-redragon.jpg",
+ "imageCredit": "Imágenes de producto: Razer / Redragon vía Amazon · Composición: Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B09XZZQK6Q?tag=socialred01-20",
+ "sourceName": "Amazon.com (precios leídos el 30 de diciembre de 2026)"
+},
+{
  "id": "gemini-pantalla-dividida-telefonos-android-normales-30-diciembre-2026",
  "title": "📱 Gemini llevaría su pantalla dividida a teléfonos Android normales, no solo plegables",
  "category": "Apps y Herramientas",
