@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:10:14.610476Z",
+  "generated_at": "2026-12-30T11:00:25.486642Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "NfcUwSVLb_k",
+      "title": "Barbara Liskov: la L de SOLID y el premio Turing 2008",
+      "date": "2026-12-30T01:21:16Z",
+      "url": "https://www.youtube.com/shorts/NfcUwSVLb_k",
+      "thumbnail": "https://i3.ytimg.com/vi/NfcUwSVLb_k/hqdefault.jpg"
+    },
     {
       "id": "yY5k287O91Q",
       "title": "JavaScript en 1 minuto: Object.hasOwn() distingue lo propio de lo heredado",
@@ -699,20 +706,13 @@
       "date": "2026-12-05T16:25:24Z",
       "url": "https://www.youtube.com/shorts/8_cpd-zBk68",
       "thumbnail": "https://i1.ytimg.com/vi/8_cpd-zBk68/hqdefault.jpg"
-    },
-    {
-      "id": "fLfT0LpgOPg",
-      "title": "Kevin Mitnick: el hacker que no usaba virus, usaba el teléfono 📞",
-      "date": "2026-12-05T01:20:45Z",
-      "url": "https://www.youtube.com/shorts/fLfT0LpgOPg",
-      "thumbnail": "https://i3.ytimg.com/vi/fLfT0LpgOPg/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 614,
-    "views": 117556,
+    "views": 117879,
     "videos": 245,
-    "fetched_at": "2026-12-30T03:10:15.395542Z",
+    "fetched_at": "2026-12-30T11:00:26.114460Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
