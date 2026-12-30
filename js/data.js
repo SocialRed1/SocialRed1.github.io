@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "gemini-pantalla-dividida-telefonos-android-normales-30-diciembre-2026",
+ "title": "📱 Gemini llevaría su pantalla dividida a teléfonos Android normales, no solo plegables",
+ "category": "Apps y Herramientas",
+ "hue": 260,
+ "icon": "news",
+ "date": "2026-12-30T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Reportes de Android Authority y Gadgets 360 indican que el atajo de pantalla dividida de Gemini, antes limitado a tabletas y plegables, se está expandiendo a teléfonos Android tradicionales. No es un anuncio oficial de Google ni hay fecha confirmada para México.",
+ "lead": "✨ Arrastrar la barra de Gemini para partir la pantalla en dos dejaría de ser cosa solo de pantallas grandes: la función se ha visto funcionando en teléfonos normales, aunque el despliegue sigue siendo limitado.",
+ "body": [
+  "Gemini tiene un atajo de multitarea que hasta ahora era casi exclusivo de dispositivos de pantalla grande: al invocar el asistente sobre otra app, puedes arrastrar su barra de texto para colocarlo en vista dividida y seguir viendo la app que tenías abierta. Según reportes de Android Authority, recogidos también por Gadgets 360, Google está llevando esa experiencia a los teléfonos Android tradicionales, los de barra de toda la vida, y no solo a tabletas y plegables como el Pixel Tablet o el Pixel Fold.",
+  "Ojo con el matiz importante: esto es un reporte, no un anuncio oficial de Google. Android Authority confirmó la función trabajando en un Pixel 9 (y fue avistada primero en un Pixel 8 Pro) con una versión beta de la app de Google, mientras que en otros equipos probados, como el Pixel 10 Pro XL en aquel momento, arrastrar la barra seguía abriendo Gemini a pantalla completa. Es decir, un despliegue gradual y desigual, no una llegada para todos al mismo tiempo.",
+  "¿Cómo funciona? Abres Gemini sobre cualquier app y arrastras su barra hacia arriba: la pantalla se parte en dos, con Gemini en una mitad y tu app en la otra, apiladas. En dispositivos grandes también se puede arrastrar a izquierda o derecha para una división lado a lado. La idea es consultar al asistente sin perder de vista lo que estabas haciendo: revisar un documento, una página o tus notas mientras preguntas.",
+  "Android Authority también reportó después una mejora relacionada en teléfonos normales: un botón «Compartir pantalla y contenido de la app» dentro de Gemini en vista dividida, para que el asistente pueda interactuar con la app abierta junto a él. Aun así, el propio medio advierte que la pantalla dividida de Android sigue siendo irregular según el modelo y el fabricante, y que la función no está en todas partes todavía.",
+  "¿Y en México? No hay fecha confirmada ni lista oficial de modelos compatibles, así que no podemos prometer cuándo llegará a tu teléfono. Lo práctico por ahora: mantén actualizadas la app de Google y Gemini desde Play Store y prueba el gesto; si arrastrar la barra solo abre Gemini a pantalla completa, todavía no te llegó. Mientras tanto, la pantalla dividida manual desde la vista de apps recientes sigue funcionando en la mayoría de los Android.",
+  "¿Usarías Gemini en media pantalla mientras trabajas en otra app, o prefieres el asistente a pantalla completa? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Estado: reporte de Android Authority y Gadgets 360, no anuncio oficial de Google",
+  "Antes: el atajo de pantalla dividida de Gemini era de tabletas y plegables (Pixel Tablet, Pixel Fold, Galaxy Z)",
+  "Ahora reportado en teléfonos Android normales: confirmado en Pixel 9, avistado en Pixel 8 Pro con beta de la app de Google",
+  "Gesto: invocar Gemini sobre una app y arrastrar su barra hacia arriba para partir la pantalla en dos",
+  "Despliegue limitado y desigual: en otros equipos probados seguía abriendo a pantalla completa",
+  "Sin fecha ni lista oficial de modelos para México; mantén actualizadas la app de Google y Gemini"
+ ],
+ "image": "assets/noticias/gemini-pantalla-dividida-telefonos-android-normales-30-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.androidauthority.com/gemini-split-screen-android-expansion-3596895/",
+ "sourceName": "Android Authority, con reporte de Gadgets 360 sobre la expansión a teléfonos Android tradicionales"
+},
+{
  "id": "spacex-anthropic-claude-entrenar-grok-nyt-30-diciembre-2026",
  "title": "🕵️ ¿Grok copiando a Claude? SpaceX habría usado en secreto la IA de Anthropic para entrenarlo",
  "category": "Inteligencia Artificial",
