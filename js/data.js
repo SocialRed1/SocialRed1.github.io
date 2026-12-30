@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "spacex-anthropic-claude-entrenar-grok-nyt-30-diciembre-2026",
+ "title": "🕵️ ¿Grok copiando a Claude? SpaceX habría usado en secreto la IA de Anthropic para entrenarlo",
+ "category": "Inteligencia Artificial",
+ "hue": 265,
+ "icon": "news",
+ "date": "2026-12-30T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "The New York Times reportó este 30 de diciembre, según Reuters, que ingenieros de SpaceX usaron de forma encubierta modelos de Anthropic para entrenar Grok durante más de un año; tras la queja de Anthropic, SpaceX cortó el acceso y cerró proyectos con cientos de trabajadores.",
+ "lead": "🚨 Escándalo en la guerra de la IA: según el NYT, Grok habría aprendido copiando las respuestas de Claude, su rival.",
+ "body": [
+  "Ingenieros de SpaceX, la empresa de Elon Musk, habrían usado de forma encubierta los modelos de inteligencia artificial de Anthropic —la creadora de Claude— para entrenar a Grok, su propio chatbot. Así lo reportó este miércoles 30 de diciembre The New York Times, según informó Reuters, citando a empleados actuales y anteriores de SpaceX entrevistados por el diario.",
+  "La técnica señalada se llama destilación: usar las respuestas de un modelo de IA para entrenar a otro. Es una práctica extendida en la industria, pero los términos de Anthropic, como los de la mayoría de las empresas, prohíben entrenar modelos competidores con sus respuestas sin autorización. Según el reporte, el uso se habría prolongado por más de un año e incluyó proyectos con cientos de trabajadores que comparaban respuestas de Grok con las de Claude e incluso subían respuestas de Claude directamente a Grok.",
+  "El reporte añade que Anthropic ya había cortado el acceso en enero, y que algunos ingenieros siguieron entrando con cuentas personales y servicios de terceros como Blackbox AI. Un proyecto buscaba reunir un millón de ejemplos paso a paso de Claude resolviendo tareas de programación para el modelo de código de Grok, y se detuvo tras reunir unos 100.000, según Engadget resumiendo al NYT.",
+  "Cuando la dirección de Anthropic se quejó ante la de SpaceX el mes pasado, el acceso de los empleados de SpaceX y Tesla fue «desactivado con efecto inmediato» y los proyectos de entrenamiento con modelos de Anthropic se cerraron, según el reporte. Días después, el acceso volvió para Tesla y para algunos ingenieros de SpaceX, pero quienes participaron directamente en la destilación quedaron fuera de forma permanente, y Anthropic habría obtenido además el derecho a auditar el uso de sus modelos por parte de SpaceX.",
+  "Ojo con lo confirmado y lo no: todo esto viene del reporte del NYT basado en testimonios de empleados; Anthropic declinó comentar y SpaceX y Tesla no respondieron al diario, según Engadget. Aun así, el mercado reaccionó: las acciones de SpaceX cayeron más de 3% en la mañana del miércoles, según Reuters. Y la ironía es grande: Anthropic y SpaceX siguen siendo socios comerciales, porque Anthropic renta capacidad de cómputo a la unidad de IA de SpaceX.",
+  "¿Crees que usar la IA de un rival para entrenar la tuya debería castigarse fuerte o es parte del juego? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Reporte del NYT del 30 de diciembre de 2026, informado por Reuters con testimonios de empleados actuales y anteriores de SpaceX",
+  "La técnica señalada es la destilación: entrenar Grok con respuestas de los modelos de Anthropic, algo que sus términos prohíben sin autorización",
+  "El uso se habría prolongado más de un año, con proyectos de cientos de trabajadores, según el reporte",
+  "Tras la queja de Anthropic el mes pasado, SpaceX cortó el acceso de su personal y el de Tesla y cerró esos proyectos",
+  "El acceso volvió días después para Tesla y algunos ingenieros; los involucrados directos quedaron fuera de forma permanente",
+  "Anthropic declinó comentar y SpaceX y Tesla no respondieron al NYT; las acciones de SpaceX cayeron más de 3% el miércoles, según Reuters"
+ ],
+ "image": "assets/noticias/spacex-anthropic-claude-entrenar-grok-nyt-30-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+ "sourceName": "Reuters, con el reporte de The New York Times (30 de diciembre de 2026)"
+},
+{
  "id": "warhammer-40000-dark-heresy-retraso-25-febrero-2027",
  "title": "⚔️ Warhammer 40,000: Dark Heresy se retrasa al 25 de febrero de 2027",
  "category": "Videojuegos",
