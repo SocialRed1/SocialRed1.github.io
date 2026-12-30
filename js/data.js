@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "como-nacio-codigo-barras-woodland-silver-1952-1974",
+ "title": "🧾 Cómo nació el código de barras: se dibujó en la arena, se patentó en 1952 y su primer escaneo fue un paquete de chicles",
+ "category": "Cultura Digital e Historia Tech",
+ "hue": 28,
+ "icon": "news",
+ "date": "2026-12-30T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Norman Woodland y Bernard Silver patentaron la idea en 1952, pero faltaban el láser y la computadora barata: el primer producto escaneado en una tienda, el 26 de junio de 1974, fue un paquete de chicles Wrigley's Juicy Fruit. Hoy ese código mueve cada caja de México.",
+ "lead": "🏖️➡️🛒 La idea nació dibujada con los dedos en la arena de una playa y tardó más de 20 años en llegar a una caja: así empezó el código que hoy suena en cada tienda.",
+ "body": [
+  "Todo empezó con un problema de filas. A finales de los años 40, un gerente de supermercado en Estados Unidos pidió ayuda al Drexel Institute of Technology, en Filadelfia, para cobrar más rápido y hacer inventarios sin tanto trabajo manual. Bernard Silver, un estudiante de posgrado, escuchó la petición y se la contó a Norman Joseph Woodland, graduado de Drexel en 1947. Woodland dejó sus estudios en el invierno de 1948, se mudó a un departamento de su abuelo en Miami Beach y se puso a pensar. En enero de 1949, sentado en la playa, recordó el código Morse que había aprendido de boy scout: puntos y rayas. Metió cuatro dedos en la arena, los arrastró hacia él y obtuvo cuatro líneas, anchas y delgadas. Luego barrió los dedos en círculo y apareció la otra versión: un blanco de círculos concéntricos, legible desde cualquier ángulo.",
+  "De regreso en Filadelfia, Woodland y Silver solicitaron la patente en 1949 y les fue concedida en 1952. Pero la idea iba adelantada a su época: el prototipo casero de Woodland usaba un foco de 500 watts y un osciloscopio para «leer» el código, y una evaluación de la época concluyó que el sistema estaba unos 20 años adelantado. Faltaban dos piezas clave: una luz muy brillante y precisa para leer las líneas —el láser, que apareció en 1960— y computadoras lo bastante baratas para poner una en cada tienda.",
+  "Mientras tanto, la industria empujaba. En los años 60 y principios de los 70, empresas como RCA probaron el código circular tipo blanco de Woodland y Silver en tiendas reales, como una de la cadena Kroger en Cincinnati en 1972. Pero para que funcionara en todo el país hacía falta un estándar único que todos los fabricantes imprimieran en sus productos. Un comité de la industria del abarrotes comparó propuestas de siete empresas y el 30 de marzo de 1973 eligió el diseño rectangular de George Laurer, ingeniero de IBM: líneas verticales negras y blancas de distinto grosor, el Universal Product Code o UPC, el abuelo directo del código que ves hoy en cualquier envase.",
+  "El momento histórico llegó poco más de un año después. La noche anterior, empleados del supermercado Marsh en Troy, Ohio, pusieron códigos a cientos de productos mientras National Cash Register instalaba escáneres y computadoras. Poco después de las 8 de la mañana del 26 de junio de 1974, la cajera Sharon Buchanan escaneó el primer artículo con UPC: un paquete múltiple de chicles Wrigley's Juicy Fruit, elegido a propósito por Clyde Dawson, jefe de investigación de Marsh, porque nadie estaba seguro de que un código cupiera impreso en algo tan pequeño como un paquete de chicles. Wrigley lo había logrado, y ese paquete terminó en la historia.",
+  "En los años 80, con las grandes cadenas y tiendas de descuento adoptándolo, el código de barras despegó y transformó el comercio: cobrar en segundos, saber qué se vende y qué falta en el anaquel, y mover mercancía por todo el mundo. Esa misma lógica es la que hoy hace «bip» en cada caja de México, desde un supermercado hasta la tiendita de la esquina, y convive con su descendiente cuadrado, el código QR. La próxima vez que escuches el escáner, recuerda: todo empezó con cuatro dedos en la arena.",
+  "¿Sabías que el primer producto escaneado fue un paquete de chicles? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "La idea nació en enero de 1949: Norman Woodland dibujó líneas en la arena de Miami Beach inspirado en el código Morse",
+  "Woodland y Bernard Silver pidieron la patente en 1949 y les fue concedida en 1952",
+  "El prototipo usaba un foco de 500 watts: faltaban el láser (1960) y computadoras baratas para las tiendas",
+  "El 30 de marzo de 1973 la industria eligió el código rectangular UPC de George Laurer (IBM) como estándar",
+  "Primer escaneo en tienda: 26 de junio de 1974, poco después de las 8 a. m., en el supermercado Marsh de Troy, Ohio",
+  "El primer producto fue un paquete de chicles Wrigley's Juicy Fruit, elegido porque nadie creía que el código cupiera en algo tan pequeño",
+  "En los años 80 el código de barras despegó y hoy suena en cada caja de México, junto al código QR"
+ ],
+ "image": "assets/noticias/como-nacio-codigo-barras-woodland-silver-1952-1974.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.smithsonianmag.com/innovation/history-bar-code-180956704/",
+ "sourceName": "Smithsonian Magazine: «The History of the Bar Code» (Gavin Weightman, 23 de septiembre de 2015)"
+},
+{
  "id": "snapchat-acuerdo-estados-limite-90-minutos-menores-30-diciembre-2026",
  "title": "👻 Snapchat tendrá límite de 90 minutos al día para menores en EE. UU. tras un acuerdo de 337 millones de dólares",
  "category": "Redes Sociales",
