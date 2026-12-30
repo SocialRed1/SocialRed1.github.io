@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "windows-win-g-game-bar-consejo-windows-24",
+ "title": "💡 Consejo Windows #24: Win + G abre la Game Bar de Xbox para grabar, capturar y ver el rendimiento",
+ "category": "Windows",
+ "hue": 120,
+ "icon": "monitor",
+ "date": "2026-12-30T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Presiona Win + G y aparece la Game Bar de Xbox, la superposición integrada en Windows: graba un clip, captura pantalla y controla métricas de rendimiento sin salir del juego o la app. Microsoft Support la documenta para Windows 10 y Windows 11.",
+ "lead": "💡🎮 ¿Quieres grabar lo que pasa en tu PC sin instalar nada? Ya viene en Windows: Win + G.",
+ "body": [
+  "Estás en un juego, en una clase o mostrando un programa y quieres guardar lo que pasa en pantalla. Antes de buscar una app de grabación, prueba lo que ya trae Windows: presiona la tecla Windows + G. Según Microsoft, ese atajo abre Game Bar, «la superposición de juegos personalizable integrada en Windows», que funciona con la mayoría de los juegos para PC y da acceso instantáneo a widgets para capturar y compartir pantalla, sin salir del juego. La guía de Microsoft Support sobre grabar con Xbox Game Bar aplica a Windows 10 y Windows 11.",
+  "Grabar es así de simple: con el juego o la app abierta, Win + G, y en el widget Capturar elige Iniciar la grabación (el círculo) para empezar el clip y Detener la grabación (el cuadro) para terminarlo. ¿Solo quieres una foto? En el mismo widget, Capturar pantalla (el icono de cámara) guarda una imagen de lo que sucede. Y para ver o editar tus clips, Microsoft indica usar «Ver mis capturas» dentro del widget Capturar.",
+  "Game Bar no es solo grabar. Microsoft destaca que no hace falta presionar Alt + Tabulador para saltar canciones, cambiar el volumen o controlar las métricas de rendimiento: con Win + G aparece todo encima de lo que estás haciendo. Así puedes revisar cómo va tu equipo mientras juegas o trabajas, ajustar el audio y volver a lo tuyo sin cambiar de ventana.",
+  "Dos detalles prácticos: en juegos de PC en modo de pantalla completa, Microsoft indica usar Windows + Alt + G para iniciar y detener la grabación. Y si Win + G no abre nada la primera vez, revisa en Configuración > Juegos que la barra de juegos esté habilitada. Recuerda: Win + G, graba, captura y vigila el rendimiento sin instalar nada. ¿Ya la usabas o es nueva para ti? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Win + G abre Game Bar, la superposición de juegos integrada en Windows (Microsoft)",
+  "Funciona con la mayoría de los juegos para PC, sin salir del juego",
+  "Microsoft Support documenta grabar con Xbox Game Bar en Windows 10 y Windows 11",
+  "Iniciar la grabación (el círculo) empieza el clip; Detener la grabación (el cuadro) lo termina",
+  "Capturar pantalla (icono de cámara) guarda una foto; «Ver mis capturas» muestra tus clips",
+  "Sin Alt + Tabulador: canciones, volumen y métricas de rendimiento desde la misma superposición",
+  "En pantalla completa, Microsoft indica Windows + Alt + G para iniciar y detener la grabación"
+ ],
+ "image": "assets/noticias/windows-win-g-game-bar-consejo-windows-24.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.microsoft.com/es-mx/windows/tips/game-bar",
+ "sourceName": "Microsoft Windows — Game Bar (Win + G); versiones Windows 10 y 11 según Microsoft Support"
+},
+{
  "id": "como-nacio-codigo-barras-woodland-silver-1952-1974",
  "title": "🧾 Cómo nació el código de barras: se dibujó en la arena, se patentó en 1952 y su primer escaneo fue un paquete de chicles",
  "category": "Cultura Digital e Historia Tech",
