@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:00:25.486642Z",
+  "generated_at": "2026-12-30T18:36:58.691755Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "sc6St5PGbCQ",
+      "title": "JavaScript en 1 minuto: with() cambia un elemento sin tocar el arreglo original",
+      "date": "2026-12-30T16:14:54Z",
+      "url": "https://www.youtube.com/shorts/sc6St5PGbCQ",
+      "thumbnail": "https://i4.ytimg.com/vi/sc6St5PGbCQ/hqdefault.jpg"
+    },
     {
       "id": "NfcUwSVLb_k",
       "title": "Barbara Liskov: la L de SOLID y el premio Turing 2008",
@@ -699,20 +706,13 @@
       "date": "2026-12-06T01:16:34Z",
       "url": "https://www.youtube.com/shorts/sIkjiUITvOA",
       "thumbnail": "https://i4.ytimg.com/vi/sIkjiUITvOA/hqdefault.jpg"
-    },
-    {
-      "id": "8_cpd-zBk68",
-      "title": "C++ en 1 minuto: cout 🖥️ | Tu programa ya puede hablar",
-      "date": "2026-12-05T16:25:24Z",
-      "url": "https://www.youtube.com/shorts/8_cpd-zBk68",
-      "thumbnail": "https://i1.ytimg.com/vi/8_cpd-zBk68/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 614,
-    "views": 117879,
-    "videos": 245,
-    "fetched_at": "2026-12-30T11:00:26.114460Z",
+    "subscribers": 616,
+    "views": 118137,
+    "videos": 246,
+    "fetched_at": "2026-12-30T18:36:59.270547Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
