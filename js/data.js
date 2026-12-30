@@ -1078,6 +1078,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-gotham-city-batman-lola-bunny-tienda-29-diciembre-2026",
+ "title": "🦇 Fortnite: Gotham City regresa a la tienda con Batman, el Joker, Catwoman y el Batimóvil de 1989, y vuelven Lola Bunny y el Pato Lucas",
+ "category": "Videojuegos",
+ "hue": 260,
+ "icon": "game",
+ "date": "2026-12-29T18:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite se renovó este martes 29 de diciembre a las 6:00 pm hora del centro de México: regresó la sección Gotham City con Batman (Pen & Ink), Batman Beyond, The Joker (Beyond), dos Catwoman y el Batimóvil de 1989, disponible hasta el 2 de enero a las 6:00 pm. En el mismo reinicio volvieron Lola Bunny y Daffy Duck (Pato Lucas), a 1,500 paVos cada uno o 3,200 en lote, hasta el 5 de enero a las 6:00 pm hora del centro.",
+ "lead": "🦇🐰 La tienda de esta noche trae héroes de Gotham y clásicos de Space Jam en el mismo reinicio.",
+ "body": [
+  "La tienda de objetos de Fortnite se renovó este martes 29 de diciembre de 2026 a las 6:00 pm hora del centro de México (00:00 UTC del 30 de diciembre), y el regreso fuerte es la sección Gotham City. Según la tienda oficial de Epic Games, están de vuelta dos versiones de Batman, The Joker (Beyond), dos atuendos de Catwoman y el Batimóvil de 1989. Es una colección que regresa, no un estreno nuevo de Batman, y estará disponible hasta el 2 de enero de 2027 a las 6:00 pm hora del centro.",
+  "Los precios de Gotham City quedan así: Batman (Pen & Ink), el de estilo cómic, cuesta 1,500 paVos e incluye su capa, o 1,800 en lote con capa y los Batarang Knucks. Batman Beyond cuesta 1,500 paVos con sus alas, y The Joker (Beyond) también 1,500 con su accesorio Joker in the Box. El lote Batman Beyond junta a ambos personajes con alas, batarangs, gesto, pico, envoltorio y la guitarra-hacha por 2,800 paVos, frente a 6,200 por separado según Epic: si quieres a los dos y no tienes nada del set, el lote sale incluso más barato que los dos atuendos sueltos.",
+  "Catwoman también trae dos versiones: Catwoman Zero por 1,200 paVos, o 1,500 en lote con su garra de agarre, y el atuendo Catwoman Comic Book por 1,500 paVos con su accesorio Jeweled Cat. Y para los fans del coche, el Batimóvil de 1989 cuesta 2,500 paVos e incluye la carrocería, las llantas a juego y cuatro calcomanías; ojo, es un cosmético de vehículo, no un personaje jugable, y no compres las llantas por separado si vas por el coche completo.",
+  "En el mismo reinicio regresaron Lola Bunny y Daffy Duck, el Pato Lucas, de Space Jam. Cada uno cuesta 1,500 paVos con su accesorio mochilero incluido, y el lote con ambos personajes, los dos picos y el gesto Quacking Up cuesta 3,200 paVos, frente a 5,100 por separado. Ellos se quedan un poco más: hasta el 5 de enero de 2027 a las 6:00 pm hora del centro de México, según las páginas oficiales de Epic. Bugs Bunny no viene en esta rotación.",
+  "Como siempre, revisa el temporizador dentro de tu tienda antes de comprar, porque Epic puede cambiar las fechas, y compara el precio del lote con lo que ya tengas en tu casillero para no pagar dos veces por un accesorio. ¿Te llevas a Batman Beyond con el Joker, el Batimóvil de 1989 o el dúo de Space Jam? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "La tienda se renovó el 29 de diciembre de 2026 a las 6:00 pm hora del centro de México con el regreso de Gotham City",
+  "Batman (Pen & Ink) 1,500 paVos (lote 1,800); Batman Beyond 1,500 y The Joker (Beyond) 1,500; lote Batman Beyond completo 2,800 paVos frente a 6,200 por separado",
+  "Catwoman Zero 1,200 paVos (lote 1,500) y Catwoman Comic Book 1,500 paVos; Batimóvil de 1989 por 2,500 paVos con llantas y calcomanías",
+  "Gotham City se queda hasta el 2 de enero de 2027 a las 6:00 pm hora del centro de México",
+  "Lola Bunny y Daffy Duck regresaron a 1,500 paVos cada uno; lote con ambos, dos picos y gesto por 3,200 paVos",
+  "Lola Bunny y Daffy Duck estarán hasta el 5 de enero de 2027 a las 6:00 pm hora del centro; Bugs Bunny no está en esta rotación"
+ ],
+ "image": "assets/noticias/fortnite-gotham-city-batman-lola-bunny-tienda-29-diciembre-2026.jpg",
+ "imageCredit": "Imagen oficial del lote Batman Beyond: Epic Games",
+ "sourceUrl": "https://www.fortnite.com/item-shop/offers/batman-beyond-bundle-15429be3",
+ "sourceName": "Epic Games, tienda oficial de Fortnite (verificado el 29 de diciembre de 2026)"
+},
+{
  "id": "ofertas-compras-tech-29-diciembre-2026-razer-barracuda-pro-asus-rog-harpe-ace-mini",
  "title": "🛒 Ofertas tech del 29 de diciembre: audífonos Razer Barracuda Pro a $129.99 y mouse ASUS ROG Harpe Ace Mini a $59.99",
  "category": "Compras",
