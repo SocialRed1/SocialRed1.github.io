@@ -1010,7 +1010,28 @@ SR.ITEMS = {
   // USA 29 dic 5:40 AM EST); ROG Pelta ($64.99), HyperX Cloud
   // Flight 2 ($69.99) y SteelSeries Arctis Nova 5 ($99.99) sin cambio hoy.
     { id: 'razer-barracuda-pro-negro', name: 'Audífonos Razer Barracuda Pro (negro)', tagline: 'ANC híbrido para jugar y salir', desc: 'Audífonos inalámbricos con cancelación híbrida de ruido, conexión 2.4 GHz y Bluetooth, drivers de 50 mm y hasta 40 horas de batería.', price: 129.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09Z1KLJ7L?tag=socialred01-20', image: 'assets/compras/razer-barracuda-pro-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'anc', 'gaming', 'inalambrico'] },
-    { id: 'asus-rog-harpe-ace-mini-negro', name: 'Mouse ASUS ROG Harpe Ace Mini (negro)', tagline: '49 gramos para manos pequeñas', desc: 'Mouse esports inalámbrico compacto de 49 g para diestros, conexión tri-modo, sensor de 36K DPI y hasta 105 horas de batería para PC y Mac.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DG6DQ2DP?tag=socialred01-20', image: 'assets/compras/asus-rog-harpe-ace-mini-negro.jpg', hue: 210, icon: 'game', tags: ['asus', 'rog', 'mouse', 'esports', 'inalambrico'] }
+    { id: 'asus-rog-harpe-ace-mini-negro', name: 'Mouse ASUS ROG Harpe Ace Mini (negro)', tagline: '49 gramos para manos pequeñas', desc: 'Mouse esports inalámbrico compacto de 49 g para diestros, conexión tri-modo, sensor de 36K DPI y hasta 105 horas de batería para PC y Mac.', price: 59.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0DG6DQ2DP?tag=socialred01-20', image: 'assets/compras/asus-rog-harpe-ace-mini-negro.jpg', hue: 210, icon: 'game', tags: ['asus', 'rog', 'mouse', 'esports', 'inalambrico'] },
+  // 30 dic 2026: +2 productos verificados HOY en Amazon.com:
+  // Audífonos Razer Barracuda X negro $68.99, ASIN B09XZZQK6Q
+  // (Eye on the Price: precio al 30 dic 6:13 AM ET, vendido por
+  // Amazon.com, lista $99.99; corroborado por CheckedDeals USA
+  // hoy 30 dic 2:24 AM EST). Teclado mecánico Redragon K552
+  // negro $29.99, ASIN B016MAK38U (SpecPicks: lectura 30 dic
+  // 11:14 UTC, InStock). Sin rating: no hay estrellas de Amazon
+  // verificadas hoy para estos listados. Imágenes locales:
+  // fotos oficiales de Amazon (m.media-amazon.com).
+  // MANTENIMIENTO: sin cambios — Logitech G432 sigue a $39.88
+  // hoy (smartvaluelab.co, lectura 30 dic 2:02 AM UTC),
+  // HyperX Cloud III S Wireless sigue a $129.99 hoy
+  // (CheckedDeals USA 30 dic 3:16 AM EST), ASUS ROG Pelta
+  // sigue a $64.99 hoy (CheckedDeals USA 30 dic 2:48 AM EST)
+  // y Razer Barracuda Pro sigue a $129.99 hoy (CheckedDeals
+  // USA 30 dic 2:26 AM EST). Quedó FUERA hoy: SteelSeries
+  // Arctis Nova Pro Wireless negro $229.99 (CheckedDeals USA
+  // hoy), por ASIN ambiguo entre variantes (PC/PS, Xbox y
+  // modelo nuevo con lista $299.99/$379.99).
+    { id: 'razer-barracuda-x-negro', name: 'Audífonos Razer Barracuda X (negro)', tagline: 'Inalámbrico ligero con 50 horas', desc: 'Audífonos gamer inalámbricos de 250 g con 2.4 GHz y Bluetooth, drivers TriForce de 40 mm, micrófono desmontable y hasta 50 horas de batería para PC, PS5, Switch y celular.', price: 68.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09XZZQK6Q?tag=socialred01-20', image: 'assets/compras/razer-barracuda-x-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'inalambrico', 'bluetooth'] },
+    { id: 'redragon-k552-negro', name: 'Teclado mecánico Redragon K552 (negro)', tagline: 'Mecánico compacto por menos de $30', desc: 'Teclado mecánico compacto de 87 teclas con switches rojos lineales, retroiluminación LED arcoíris, placa superior de metal y cable USB trenzado.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B016MAK38U?tag=socialred01-20', image: 'assets/compras/redragon-k552-negro.jpg', hue: 355, icon: 'game', tags: ['redragon', 'teclado', 'gaming', 'mecanico'] }
   ]
 };
 
