@@ -1099,6 +1099,40 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-iphone-ios-vulnerable-enero-2027-actualizar",
+ "title": "📱 WhatsApp dejará de funcionar en iPhone con iOS vulnerable en enero: actualiza antes de quedarte fuera",
+ "category": "Tech y Vida Diaria",
+ "hue": 145,
+ "icon": "phone",
+ "date": "2026-12-30T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "WhatsApp confirmó en su centro de ayuda oficial que, a partir de enero de 2027, la app dejará de funcionar en iPhone con una versión vulnerable de iOS hasta que actualices el sistema. No dio un día exacto ni un número de versión seguro: pide instalar la actualización de iOS más reciente disponible para tu teléfono. Ojo, actualizar solo WhatsApp no lo resuelve.",
+ "lead": "⚠️ Si tu iPhone lleva meses sin actualizar, enero puede dejarte sin WhatsApp. La solución es simple y gratuita: instalar la última versión de iOS disponible para tu modelo.",
+ "body": [
+  "WhatsApp lo confirmó en su centro de ayuda oficial (página actualizada en diciembre de 2026): sus equipos de seguridad detectaron malware que infecta iPhone vulnerables con versiones antiguas de iOS, incluso con solo visitar un sitio web infectado, sin descargar una app ni tocar nada más. Una vez comprometido el teléfono, los atacantes pueden tomar el control de cualquier app del dispositivo.",
+  "Por eso, a partir de enero de 2027, si tu iPhone usa una versión vulnerable de iOS, WhatsApp dejará de funcionar hasta que actualices. WhatsApp no anunció un día exacto de enero, así que desconfía de las listas virales que hablan de un corte el 1 de enero: eso no está confirmado. Las cuentas en riesgo inmediato podrían cerrarse incluso antes, y los registros de cuentas nuevas también exigirán un iOS actualizado y seguro.",
+  "Hay dos cosas distintas que conviene no confundir. Una es la compatibilidad mínima general: desde el 30 de noviembre de 2026 WhatsApp pide iOS 15.5 o posterior en iPhone (y Android 6.0 o posterior en Android). La otra es esta medida de seguridad de enero: WhatsApp no publicó un número de versión «segura», solo pide instalar la actualización de iOS más reciente disponible para tu teléfono. Un iPhone puede cumplir el mínimo de 15.5 y aun así necesitar actualizar si su versión es vulnerable.",
+  "La vulnerabilidad no está en WhatsApp, sino en versiones antiguas del sistema operativo del iPhone, así que actualizar solo la app de WhatsApp desde la App Store no resuelve el problema. Hay que actualizar iOS.",
+  "Cómo actualizar, paso a paso: 1) Conecta tu iPhone a Wi-Fi y, si puedes, a la corriente. 2) Abre Ajustes. 3) Entra en General > Actualización de software. 4) Si aparece una actualización, toca Descargar e instalar (o Instalar) y espera a que el teléfono se reinicie. Para ver qué versión tienes ahora: Ajustes > General > Información, donde dice «Versión de iOS».",
+  "¿Y si no tienes espacio? WhatsApp recomienda revisar Ajustes > General > Almacenamiento del iPhone y borrar apps, fotos o videos que ya no necesites, pero no borres WhatsApp ni sus datos para liberar espacio, porque podrías perder tu historial de chats. Si aun así no cabe, puedes actualizar el iPhone usando una computadora.",
+  "Consejo extra de la propia WhatsApp: mantén siempre el iPhone en la última versión de iOS disponible, descarga apps solo desde la App Store, revisa los dispositivos vinculados a tu cuenta y activa la verificación en dos pasos. ¿Tu iPhone ya está actualizado o llevas meses posponiéndolo? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Confirmado en el centro de ayuda oficial de WhatsApp (actualizado en diciembre de 2026): desde enero de 2027 WhatsApp dejará de funcionar en iPhone con iOS vulnerable hasta actualizar",
+  "WhatsApp no dio un día exacto de enero ni un número de versión segura: pide instalar la actualización de iOS más reciente disponible para tu teléfono",
+  "Compatibilidad mínima general vigente: iOS 15.5 o posterior desde el 30 de noviembre de 2026 (Android 6.0 o posterior en Android)",
+  "Motivo: malware que infecta iPhone con iOS antiguo, incluso al visitar un sitio web infectado; la vulnerabilidad es de iOS, no de WhatsApp",
+  "Actualizar solo WhatsApp no lo resuelve: hay que actualizar iOS en Ajustes > General > Actualización de software",
+  "Cuentas en riesgo inmediato pueden cerrarse antes de enero; registros nuevos también exigirán iOS actualizado y seguro",
+  "Si falta espacio: Ajustes > General > Almacenamiento del iPhone; no borres WhatsApp ni sus datos o podrías perder tus chats"
+ ],
+ "image": "assets/noticias/whatsapp-iphone-ios-vulnerable-enero-2027-actualizar.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://faq.whatsapp.com/2360246068136496",
+ "sourceName": "Centro de ayuda oficial de WhatsApp (verificado el 30 de diciembre de 2026)"
+},
+{
  "id": "fortnite-society-masquerade-valeria-nisha-montague-30-diciembre-2026",
  "title": "🎭 ¡Ya están en la tienda! Society Masquerade llega a Fortnite con Valeria, Nisha y Montague enmascarados",
  "category": "Videojuegos",
