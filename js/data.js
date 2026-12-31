@@ -1099,6 +1099,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "grok-5-beta-usuarios-selectos-musk-anuncio-31-diciembre-2026",
+ "title": "🤖 Grok 5 ya existe: Musk abre su beta a usuarios selectos y dice que supera a las IA públicas",
+ "category": "Inteligencia Artificial",
+ "hue": 260,
+ "icon": "cpu",
+ "date": "2026-12-31T12:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Elon Musk anunció la noche del 30 de diciembre que el nuevo modelo de su empresa de IA se llamará Grok 5 y que su beta ya está abierta a un número selecto de usuarios. Según Musk, supera a todos los modelos de frontera ya publicados en algunas pruebas reales de ingeniería de Tesla y SpaceX, pero no publicó puntajes ni fecha de lanzamiento público.",
+ "lead": "🚀 Sorpresa de fin de año en la guerra de la IA: Grok 5 ya está en manos de sus primeros usuarios, aunque todavía no puedes probarlo.",
+ "body": [
+  "Elon Musk anunció en X la noche del 30 de diciembre de 2026 (ya 31 de diciembre en horario UTC) que el nuevo modelo de Grok se llamará Grok 5. En su publicación escribió que el modelo «ya está superando a todos los modelos de frontera publicados públicamente en algunas pruebas reales de ingeniería de Tesla y SpaceX y sigue mejorando», y añadió: «Tiene sentido llamarlo Grok 5». También confirmó que el uso de la beta de Grok 5 ya se abrió a «un número selecto de usuarios» para recibir comentarios sobre los detalles que aún falta pulir.",
+  "El nombre es la sorpresa: días antes, Musk hablaba del siguiente modelo como Grok 4.8. El 24 de diciembre dijo que habían elegido un modelo «looped» de 1,8 billones de parámetros para Grok 4.8 y que lanzarían al menos una beta poco después de Navidad; el 28 de diciembre las pruebas eran internas, dentro de SpaceX, Tesla y socios de confianza. Ahora el acceso se amplió a usuarios externos seleccionados, pero la empresa no ha confirmado oficialmente si Grok 5 es ese mismo modelo 4.8 renombrado o una versión distinta.",
+  "Ojo con lo que todavía NO se sabe: Musk no publicó los puntajes de las pruebas, ni qué modelos rivales fueron comparados, ni cómo se eligió a los usuarios de la beta. Tampoco hay fecha de lanzamiento público, precios, acceso por API ni registro abierto: no existe formulario ni lista de espera oficial, así que desconfía de quien venda invitaciones o accesos anticipados. Por ahora, Grok 4.7 sigue siendo la versión más nueva disponible para el público general.",
+  "La afirmación de rendimiento también hay que tomarla con calma: son pruebas de ingeniería de Tesla y SpaceX, empresas del propio Musk, y ningún laboratorio independiente ha podido comprobar todavía los resultados. Hasta que se publiquen las pruebas completas o el modelo llegue al público, Grok 5 es un nombre oficial, una beta cerrada y una promesa por verificar.",
+  "El anuncio llegó además en un momento delicado: horas antes se había reportado que SpaceX habría usado en secreto modelos de Anthropic para entrenar a Grok, algo que la empresa no ha confirmado. En Social Red seguiremos pendientes del lanzamiento público de Grok 5 y de sus primeras pruebas independientes. ¿Crees que superará a ChatGPT, Gemini y Claude cuando todos podamos probarlo? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Musk anunció en X la noche del 30 de diciembre de 2026 que el nuevo modelo se llamará Grok 5",
+  "La beta de Grok 5 ya está abierta a un número selecto de usuarios para comentarios",
+  "Según Musk, supera a los modelos de frontera ya publicados en algunas pruebas reales de ingeniería de Tesla y SpaceX, sin puntajes publicados",
+  "Sin fecha de lanzamiento público, precios, API ni registro abierto; Grok 4.7 sigue siendo la versión pública más nueva",
+  "No está confirmado si Grok 5 es el modelo antes llamado Grok 4.8 renombrado"
+ ],
+ "image": "assets/noticias/grok-5-beta-usuarios-selectos-musk-anuncio-31-diciembre-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://forklog.com/en/musk-claims-grok-5-outperforms-other-ai-models-in-engineering-tasks/",
+ "sourceName": "ForkLog, a partir de la publicación oficial de Elon Musk en X (30 de diciembre de 2026); contrastado con TIKR y Tested Intelligence"
+},
+{
  "id": "honor-tablet-x10-note-75-pulgadas-bateria-9000-mah",
  "title": "📱 Honor Tablet X10 Note: pantalla de 7,5 pulgadas, batería de 9.000 mAh y llamadas 5G como un teléfono gigante",
  "category": "Celulares",
