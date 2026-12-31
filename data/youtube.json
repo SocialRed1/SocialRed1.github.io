@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:58:55.607193Z",
+  "generated_at": "2026-12-31T15:05:41.493873Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,20 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "pZFS5XYIDMM",
+      "title": "🤖 Aprende INTELIGENCIA ARTIFICIAL desde CERO | Cap. 1: Qué es la IA y Cómo Crear Prompts Efectivos",
+      "date": "2026-12-31T15:00:09Z",
+      "url": "https://www.youtube.com/watch?v=pZFS5XYIDMM",
+      "thumbnail": "https://i1.ytimg.com/vi/pZFS5XYIDMM/hqdefault.jpg"
+    },
+    {
+      "id": "knVPSG8pGzQ",
+      "title": "Frances Allen: la primera mujer en ganar el premio Turing",
+      "date": "2026-12-31T01:09:39Z",
+      "url": "https://www.youtube.com/shorts/knVPSG8pGzQ",
+      "thumbnail": "https://i4.ytimg.com/vi/knVPSG8pGzQ/hqdefault.jpg"
+    },
     {
       "id": "sc6St5PGbCQ",
       "title": "JavaScript en 1 minuto: with() cambia un elemento sin tocar el arreglo original",
@@ -692,27 +706,13 @@
       "date": "2026-12-07T01:24:01Z",
       "url": "https://www.youtube.com/shorts/ky9cQh3RNsM",
       "thumbnail": "https://i4.ytimg.com/vi/ky9cQh3RNsM/hqdefault.jpg"
-    },
-    {
-      "id": "-VRZk7Sa-Ro",
-      "title": "JavaScript en 1 minuto: arreglos con push",
-      "date": "2026-12-06T16:23:28Z",
-      "url": "https://www.youtube.com/shorts/-VRZk7Sa-Ro",
-      "thumbnail": "https://i2.ytimg.com/vi/-VRZk7Sa-Ro/hqdefault.jpg"
-    },
-    {
-      "id": "sIkjiUITvOA",
-      "title": "Ada Lovelace: la primera programadora de la historia",
-      "date": "2026-12-06T01:16:34Z",
-      "url": "https://www.youtube.com/shorts/sIkjiUITvOA",
-      "thumbnail": "https://i4.ytimg.com/vi/sIkjiUITvOA/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 616,
-    "views": 118397,
-    "videos": 247,
-    "fetched_at": "2026-12-31T06:58:56.579799Z",
+    "subscribers": 617,
+    "views": 118647,
+    "videos": 248,
+    "fetched_at": "2026-12-31T15:05:42.467713Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
