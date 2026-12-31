@@ -1031,7 +1031,18 @@ SR.ITEMS = {
   // hoy), por ASIN ambiguo entre variantes (PC/PS, Xbox y
   // modelo nuevo con lista $299.99/$379.99).
     { id: 'razer-barracuda-x-negro', name: 'Audífonos Razer Barracuda X (negro)', tagline: 'Inalámbrico ligero con 50 horas', desc: 'Audífonos gamer inalámbricos de 250 g con 2.4 GHz y Bluetooth, drivers TriForce de 40 mm, micrófono desmontable y hasta 50 horas de batería para PC, PS5, Switch y celular.', price: 68.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B09XZZQK6Q?tag=socialred01-20', image: 'assets/compras/razer-barracuda-x-negro.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'inalambrico', 'bluetooth'] },
-    { id: 'redragon-k552-negro', name: 'Teclado mecánico Redragon K552 (negro)', tagline: 'Mecánico compacto por menos de $30', desc: 'Teclado mecánico compacto de 87 teclas con switches rojos lineales, retroiluminación LED arcoíris, placa superior de metal y cable USB trenzado.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B016MAK38U?tag=socialred01-20', image: 'assets/compras/redragon-k552-negro.jpg', hue: 355, icon: 'game', tags: ['redragon', 'teclado', 'gaming', 'mecanico'] }
+    { id: 'redragon-k552-negro', name: 'Teclado mecánico Redragon K552 (negro)', tagline: 'Mecánico compacto por menos de $30', desc: 'Teclado mecánico compacto de 87 teclas con switches rojos lineales, retroiluminación LED arcoíris, placa superior de metal y cable USB trenzado.', price: 29.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B016MAK38U?tag=socialred01-20', image: 'assets/compras/redragon-k552-negro.jpg', hue: 355, icon: 'game', tags: ['redragon', 'teclado', 'gaming', 'mecanico'] },
+  // 31 dic 2026: +2 productos verificados HOY en Amazon.com con
+  // CheckedDeals USA: Amazon Echo Dot Max (grafito) $49.99, ASIN
+  // B0D6SX8VLQ (lectura 31 dic 3:38 PM EST, InStock, vendido y
+  // enviado por Amazon.com, lista $119.99); Logitech G PRO X 2
+  // Lightspeed negro $187.99, ASIN B0B3F8V4JG (lectura 31 dic
+  // 9:15 AM EST, InStock, vendido y enviado por Amazon.com, lista
+  // $279.99). Sin rating: no hay estrellas de Amazon verificadas
+  // hoy para estos listados. Imágenes locales: fotos oficiales de
+  // Amazon (m.media-amazon.com).
+    { id: 'echo-dot-max-grafito', name: 'Amazon Echo Dot Max (grafito)', tagline: 'Alexa con casi el doble de graves', desc: 'Bocina inteligente con Alexa y sonido envolvente, casi el doble de graves que el Echo Dot, hub de hogar inteligente integrado y diseño para Alexa+, ideal para sala o cuarto mediano.', price: 49.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0D6SX8VLQ?tag=socialred01-20', image: 'assets/compras/echo-dot-max-grafito.jpg', hue: 210, icon: 'home', tags: ['amazon', 'echo', 'alexa', 'bocina', 'hogar'] },
+    { id: 'logitech-g-pro-x-2-lightspeed-negro', name: 'Audífonos Logitech G PRO X 2 Lightspeed (negro)', tagline: 'Audio pro con drivers de grafeno', desc: 'Audífonos gamer inalámbricos con drivers de grafeno de 50 mm, micrófono desmontable, conexión Lightspeed, Bluetooth y 3.5 mm, y hasta 50 horas de batería para PC, PS5, PS4 y Switch.', price: 187.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B3F8V4JG?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-2-lightspeed-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico', 'lightspeed'] }
   ]
 };
 
@@ -1098,6 +1109,36 @@ SR.COURSES = [
 
 /* ---------- Noticias ---------- */
 SR.NEWS = [
+{
+ "id": "ofertas-compras-tech-31-diciembre-2026-echo-dot-max-logitech-g-pro-x-2",
+ "title": "🛒 Ofertas tech del 31 de diciembre: Echo Dot Max a $49.99 y audífonos Logitech G PRO X 2 a $187.99",
+ "category": "Compras",
+ "hue": 25,
+ "icon": "cart",
+ "date": "2026-12-31T17:29:08-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Dos ofertas verificadas hoy en Amazon.com para cerrar el año: el Amazon Echo Dot Max (grafito) a $49.99 USD, con casi el doble de graves y hub inteligente, y los audífonos Logitech G PRO X 2 Lightspeed (negro) a $187.99 USD, con drivers de grafeno de 50 mm y hasta 50 horas de batería. Precios en USD leídos hoy 31 de diciembre de 2026; pueden cambiar en Amazon.",
+ "lead": "🔊🎧 Una bocina Alexa con graves de sobra para la sala, y audio gamer profesional para estrenar el año jugando.",
+ "body": [
+  "Hoy, 31 de diciembre de 2026, verificamos dos productos en Amazon.com. Los precios están en dólares (USD), fueron leídos hoy 31 de diciembre de 2026 y pueden cambiar o agotarse en Amazon en cualquier momento, así que confirma el precio final antes de pagar. Ambos productos ya están también en nuestra sección de Compras: https://socialred1.github.io/#/compras",
+  "🔊 Amazon Echo Dot Max (grafito) — $49.99 USD. Es la bocina Alexa pensada para salas y cuartos medianos: sonido envolvente con casi el doble de graves que el Echo Dot, hub de hogar inteligente integrado para controlar tus dispositivos y diseño preparado para Alexa+. Perfecta para música en la fiesta de fin de año y para empezar el 2027 con la casa conectada. Cómprala aquí: https://www.amazon.com/dp/B0D6SX8VLQ?tag=socialred01-20",
+  "🎧 Audífonos Logitech G PRO X 2 Lightspeed (negro) — $187.99 USD. Son audífonos gamer inalámbricos de gama profesional: drivers de grafeno de 50 mm para escuchar cada paso, micrófono desmontable para comunicarte con tu equipo, triple conexión Lightspeed, Bluetooth y cable de 3.5 mm, y hasta 50 horas de batería por carga. Sirven para PC, PS5, PS4 y Switch. Cómpralos aquí: https://www.amazon.com/dp/B0B3F8V4JG?tag=socialred01-20",
+  "⚠️ Aviso de afiliado: los enlaces de este artículo son enlaces de afiliado de Amazon con la etiqueta socialred01-20. Social Red puede ganar una comisión por las compras calificadas que hagas con estos enlaces, sin costo extra para ti: el precio que pagas es el mismo. Recuerda: precios en USD leídos hoy 31 de diciembre de 2026 en Amazon.com; pueden cambiar, y el envío e impuestos a tu país se calculan al pagar. ¿Con cuál cierras el año, el Echo Dot Max o los G PRO X 2? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Amazon Echo Dot Max (grafito): $49.99 USD, precio leído hoy 31 de diciembre de 2026 en Amazon.com",
+  "Echo Dot Max: sonido envolvente con casi el doble de graves que el Echo Dot, hub de hogar inteligente integrado, diseñado para Alexa+",
+  "Audífonos Logitech G PRO X 2 Lightspeed (negro): $187.99 USD, precio leído hoy 31 de diciembre de 2026 en Amazon.com",
+  "Logitech G PRO X 2: drivers de grafeno de 50 mm, micrófono desmontable, Lightspeed + Bluetooth + 3.5 mm, hasta 50 horas de batería, para PC, PS5, PS4 y Switch",
+  "Precios en USD leídos hoy 31 de diciembre de 2026; pueden cambiar o agotarse en Amazon",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión por compras calificadas sin costo extra para quien compra"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-31-diciembre-2026-echo-dot-max-logitech-g-pro-x-2.jpg",
+ "imageCredit": "Imágenes de producto: Amazon / Logitech vía Amazon · Composición: Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B0D6SX8VLQ?tag=socialred01-20",
+ "sourceName": "Amazon.com (precios leídos el 31 de diciembre de 2026)"
+},
 {
  "id": "gemini-sin-internet-chat-offline-gemma-4-google-prepara",
  "title": "📵 ¿Gemini sin internet? Google prepara un modo para chatear sin conexión, según una filtración",
