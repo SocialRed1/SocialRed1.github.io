@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "iphone-modo-oscuro-programado-consejo-apple-24",
+ "title": "💡 Consejo Apple #24: programa el modo oscuro de tu iPhone y que cambie solo al atardecer",
+ "category": "Consejos Apple",
+ "hue": 260,
+ "icon": "apple",
+ "date": "2026-12-30T20:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Tu iPhone puede encender el modo oscuro solo cuando cae la noche y volver al claro en la mañana, sin que toques nada. Se programa en Ajustes > Pantalla y brillo > Automático > Opciones, eligiendo «De la puesta a la salida del sol» o un horario personalizado, según Apple Support.",
+ "lead": "🌙📱 ¿Cambias a mano entre modo claro y oscuro? Deja que tu iPhone lo haga solo, según la hora o el atardecer.",
+ "body": [
+  "El modo oscuro pone la interfaz del iPhone en tonos oscuros, más cómodos con poca luz, pero no tienes que estarlo encendiendo y apagando a mano: Apple permite programarlo para que se active automáticamente por la noche o según un horario personalizado que tú elijas.",
+  "Así se programa, según Apple Support: 1) Abre la app Ajustes. 2) Toca Pantalla y brillo y activa Automático. 3) Toca Opciones. 4) Elige «De la puesta a la salida del sol» o «Horario personalizado». Si eliges el horario personalizado, toca las opciones para fijar la hora en que se activa el modo oscuro y la hora en que se desactiva, por ejemplo oscuro a las 20:00 y claro a las 7:00.",
+  "Con la opción «De la puesta a la salida del sol», el iPhone usa los datos del reloj y su geolocalización para determinar cuándo se hace de noche en tu ubicación, así que el cambio se adapta solo a la época del año. Ojo: esa opción no está disponible si desactivaste la localización o la zona horaria, como advierte la propia Apple.",
+  "Un detalle de versión: en la guía más reciente de Apple Support (publicada el 27 de noviembre de 2026) las opciones del modo oscuro aparecen en Ajustes > Aspecto, y la misma página aclara que en iOS 26 y versiones anteriores se encuentran en Ajustes > Pantalla y brillo. Si no ves «Aspecto» en tu iPhone, entra por Pantalla y brillo: ahí están Oscuro, Claro y Automático.",
+  "¿Y si un día quieres cambiarlo al momento, sin esperar el horario? También puedes hacerlo desde el Centro de control: mantén presionada la barra de brillo y toca el botón de modo oscuro para activarlo o desactivarlo. El horario programado seguirá funcionando después.",
+  "En resumen: activa Automático una sola vez y tu iPhone se oscurecerá solo al atardecer o a la hora que le digas. ¿Lo pondrías con el atardecer o con horario fijo? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El modo oscuro se puede programar para activarse automáticamente por la noche o en un horario personalizado (Apple Support)",
+  "Ruta en iOS 26 y anteriores: Ajustes > Pantalla y brillo, activa Automático y toca Opciones",
+  "Opciones: «De la puesta a la salida del sol» (usa reloj y geolocalización) u «Horario personalizado» con horas de activación y desactivación",
+  "La opción del atardecer no está disponible si desactivaste la localización o la zona horaria",
+  "En la guía más reciente de Apple las opciones están en Ajustes > Aspecto; en iOS 26 y anteriores, en Pantalla y brillo",
+  "Cambio manual rápido: Centro de control, mantén presionada la barra de brillo y toca modo oscuro"
+ ],
+ "image": "assets/noticias/iphone-modo-oscuro-programado-consejo-apple-24.jpg",
+ "imageCredit": "Imagen de ejemplo creada para Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/108350",
+ "sourceName": "Apple Support — Usar el modo Oscuro en el iPhone y iPad (publicado el 27 de noviembre de 2026); guía del iPhone: Ajustar el brillo y el color de la pantalla"
+},
+{
  "id": "pokemon-pokopia-lidera-ventas-digitales-switch-2-japon-2026",
  "title": "🏆 Pokémon Pokopia lidera las ventas digitales de Switch 2 en Japón en 2026",
  "category": "Videojuegos",
