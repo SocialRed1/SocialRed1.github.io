@@ -1099,6 +1099,40 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-31-diciembre-toy-story-buzz-zurg-playboi-carti-regresan",
+ "title": "🚀 ¡Toy Story regresó a Fortnite! Buzz y Zurg vuelven a la tienda hoy 31 de diciembre junto a Playboi Carti",
+ "category": "Videojuegos",
+ "hue": 140,
+ "icon": "game",
+ "date": "2026-12-31T09:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite de hoy 31 de diciembre de 2026 trae de vuelta a Buzz Lightyear (1,600 paVos) y al Emperador Zurg (1,500) tras 95 días fuera, además del Alien de Toy Story, la camioneta del Pizza Planet y los dos trajes de Playboi Carti. Toy Story y Playboi Carti se quedan hasta el 3 de enero a las 18:00, centro de México.",
+ "lead": "🚀✨ ¡Hasta el infinito y de regreso a la tienda! Buzz Lightyear volvió a Fortnite para cerrar el año, y no viene solo.",
+ "body": [
+  "La rotación de la tienda de objetos de Fortnite de hoy jueves 31 de diciembre de 2026 trae uno de los regresos más pedidos: Toy Story está de vuelta. Buzz Lightyear y el Emperador Zurg regresan después de 95 días fuera —se habían ido el 27 de septiembre—, según los datos de la tienda recogidos por Cuentazone, y la colección completa se queda hasta el domingo 3 de enero de 2027 a las 18:00, centro de México.",
+  "Los precios: Buzz Lightyear cuesta 1,600 paVos e incluye el ala delta Alas de Lightyear, y se puede llevar con el casco puesto o quitado. El Emperador Zurg cuesta 1,500 paVos con el accesorio mochilero Munición de Zurg. Si quieres a los dos, el lote de Buzz Lightyear y Emperador Zurg sale por 3,400 paVos en lugar de 6,700 e incluye los dos trajes, dos picos, accesorios, el ala delta, gestos y el micrófono: son solo 300 paVos más que los dos trajes sueltos, así que es la compra que más compensa de la sección.",
+  "La sección de Toy Story también trae al compañero Alien de Toy Story por 1,500 paVos (su lote con el calzado Pies marciaaaanos cuesta 2,000 en lugar de 2,500) y la camioneta de reparto del Pizza Planet por 2,000 paVos. Ojo: no hay traje de Woody ni de Jessie en esta rotación, así que no compres ningún lote esperando verlos.",
+  "Y no es el único regreso fuerte del día: Playboi Carti también volvió a la tienda tras 172 días fuera. Sus dos trajes, Playboi Carti y Carti King Vamp, cuestan 1,500 paVos cada uno, y el lote completo con todo su equipamiento, incluidos la guitarra y el micrófono, sale por 3,200 en lugar de 6,600. Al igual que Toy Story, la sección de Playboi Carti se queda hasta el 3 de enero a las 18:00, centro de México.",
+  "Además, hoy se estrenan los trajes de gala de La Sociedad dentro del Festival de invierno: Valeria de gala por 1,000 paVos y Nisha y Montesco de gala por 800 cada uno, con un lote de Baile de Máscaras de 2,300 paVos que se queda hasta el 6 de enero. Y cuidado con la despedida de esta noche: con el cambio de tienda de las 18:00, centro de México, se van 23 trajes, entre ellos los de Kingdom Hearts, Street Fighter y Ataque a los Titanes. ¿Vas por Buzz, por Zurg o por el lote completo? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Toy Story regresó hoy 31 de diciembre de 2026 a la tienda de Fortnite tras 95 días fuera; Buzz y Zurg se habían ido el 27 de septiembre (Cuentazone)",
+  "Buzz Lightyear: 1,600 paVos con el ala delta Alas de Lightyear, con casco puesto o quitado",
+  "Emperador Zurg: 1,500 paVos con el accesorio mochilero Munición de Zurg",
+  "Lote de Buzz y Zurg: 3,400 paVos en lugar de 6,700, con trajes, picos, accesorios, ala delta, gestos y micrófono",
+  "Alien de Toy Story: 1,500 paVos; su lote con Pies marciaaaanos cuesta 2,000 en lugar de 2,500. Camioneta del Pizza Planet: 2,000 paVos. No hay Woody ni Jessie",
+  "Playboi Carti también volvió tras 172 días: sus dos trajes cuestan 1,500 paVos cada uno y el lote completo 3,200 en lugar de 6,600",
+  "Toy Story y Playboi Carti se quedan hasta el domingo 3 de enero de 2027 a las 18:00, centro de México",
+  "Estreno del día: trajes de gala de La Sociedad (Valeria 1,000; Nisha y Montesco 800) con lote de 2,300 paVos hasta el 6 de enero",
+  "Esta noche a las 18:00, centro de México, se van 23 trajes, incluidos Kingdom Hearts, Street Fighter y Ataque a los Titanes"
+ ],
+ "image": "assets/noticias/fortnite-tienda-31-diciembre-toy-story-buzz-zurg-playboi-carti-regresan.jpg",
+ "imageCredit": "Epic Games (render oficial del traje Buzz Lightyear de Fortnite)",
+ "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-31-diciembre-2026/",
+ "sourceName": "Cuentazone — tienda de Fortnite de hoy, 31 de diciembre de 2026 (precios y fechas según los datos de la tienda)"
+},
+{
  "id": "alexandr-wang-meta-disculpa-comentarios-filtrados-humanos-estupidos",
  "title": "🤖 El jefe de IA de Meta se disculpa tras filtrarse que llamó «estúpidos» a los humanos en una reunión privada",
  "category": "Inteligencia Artificial",
