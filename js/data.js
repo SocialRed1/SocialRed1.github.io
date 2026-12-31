@@ -1099,6 +1099,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "honor-tablet-x10-note-75-pulgadas-bateria-9000-mah",
+ "title": "📱 Honor Tablet X10 Note: pantalla de 7,5 pulgadas, batería de 9.000 mAh y llamadas 5G como un teléfono gigante",
+ "category": "Celulares",
+ "hue": 350,
+ "icon": "phone",
+ "date": "2026-12-31T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Honor puso a la venta en China el 30 de diciembre de 2026 la Tablet X10 Note, un equipo que mezcla tableta compacta y teléfono: pantalla de 7,5 pulgadas a 120 Hz, doble SIM 5G para hacer llamadas y una batería enorme de 9.000 mAh. Cuesta desde 1.899 yuanes (unos 283 dólares al cambio) y por ahora no hay anuncio de llegada a México ni a otros mercados.",
+ "lead": "🔋 ¿Tableta pequeña o teléfono gigante? Honor no se decidió y mezcló los dos: así es la Tablet X10 Note.",
+ "body": [
+  "Honor abrió las reservas de la Tablet X10 Note en China el 25 de diciembre de 2026 y las ventas comenzaron el 30 de diciembre en Honor Mall, JD.com, Tmall y distribuidores autorizados, según Notebookcheck y GSMArena. Es un equipo curioso: se vende como tableta, pero trae doble SIM 5G, auricular para llamadas y NFC, así que funciona como un teléfono muy grande.",
+  "La pantalla es un panel LCD LTPS de 7,5 pulgadas con resolución Full HD de 1.920 × 1.080 píxeles, formato 16:9 (más ancho que el de la mayoría de los celulares actuales, ideal para video), tasa de refresco de 120 Hz, brillo de hasta 750 nits y 295 píxeles por pulgada. Por dentro lleva el procesador Qualcomm Snapdragon 4 Gen 4 de 4 nanómetros, un chip sencillo pensado para tareas diarias, con 6 u 8 GB de RAM y 128, 256 o 512 GB de almacenamiento ampliable.",
+  "La estrella es la batería: 9.000 mAh con carga por cable de 45 W. Según Honor, alcanza hasta 25 horas de reproducción de video, 13 horas de videollamadas o 71 horas de audiolibros por sus dos altavoces, que además tienen un modo de volumen alto. Todo eso en un cuerpo de 177 × 101 × 7,9 mm y 278 gramos, con protección contra polvo y agua IP66, IP68, IP69 e IP69K y certificación SGS de cinco estrellas por resistencia a caídas. La cámara trasera es de 50 MP y la frontal de 5 MP, y el sistema es MagicOS 11, con funciones pensadas para personas mayores como interfaz simplificada y detección de estafas en llamadas.",
+  "Precios en China: 6 GB + 128 GB por 1.899 yuanes (unos 283 dólares al cambio), 6 GB + 256 GB por 2.099 yuanes, 8 GB + 256 GB por 2.399 yuanes y 8 GB + 512 GB por 2.799 yuanes (unos 417 dólares). Con subsidios del gobierno chino, el modelo de entrada baja a 1.614,15 yuanes para compradores que cumplan los requisitos allá. Ojo: son precios de China convertidos, no precios oficiales para otros países.",
+  "¿Y en México? Por ahora Honor no ha anunciado disponibilidad fuera de China, así que no hay fecha ni precio confirmados para México. Si te gusta la idea de una pantalla grande para video, lectura y llamadas con batería para días, habrá que esperar el anuncio oficial. ¿La usarías como tu teléfono principal o es demasiado grande? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Honor Tablet X10 Note: reservas en China desde el 25 de diciembre de 2026 y ventas desde el 30 de diciembre en Honor Mall, JD.com y Tmall (Notebookcheck, GSMArena)",
+  "Pantalla LCD LTPS de 7,5 pulgadas, 1.920 × 1.080, 16:9, 120 Hz, hasta 750 nits y 295 ppp",
+  "Procesador Snapdragon 4 Gen 4 (4 nm), 6 u 8 GB de RAM y 128, 256 o 512 GB de almacenamiento ampliable",
+  "Batería de 9.000 mAh con carga de 45 W: hasta 25 horas de video o 13 horas de videollamadas según Honor",
+  "Doble SIM 5G con llamadas, NFC, cámara trasera de 50 MP, frontal de 5 MP y MagicOS 11",
+  "177 × 101 × 7,9 mm, 278 gramos, protección IP66, IP68, IP69 e IP69K",
+  "Precios en China desde 1.899 yuanes (unos 283 dólares al cambio) hasta 2.799 yuanes; sin anuncio de disponibilidad en México ni fuera de China"
+ ],
+ "image": "assets/noticias/honor-tablet-x10-note-75-pulgadas-bateria-9000-mah.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.notebookcheck.org/Sale-a-la-venta-una-nueva-tableta-economica-de-7-5-pulgadas-con-Snapdragon-5G-bateria-de-9-000-mAh-y-hasta-512-GB-de-almacenamiento.1491920.0.html",
+ "sourceName": "Notebookcheck (venta en China desde el 30 de diciembre de 2026); especificaciones y precios contrastados con GSMArena y Android Headlines"
+},
+{
  "id": "consejo-programacion-31-python-counter-cuenta-elementos-lista",
  "title": "💡 Consejo de programación #31: en Python, Counter cuenta cuántas veces aparece cada elemento en una línea",
  "category": "Programación",
