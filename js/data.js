@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "por-que-bluetooth-se-llama-asi-rey-harald-diente-azul-runas",
+ "title": "🦷 ¿Por qué Bluetooth se llama así? Un rey vikingo, un diente azul y dos runas escondidas en el logo",
+ "category": "Cultura Digital",
+ "hue": 215,
+ "icon": "history",
+ "date": "2026-12-31T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Cada vez que conectas tus audífonos, una bocina o un control, estás usando el apodo de un rey danés del siglo X. Bluetooth debe su nombre a Harald «Diente Azul» (Blåtand), que unificó Dinamarca y Noruega, y su logo esconde sus iniciales en runas vikingas: la H y la B.",
+ "lead": "🎧 El nombre que ves en tus audífonos tiene más de mil años: viene de un rey vikingo famoso por unir pueblos… y por un diente azul.",
+ "body": [
+  "Según la historia oficial de Bluetooth SIG, la organización que cuida este estándar, el nombre viene de Harald «Bluetooth» Gormsson, rey danés conocido por dos cosas: unir Dinamarca y Noruega en el año 958 y tener un diente muerto de color azul grisáceo, que le ganó el apodo. En danés se le conoce como Harald Blåtand, y al pasarlo al inglés quedó «Bluetooth», literalmente «diente azul».",
+  "¿Y qué hace un rey vikingo en tu celular? En 1996, Intel, Ericsson y Nokia se reunieron para crear un estándar común de radio de corto alcance que permitiera conectar productos de distintas marcas e industrias. Jim Kardach, ingeniero de Intel, propuso «Bluetooth» como nombre en clave temporal, con una comparación perfecta: así como el rey Harald había unido Escandinavia, ellos querían unir el mundo de las computadoras y el de los celulares con un enlace inalámbrico de corto alcance.",
+  "El detalle más curioso es que el nombre nunca iba a quedarse: era solo un marcador temporal mientras mercadotecnia inventaba «algo realmente genial», como cuenta el propio Bluetooth SIG. Los candidatos serios eran RadioWire y PAN (Personal Area Networking), pero la búsqueda de marca de RadioWire no se pudo completar a tiempo para el lanzamiento y PAN era demasiado genérico. Así que el apodo provisional del rey se convirtió en el nombre oficial para siempre.",
+  "El logo también guarda el secreto: no es una «B» estilizada al azar. Es una runa ligada, es decir, dos runas del alfabeto futhark joven (el de la época vikinga) fusionadas en un solo símbolo: Hagall (ᚼ), que representa la H, y Bjarkan (ᛒ), que representa la B. Juntas son las iniciales de Harald Bluetooth, escritas como se escribía en su siglo.",
+  "Así que la próxima vez que emparejes tus audífonos, conectes una bocina para la fiesta o un control para jugar, fíjate en ese símbolo azul: llevas en el bolsillo las iniciales en runas de un rey que unió dos reinos hace más de mil años, y su apodo sigue uniendo dispositivos de todas las marcas. ¿Ya conocías esta historia o pensabas que «Bluetooth» era solo un nombre inventado por mercadotecnia? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Bluetooth debe su nombre a Harald «Bluetooth» Gormsson (Harald Blåtand), rey danés del siglo X (Bluetooth SIG)",
+  "Según Bluetooth SIG, Harald unió Dinamarca y Noruega en 958 y su diente muerto azul grisáceo le dio el apodo «diente azul»",
+  "En 1996 Intel, Ericsson y Nokia creaban el estándar y Jim Kardach, de Intel, propuso «Bluetooth» como nombre en clave temporal",
+  "La idea: como Harald unió Escandinavia, la tecnología uniría computadoras y celulares sin cables",
+  "Los nombres serios eran RadioWire y PAN, pero RadioWire no completó su registro de marca a tiempo y el nombre en clave se quedó",
+  "El logo es una runa ligada del futhark joven: Hagall (ᚼ, la H) + Bjarkan (ᛒ, la B), las iniciales de Harald Bluetooth"
+ ],
+ "image": "assets/noticias/por-que-bluetooth-se-llama-asi-rey-harald-diente-azul-runas.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.bluetooth.com/about-us/bluetooth-origin/",
+ "sourceName": "Bluetooth SIG, historia oficial del origen del nombre Bluetooth"
+},
+{
  "id": "grok-5-beta-usuarios-selectos-musk-anuncio-31-diciembre-2026",
  "title": "🤖 Grok 5 ya existe: Musk abre su beta a usuarios selectos y dice que supera a las IA públicas",
  "category": "Inteligencia Artificial",
