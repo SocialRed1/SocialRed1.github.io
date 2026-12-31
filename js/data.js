@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ansible-galaxy-vulnerado-tokens-github-que-hacer-revocar",
+ "title": "🛡️ Vulneraron Ansible Galaxy y apuntaron a tokens de GitHub: qué pasó y qué debes revocar hoy",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-31T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Ansible Galaxy, el registro público de código de automatización, fue vulnerado el 7 de diciembre de 2026 con colecciones plantadas que ejecutaron código en sus servidores y consultaron tokens OAuth de GitHub. Estuvo fuera de línea desde el 26 de diciembre y el 30 volvió solo para descargas, con las subidas desactivadas. Si alguna vez entraste con GitHub, revoca el acceso.",
+ "lead": "🔐 Un registro pensado para compartir automatización terminó exponiendo llaves de acceso: esto es lo que se sabe y lo que conviene hacer ya.",
+ "body": [
+  "Ansible Galaxy es el registro público donde los equipos descargan colecciones y roles ya hechos para automatizar servidores y redes con Ansible. El 7 de diciembre de 2026, un atacante subió 14 versiones de colecciones maliciosas desde un mismo espacio de nombres, entre las 09:11 y las 09:22 UTC, según el análisis de StepSecurity recogido por The Hacker News. No era código para los usuarios: estaba hecho para ejecutarse en los propios servidores de Galaxy.",
+  "La puerta fue el proceso de importación: al subir una colección, Galaxy ejecuta ansible-doc para generar su documentación, y eso carga los archivos Python de la colección. Las primeras subidas recolectaron variables de entorno, claves y credenciales del servicio; la última consultó la base de datos buscando los tokens OAuth de GitHub de los usuarios, es decir, las llaves que se crean cuando alguien inicia sesión en Galaxy con su cuenta de GitHub. El resultado quedaba en el registro de importación, que era público. Lava Security, que descubrió el compromiso y avisó a Red Hat el 26 de diciembre, afirma que esos registros expusieron 62 tokens de GitHub de usuarios y 31 tokens de API de Galaxy, entre otras credenciales. Ojo: nada de lo publicado hasta ahora demuestra que algún token haya sido tomado o usado, y Red Hat no ha confirmado esas cifras.",
+  "La respuesta oficial: el equipo de la comunidad de Ansible sacó Galaxy de línea el 26 de diciembre, rotó credenciales e invalidó todas las sesiones, y el 28 confirmó públicamente el incidente de seguridad mientras seguía la investigación forense. Red Hat desactivó el 27 de diciembre la generación de documentación durante las importaciones. Y hay novedad de estado: el 30 de diciembre a las 15:30 UTC Galaxy volvió en modo limitado —se pueden descargar colecciones y roles, pero las subidas siguen desactivadas— y los mantenedores dijeron que compararon cada colección y rol de la base de producción con copias en disco y sumas de verificación sin encontrar evidencia de corrupción o manipulación. La revisión continúa y aún no hay causa raíz ni CVE publicados.",
+  "¿Y las colecciones que la gente descargó? StepSecurity revisó 1,026 versiones de 318 colecciones publicadas entre el 7 y el 26 de diciembre usando un espejo público y no encontró cambios maliciosos, aunque advierte que eso cubre lo que el espejo guardó, no todo lo que cada usuario recibió. Por eso la recomendación no es entrar en pánico, sino actuar con orden.",
+  "Qué hacer si te toca: 1) Si alguna vez iniciaste sesión en Galaxy con GitHub, entra a GitHub en Settings → Applications → Authorized OAuth Apps y revoca «Ansible Galaxy», aunque no hayas descargado nada este mes. 2) Rota o crea de nuevo cualquier token de API de Galaxy que uses para publicar y actualiza donde esté guardado. 3) Revisa qué descargaron tus máquinas o tus pipelines de CI desde Galaxy desde el 7 de diciembre, incluidas redescargas de versiones fijas, y conserva tus cachés como evidencia en vez de borrarlos. 4) Compara lo instalado contra una copia confiable, como el repositorio del autor. Si administras tu propio galaxy_ng o Private Automation Hub, desactiva run_ansible_doc en la configuración del importador y revisa las importaciones desde el 7 de diciembre.",
+  "Consejo práctico para cerrar el año: trata cada token como una llave de tu casa. Revisa hoy las aplicaciones autorizadas en tu GitHub, revoca las que ya no uses y rota las credenciales viejas; toma cinco minutos y te ahorra un susto en 2027. ¿Ya revisaste qué apps tienen acceso a tu cuenta? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "El ataque fue el 7 de diciembre de 2026: 14 versiones de colecciones maliciosas subidas entre las 09:11 y las 09:22 UTC desde un mismo espacio de nombres (StepSecurity vía The Hacker News)",
+  "El código se ejecutó en los servidores de Galaxy al importarse con ansible-doc y la última subida consultó la base de datos por tokens OAuth de GitHub de los usuarios",
+  "Lava Security afirma que los registros públicos de importación expusieron 62 tokens de GitHub y 31 tokens de API de Galaxy; Red Hat no ha confirmado las cifras y no hay evidencia publicada de que un token fuera tomado o usado",
+  "Galaxy salió de línea el 26 de diciembre de 2026; el equipo rotó credenciales, invalidó todas las sesiones y confirmó el incidente el 28 de diciembre",
+  "El 30 de diciembre a las 15:30 UTC Galaxy volvió en modo limitado: descargas sí, subidas no; sin evidencia de colecciones manipuladas según los mantenedores, con la revisión en curso",
+  "StepSecurity revisó 1,026 versiones de 318 colecciones publicadas del 7 al 26 de diciembre y no encontró cambios maliciosos en el espejo público",
+  "Qué hacer: revocar «Ansible Galaxy» en GitHub (Settings → Applications → Authorized OAuth Apps), rotar tokens de API de Galaxy, mapear descargas desde el 7 de diciembre y conservar cachés"
+ ],
+ "image": "assets/noticias/ansible-galaxy-vulnerado-tokens-github-que-hacer-revocar.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+ "sourceName": "The Hacker News (análisis de StepSecurity y aviso de Lava Security, diciembre de 2026); estado de regreso en modo limitado el 30 de diciembre según el aviso de los mantenedores recogido por Kyberkit"
+},
+{
  "id": "fortnite-tienda-31-diciembre-toy-story-buzz-zurg-playboi-carti-regresan",
  "title": "🚀 ¡Toy Story regresó a Fortnite! Buzz y Zurg vuelven a la tienda hoy 31 de diciembre junto a Playboi Carti",
  "category": "Videojuegos",
