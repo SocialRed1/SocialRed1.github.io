@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "gemini-sin-internet-chat-offline-gemma-4-google-prepara",
+ "title": "📵 ¿Gemini sin internet? Google prepara un modo para chatear sin conexión, según una filtración",
+ "category": "Apps y Herramientas",
+ "hue": 220,
+ "icon": "app",
+ "date": "2026-12-31T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Código dentro de la app de Google para Android apunta a un «Chat offline» con Gemma 4 descargable (~2,6 GB). Ojo: no es anuncio oficial, es una filtración y todavía no se puede usar.",
+ "lead": "📵 Imagina quedarte sin señal y que Gemini te siga respondiendo desde el propio celular. Eso es lo que Google estaría preparando, según código encontrado en su app.",
+ "body": [
+  "Android Authority revisó el código de la versión 17.88.13 de la app de Google para Android y publicó el hallazgo el 29 de diciembre de 2026: en el selector de modelo de Gemini aparece una opción llamada «Chat offline» (chat sin conexión). Al activarla en la pantalla oculta, se ofrece descargar Gemma 4, el modelo abierto de Google pensado para correr en el teléfono y no en los servidores.",
+  "Hay que decirlo claro: esto NO es un anuncio oficial de Google. Es una filtración a partir de código sin terminar, como recuerdan Android Authority y Notebookcheck (31 de diciembre). Google no ha anunciado la función ni una fecha, y lo que aparece en código puede cambiar o nunca llegar a lanzarse. Hoy, Gemini sigue necesitando internet para responder.",
+  "¿Cómo funcionaría? Descargarías el modelo una vez —el código marca unos 2,6 GB, cifra que podría cambiar— y después las respuestas se generarían en tu celular, sin Wi-Fi ni datos. Si pierdes la conexión a mitad de conversación, la app te sugeriría cambiar a Gemma 4 para seguir en el mismo chat, y las respuestas se sincronizarían con la conversación. Quienes encontraron las pantallas no pudieron descargar el modelo, así que nadie ha probado aún la calidad de las respuestas.",
+  "¿Qué serviría sin conexión y qué no? Un modelo local puede resumir, traducir, reescribir texto y responder preguntas generales con lo que aprendió en su entrenamiento. Lo que no puede hacer sin internet es consultar información actual: clima de hoy, noticias, precios o horarios en vivo. Además, un modelo pequeño en el teléfono será menos capaz que el Gemini grande de la nube, así que conviene verificar lo importante cuando vuelva la señal.",
+  "Todavía no se sabe qué celulares serían compatibles, en qué países o idiomas saldría, ni fecha alguna; por lo tanto, no hay fecha que prometer para México. Si quieres probar ya IA sin conexión, Google tiene otra app, AI Edge Gallery, que corre modelos Gemma en el dispositivo tras descargarlos con Wi-Fi. En cuanto Google lo anuncie oficialmente, te lo contamos en Social Red."
+ ],
+ "facts": [
+  "Filtración, no anuncio: código en la app de Google para Android v17.88.13 (Android Authority, 29 dic 2026)",
+  "Opción «Chat offline» en el selector de modelo de Gemini, con Gemma 4 descargable",
+  "Descarga marcada en el código: ~2,6 GB (podría cambiar antes de un lanzamiento)",
+  "Respondería en el celular sin Wi-Fi ni datos; seguiría el mismo chat al perder señal",
+  "Sin internet no podría consultar clima, noticias ni precios actuales",
+  "Sin fecha, países ni celulares compatibles confirmados; nada prometido para México"
+ ],
+ "image": "assets/noticias/gemini-sin-internet-chat-offline-gemma-4-google-prepara.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.notebookcheck.net/Google-Gemini-offline-chat-found-in-code-What-you-can-use-now.1492757.0.html",
+ "sourceName": "Notebookcheck — Google Gemini offline chat found in code (con datos de Android Authority)"
+},
+{
  "id": "iphone-safari-d0wnp0ur-ataque-actualiza-ios-27-3-1",
  "title": "📱 ¡Actualiza tu iPhone HOY! Un ataque activo en Safari persigue a los que no han actualizado iOS 27",
  "category": "Ciberseguridad",
