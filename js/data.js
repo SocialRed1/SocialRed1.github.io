@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ps-plus-enero-2027-cuatro-juegos-ghost-yotei-legends-kena-party-animals",
+ "title": "🎮 PS Plus arranca 2027 con 4 juegos: Ghost of Yōtei Legends, Kena, Party Animals y Tails of Iron 2",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "gamepad",
+ "date": "2026-12-31T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "Sony anunció los juegos mensuales de PlayStation Plus para enero de 2027: cuatro títulos para todos los miembros, disponibles desde el 5 de enero. Ojo: Ghost of Yōtei Legends no incluye el juego base.",
+ "lead": "🎮 Enero llega con CUATRO juegos en PS Plus, no tres. Y hay un detalle importante con el título principal que debes conocer antes de reclamarlo.",
+ "body": [
+  "PlayStation anunció en su blog oficial los juegos mensuales de PlayStation Plus para enero de 2027, y esta vez son cuatro: Ghost of Yōtei Legends (PS5), Kena: Bridge of Spirits (PS5 y PS4), Party Animals (PS5) y Tails of Iron 2: Whiskers of Winter (PS5 y PS4). Estarán disponibles para todos los miembros de PlayStation Plus —es decir, también con el nivel Essential, no solo Extra o Deluxe— desde el martes 5 de enero de 2027, para agregarlos a tu biblioteca durante la ventana mensual de enero (hasta el 1 de febrero). Como siempre, Sony aclara que la selección puede variar según la región.",
+  "El plato fuerte es Ghost of Yōtei Legends en PS5: multijugador cooperativo en línea contra versiones monstruosas y demoníacas de los Yōtei Six, con misiones de historia para dos jugadores, modo Supervivencia para cuatro y ataques cooperativos contra el Dragón y Lord Saito. Puedes jugar como Samurái, Arquero, Mercenario o Shinobi, cada uno con habilidades únicas. Pero ojo con la letra pequeña que el propio blog subraya: la versión de PlayStation Plus es una experiencia independiente y NO incluye el juego base Ghost of Yōtei, así que no esperes la campaña para un jugador.",
+  "Kena: Bridge of Spirits (PS5 y PS4) es la aventura de acción guiada por la historia de Ember Lab: eres Kena, una joven guía espiritual que busca el santuario sagrado de la montaña en un pueblo abandonado, acompañada por los Rot, pequeños espíritus que crecen contigo y te ayudan en exploración y combate. Es de esos juegos que se ven como película animada y que muchos tenían en su lista de pendientes.",
+  "Para jugar en familia o con amigos está Party Animals (PS5), el juego de fiesta basado en físicas donde cachorros, gatitos y otras criaturas peludas se enfrentan en equipos o todos contra todos, en local o en línea: caos, risas y partidas cortas. Y cierra la lista Tails of Iron 2: Whiskers of Winter (PS5 y PS4), RPG de acción exigente donde Arlo, joven heredero del Guardián de los Yermos, recorre tierras nevadas, forja su arsenal y reconstruye su asentamiento.",
+  "¿Y los de diciembre? Sony recuerda que tienes hasta el lunes 4 de enero para agregar a tu biblioteca Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker antes de que cambie la selección. Nuestro consejo: el 5 de enero agrega los cuatro de enero a tu biblioteca aunque no los descargues de inmediato; así quedan tuyos mientras mantengas la suscripción activa. ¿Cuál vas a jugar primero? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "4 juegos mensuales en enero de 2027, no 3: Ghost of Yōtei Legends, Kena, Party Animals y Tails of Iron 2",
+  "Disponibles desde el martes 5 de enero de 2027 para todos los miembros de PS Plus (incluido Essential)",
+  "Ghost of Yōtei Legends (PS5) es independiente: NO incluye el juego base Ghost of Yōtei",
+  "Kena: Bridge of Spirits y Tails of Iron 2 llegan en PS5 y PS4; Party Animals solo en PS5",
+  "Los juegos de diciembre se pueden reclamar hasta el lunes 4 de enero",
+  "La selección puede variar según la región, según PlayStation"
+ ],
+ "image": "assets/noticias/ps-plus-enero-2027-cuatro-juegos-ghost-yotei-legends-kena-party-animals.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://blog.latam.playstation.com/2026/12/30/juegos-mensuales-de-playstation-plus-para-enero-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+ "sourceName": "PlayStation.Blog LATAM — Juegos mensuales de PlayStation Plus para enero"
+},
+{
  "id": "consejo-windows-25-win-w-panel-widgets-windows-11",
  "title": "💡 Consejo Windows #25: Win + W abre el panel de widgets de Windows 11 sin abrir el navegador",
  "category": "Windows",
