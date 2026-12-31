@@ -1099,6 +1099,40 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "oppo-coloros-17-tanda-29-diciembre-reno13-f-pad-5-pad-3",
+ "title": "📱 ColorOS 17 sigue llegando: la tanda del 29 de diciembre toca al OPPO Reno13 F, las Pad 5 y Pad 3 y la OnePlus Pad Go 2",
+ "category": "Celulares",
+ "hue": 165,
+ "icon": "phone",
+ "date": "2026-12-30T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OPPO y OnePlus programaron para el 29 de diciembre de 2026 una nueva tanda de ColorOS 17, su capa basada en Android 17: OPPO Reno13 F, Pad 5 y Pad 5 Matte Display Edition, Pad 3 y Pad 3 Matte Display Edition, además de la OnePlus Pad Go 2. Llega por fases, así que no todos la verán el mismo día, y no hay fecha confirmada para México.",
+ "lead": "📱🔄 Si tienes un Reno13 F o una tablet OPPO, revisa tu actualización: la tanda de fin de año de ColorOS 17 ya empezó a repartirse.",
+ "body": [
+  "OPPO y OnePlus programaron para el 29 de diciembre de 2026 la tanda más reciente de ColorOS 17, la capa de personalización basada en Android 17 que comparten ambas marcas. Según los anuncios oficiales en sus comunidades, recogidos por ET Now News el 30 de diciembre, esta tanda cubre el OPPO Reno13 F, la OPPO Pad 5 y su edición Matte Display, la OPPO Pad 3 y su edición Matte Display, y también la OnePlus Pad Go 2.",
+  "Que tu modelo esté en la lista no significa que la actualización aparezca hoy mismo en tu equipo: el despliegue es por fases, las fechas son aproximadas y dependen del modelo y la región. Las versiones exclusivas de operador pueden seguir un calendario distinto. Por eso, si todavía no te llega, no es que tu equipo haya quedado fuera: puede tardar días más en aparecerte la notificación.",
+  "¿Qué trae ColorOS 17? OPPO destaca Living Flow Design, una interfaz rediseñada con animaciones más fluidas y elementos que responden al tacto, además de su motor Laminar Flow, con el que la marca afirma hasta 55 % más estabilidad al abrir aplicaciones y 50 % más rapidez al cargar fotos. Son cifras de la propia OPPO, no mediciones independientes.",
+  "En inteligencia artificial, la actualización suma herramientas como AI Mind Space, para organizar la información que guardas; AI Photo Agent, para editar fotos escribiendo lo que quieres cambiar; y OSee, para identificar objetos. También incluye AI Live Interpreter, detección de intercambio de rostros con IA (AI Face Swap Detection) y reconocimiento de voz sintética. Ojo: la disponibilidad de cada función puede variar según el dispositivo y la región, como advierte la propia OPPO.",
+  "Para buscarla a mano: entra a Ajustes, ve a Acerca del dispositivo o a Sistema y actualizaciones, y toca Actualización de software. Si ya está disponible para tu unidad, sigue las instrucciones en pantalla para descargarla e instalarla; conviene hacerlo con buena batería y conexión Wi-Fi.",
+  "Y lo importante para México: ni OPPO ni OnePlus han confirmado una fecha para nuestro país en esta tanda, así que no te prometemos un día exacto. Si tu Reno13 F, tu Pad o tu OnePlus Pad Go 2 ya la recibió, cuéntanos en los comentarios qué tal te va con ColorOS 17."
+ ],
+ "facts": [
+  "Tanda de ColorOS 17 (basado en Android 17) programada para el 29 de diciembre de 2026, según anuncios oficiales de comunidad de OPPO y OnePlus",
+  "Modelos OPPO de esta tanda: Reno13 F, Pad 5, Pad 5 Matte Display Edition, Pad 3 y Pad 3 Matte Display Edition",
+  "OnePlus suma la Pad Go 2 en la misma fecha; en diciembre ya habían tocado otros modelos, como la serie Reno13 y K13 el 24 de diciembre",
+  "El despliegue es por fases: fechas aproximadas, dependen de modelo y región; variantes de operador pueden ir aparte",
+  "Novedades: Living Flow Design, motor Laminar Flow (OPPO afirma 55 % más estabilidad al abrir apps y 50 % más rapidez al cargar fotos) y herramientas de IA como AI Mind Space, AI Photo Agent y OSee",
+  "La disponibilidad de funciones de IA puede variar por dispositivo y región",
+  "Cómo buscarla: Ajustes > Acerca del dispositivo o Sistema y actualizaciones > Actualización de software",
+  "Sin fecha confirmada para México en esta tanda"
+ ],
+ "image": "assets/noticias/oppo-coloros-17-tanda-29-diciembre-reno13-f-pad-5-pad-3.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.etnownews.com/technology/coloros-17-rollout-december-2026-oppo-oneplus-release-updates-for-reno13-f-pad-go-2-other-devices-check-whats-changed-article-156739926",
+ "sourceName": "ET Now News (actualizado el 30 de diciembre de 2026), con los anuncios oficiales de comunidad de OPPO y OnePlus"
+},
+{
  "id": "iphone-modo-oscuro-programado-consejo-apple-24",
  "title": "💡 Consejo Apple #24: programa el modo oscuro de tu iPhone y que cambie solo al atardecer",
  "category": "Consejos Apple",
