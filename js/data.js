@@ -1099,6 +1099,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-windows-25-win-w-panel-widgets-windows-11",
+ "title": "💡 Consejo Windows #25: Win + W abre el panel de widgets de Windows 11 sin abrir el navegador",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "monitor",
+ "date": "2026-12-31T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Presiona Win + W y Windows 11 abre su panel de widgets: clima, noticias, calendario y tareas en tarjetas, sin abrir el navegador. Microsoft Support documenta el atajo para Windows 11.",
+ "lead": "💡 ¿Clima, noticias y tu calendario en un toque, sin abrir el navegador? En Windows 11: Win + W.",
+ "body": [
+  "A veces solo quieres saber si va a llover, ver los titulares o revisar qué tienes hoy, sin abrir el navegador ni perderte entre pestañas. En Windows 11 hay un atajo para eso: presiona la tecla Windows + W. Según Microsoft Support, ese atajo abre el panel de widgets, donde los widgets —tarjetas pequeñas con contenido dinámico de tus aplicaciones y servicios favoritos— se pueden descubrir, anclar, desanclar, organizar, cambiar de tamaño y personalizar según tus intereses.",
+  "¿Qué encuentras ahí? Microsoft describe los widgets como acceso rápido a información personalizada: actualizaciones del clima, titulares de noticias, eventos del calendario y tareas, todo en un panel dedicado para mantenerte al día. Es ideal para una revisada rápida antes de salir o al empezar el día: Win + W, echas un vistazo y sigues con lo tuyo, sin abrir ninguna página.",
+  "Y no es un panel fijo: puedes personalizarlo. Microsoft indica que en la región de widgets puedes agregar, cambiar el tamaño, anclar, ocultar y personalizar las tarjetas según tus preferencias, para dejar arriba lo que más usas —por ejemplo, el clima y el calendario— y quitar lo que no te interesa. Así el panel se vuelve tu resumen personal, no el de fábrica.",
+  "Ojo con la versión: este consejo es de Windows 11, donde Microsoft Support documenta Win + W para abrir widgets. En Windows 10 el panel equivalente era Noticias e intereses, con otro acceso, así que no esperes el mismo resultado ahí. Recuerda: Win + W, clima, noticias y calendario en un toque. ¿Ya usabas los widgets o los tenías olvidados? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Win + W abre el panel de widgets en Windows 11 (Microsoft Support)",
+  "Los widgets son tarjetas con contenido dinámico de tus apps y servicios favoritos",
+  "Acceso rápido a clima, titulares de noticias, eventos del calendario y tareas",
+  "Puedes agregar, anclar, desanclar, organizar, cambiar el tamaño y personalizar widgets",
+  "Sirve para una revisada rápida sin abrir el navegador",
+  "Es un atajo de Windows 11; en Windows 10 el panel equivalente era Noticias e intereses"
+ ],
+ "image": "assets/noticias/consejo-windows-25-win-w-panel-widgets-windows-11.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-the-windows-desktop",
+ "sourceName": "Microsoft Support — widgets en Windows 11 (Win + W abre el panel de widgets)"
+},
+{
  "id": "por-que-bluetooth-se-llama-asi-rey-harald-diente-azul-runas",
  "title": "🦷 ¿Por qué Bluetooth se llama así? Un rey vikingo, un diente azul y dos runas escondidas en el logo",
  "category": "Cultura Digital",
