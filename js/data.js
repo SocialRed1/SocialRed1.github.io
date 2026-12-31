@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-sauron-ya-en-vivo-hoy-31-diciembre-anillo-unico-como-encontrarlo",
+ "title": "👁️ ¡Sauron ya está en vivo en Fortnite hoy 31 de diciembre! Aparece cada hora y así consigues el Anillo Único",
+ "category": "Videojuegos",
+ "hue": 20,
+ "icon": "game",
+ "date": "2026-12-31T06:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El jefe Sauron ya apareció en Fortnite este 31 de diciembre: entra en el mapa cerca de un minuto después del show de Año Nuevo de cada hora en punto, se marca con un icono de casco blanco y quien lo derrota se lleva el Anillo Único, que te vuelve invisible pero atrae el Ojo de Sauron.",
+ "lead": "👁️🔥 ¡Ya es hoy, comunidad! Sauron no es un rumor: ya está peleando en la isla y cada hora hay una nueva oportunidad de quitarle el Anillo Único.",
+ "body": [
+  "Lo que Epic Games confirmó el 26 de diciembre en la cuenta oficial de Fortnite ya se cumplió: Sauron llegó como jefe este jueves 31 de diciembre de 2026 y quien lo derrota obtiene el Anillo Único, según recogió NotebookCheck. Lo nuevo de hoy es el cómo: las primeras apariciones ya se vieron en vivo y dejan claro el ritmo del evento de Nochevieja.",
+  "Según la guía actualizada hoy 31 de diciembre por All Things How, con apariciones observadas a las 11:00 y 12:00 UTC (5:00 y 6:00 de la mañana, centro de México), Fortnite corre su show de Año Nuevo a cada hora en punto y Sauron entra en el mapa cerca de un minuto después. Está en Battle Royale con construcción y en Cero Construcción, pero ojo con la condición clave: solo aparece en partidas que ya estaban en curso antes de que dé la hora. Si entras después del show, en esa partida no va a salir.",
+  "El truco práctico es entrar a jugar unos 10 minutos antes de la hora, aterrizar, armarte y sobrevivir hasta el show. Cuando vuelvan los colores, abre el mapa: Sauron se marca con un icono blanco de casco con púas y su nombre aparece en la leyenda. Su ubicación cambia en cada aparición —a las 5:00 centro salió al oeste de Hungry Heights, junto al puente del río, y a las 6:00 centro en el centro del mapa, bajo la pared de roca del camino entre Hungry Heights y el sitio del choque del Mjolnir—, así que no vayas a un punto viejo: revisa el icono y ve directo, porque toda la sala lo ve y en la aparición de las 6:00 desapareció del mapa en menos de dos minutos.",
+  "¿Y el premio? El Anillo Único es un objeto legendario que ocupa un espacio del inventario. Al ponértelo te vuelves invisible y el mundo se ve gris oscuro, con las demás figuras brillando en blanco, según la misma guía. Pero tiene su riesgo, como en la historia: tras unos segundos aparece el Ojo de Sauron sobre la isla y te busca con un rayo naranja; si te alcanza, el suelo bajo tus pies se ilumina de naranja y tu salud empieza a bajar. Puedes quitártelo y volver a ponértelo después, o soltarlo: en el suelo brilla y se marca en el minimapa como un anillo dorado, así que otro jugador también podría recogerlo.",
+  "Dos aclaraciones para que no te confundas: el atuendo de Sauron de la tienda (1,500 paVos) es un cosmético aparte y no es el jefe, y el Anillo Único no se vende en la tienda ni viene en el lote de El Señor de los Anillos: solo se consigue derrotando al jefe en partida. Epic no ha publicado a qué hora termina el evento, así que aprovecha las apariciones de hoy 31 de diciembre a cada hora en punto, centro de México. ¿Vas a entrar antes de la próxima hora por el Anillo o prefieres evitar al Señor Oscuro? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Sauron ya está en vivo como jefe en Fortnite hoy 31 de diciembre de 2026; Epic lo había confirmado el 26 de diciembre, con el Anillo Único como recompensa (NotebookCheck)",
+  "Aparece cerca de un minuto después del show de Año Nuevo de cada hora en punto, en Battle Royale con construcción y en Cero Construcción (All Things How, actualizado hoy)",
+  "Solo sale en partidas que ya estaban en curso antes de la hora: entra unos 10 minutos antes, ármate y sobrevive hasta el show",
+  "Se marca en el mapa con un icono blanco de casco con púas y su ubicación cambia cada hora: a las 5:00 centro de México salió al oeste de Hungry Heights y a las 6:00 en el centro del mapa",
+  "Toda la sala ve el icono y puede desaparecer en menos de dos minutos: ve directo a su marca",
+  "El Anillo Único es legendario, ocupa un espacio del inventario y al ponértelo te vuelve invisible, con el mundo en gris oscuro y las figuras en blanco",
+  "El riesgo: el Ojo de Sauron te busca con un rayo naranja y, si te alcanza, tu salud empieza a bajar; puedes quitarte el anillo o soltarlo",
+  "El atuendo de Sauron (1,500 paVos) es un cosmético aparte; el Anillo no se vende en la tienda. Epic no ha publicado la hora de fin del evento"
+ ],
+ "image": "assets/noticias/fortnite-sauron-ya-en-vivo-hoy-31-diciembre-anillo-unico-como-encontrarlo.jpg",
+ "imageCredit": "Epic Games (arte oficial de la colaboración Fortnite x El Señor de los Anillos)",
+ "sourceUrl": "https://allthings.how/fortnite-sauron-boss-location/",
+ "sourceName": "All Things How — guía del jefe Sauron actualizada el 31 de diciembre de 2026, con apariciones observadas a las 11:00 y 12:00 UTC; confirmación oficial de Epic vía NotebookCheck (30 de diciembre de 2026)"
+},
+{
  "id": "oppo-coloros-17-tanda-29-diciembre-reno13-f-pad-5-pad-3",
  "title": "📱 ColorOS 17 sigue llegando: la tanda del 29 de diciembre toca al OPPO Reno13 F, las Pad 5 y Pad 3 y la OnePlus Pad Go 2",
  "category": "Celulares",
