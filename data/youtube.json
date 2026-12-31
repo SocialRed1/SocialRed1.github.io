@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:05:41.493873Z",
+  "generated_at": "2026-12-31T21:28:05.727638Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,55 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "UZHKOmDIR54",
+      "title": "🚀 PROYECTO FINAL: Crea tu ASISTENTE PERSONAL con INTELIGENCIA ARTIFICIAL | Cap. 8 de 8",
+      "date": "2026-12-31T16:45:32Z",
+      "url": "https://www.youtube.com/watch?v=UZHKOmDIR54",
+      "thumbnail": "https://i2.ytimg.com/vi/UZHKOmDIR54/hqdefault.jpg"
+    },
+    {
+      "id": "0fWptAKBD-s",
+      "title": "🔎 ¿LA IA SE EQUIVOCA? | Cap. 7: Cómo Verificar Fuentes, Detectar Errores y Evitar Información Falsa",
+      "date": "2026-12-31T16:30:16Z",
+      "url": "https://www.youtube.com/watch?v=0fWptAKBD-s",
+      "thumbnail": "https://i1.ytimg.com/vi/0fWptAKBD-s/hqdefault.jpg"
+    },
+    {
+      "id": "dSBYdBBmIiI",
+      "title": "🎬 CREA AUDIO y VIDEO con INTELIGENCIA ARTIFICIAL | Cap. 6: Voces, Subtítulos y Videos con IA",
+      "date": "2026-12-31T16:15:19Z",
+      "url": "https://www.youtube.com/watch?v=dSBYdBBmIiI",
+      "thumbnail": "https://i1.ytimg.com/vi/dSBYdBBmIiI/hqdefault.jpg"
+    },
+    {
+      "id": "2PfLaDO3ST4",
+      "title": "🎨 CREA IMÁGENES con INTELIGENCIA ARTIFICIAL | Cap. 5: Genera Imágenes Profesionales con IA",
+      "date": "2026-12-31T16:00:28Z",
+      "url": "https://www.youtube.com/watch?v=2PfLaDO3ST4",
+      "thumbnail": "https://i3.ytimg.com/vi/2PfLaDO3ST4/hqdefault.jpg"
+    },
+    {
+      "id": "KVucM_yUxwc",
+      "title": "📊 CREA DOCUMENTOS y PRESENTACIONES con IA | Cap. 4: Trabaja Más Rápido con Inteligencia Artificial",
+      "date": "2026-12-31T15:45:31Z",
+      "url": "https://www.youtube.com/watch?v=KVucM_yUxwc",
+      "thumbnail": "https://i4.ytimg.com/vi/KVucM_yUxwc/hqdefault.jpg"
+    },
+    {
+      "id": "K0Z-8HmHGI8",
+      "title": "✍️ ESCRIBE MEJOR con INTELIGENCIA ARTIFICIAL | Cap. 3: Correos, Mensajes y CV con IA",
+      "date": "2026-12-31T15:30:20Z",
+      "url": "https://www.youtube.com/watch?v=K0Z-8HmHGI8",
+      "thumbnail": "https://i4.ytimg.com/vi/K0Z-8HmHGI8/hqdefault.jpg"
+    },
+    {
+      "id": "t4Uu8gvCQP0",
+      "title": "📚 Aprende a ESTUDIAR con IA | Cap. 2: Resúmenes, Explicaciones y Cuestionarios con IA",
+      "date": "2026-12-31T15:15:18Z",
+      "url": "https://www.youtube.com/watch?v=t4Uu8gvCQP0",
+      "thumbnail": "https://i1.ytimg.com/vi/t4Uu8gvCQP0/hqdefault.jpg"
+    },
     {
       "id": "pZFS5XYIDMM",
       "title": "🤖 Aprende INTELIGENCIA ARTIFICIAL desde CERO | Cap. 1: Qué es la IA y Cómo Crear Prompts Efectivos",
@@ -657,62 +706,13 @@
       "date": "2026-12-07T21:33:44Z",
       "url": "https://www.youtube.com/watch?v=dujcc_EkkBg",
       "thumbnail": "https://i1.ytimg.com/vi/dujcc_EkkBg/hqdefault.jpg"
-    },
-    {
-      "id": "W9yJMHxrOu0",
-      "title": "📦 Aprende CSS desde CERO | Cap. 5: Modelo de Cajas, Flexbox y Diseño Responsive",
-      "date": "2026-12-07T21:29:19Z",
-      "url": "https://www.youtube.com/watch?v=W9yJMHxrOu0",
-      "thumbnail": "https://i4.ytimg.com/vi/W9yJMHxrOu0/hqdefault.jpg"
-    },
-    {
-      "id": "STtZpUTms6A",
-      "title": "🎨 Aprende CSS desde CERO | Cap. 4: Colores, Fuentes y Estilos para Diseñar tu Página Web",
-      "date": "2026-12-07T21:26:16Z",
-      "url": "https://www.youtube.com/watch?v=STtZpUTms6A",
-      "thumbnail": "https://i4.ytimg.com/vi/STtZpUTms6A/hqdefault.jpg"
-    },
-    {
-      "id": "cCagW0ijzLE",
-      "title": "🌐 Aprende HTML desde CERO | Cap. 3: Enlaces, Imágenes y Multimedia en tu Página Web",
-      "date": "2026-12-07T21:07:44Z",
-      "url": "https://www.youtube.com/watch?v=cCagW0ijzLE",
-      "thumbnail": "https://i4.ytimg.com/vi/cCagW0ijzLE/hqdefault.jpg"
-    },
-    {
-      "id": "0bNo191Te8Y",
-      "title": "🌐 Aprende HTML desde CERO | Cap. 2: Etiquetas, Títulos, Párrafos y Listas ¡Paso a Paso!",
-      "date": "2026-12-07T20:51:07Z",
-      "url": "https://www.youtube.com/watch?v=0bNo191Te8Y",
-      "thumbnail": "https://i1.ytimg.com/vi/0bNo191Te8Y/hqdefault.jpg"
-    },
-    {
-      "id": "2v4AQdrc0CE",
-      "title": "🌐 Aprende HTML desde CERO | Cap. 1: Instala WebStorm y Crea tu Primera Página en HTML, CSS y JS",
-      "date": "2026-12-07T20:39:54Z",
-      "url": "https://www.youtube.com/watch?v=2v4AQdrc0CE",
-      "thumbnail": "https://i3.ytimg.com/vi/2v4AQdrc0CE/hqdefault.jpg"
-    },
-    {
-      "id": "qGpULV1mz4s",
-      "title": "Python en 1 minuto: decisiones con if y else 🐍 | Tu programa decide solo",
-      "date": "2026-12-07T16:16:00Z",
-      "url": "https://www.youtube.com/shorts/qGpULV1mz4s",
-      "thumbnail": "https://i2.ytimg.com/vi/qGpULV1mz4s/hqdefault.jpg"
-    },
-    {
-      "id": "ky9cQh3RNsM",
-      "title": "Grace Hopper: la almirante que le enseñó a las computadoras a hablar inglés",
-      "date": "2026-12-07T01:24:01Z",
-      "url": "https://www.youtube.com/shorts/ky9cQh3RNsM",
-      "thumbnail": "https://i4.ytimg.com/vi/ky9cQh3RNsM/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 617,
+    "subscribers": 618,
     "views": 118647,
-    "videos": 248,
-    "fetched_at": "2026-12-31T15:05:42.467713Z",
+    "videos": 255,
+    "fetched_at": "2026-12-31T21:28:06.398085Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
