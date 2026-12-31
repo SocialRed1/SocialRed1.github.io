@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "pokemon-pokopia-lidera-ventas-digitales-switch-2-japon-2026",
+ "title": "🏆 Pokémon Pokopia lidera las ventas digitales de Switch 2 en Japón en 2026",
+ "category": "Videojuegos",
+ "hue": 280,
+ "icon": "game",
+ "date": "2026-12-30T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Nintendo publicó el 28 de diciembre sus clasificaciones anuales de descargas en Japón y Pokémon Pokopia quedó en el primer lugar de Nintendo Switch 2 en 2026, por delante de Splatoon Raiders y The Legend of Zelda: Ocarina of Time. Ojo: es un ranking digital de Japón ordenado por importe de ventas, no ventas mundiales ni número de copias.",
+ "lead": "🏆 Ditto se quedó con la corona digital japonesa de 2026: Pokopia encabezó la lista de Switch 2 todo el año, en ambas clasificaciones de Nintendo.",
+ "body": [
+  "Nintendo publicó el 28 de diciembre de 2026 sus clasificaciones anuales de descargas para Japón, con una lista de 20 títulos para Nintendo Switch 2 y otra para la Switch original. En Switch 2, el primer lugar de 2026 fue para Pokémon Pokopia, el simulador de vida protagonizado por un Ditto, que además ya había encabezado la lista de mitad de año: lideró en ambas ocasiones.",
+  "El podio de Switch 2 lo completan Splatoon Raiders en segundo lugar y The Legend of Zelda: Ocarina of Time en tercero, un puesto notable porque Ocarina of Time se lanzó el 5 de noviembre, así que sumó en menos de siete semanas. Detrás quedaron Fire Emblem: Fortune's Weave en cuarto y Dragon Quest Monsters: The Withered World en quinto, este último lanzado el 3 de diciembre. Dragon Quest VII Reimagined fue sexto, Mario Kart World —que lideró la lista del año pasado— cayó al séptimo, y Monster Hunter Wilds ocupó el octavo.",
+  "Importante, la letra pequeña: esta no es una lista mundial ni de copias vendidas. Cubre solo Japón, del 1 de enero al 21 de diciembre de 2026, y ordena las descargas de pago de la eShop japonesa y Nintendo Store por importe total de ventas, no por unidades. Eso significa que un juego más caro puede quedar más arriba vendiendo menos copias que uno barato, y Nintendo no publicó cifras de ingresos ni de descargas, así que no sabemos si la ventaja de Pokopia fue ajustada u holgada.",
+  "Tampoco cuentan las copias físicas en caja, que en Japón siguen pesando mucho. Sí se incluyen las descargas que vienen incluidas con las consolas Switch 2 en paquete, y se excluyen los juegos con clasificación superior a CERO D, la categoría japonesa para mayores de 17 años. Si un juego tiene varias versiones, solo aparece la mejor situada.",
+  "En la lista separada de la Switch original, el primer lugar de 2026 fue para Rhythm Heaven Groove, seguido de Tomodachi Life: Living the Dream y Pokémon FireRed. Las dos listas se calculan por separado y no se suman.",
+  "En resumen: Pokopia fue el juego digital de Switch 2 que más facturó en Japón en 2026 según Nintendo, pero eso no significa que sea el más vendido del mundo ni el de más copias en Japón contando formato físico. ¿Te sorprende que un simulador de vida le ganara a Zelda y Splatoon en lo digital? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Nintendo publicó el 28 de diciembre de 2026 sus clasificaciones anuales de descargas de Japón: top 20 para Switch 2 y top 20 para Switch original",
+  "Switch 2: 1.º Pokémon Pokopia, 2.º Splatoon Raiders, 3.º The Legend of Zelda: Ocarina of Time, 4.º Fire Emblem: Fortune's Weave, 5.º Dragon Quest Monsters: The Withered World",
+  "Pokopia encabezó la lista de Switch 2 en ambas clasificaciones de 2026, la de mitad de año y la anual",
+  "Es un ranking digital solo de Japón (1 de enero al 21 de diciembre de 2026), ordenado por importe de ventas en eShop y Nintendo Store, no por copias ni ventas mundiales",
+  "No incluye copias físicas; sí incluye descargas incluidas con consolas Switch 2; excluye juegos con clasificación superior a CERO D",
+  "Nintendo no publicó cifras de ingresos ni de descargas",
+  "Mario Kart World, líder del año pasado, cayó al séptimo puesto; en Switch original ganó Rhythm Heaven Groove"
+ ],
+ "image": "assets/noticias/pokemon-pokopia-lidera-ventas-digitales-switch-2-japon-2026.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.notebookcheck.org/Pokemon-Pokopia-y-Rhythm-Heaven-Groove-lideran-las-listas-de-la-eShop-de-Japon-en-2026.1490962.0.html",
+ "sourceName": "Notebookcheck, con las clasificaciones anuales oficiales de Nintendo Japón publicadas el 28 de diciembre de 2026 (verificado el 30 de diciembre de 2026)"
+},
+{
  "id": "whatsapp-iphone-ios-vulnerable-enero-2027-actualizar",
  "title": "📱 WhatsApp dejará de funcionar en iPhone con iOS vulnerable en enero: actualiza antes de quedarte fuera",
  "category": "Tech y Vida Diaria",
