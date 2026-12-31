@@ -1099,6 +1099,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-programacion-31-python-counter-cuenta-elementos-lista",
+ "title": "💡 Consejo de programación #31: en Python, Counter cuenta cuántas veces aparece cada elemento en una línea",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2026-12-31T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "¿Necesitas contar votos, palabras o productos repetidos en una lista? En Python no hace falta escribir un ciclo a mano: collections.Counter lo hace en una sola línea y te devuelve cada elemento con su total.",
+ "lead": "🐍 Contar repetidos a mano con un ciclo y un diccionario funciona, pero Python ya trae la herramienta lista: Counter.",
+ "body": [
+  "Counter vive en el módulo collections de la librería estándar de Python, así que no instalas nada: solo lo importas. Según la documentación oficial, es una subclase de dict pensada para contar objetos: cada elemento queda como clave y su número de apariciones como valor.",
+  "Ejemplo con votos: from collections import Counter, luego votos = ['ana', 'luis', 'ana', 'maria', 'luis', 'ana'] y print(Counter(votos)). La salida es Counter({'ana': 3, 'luis': 2, 'maria': 1}). Una línea y ya sabes quién ganó y por cuánto.",
+  "Dos extras que vale la pena conocer: Counter(votos).most_common(1) te da el elemento más repetido, [('ana', 3)], ideal para rankings. Y si preguntas por algo que no existe, por ejemplo Counter(votos)['pedro'], devuelve 0 en lugar de marcar error, porque así se comporta un Counter con las claves ausentes, a diferencia de un diccionario normal.",
+  "¿Dónde lo usas en la vida real? Contar palabras en un texto, productos vendidos en una lista de pedidos, respuestas de una encuesta o errores repetidos en un registro. Todo lo que sea «¿cuántas veces aparece cada cosa?» es trabajo para Counter.",
+  "Recuerda: from collections import Counter y Counter(tu_lista). ¿Ya lo conocías o contabas a mano con un ciclo? Cuéntanos en los comentarios y síguenos para el consejo de mañana."
+ ],
+ "facts": [
+  "collections.Counter es una subclase de dict para contar elementos: cada elemento es la clave y su conteo el valor (documentación oficial de Python)",
+  "Ejemplo: Counter(['ana','luis','ana','maria','luis','ana']) devuelve Counter({'ana': 3, 'luis': 2, 'maria': 1})",
+  "most_common(n) devuelve los n elementos más repetidos, de mayor a menor",
+  "Pedir una clave ausente devuelve 0, no un error",
+  "Sirve para votos, palabras, productos, respuestas de encuestas y cualquier conteo de repetidos"
+ ],
+ "image": "assets/noticias/consejo-programacion-31-python-counter-cuenta-elementos-lista.jpg",
+ "imageCredit": "Ejemplo Social Red",
+ "sourceUrl": "https://docs.python.org/3/library/collections.html#collections.Counter",
+ "sourceName": "Documentación oficial de Python: collections.Counter"
+},
+{
  "id": "ansible-galaxy-vulnerado-tokens-github-que-hacer-revocar",
  "title": "🛡️ Vulneraron Ansible Galaxy y apuntaron a tokens de GitHub: qué pasó y qué debes revocar hoy",
  "category": "Ciberseguridad",
