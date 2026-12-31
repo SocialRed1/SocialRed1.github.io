@@ -1110,6 +1110,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "epic-payday-3-gratis-juego-misterioso-16-navidad",
+ "title": "🎮 ¡PAYDAY 3 GRATIS en Epic! Es el juego misterioso 16 y tienes UNA SEMANA para reclamarlo",
+ "category": "Videojuegos",
+ "hue": 35,
+ "icon": "game",
+ "date": "2026-12-31T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic Games Store reveló hoy 31 de diciembre su decimosexto juego misterioso de Navidad: PAYDAY 3, gratis para PC. A diferencia de los anteriores, no dura 24 horas: puedes reclamarlo hasta el 7 de enero de 2027 a las 10:00 a.m. hora centro de México, y se queda en tu biblioteca para siempre.",
+ "lead": "🎭💰 Ponte la máscara: el atraco cooperativo de Starbreeze se puede reclamar gratis en Epic, y esta vez hay una semana completa.",
+ "body": [
+  "Hoy, jueves 31 de diciembre de 2026 a las 10:00 a.m. hora centro de México, Epic Games Store reveló su decimosexto juego misterioso de Navidad: PAYDAY 3. Lo verificamos directamente en la tienda oficial de Epic: aparece en la sección de juegos gratis como «Gratis desde ahora - 7 ene a las 10:00», con el precio regular tachado de USD 29.99 y precio actual Gratis (-100%).",
+  "Ojo con el cambio de ritmo: los juegos misteriosos anteriores duraron solo 24 horas cada uno, pero PAYDAY 3 estará gratis una semana entera. La oferta termina el 7 de enero de 2027 a las 10:00 a.m. (GMT-6, hora centro de México), según la propia tienda. Aun así, no lo dejes para el final: reclámalo hoy y ya queda en tu biblioteca para siempre, aunque lo descargues después.",
+  "¿De qué va? PAYDAY 3 es el juego de atracos cooperativo de Starbreeze Entertainment: formas equipo de hasta cuatro jugadores, planeas el golpe y decides si entras en silencio o a balazos, con la banda original —Dallas, Hoxton, Wolf y Chains— de vuelta en Nueva York. Es ideal para jugar con amigos en estas vacaciones, porque cada atraco se puede resolver de varias formas.",
+  "Cómo reclamarlo en menos de un minuto: entra a la ficha oficial de PAYDAY 3 en Epic Games Store (https://store.epicgames.com/p/payday-3?lang=es-MX), inicia sesión con tu cuenta de Epic, pulsa Obtener y confirma el pedido con total en cero. No necesitas pagar nada ni instalarlo antes de la fecha límite; lo que cuenta es que quede reclamado en tu biblioteca antes del 7 de enero a las 10:00 a.m.",
+  "Recuerda: es la versión para PC del juego base en Epic Games Store, y la tienda puede pedir verificación de edad al abrir la ficha porque es un juego para adultos. Si ya lo reclamaste, cuéntanos en los comentarios con quién vas a armar tu banda para el primer atraco. 🎭"
+ ],
+ "facts": [
+  "Juego misterioso 16 de Navidad de Epic: PAYDAY 3, revelado hoy 31 de diciembre de 2026 a las 10:00 a.m. centro de México",
+  "Gratis en Epic Games Store para PC, verificado en la tienda oficial: precio regular tachado USD 29.99, ahora Gratis (-100%)",
+  "Dura UNA SEMANA, no 24 horas: la oferta termina el 7 de enero de 2027 a las 10:00 a.m. GMT-6",
+  "Atraco cooperativo de Starbreeze para hasta 4 jugadores en Nueva York, en silencio o a balazos",
+  "Al reclamarlo se queda en tu biblioteca para siempre; no hace falta descargarlo antes de la fecha límite",
+  "Ficha oficial: https://store.epicgames.com/p/payday-3?lang=es-MX"
+ ],
+ "image": "assets/noticias/epic-payday-3-gratis-juego-misterioso-16-navidad.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.epicgames.com/p/payday-3?lang=es-MX",
+ "sourceName": "Epic Games Store — ficha oficial de PAYDAY 3 (verificado el 31 de diciembre de 2026)"
+},
+{
  "id": "ofertas-compras-tech-31-diciembre-2026-echo-dot-max-logitech-g-pro-x-2",
  "title": "🛒 Ofertas tech del 31 de diciembre: Echo Dot Max a $49.99 y audífonos Logitech G PRO X 2 a $187.99",
  "category": "Compras",
