@@ -1099,6 +1099,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "iphone-safari-d0wnp0ur-ataque-actualiza-ios-27-3-1",
+ "title": "📱 ¡Actualiza tu iPhone HOY! Un ataque activo en Safari persigue a los que no han actualizado iOS 27",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2026-12-31T15:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 4,
+ "excerpt": "iVerify y Report URI revelaron hoy d0wnp0ur: un kit que ataca iPhones con iOS 27.0 a 27.2.1 solo por visitar una web. Apple ya lo corrigió: instala iOS 27.3.1 o posterior ahora.",
+ "lead": "📱 Si tu iPhone sigue en iOS 27.0, 27.0.1, 27.2 o 27.2.1, actualiza hoy mismo: hay un ataque real circulando por páginas web.",
+ "body": [
+  "Las firmas de seguridad iVerify y Report URI publicaron este 31 de diciembre la investigación de d0wnp0ur, un kit de ataque contra iPhone que ya está en uso en sitios web reales. Todo empezó muy rápido: el 27 de diciembre un investigador publicó código para explotar una falla de Safari en iOS 27 y, unas 14 horas después, los atacantes ya lo estaban usando contra los visitantes de páginas en vivo, según iVerify.",
+  "La falla principal es CVE-2026-132519, en el motor WebKit de Safari, y Apple la había corregido dos semanas antes en iOS 27.3. El problema es que un parche solo protege a quien lo instala: iVerify estima que en noviembre cerca de uno de cada tres iPhones —alrededor de 350 millones, con datos de ese mes— corría las versiones que el kit ataca (27.0, 27.0.1, 27.2 y 27.2.1). Hoy serían menos, porque parte ya actualizó, pero sigue siendo una cifra enorme.",
+  "Lo más inquietante es cómo trabajan los atacantes: no esperaron a tener el ataque terminado. Report URI capturó cada versión y contó al menos 449 cambios hasta la noche del 30 de diciembre, incluso 40 en una sola hora, probando código sin terminar con visitantes reales. En pruebas de iVerify, el kit leyó y envió un archivo inofensivo del sistema en 3 de 21 intentos en un iPhone virtual con iOS 27.0.1, y también lo logró en un iPhone 17 Pro físico. Aún es inestable, pero funciona lo suficiente para ser un riesgo.",
+  "¿Qué buscan robar? Según el código analizado, distintas versiones intentaron leer cookies de Safari e historial, consultar contraseñas y llaves guardadas, leer texto copiado y grabar la pantalla. iVerify aclara que NO ha visto que d0wnp0ur robe cookies, mensajes o contraseñas de ninguna víctima todavía, aunque con una pequeña modificación su equipo sí obtuvo cookies de Safari en un iPhone de prueba: los atacantes están cerca de esa meta. Una cookie de sesión robada puede abrir una cuenta sin contraseña ni segundo factor.",
+  "La defensa es simple y ya está disponible: actualiza todo iPhone e iPad en la versión 27 a iOS/iPadOS 27.3.1 o posterior ahora mismo, en Ajustes > General > Actualización de software. Esa versión corrige CVE-2026-132519 y CVE-2026-113897, las dos fallas que usa el kit. Los iPad que se quedan en iPadOS 26 necesitan al menos la 26.7.4. No esperes a la actualización automática: compártelo con tu familia hoy, porque basta visitar una página comprometida, sin descargar ni aprobar nada."
+ ],
+ "facts": [
+  "d0wnp0ur ataca iPhone/iPad con iOS 27.0, 27.0.1, 27.2 y 27.2.1 solo por visitar una web",
+  "Falla principal CVE-2026-132519 en Safari/WebKit; Apple la corrigió en iOS 27.3",
+  "iVerify estima ~350 millones de iPhones en versiones atacadas en noviembre (hoy serían menos)",
+  "449 cambios del kit en ~2 días: los atacantes lo prueban con visitantes reales",
+  "Aún no se ha visto robo de cookies o contraseñas a víctimas, según iVerify",
+  "Solución: instala iOS/iPadOS 27.3.1 o posterior hoy; iPad en 26, al menos 26.7.4"
+ ],
+ "image": "assets/noticias/iphone-safari-d0wnp0ur-ataque-actualiza-ios-27-3-1.jpg",
+ "imageCredit": "iVerify",
+ "sourceUrl": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+ "sourceName": "iVerify — d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live"
+},
+{
  "id": "ps-plus-enero-2027-cuatro-juegos-ghost-yotei-legends-kena-party-animals",
  "title": "🎮 PS Plus arranca 2027 con 4 juegos: Ghost of Yōtei Legends, Kena, Party Animals y Tails of Iron 2",
  "category": "Videojuegos",
