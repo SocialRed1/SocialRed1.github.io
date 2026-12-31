@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:13:53.446008Z",
+  "generated_at": "2026-12-31T06:58:54.699103Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1y6mz0g",
+      "title": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-31T06:49:00Z",
+      "author": "Eva R. de Luis",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del Director Nacional de Ciberseguridad de Estados Unidos, detalla qué algoritmos criptográficos deben priorizarse en esa migración que pidió \"inmediatamente\" a principios de mes. Más de lo mismo, pero con más detalles y más urgencia. Por qué importa . Porque la criptografía de clave pública permite verificar identidades, firmar software y acordar las claves que protegen las comunicaciones, es en pocas palabras, el pilar sobre el que se sustenta tanto internet como su utilidad. Según el gobierno estadounidense, los descubrimientos matemáticos de los laboratorios más punteros en IA han puesto en riesgo parte de esa ba",
+      "lead": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del Director Nacional de Ciberseguridad de Estados Unidos, detalla qué algoritmos criptográficos deben priorizarse en esa migración que pidió \"inmediatamente\" a principios de mes. Más de lo mismo, pero con más detalles y más urgencia. Por qué importa . Porque la criptografía de clave pública permite verificar identidades, firmar software y acordar las claves que protegen las comunicaciones, es en pocas palabras, el pilar sobre el que se sustenta tanto internet como su utilidad. Según el gobierno estadounidense, los descubrimientos matemáticos de los laboratorios más punteros en IA han puesto en riesgo parte de esa ba",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/8dffff/ciberseguridad-contra-el-tiempo-1-/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-1g3o8n4",
       "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
@@ -404,26 +424,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/944ccb/dgt-rota-portada/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-1r1k1cs",
-      "title": "Europa acaba de dar un salto para vigilar la Tierra: la constelación IRIDE ya puede ver de noche y a través de las nubes",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-30T08:30:53Z",
-      "author": "Azucena Martín",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/espacio/europa-acaba-dar-salto-para-vigilar-tierra-constelacion-iride-puede-ver-noche-a-traves-nubes",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "IRIDE, una de las mayores constelaciones de observación de la Tierra de Europa, acaba de pasar al siguiente nivel, tras el lanzamiento que tuvo lugar ayer a bordo de un cohete Vega C desde el Puerto Espacial Europeo de Kourou. En él viajaban seis satélites Nimbus que introducen por primera vez el radar en IRIDE. Gracias a eso, será posible captar imágenes tanto de noche como de día, sin necesidad de que haya condiciones meteorológicas favorables. Cuando tu objetivo es vigilar la Tierra frente a posibles emergencias medioambientales o problemas en infraestructuras importantes, este es un paso de gigante. Más sobre IRIDE . IRIDE es un programa italiano de observación de la Tierra que aporta datos para servicios medioambientales, de emergencias y de seguridad destinados a las administraciones públicas. El primer satélite se lanzó en enero de 2025, a bordo de un Falcon 9, desde California. E",
-      "lead": "IRIDE, una de las mayores constelaciones de observación de la Tierra de Europa, acaba de pasar al siguiente nivel, tras el lanzamiento que tuvo lugar ayer a bordo de un cohete Vega C desde el Puerto Espacial Europeo de Kourou. En él viajaban seis satélites Nimbus que introducen por primera vez el radar en IRIDE. Gracias a eso, será posible captar imágenes tanto de noche como de día, sin necesidad de que haya condiciones meteorológicas favorables. Cuando tu objetivo es vigilar la Tierra frente a posibles emergencias medioambientales o problemas en infraestructuras importantes, este es un paso de gigante. Más sobre IRIDE . IRIDE es un programa italiano de observación de la Tierra que aporta datos para servicios medioambientales, de emergencias y de seguridad destinados a las administraciones públicas. El primer satélite se lanzó en enero de 2025, a bordo de un Falcon 9, desde California. E",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/a3965f/satelite-radar/1024_2000.jpeg",
       "video": "",
       "external": true
     },

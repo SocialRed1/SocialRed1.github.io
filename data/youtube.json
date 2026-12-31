@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:13:54.487856Z",
+  "generated_at": "2026-12-31T06:58:55.607193Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -710,9 +710,9 @@
   ],
   "stats": {
     "subscribers": 616,
-    "views": 118137,
-    "videos": 246,
-    "fetched_at": "2026-12-31T00:13:55.329614Z",
+    "views": 118397,
+    "videos": 247,
+    "fetched_at": "2026-12-31T06:58:56.579799Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
+    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
