@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "alexandr-wang-meta-disculpa-comentarios-filtrados-humanos-estupidos",
+ "title": "🤖 El jefe de IA de Meta se disculpa tras filtrarse que llamó «estúpidos» a los humanos en una reunión privada",
+ "category": "Inteligencia Artificial",
+ "hue": 220,
+ "icon": "ai",
+ "date": "2026-12-31T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Alexandr Wang, jefe de IA de Meta, se disculpó el 29 de diciembre de 2026 por el lenguaje que usó en un evento privado del verano pasado, después de que The New York Times publicara extractos de una grabación de 45 minutos en la que dijo que los humanos son «so stupid» y que la IA será mejor creando empresas.",
+ "lead": "🎙️ Una grabación privada, una frase polémica y una disculpa pública: así cerró el año el jefe de inteligencia artificial de Meta.",
+ "body": [
+  "Alexandr Wang, el ejecutivo que dirige la división de inteligencia artificial de Meta, se disculpó el martes 29 de diciembre de 2026 por comentarios que hizo en un evento privado el verano pasado. La disculpa llegó después de que The New York Times publicara extractos de una grabación de audio de 45 minutos de esa reunión, a la que asistieron fundadores de startups, según recogió Channel News Asia.",
+  "En la grabación, Wang planteó que la inteligencia artificial terminará siendo mejor que las personas creando empresas y generando dinero. La frase que encendió la polémica fue, en inglés: «Humans are so stupid. AI is definitely going to be better at building businesses than humans» («Los humanos son tan estúpidos. La IA definitivamente va a ser mejor que los humanos creando empresas»). En el mismo pasaje usó además un término ofensivo y capacitista para referirse a las personas, incluido él mismo.",
+  "Wang respondió en X con una disculpa por el lenguaje usado: «Me disculpo por el lenguaje que usé en un evento privado el verano pasado. Fue totalmente tonto y estuvo mal, y eso es responsabilidad mía». También dijo entender que sus palabras pudieran confirmar las peores opiniones sobre él y sobre la IA.",
+  "Al mismo tiempo, el ejecutivo sostuvo que los extractos se sacaron de contexto. Según su explicación, en ese encuentro privado le pidieron explorar escenarios provocadores sobre el futuro de la IA y desafiar la forma de pensar del grupo. Añadió que, como jefe de IA de Meta, se toma en serio los riesgos de esta tecnología y cree que pueden mitigarse, que es el trabajo que hacen a diario en su laboratorio.",
+  "El contexto importa: Wang llegó a Meta el año pasado tras el acuerdo de unos 14.000 millones de dólares con Scale AI, la empresa que fundó. Hoy supervisa la estrategia de IA de la compañía detrás de Facebook, Instagram y WhatsApp, así que sus palabras sobre el futuro del trabajo humano pesan más que las de un comentarista cualquiera.",
+  "Más allá de la frase, el fondo del debate sigue abierto: si la IA llega a crear y operar empresas mejor que las personas, ¿qué papel queda para el trabajo humano y cómo se reparte esa riqueza? Wang dice que los riesgos se pueden mitigar. ¿Tú le crees o su disculpa no alcanza? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Alexandr Wang, jefe de IA de Meta, se disculpó el 29 de diciembre de 2026 por el lenguaje usado en un evento privado del verano pasado",
+  "The New York Times publicó extractos de una grabación de audio de 45 minutos de una reunión con fundadores de startups",
+  "En la grabación dijo: «Humans are so stupid. AI is definitely going to be better at building businesses than humans», además de usar un término ofensivo capacitista",
+  "Su disculpa en X: el lenguaje fue «totalmente tonto y estuvo mal», y asumió la responsabilidad",
+  "Wang afirma que los extractos están fuera de contexto: le pidieron explorar escenarios provocadores y desafiar al grupo",
+  "Dice tomarse en serio los riesgos de la IA y creer que pueden mitigarse con el trabajo de su laboratorio en Meta",
+  "Wang llegó a Meta tras el acuerdo de unos 14.000 millones de dólares con Scale AI, su empresa"
+ ],
+ "image": "assets/noticias/alexandr-wang-meta-disculpa-comentarios-filtrados-humanos-estupidos.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726",
+ "sourceName": "Channel News Asia (30 de diciembre de 2026), sobre los extractos publicados por The New York Times y la disculpa de Alexandr Wang en X el 29 de diciembre de 2026"
+},
+{
  "id": "fortnite-sauron-ya-en-vivo-hoy-31-diciembre-anillo-unico-como-encontrarlo",
  "title": "👁️ ¡Sauron ya está en vivo en Fortnite hoy 31 de diciembre! Aparece cada hora y así consigues el Anillo Único",
  "category": "Videojuegos",
