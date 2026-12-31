@@ -1099,6 +1099,39 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-society-masquerade-valeria-nisha-montague-30-diciembre-2026",
+ "title": "🎭 ¡Ya están en la tienda! Society Masquerade llega a Fortnite con Valeria, Nisha y Montague enmascarados",
+ "category": "Videojuegos",
+ "hue": 275,
+ "icon": "game",
+ "date": "2026-12-30T18:35:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La rotación de esta noche trajo el nuevo lote Society Masquerade a la tienda de Fortnite: versiones enmascaradas y de gala de Valeria, Nisha y Montague. El lote completo cuesta 2.300 paVos; por separado, Valeria cuesta 1.000 y Nisha y Montague 800 cada uno.",
+ "lead": "🎭 La Sociedad se puso de gala: tres villanos clásicos regresan con antifaz, trajes de fiesta y un lote nuevo que ya puedes comprar esta noche.",
+ "body": [
+  "La tienda de Fortnite se actualizó esta noche de miércoles 30 de diciembre (rotación de las 18:00 hora del centro de México) y la novedad principal es el lote Society Masquerade, que ya verificamos en vivo en la tienda: trae versiones nuevas y enmascaradas de Valeria, Nisha y Montague, tres de los personajes más recordados de La Sociedad, ahora con looks formales de baile de máscaras. No es el regreso de sus trajes originales del pase de batalla, sino diseños completamente nuevos.",
+  "Precios verificados en la tienda de esta noche: el lote completo Society Masquerade cuesta 2.300 paVos. Si prefieres comprar por separado, Masquerade Valeria cuesta 1.000 paVos, mientras que Masquerade Nisha y Masquerade Montague cuestan 800 paVos cada uno. Solo los tres trajes por separado suman 2.600 paVos, así que el lote sale más barato incluso antes de contar los accesorios.",
+  "El set completo tiene 8 artículos: los tres trajes, la mochila Gilded Bulwark (200 paVos por separado), los picos Everburn Fan (800) y Diamondheart Blade (500), el gesto Diamond Rain (500), las zapatillas Flamelick Heels (800) y el envoltorio Gala's Glamor (500). Todos aparecen marcados como nuevos en la sección Winterfest de la tienda de esta noche.",
+  "La llegada no fue sorpresa total: el video semanal oficial de la tienda de Epic ya mostraba Society Masquerade con fecha del 30 de diciembre, y filtradores conocidos como HYPEX y ShiinaBR lo habían adelantado esta mañana. Lo que no se sabía era el precio, que quedó confirmado con la rotación de esta noche. Epic no ha anunciado hasta cuándo estará disponible el lote, así que si te gusta, no lo dejes para el final: la tienda rota cada noche a las 18:00 centro de México.",
+  "Y ojo con lo que sigue según ese mismo calendario oficial de Epic: mañana 31 de diciembre regresa Five Nights at Freddy's a la tienda, el 3 de enero vuelve Ben 10 y el 4 de enero llega el compañero Woodsy. Te lo contaremos en cuanto cada uno aterrice en la tienda.",
+  "¿Te llevas el lote completo o solo tu favorito? Cuéntanos en los comentarios cuál de los tres enmascarados se ve mejor."
+ ],
+ "facts": [
+  "Nuevo en la tienda de Fortnite esta noche, 30 de diciembre de 2026: lote Society Masquerade",
+  "Trajes nuevos enmascarados de Valeria, Nisha y Montague (no son los originales del pase de batalla)",
+  "Lote completo: 2.300 paVos; Valeria 1.000, Nisha 800 y Montague 800 por separado",
+  "Set de 8 artículos: 3 trajes, mochila Gilded Bulwark, picos Everburn Fan y Diamondheart Blade, gesto Diamond Rain, zapatillas Flamelick Heels y envoltorio Gala's Glamor",
+  "Precios verificados en vivo en la tienda tras la rotación de las 18:00 centro de México",
+  "Epic no anunció fecha de salida; la tienda rota cada noche",
+  "Según el calendario oficial de Epic: Five Nights at Freddy's regresa el 31 de diciembre"
+ ],
+ "image": "assets/noticias/fortnite-society-masquerade-valeria-nisha-montague-30-diciembre-2026.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://hubnite.com/item-shop",
+ "sourceName": "Tienda de Fortnite en vivo (precios verificados el 30 de diciembre de 2026); fecha adelantada en el video semanal oficial de Epic"
+},
+{
  "id": "epic-another-crabs-treasure-gratis-30-diciembre-2026",
  "title": "🦀 ¡GRATIS por 24 horas! Another Crab's Treasure es el juego misterioso de hoy en Epic Games Store",
  "category": "Videojuegos",
