@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "whatsapp-centro-multimedia-fotos-videos-enlaces-recientes-beta",
+ "title": "📸 WhatsApp prueba un centro multimedia: todas tus fotos, videos y enlaces recientes en un solo lugar",
+ "category": "Apps",
+ "hue": 145,
+ "icon": "phone",
+ "date": "2027-01-01T16:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "¿Te mandaron una foto o un enlace y ya no recuerdas en qué chat quedó? WhatsApp está probando en beta un centro multimedia que reúne lo que recibiste recientemente en chats, grupos y comunidades, con el nombre del chat y la hora. Por ahora solo llega a algunos probadores de Android e iPhone, sin fecha anunciada para todos.",
+ "lead": "🟢📂 Adiós a buscar chat por chat: WhatsApp quiere juntar lo último que te enviaron en una sola pantalla.",
+ "body": [
+  "WhatsApp está probando una función muy pedida: un centro multimedia para encontrar rápido las fotos, los videos y los enlaces que recibiste recientemente, sin abrir conversación por conversación. Lo detectó WABetaInfo, el sitio que sigue las versiones beta de WhatsApp, a finales de diciembre de 2026: la sección empezó a llegar a algunos probadores de la beta para Android 2.27.2.1, disponible en Google Play, y también a algunos de la beta para iOS 26.49.10.72, distribuida por TestFlight. Ojo: es una prueba en beta, no un lanzamiento para todos.",
+  "¿Cómo se ve? En el centro, las fotos y los videos aparecen como bloques grandes con el nombre del chat de origen y la hora en que llegaron. Los enlaces se muestran como tarjetas con el título de la página, una breve descripción y la dirección web. Todo viene de tus chats individuales, grupos y comunidades, reunido en una sola pantalla. En Android se puede entrar desde el menú de tres puntos de la pestaña Chats y, en algunas cuentas, también desde los ajustes de la app, donde se ve una vista previa con la cantidad de archivos nuevos. En iPhone, por ahora, la entrada reportada está en los ajustes. Cada elemento tiene además un menú para ir directo al chat original o reportar el archivo.",
+  "Importante saber qué NO incluye: solo aparece lo que recibiste recientemente. Lo que tú enviaste no sale en el centro, los archivos antiguos tampoco, y quedan fuera los medios de chats con mensajes temporales o de visualización única. Tampoco reemplaza al administrador de almacenamiento de WhatsApp, que sigue siendo el lugar para ver qué ocupa espacio en tu teléfono. Piensa en el centro multimedia como una bandeja de llegada reciente, no como un archivo completo de tu historial.",
+  "¿Cuándo llega a México? WhatsApp no ha anunciado fecha para la versión estable ni para un país en específico, así que no hay una fecha que prometer. El despliegue entre probadores beta es gradual, por oleadas desde los servidores: tener la versión beta mencionada no garantiza ver la función hoy, y quien usa la versión normal de la tienda todavía no la tiene. Según WABetaInfo, más cuentas beta la recibirán en las próximas semanas; si la prueba sale bien, lo normal es que después llegue a todos con una actualización.",
+  "Mientras tanto, un truco que ya funciona hoy: dentro de cualquier chat, toca el nombre de la persona o del grupo y entra en «Archivos, enlaces y documentos» para ver solo lo compartido en esa conversación. Y cuéntanos: ¿eres de los que pierden enlaces entre grupos o tienes todo ordenado? Te leemos en los comentarios. 📸💬"
+ ],
+ "facts": [
+  "WhatsApp prueba un centro multimedia con fotos, videos y enlaces recibidos recientemente en chats, grupos y comunidades",
+  "Es beta, no lanzamiento: Android 2.27.2.1 en Google Play e iOS 26.49.10.72 en TestFlight, solo para algunos probadores desde finales de diciembre de 2026",
+  "Cada archivo muestra el nombre del chat de origen y la hora; los enlaces van como tarjetas con título, descripción y dirección",
+  "En Android se entra por el menú de tres puntos de Chats o, en algunas cuentas, por ajustes; en iPhone, por ahora, por ajustes",
+  "No incluye lo que tú enviaste, archivos antiguos ni medios de chats temporales o de visualización única",
+  "WhatsApp no anunció fecha para todos ni para México; el despliegue beta es gradual por oleadas"
+ ],
+ "image": "assets/noticias/whatsapp-centro-multimedia-fotos-videos-enlaces-recientes-beta.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/",
+ "sourceName": "WABetaInfo — centro multimedia en la beta de WhatsApp para Android 2.27.2.1 e iOS 26.49.10.72 (diciembre de 2026)"
+},
+{
  "id": "fortnite-horas-infinitas-2-enero-2027-espiritus-congelados",
  "title": "❄️ ¡Mañana hay Horas infinitas en Fortnite! Espíritus congelados en todos los cofres",
  "category": "Videojuegos",
