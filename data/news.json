@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:59:16.078122Z",
+  "generated_at": "2027-01-01T09:26:06.344249Z",
   "sources": [
     {
       "name": "Xataka",
@@ -27,6 +27,26 @@
     }
   ],
   "items": [
+    {
+      "id": "feed-1ydnh30",
+      "title": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2027-01-01T09:00:47Z",
+      "author": "Pepu Ricca",
+      "sourceName": "Xataka",
+      "sourceUrl": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+      "sourcePage": "https://www.xataka.com/tag/tecnologia",
+      "read": 2,
+      "excerpt": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos , el catálogo de Android Auto sigue bajo un estricto control. Fuera de las apps aprobadas, la pantalla que usamos para el GPS queda cerrada para la mayoría del software que llevamos en nuestro teléfono. Para sortear esa barrera ha ganado tracción «Android Auto Maker», una herramienta gratuita y Open Source cuyo planteamiento no es hackear Android Auto, sino aprovechar una función que Google añadió en Android 15. Te contamos cómo instalarla y cómo se utiliza para usar todo tipo de apps en Android Auto . Cómo funciona Android Auto Maker y qué hace con las apps El mecanismo de esta app es muy sencillo: toma el APK o XAPK de cualquier aplicación y lo reconstruye en un estándar al que añade metadatos para que Android Auto lo reconozca como un «parked game», vamos, lo que viene siendo ",
+      "lead": "Aunque Google ha ido amplianco poco a poco el tipo de apps permitidas en el coche, como el vídeo o los juegos , el catálogo de Android Auto sigue bajo un estricto control. Fuera de las apps aprobadas, la pantalla que usamos para el GPS queda cerrada para la mayoría del software que llevamos en nuestro teléfono. Para sortear esa barrera ha ganado tracción «Android Auto Maker», una herramienta gratuita y Open Source cuyo planteamiento no es hackear Android Auto, sino aprovechar una función que Google añadió en Android 15. Te contamos cómo instalarla y cómo se utiliza para usar todo tipo de apps en Android Auto . Cómo funciona Android Auto Maker y qué hace con las apps El mecanismo de esta app es muy sencillo: toma el APK o XAPK de cualquier aplicación y lo reconstruye en un estándar al que añade metadatos para que Android Auto lo reconozca como un «parked game», vamos, lo que viene siendo ",
+      "body": [],
+      "facts": [],
+      "image": "https://i.blogs.es/ecb358/aplicaciones-en-android-auto/1024_2000.jpeg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-p4vaex",
       "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
@@ -444,26 +464,6 @@
       "body": [],
       "facts": [],
       "image": "https://i.blogs.es/4cc6e3/jena-compressed/1024_2000.jpeg",
-      "video": "",
-      "external": true
-    },
-    {
-      "id": "feed-ox4qkz",
-      "title": "España se alía con Francia, Portugal y Andorra para salvar al desmán ibérico tras una gran caída de su población",
-      "category": "Tecnología",
-      "hue": 195,
-      "icon": "news",
-      "date": "2026-12-31T07:30:46Z",
-      "author": "José A. Lizana",
-      "sourceName": "Xataka",
-      "sourceUrl": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion",
-      "sourcePage": "https://www.xataka.com/tag/tecnologia",
-      "read": 2,
-      "excerpt": "El desmán ibérico es sin duda uno de los mamíferos más singulares y desconocidos de la península ibérica, y ahora acaba de recibir su mayor balón de oxígeno hasta la fecha. Precisamente España, Francia, Portugal y Andorra han unido fuerzas en LIFE Save Desman al poner encima de la mesa 17.561.151 euros hasta diciembre de 2032 para frenar su desaparición. Un animal único. Pariente lejano de los topos, este pequeño mamífero semiacuático de patas traseras palmeadas y hocico alargado y flexible es endémico de la península ibérica y los Pirineos. Para poder desarrollarse, necesita ríos y arroyos de montaña con aguas limpias, frías, corrientes y bien oxigenadas para cazar invertebrados acuáticos, lo que lo convierte en un bioindicador excepcional de la salud fluvial. Sin embargo, su estado es tan delicado que en 2025 el Ministerio para la Transición Ecológica y el Reto Demográfico lo declaró o",
-      "lead": "El desmán ibérico es sin duda uno de los mamíferos más singulares y desconocidos de la península ibérica, y ahora acaba de recibir su mayor balón de oxígeno hasta la fecha. Precisamente España, Francia, Portugal y Andorra han unido fuerzas en LIFE Save Desman al poner encima de la mesa 17.561.151 euros hasta diciembre de 2032 para frenar su desaparición. Un animal único. Pariente lejano de los topos, este pequeño mamífero semiacuático de patas traseras palmeadas y hocico alargado y flexible es endémico de la península ibérica y los Pirineos. Para poder desarrollarse, necesita ríos y arroyos de montaña con aguas limpias, frías, corrientes y bien oxigenadas para cazar invertebrados acuáticos, lo que lo convierte en un bioindicador excepcional de la salud fluvial. Sin embargo, su estado es tan delicado que en 2025 el Ministerio para la Transición Ecológica y el Reto Demográfico lo declaró o",
-      "body": [],
-      "facts": [],
-      "image": "https://i.blogs.es/ceeecd/desman-iberico/1024_2000.jpeg",
       "video": "",
       "external": true
     },
