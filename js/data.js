@@ -1110,6 +1110,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-tienda-1-enero-regreso-al-futuro-maquina-tiempo-soldado-fiestero-solo-hoy",
+ "title": "🚗⚡ ¡La máquina del tiempo volvió a Fortnite! Y Soldado fiestero solo está HOY en la tienda",
+ "category": "Videojuegos",
+ "hue": 265,
+ "icon": "game",
+ "date": "2027-01-01T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite de este 1 de enero trae de vuelta la máquina del tiempo de Regreso al futuro por 2,500 pavos hasta el 7 de enero, y a Soldado fiestero por 1,200 pavos tras 320 días fuera… pero solo por hoy: se va a las 6:00 p.m. hora centro de México.",
+ "lead": "🎆⚡ Año Nuevo en Fortnite: un coche legendario para viajar en el tiempo y un traje fiestero que no espera a nadie.",
+ "body": [
+  "¡Feliz Año Nuevo, comunidad! La tienda de objetos de Fortnite de hoy, viernes 1 de enero de 2027, llegó con dos regresos que no habíamos contado: la máquina del tiempo de Regreso al futuro y el traje Soldado fiestero. Según los datos de la tienda de hoy, hay 462 ofertas en 29 secciones, y estos dos son de lo más llamativo del cambio de tienda que entró anoche a las 6:00 p.m. hora centro de México.",
+  "La estrella es la máquina del tiempo, el coche de Regreso al futuro para tus partidas con vehículo, que cuesta 2,500 pavos. El precio incluye el coche, sus diseños —incluida una calcomanía que cambia con la velocidad— y los dos juegos de ruedas. Si solo te gustan las ruedas, las Regreso al 55 y las Oscuras del 85 también se venden sueltas a 400 pavos cada una. Según los datos de la tienda, la máquina del tiempo se queda hasta el jueves 7 de enero de 2027 a las 6:00 p.m. hora centro de México, así que tienes una semana para pensarlo.",
+  "El que sí corre prisa es Soldado fiestero: cuesta 1,200 pavos y está solo hoy, viernes 1 de enero. Es el traje que más tiempo llevaba fuera de los que entraron en esta rotación: no aparecía desde el 15 de febrero de 2026, hace 320 días. Debutó el 21 de octubre de 2020 e incluye un estilo de J Balvin y otro de neón. Se va hoy a las 6:00 p.m. hora centro de México con el siguiente cambio de tienda, así que si lo quieres, no lo dejes para mañana. Junto a él, Hope heroica también cuesta 1,200 pavos y solo está hoy, mientras que Kozaru, también a 1,200, se queda hasta mañana.",
+  "La rotación también trae cuatro pistas de música nuevas del Festival de invierno a 500 pavos cada una —«Burning Heart», «Rock N Roll All Nite», «What I've Done» y «hate that i made you love me»—, disponibles hasta el 7 de enero. Y ojo con lo que se va esta noche a las 6:00 p.m. centro de México: las secciones de Marvel (con Doom, Spider-Man Brand New Day, Hulk y Bruja Escarlata), Dune: Parte tres y Smiling Friends dejan la tienda, además del Cadillac Escalade-V.",
+  "Recuerda que Epic puede cambiar fechas y contenidos de la tienda en cualquier momento, y que todo esto son cosméticos de pago en pavos: no dan ventaja en partida ni hay forma gratuita de conseguirlos. Cuéntanos en los comentarios: ¿vas por la máquina del tiempo, por Soldado fiestero antes de que se vaya hoy, o guardas tus pavos para lo que sigue? 🚗⚡"
+ ],
+ "facts": [
+  "Máquina del tiempo de Regreso al futuro: 2,500 pavos con el coche, sus diseños y los dos juegos de ruedas; hasta el 7 de enero de 2027 a las 6:00 p.m. centro de México",
+  "Ruedas sueltas Regreso al 55 y Oscuras del 85: 400 pavos cada una",
+  "Soldado fiestero: 1,200 pavos, solo HOY 1 de enero; volvió tras 320 días fuera (desde el 15 de febrero de 2026) con estilos de J Balvin y de neón",
+  "Hope heroica también cuesta 1,200 pavos y solo está hoy; Kozaru cuesta 1,200 y se queda hasta mañana",
+  "Cuatro pistas nuevas del Festival de invierno a 500 pavos cada una, hasta el 7 de enero",
+  "Esta noche a las 6:00 p.m. centro de México se van Marvel, Dune: Parte tres, Smiling Friends y el Cadillac Escalade-V"
+ ],
+ "image": "assets/noticias/fortnite-tienda-1-enero-regreso-al-futuro-maquina-tiempo-soldado-fiestero-solo-hoy.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-1-enero-2027/",
+ "sourceName": "Cuentazone — tienda de Fortnite del 1 de enero de 2027 con datos de la tienda, verificada el 1 de enero de 2027"
+},
+{
  "id": "que-viene-tecnologia-2027-ces-6-9-enero-las-vegas-agentes-ia",
  "title": "🚀 ¿Qué viene en tecnología en 2027? El CES abre el año del 6 al 9 de enero en Las Vegas",
  "category": "Tecnología",
