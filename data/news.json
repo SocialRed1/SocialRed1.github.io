@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:28:04.805736Z",
+  "generated_at": "2027-01-01T01:59:16.078122Z",
   "sources": [
     {
       "name": "Xataka",
@@ -22,11 +22,31 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "page": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "feed-p4vaex",
+      "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "category": "Tecnología",
+      "hue": 195,
+      "icon": "news",
+      "date": "2026-12-31T21:27:31Z",
+      "author": "No indicado por la fuente",
+      "sourceName": "BBC Mundo",
+      "sourceUrl": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "sourcePage": "https://www.bbc.com/mundo/topics/cyx5krnw38vt",
+      "read": 2,
+      "excerpt": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+      "lead": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+      "body": [],
+      "facts": [],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "video": "",
+      "external": true
+    },
     {
       "id": "feed-kzyle9",
       "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",

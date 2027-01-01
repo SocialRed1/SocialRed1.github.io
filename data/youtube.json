@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:28:05.727638Z",
+  "generated_at": "2027-01-01T01:59:17.338186Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "xuYzniskjb4",
+      "title": "Evelyn Berezin: creó el primer procesador de texto comercial",
+      "date": "2027-01-01T01:08:51Z",
+      "url": "https://www.youtube.com/shorts/xuYzniskjb4",
+      "thumbnail": "https://i1.ytimg.com/vi/xuYzniskjb4/hqdefault.jpg"
+    },
     {
       "id": "UZHKOmDIR54",
       "title": "🚀 PROYECTO FINAL: Crea tu ASISTENTE PERSONAL con INTELIGENCIA ARTIFICIAL | Cap. 8 de 8",
@@ -699,20 +706,13 @@
       "date": "2026-12-07T21:37:04Z",
       "url": "https://www.youtube.com/watch?v=E6sAIgIY-7Q",
       "thumbnail": "https://i2.ytimg.com/vi/E6sAIgIY-7Q/hqdefault.jpg"
-    },
-    {
-      "id": "dujcc_EkkBg",
-      "title": "📝 Aprende HTML desde CERO | Cap. 6: Formularios y Tablas ¡Crea Páginas Web Interactivas!",
-      "date": "2026-12-07T21:33:44Z",
-      "url": "https://www.youtube.com/watch?v=dujcc_EkkBg",
-      "thumbnail": "https://i1.ytimg.com/vi/dujcc_EkkBg/hqdefault.jpg"
     }
   ],
   "stats": {
-    "subscribers": 618,
+    "subscribers": 619,
     "views": 118647,
-    "videos": 255,
-    "fetched_at": "2026-12-31T21:28:06.398085Z",
+    "videos": 256,
+    "fetched_at": "2027-01-01T01:59:17.909813Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
