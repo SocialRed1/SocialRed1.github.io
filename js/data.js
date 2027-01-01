@@ -1110,6 +1110,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "celular-ano-nuevo-3-ajustes-espacio-bateria-fiesta",
+ "title": "📱🎆 Antes de Año Nuevo: 3 ajustes en tu celular para no quedarte sin espacio ni batería en la fiesta",
+ "category": "Tech y Vida Diaria",
+ "hue": 45,
+ "icon": "phone",
+ "date": "2026-12-31T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La peor foto es la que no se tomó porque el celular se quedó sin espacio o sin batería justo a medianoche. Antes de salir a la fiesta, haz estos 3 ajustes rápidos en Android o iPhone: libera espacio para fotos y videos, revisa qué apps están gastando tu batería y deja listo el modo de ahorro.",
+ "lead": "🥂 Cinco minutos ahora te ahorran el coraje de las 12:00 con la pantalla en negro.",
+ "body": [
+  "Hoy, jueves 31 de diciembre de 2026, es la noche de las fotos, los videos y los mensajes de medianoche. Y también es la noche en la que más celulares se quedan sin espacio justo en el brindis o se apagan antes de los abrazos. La buena noticia: con 3 ajustes rápidos, en Android o iPhone, llegas a la fiesta tranquilo. Te dejamos los pasos para ambos, verificados en las guías oficiales de Apple y Google.",
+  "1) Libera espacio para fotos y videos. En iPhone: ve a Configuración > General > Almacenamiento del iPhone (en algunos modelos dice «Espacio en el iPhone»). Ahí ves qué apps ocupan más y las recomendaciones de Apple para ahorrar espacio; puedes desinstalar apps que no usas (se borra la app pero se conservan tus documentos y datos) o eliminar videos grandes y duplicados. Apple recomienda mantener al menos 1 GB libre para que el equipo no se ponga lento, pero para una noche de video apunta a varios GB libres. En Android: ve a Configuración > Almacenamiento para ver qué está llenando el teléfono, borra descargas viejas, videos reenviados de WhatsApp y apps que no usas; la app Files de Google también te sugiere archivos grandes y duplicados para borrar. Ojo: antes de borrar fotos, confirma que estén respaldadas en Google Fotos o iCloud.",
+  "2) Revisa qué apps están gastando tu batería. En iPhone: Configuración > Batería te muestra el consumo por app; si una app que casi no usas aparece arriba, ciérrala y revisa su actividad en segundo plano en Configuración > General > Actualizar en segundo plano. En Android: Configuración > Batería (en algunos modelos, Uso de batería) te muestra qué apps consumen más; si una se está comiendo la pila, restríngele el uso en segundo plano desde la información de la app. Este paso importa porque una sola app descontrolada puede dejarte sin batería antes de medianoche aunque salgas de casa con el 100%.",
+  "3) Deja listo el modo de ahorro, pero actívalo a tiempo. En iPhone: el modo Ahorrar batería (modo de bajo consumo) se activa en Configuración > Batería; el ícono de la batería se pone amarillo, baja el brillo y pausa descargas en segundo plano. En iPhone 15 o posterior está en Configuración > Batería > Modo de consumo > Modo de bajo consumo. En Android: Configuración > Batería > Ahorro de batería (en Pixel también desde el panel rápido deslizando desde arriba), y puedes programarlo para que se active solo al llegar a cierto porcentaje. Consejo de fiesta: no lo actives desde temprano si quieres notificaciones y fotos sin límites; déjalo programado o actívalo cuando bajes del 30-20%, y carga el celular al 100% antes de salir. Si puedes, lleva cable y batería externa: es el cuarto ajuste que nunca falla.",
+  "Resumen rápido antes de salir: varios GB libres, ninguna app tragona de batería, modo de ahorro listo y carga completa. Con eso, tu celular aguanta las fotos, el video del conteo y los mensajes de Año Nuevo. ¡Feliz 2027! 🎆 Cuéntanos en los comentarios: ¿tu celular llega a medianoche o siempre se rinde antes?"
+ ],
+ "facts": [
+  "Ajuste 1: libera espacio — iPhone: Configuración > General > Almacenamiento del iPhone; Android: Configuración > Almacenamiento (Files de Google sugiere archivos grandes y duplicados)",
+  "Apple recomienda mantener al menos 1 GB libre; para grabar video en la fiesta apunta a varios GB",
+  "Ajuste 2: revisa el consumo por app — iPhone: Configuración > Batería; Android: Configuración > Batería / Uso de batería",
+  "Ajuste 3: modo de ahorro listo — iPhone: Configuración > Batería > Ahorrar batería (ícono amarillo); Android: Configuración > Batería > Ahorro de batería, programable por porcentaje",
+  "Antes de borrar fotos confirma el respaldo en Google Fotos o iCloud; carga al 100% y lleva cable o batería externa"
+ ],
+ "image": "assets/noticias/celular-ano-nuevo-3-ajustes-espacio-bateria-fiesta.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.apple.com/es-mx/102598",
+ "sourceName": "Apple Support (almacenamiento y Ahorrar batería) y Ayuda de Google / Pixel (Ahorro de batería), verificados el 31 de diciembre de 2026"
+},
+{
  "id": "fortnite-fnaf-regresa-tienda-31-diciembre-freddy-bonnie-chica-foxy",
  "title": "🐻 ¡FNAF REGRESÓ a Fortnite! Freddy, Bonnie, Chica y Foxy ya están en la tienda hasta el 7 de enero",
  "category": "Videojuegos",
