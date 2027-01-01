@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "relay-protocol-pausa-presunto-robo-10-9-millones-1-enero-2027",
+ "title": "🚨 Relay se apaga en todas sus cadenas: presunto robo de US$10.9 millones en Año Nuevo",
+ "category": "Ciberseguridad",
+ "hue": 0,
+ "icon": "shield",
+ "date": "2027-01-01T09:31:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Relay, el servicio que mueve criptomonedas entre blockchains, pausó hoy 1 de enero sus intercambios y puentes en todas las cadenas que soporta tras un presunto ataque. El investigador ZachXBT estima una pérdida de unos US$10.9 millones, cifra que Relay aún no confirma; la empresa asegura que los fondos de los usuarios no están en riesgo.",
+ "lead": "🚨 2027 arrancó con el primer gran susto cripto del año: Relay detuvo todo su servicio en plena madrugada de Año Nuevo.",
+ "body": [
+  "Relay, un protocolo que permite mover e intercambiar criptomonedas entre distintas blockchains sin pasar por una casa de cambio, suspendió temporalmente este viernes 1 de enero de 2027 sus servicios en todas las cadenas que soporta. La pausa, anunciada en su página oficial de estado a las 08:02 UTC (02:02 en el centro de México), dejó sin disponibilidad los nuevos intercambios y puentes entre cadenas mientras el equipo investiga un incidente de seguridad, según reportó Cointelegraph citando los avisos oficiales de Relay.",
+  "La cifra que circula no viene de Relay, y hay que decirlo claro: el investigador de blockchain ZachXBT advirtió en Telegram que Relay podría haber perdido unos US$10.9 millones en cadenas compatibles con la máquina virtual de Ethereum (EVM). Es una estimación externa, todavía sin confirmar: Relay no ha validado ese monto, no ha dicho qué contratos resultaron afectados ni ha publicado la causa técnica del incidente.",
+  "Lo que Relay sí afirmó es tranquilizador para sus usuarios: «Ningún fondo de usuarios está en riesgo. No necesitas hacer nada, ni siquiera revocar aprobaciones», señaló la empresa en su página de estado. También dijo que ya identificó el origen del incidente y que trabaja en una corrección, aunque sin una hora confirmada para restablecer el servicio. En una actualización posterior, a las 13:11 UTC, Relay esperaba empezar a restaurar el servicio en una o dos horas, advirtiendo que el plazo podía cambiar y que algunas cadenas podrían volver antes que otras.",
+  "El golpe ya tuvo eco en el sector: Binance Wallet suspendió la ruta de puente que usa Relay y bloqueó nuevas aprobaciones a los contratos afectados, según los reportes del día. No es un servicio menor: los puentes entre cadenas son una pieza clave para mover activos entre redes, y también un blanco histórico de los atacantes. Cointelegraph recuerda, con datos de DefiLlama, que los puentes cross-chain acumulan unos US$3,700 millones en pérdidas por hackeos, cerca del 13.4% de todo lo robado en cripto hasta hoy.",
+  "Si usas Relay, la recomendación práctica es esperar: no envíes fondos a direcciones de depósito guardadas de Relay hasta que el servicio se restablezca, no repitas una transferencia que no haya llegado y desconfía de cualquier enlace que prometa reembolsos o reclamos, porque Relay no ha anunciado ninguna página de ese tipo. Para transferencias en curso que no llegaron, la vía oficial es su soporte. En Social Red seguiremos el caso: falta la confirmación oficial de la cifra, la causa y la hora de regreso. ¿Crees que los puentes entre cadenas son el punto más débil de las criptomonedas? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Relay pausó hoy 1 de enero de 2027 sus intercambios y puentes en todas las cadenas que soporta (aviso oficial 08:02 UTC)",
+  "ZachXBT estima una pérdida de unos US$10.9 millones en cadenas EVM; Relay NO ha confirmado esa cifra",
+  "Relay asegura: «Ningún fondo de usuarios está en riesgo» y no hace falta revocar aprobaciones",
+  "La empresa dice que identificó el origen y trabaja en la corrección, sin hora confirmada de regreso",
+  "Binance Wallet suspendió su ruta vía Relay y bloqueó nuevas aprobaciones a los contratos afectados",
+  "No envíes a direcciones guardadas de Relay ni creas enlaces de reembolso: no hay página oficial de reclamos"
+ ],
+ "image": "assets/noticias/relay-protocol-pausa-presunto-robo-10-9-millones-1-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+ "sourceName": "Cointelegraph — Relay halts services as 2027 kicks off with suspected $11M exploit (1 de enero de 2027), con los avisos oficiales de Relay"
+},
+{
  "id": "mexico-lineas-prepago-sin-curp-suspension-72-horas-enero-2027",
  "title": "📱🇲🇽 ¿Tu línea de prepago no está vinculada a tu CURP? Pueden suspenderla entre hoy y el 3 de enero",
  "category": "Tecnología",
