@@ -1110,6 +1110,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "steam-lo-mejor-2026-juegos-mas-exitosos-gratuitos-platino",
+ "title": "🎮🏆 Steam revela lo mejor de 2026: los gratuitos vuelven a imponerse entre los juegos que más dinero generaron",
+ "category": "Videojuegos",
+ "hue": 210,
+ "icon": "game",
+ "date": "2026-12-31T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Valve publicó «Lo mejor de Steam en 2026» con 8 listas de fin de año. En el nivel Platino de los que más ingresos generaron, 6 de los 12 juegos son gratuitos: Counter-Strike 2, Dota 2, PUBG: Battlegrounds, Apex Legends, Marvel Rivals y Warframe. Ojo: es por ingresos, no por copias vendidas.",
+ "lead": "🏆 Cierre de año en Steam: los clásicos gratuitos siguen mandando en la caja, pero 5 estrenos de 2026 se colaron entre los 12 de arriba.",
+ "body": [
+  "Valve ya publicó su tradicional repaso de fin de año, «Lo mejor de Steam en 2026» (Best of 2026), y la foto es clara: los juegos gratuitos vuelven a imponerse. La página oficial reúne 8 listas —nuevos lanzamientos, más vendidos, más jugados, Steam Deck, Steam Machine, mando, realidad virtual y demos— y cada una ordena 100 juegos en niveles Platino (puestos 1 al 12), Oro, Plata y Bronce. Dentro de cada nivel el orden es aleatorio, así que Steam no declara un número uno oficial.",
+  "En la lista de más vendidos (Top Sellers), el nivel Platino quedó así: Subnautica 2, Apex Legends, Counter-Strike 2, Dota 2, Marvel Rivals, Call of Duty, PUBG: Battlegrounds, Crimson Desert Enhanced, Resident Evil Requiem, Warframe, Forza Horizon 6 y Wardogs. De esos 12, seis son gratuitos —Apex Legends, Counter-Strike 2, Dota 2, Marvel Rivals, PUBG: Battlegrounds y Warframe—, lo que confirma que el modelo free-to-play con pases y tiendas internas sigue siendo la máquina de ingresos más fuerte de la plataforma.",
+  "Importante para no confundirse: «más vendidos» en Steam no significa más copias vendidas. La propia página aclara que la lista se ordena por ingresos generados durante 2026, sin importar la fecha de salida del juego, y no publica cifras ni posiciones exactas. Además, esta lista todavía es preliminar: Steam indica que se generó el 1 de diciembre y se actualizará con los datos finales el 1 de enero de 2027.",
+  "La otra cara del año está en los más jugados (Most Played), donde Steam mide el pico de jugadores simultáneos alcanzado durante el año. El Platino lo forman Terraria, Palworld, Grand Theft Auto V Enhanced, Peak, R.E.P.O., Cyberpunk 2077, Stardew Valley, PUBG: Battlegrounds, Counter-Strike 2, Apex Legends, Dota 2 y Meccha Chameleon. Aquí manda la fidelidad a largo plazo: conviven gigantes de años como Terraria y Stardew Valley con fenómenos recientes como Peak y R.E.P.O.",
+  "¿Y los estrenos? Cinco juegos lanzados en 2026 lograron meterse en el Platino de ingresos compitiendo contra esos veteranos gratuitos: Crimson Desert Enhanced, Forza Horizon 6, Resident Evil Requiem, Subnautica 2 y Wardogs. Es decir, los lanzamientos nuevos sí mueven la caja, pero todavía no desplazan a los gratuitos de siempre. Cuéntanos en los comentarios: ¿cuál fue tu juego de 2026 en Steam? 🎮"
+ ],
+ "facts": [
+  "«Lo mejor de Steam en 2026» tiene 8 listas: nuevos lanzamientos, más vendidos, más jugados, Steam Deck, Steam Machine, mando, VR y demos",
+  "Cada lista ordena 100 juegos en Platino (1-12), Oro, Plata y Bronce; dentro de cada nivel el orden es aleatorio, sin número uno oficial",
+  "Más vendidos = por ingresos generados en 2026, no por copias vendidas; Steam no publica cifras",
+  "Platino de ingresos: 6 de 12 son gratuitos (Counter-Strike 2, Dota 2, PUBG, Apex Legends, Marvel Rivals y Warframe)",
+  "5 estrenos de 2026 en el Platino de ingresos: Crimson Desert Enhanced, Forza Horizon 6, Resident Evil Requiem, Subnautica 2 y Wardogs",
+  "Más jugados se mide por pico de jugadores simultáneos del año; la lista de ingresos es preliminar y se actualiza el 1 de enero de 2027"
+ ],
+ "image": "assets/noticias/steam-lo-mejor-2026-juegos-mas-exitosos-gratuitos-platino.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://store.steampowered.com/charts/bestofyear/2026",
+ "sourceName": "Steam (Valve) — Best of 2026, página oficial verificada el 31 de diciembre de 2026"
+},
+{
  "id": "celular-ano-nuevo-3-ajustes-espacio-bateria-fiesta",
  "title": "📱🎆 Antes de Año Nuevo: 3 ajustes en tu celular para no quedarte sin espacio ni batería en la fiesta",
  "category": "Tech y Vida Diaria",
