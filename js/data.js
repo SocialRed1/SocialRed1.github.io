@@ -1126,6 +1126,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-programacion-32-css-aspect-ratio-proporcion-perfecta",
+ "title": "💡 Consejo de programación #32: en CSS, aspect-ratio mantiene cajas, tarjetas y videos con proporción perfecta sin calcular alturas",
+ "category": "Programación",
+ "hue": 210,
+ "icon": "code",
+ "date": "2027-01-01T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "¿Tu video se deforma o tu tarjeta cambia de forma según la pantalla? Con CSS aspect-ratio le dices al navegador la proporción que quieres —16/9, 1/1, 4/3— y él calcula la altura solo, sin que hagas cuentas a mano.",
+ "lead": "📐 Antes había que hacer trucos con padding para que una caja guardara su forma. Hoy CSS lo resuelve con una sola línea: aspect-ratio.",
+ "body": [
+  "La propiedad aspect-ratio define la proporción preferida de ancho entre alto de una caja, según MDN. Se escribe como dos números separados por una barra: el primero es el ancho y el segundo el alto. Así, aspect-ratio: 16 / 9 es el formato clásico de video, aspect-ratio: 1 / 1 es un cuadrado perfecto y aspect-ratio: 4 / 3 es el formato de las fotos y pantallas de antes.",
+  "Ejemplo: .video { width: 100%; aspect-ratio: 16 / 9; } .avatar { width: 120px; aspect-ratio: 1 / 1; } .tarjeta { width: 100%; aspect-ratio: 4 / 3; }. La salida visual: si el contenedor del video mide 800 px de ancho, el navegador le da 450 px de alto automáticamente; el avatar queda de 120 × 120 px, siempre cuadrado; y una tarjeta de 400 px de ancho obtiene 300 px de alto. Si la pantalla se achica, todo se encoge guardando la misma forma.",
+  "El detalle importante que marca MDN: la proporción solo actúa cuando al menos una dimensión es automática. Si fijas width y height a la vez con valores concretos, el navegador obedece esos valores e ignora el aspect-ratio. Por eso el patrón correcto es fijar el ancho y dejar que la altura se calcule sola.",
+  "¿Y las imágenes dentro de la caja? aspect-ratio da forma al contenedor, pero para que la foto lo llene sin deformarse se combina con object-fit: cover en la imagen. Así tus tarjetas de una galería, miniaturas de video o fotos de perfil se ven parejas aunque las imágenes originales tengan tamaños distintos, y de paso evitas que la página «salte» mientras cargan.",
+  "Recuerda: width + aspect-ratio y olvídate de calcular alturas. ¿Ya lo usas en tus proyectos o seguías con el truco del padding? Cuéntanos en los comentarios y síguenos para el consejo de mañana."
+ ],
+ "facts": [
+  "aspect-ratio define la proporción preferida ancho/alto de una caja en CSS (MDN)",
+  "Ejemplo: .video { width: 100%; aspect-ratio: 16 / 9; } — con 800 px de ancho, el alto se calcula solo en 450 px",
+  "1 / 1 da un cuadrado perfecto (ideal para avatares) y 4 / 3 el formato clásico de foto o tarjeta",
+  "Solo funciona si al menos una dimensión es automática: si fijas width y height, la proporción se ignora (MDN)",
+  "Combínalo con object-fit: cover para que las imágenes llenen la caja sin deformarse"
+ ],
+ "image": "assets/noticias/consejo-programacion-32-css-aspect-ratio-proporcion-perfecta.jpg",
+ "imageCredit": "Ejemplo Social Red",
+ "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio",
+ "sourceName": "MDN Web Docs: aspect-ratio (CSS)"
+},
+{
  "id": "anthropic-bloquea-intentos-intrusion-similares-gemini-google",
  "title": "🛡️🤖 Anthropic bloqueó intentos de intrusión similares a los que robaron código de Gemini en Google",
  "category": "Ciberseguridad",
