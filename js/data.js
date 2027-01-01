@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "anthropic-bloquea-intentos-intrusion-similares-gemini-google",
+ "title": "🛡️🤖 Anthropic bloqueó intentos de intrusión similares a los que robaron código de Gemini en Google",
+ "category": "Ciberseguridad",
+ "hue": 25,
+ "icon": "shield",
+ "date": "2027-01-01T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Anthropic detectó y frustró intentos de entrar a sus sistemas parecidos a los que, en Navidad, permitieron robar código de dos modelos Gemini de Google, según Reuters. La empresa no encontró indicios de robo ni impacto en su código, modelos o datos; no se ha confirmado que fuera el mismo atacante.",
+ "lead": "🛡️ Los laboratorios de IA están en la mira: tras el robo de código en Google, Anthropic también tuvo que cerrar la puerta a intrusos.",
+ "body": [
+  "Anthropic, la empresa detrás de Claude, detectó y bloqueó intentos de intrusión en sus sistemas similares a los que Google reveló esta semana, según reportó Reuters el miércoles 30 de diciembre de 2026 citando a una persona familiarizada con el asunto. Los intentos habrían ocurrido alrededor de las mismas fechas que el ataque a Google, lo que sugiere que el esfuerzo por robar datos sensibles de inteligencia artificial fue más amplio de lo que se había dado a conocer.",
+  "Lo confirmado hasta ahora es esto: según esa fuente, Anthropic no tiene indicios de que se haya robado algo y no encontró impacto en su código fuente, en datos de clientes o empleados, ni en sus modelos o pesos del modelo, que son los valores internos que definen cómo se comporta una IA. Después de publicarse la nota, el director ejecutivo de Anthropic, Dario Amodei, dijo que su empresa había esquivado una campaña de hackeo, aunque advirtió que su seguridad necesita ser mucho más fuerte.",
+  "El contexto es el caso de Google: la compañía informó en un blog que un atacante, el 24 y 25 de diciembre, robó código de software de dos de sus modelos recientes, Gemini 4 Hydrogen y Gemini 4 Carbon, tras explotar una vulnerabilidad relacionada con la credencial de un empleado en un entorno de pruebas en la nube. Google dijo que bloqueó el acceso y que coopera con las autoridades. Expertos citados por Reuters señalaron que sería el primer robo de tecnología de IA divulgado por una gran firma de Silicon Valley.",
+  "Y lo que NO está confirmado también importa: Reuters no pudo establecer si el mismo atacante estuvo detrás de la intrusión en Google y de los intentos contra Anthropic, ni se han publicado la fecha exacta de esos intentos ni cómo fueron detenidos. Tampoco se sabe cuánto código se llevaron de Google ni qué contenía exactamente. En esos mismos días, la francesa Mistral reportó un incidente de seguridad separado en sus entornos de prueba, sin que se haya confirmado relación alguna entre los casos.",
+  "El consejo práctico de Social Red para ti: si una credencial bastó para abrir la puerta en un gigante tecnológico, imagina en una cuenta personal. Usa contraseñas únicas para cada servicio, activa la verificación en dos pasos, revisa las sesiones activas de tu correo y tus redes, y desconfía de mensajes que te pidan códigos o que imiten avisos de seguridad. Empieza el año cerrando puertas: ¿ya tienes verificación en dos pasos en tu correo principal? Cuéntanos en los comentarios. 🛡️"
+ ],
+ "facts": [
+  "Reuters (30 dic 2026): Anthropic detectó y frustró intentos de intrusión similares a los divulgados por Google, según una persona familiarizada con el asunto",
+  "Sin indicios de robo en Anthropic: sin impacto en código fuente, datos de clientes o empleados, modelos ni pesos del modelo, según esa fuente",
+  "Dario Amodei, CEO de Anthropic, dijo después que la empresa esquivó una campaña de hackeo y que su seguridad debe ser mucho más fuerte",
+  "Google: un atacante robó el 24 y 25 de diciembre código de Gemini 4 Hydrogen y Gemini 4 Carbon explotando una vulnerabilidad con la credencial de un empleado",
+  "NO confirmado: que sea el mismo atacante en ambos casos; Reuters no pudo establecerlo",
+  "Consejo: contraseñas únicas, verificación en dos pasos y revisar sesiones activas de correo y redes"
+ ],
+ "image": "assets/noticias/anthropic-bloquea-intentos-intrusion-similares-gemini-google.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631",
+ "sourceName": "Reuters vía Channel News Asia — Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says (30 de diciembre de 2026), verificado el 1 de enero de 2027"
+},
+{
  "id": "relay-protocol-pausa-presunto-robo-10-9-millones-1-enero-2027",
  "title": "🚨 Relay se apaga en todas sus cadenas: presunto robo de US$10.9 millones en Año Nuevo",
  "category": "Ciberseguridad",
