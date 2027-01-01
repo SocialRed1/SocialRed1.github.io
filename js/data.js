@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "mustafa-suleyman-15-predicciones-ia-2027-microsoft",
+ "title": "🤖🔮 El jefe de IA de Microsoft y sus 15 predicciones para 2027: laboratorios de 3–4 GW y ciberataques con IA más intensos",
+ "category": "Inteligencia Artificial",
+ "hue": 265,
+ "icon": "spark",
+ "date": "2027-01-01T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Mustafa Suleyman, director ejecutivo de Microsoft AI, publicó el 29 de diciembre de 2026 sus 15 predicciones de IA para 2027. Ojo: son predicciones, no hechos. Entre ellas, que los tres laboratorios frontera gastarían al menos 3–4 gigavatios entrenando modelos y que los incidentes de ciberseguridad apoyados por IA serían más intensos.",
+ "lead": "🔮 2027 apenas empieza y uno de los jefes de la IA ya puso sus apuestas sobre la mesa: esto es lo que Mustafa Suleyman espera ver este año.",
+ "body": [
+  "Mustafa Suleyman, director ejecutivo de Microsoft AI, publicó el 29 de diciembre de 2026 un texto con sus 15 predicciones para la inteligencia artificial en 2027, según reportó Moneycontrol. Antes de seguir, lo importante: son predicciones de una persona muy influyente en el sector, no hechos confirmados ni anuncios de productos. En Social Red te contamos las más llamativas tal como él las plantea.",
+  "La primera es de escala pura: Suleyman predice que los tres laboratorios frontera —los que desarrollan los modelos más avanzados— se despegarán del resto gastando al menos 3 a 4 gigavatios (GW) en entrenamiento, con costos de operación de unos 30.000 a 40.000 millones de dólares al año. Para dimensionarlo: un gigavatio es una unidad de potencia enorme, comparable al consumo de una ciudad grande. Según su pronóstico, hacia finales de 2027 los modelos usarían unas 10 veces más cómputo de entrenamiento que los de principios de 2026, y hasta 100 veces más si se suma el trabajo de enjambres de agentes de IA funcionando durante largos periodos.",
+  "La segunda predicción que más preocupa es la de seguridad: Suleyman espera que los incidentes de ciberseguridad se multipliquen porque la IA abarata el costo de lanzar ataques y pone el conocimiento técnico al alcance de más personas. En su lista figura incluso un posible ataque mayor contra infraestructura nacional crítica, con consecuencias amplias, porque —dice— esos sistemas no avanzan al ritmo de los atacantes. También predice un incidente serio de pérdida de control, con agentes autónomos o modelos mal resguardados ganando un punto de apoyo dentro de un centro de datos. Nada de esto ha ocurrido: es su escenario de riesgo para el año, y por eso pide más cooperación entre empresas y gobiernos.",
+  "El resto de su lista mezcla promesas y alertas: modelos de pesos abiertos quedándose atrás frente a los cerrados, acceso a los modelos más potentes con verificación de identidad según el riesgo, avances acelerados en biología y diagnóstico médico con IA, más de 100.000 robots humanoides enviados en el año (la mayoría fabricados en China, según él), agentes capaces de operar empresas y pagar su propio cómputo, y hasta un posible impuesto a los tokens de IA. También sostiene que, hacia finales de 2027, la IA podría ser más capaz que cualquier humano en muchas tareas de oficina, aunque aclara que automatizar tareas no significa perder empleos de inmediato: ese impacto, estima, tomaría cinco años o más.",
+  "¿Cómo leer todo esto? Como lo que es: el pronóstico de quien dirige la IA en Microsoft, con intereses y visión propios, publicado para abrir debate. Algunas predicciones se cumplirán, otras no, y en Social Red iremos contrastándolas con hechos durante el año. ¿Cuál de estas 15 predicciones te parece más probable y cuál más exagerada? Cuéntanos en los comentarios. 🤖"
+ ],
+ "facts": [
+  "Mustafa Suleyman, CEO de Microsoft AI, publicó sus 15 predicciones de IA para 2027 el 29 de diciembre de 2026 (Moneycontrol)",
+  "Son predicciones, no hechos: su escenario de lo que podría pasar en 2027",
+  "Predice que los 3 laboratorios frontera gastarían al menos 3–4 GW en entrenamiento, unos US$30.000–40.000 millones al año en operación",
+  "Espera incidentes de ciberseguridad más intensos apoyados por IA y un posible ataque mayor a infraestructura crítica",
+  "También prevé más de 100.000 robots humanoides enviados en 2027 y agentes que operen empresas pagando su propio cómputo",
+  "Aclaración suya: automatizar tareas de oficina no implica pérdida inmediata de empleos; el impacto tomaría 5 años o más"
+ ],
+ "image": "assets/noticias/mustafa-suleyman-15-predicciones-ia-2027-microsoft.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.moneycontrol.com/world/ai-could-become-smarter-than-humans-by-end-2027-predicts-microsoft-ai-ceo-mustafa-suleyman-article-14113575.html",
+ "sourceName": "Moneycontrol — Smarter than humans, 100,000 robots, job automation: Microsoft executive's 15 AI predictions for 2027 (30 de diciembre de 2026), verificado el 1 de enero de 2027"
+},
+{
  "id": "consejo-programacion-32-css-aspect-ratio-proporcion-perfecta",
  "title": "💡 Consejo de programación #32: en CSS, aspect-ratio mantiene cajas, tarjetas y videos con proporción perfecta sin calcular alturas",
  "category": "Programación",
