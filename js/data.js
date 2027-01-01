@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "lg-cloid-robot-dos-piernas-ces-2027",
+ "title": "🤖 LG mostrará su robot doméstico CLOiD ahora con dos piernas en el CES 2027",
+ "category": "Robótica",
+ "hue": 265,
+ "icon": "bot",
+ "date": "2027-01-01T18:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "LG confirmó que el 5 de enero de 2027 presentará por primera vez su robot humanoide CLOiD en forma bípeda, con dos piernas. La versión anterior, vista en el CES 2026, se movía sobre ruedas. Todavía no hay precio ni fecha de venta: es una demostración, no un producto que puedas comprar.",
+ "lead": "🦿🏠 El robot de casa de LG deja las ruedas y estrena piernas, pero ojo: aún no está a la venta.",
+ "body": [
+  "LG Electronics confirmó en su anuncio oficial que el robot humanoide LG CLOiD se presentará por primera vez en forma bípeda, es decir, sobre dos piernas, durante su rueda de prensa LG World Premiere el 5 de enero de 2027 a las 8:00 a.m. hora del Pacífico (10:00 a.m. centro de México) en el Mandalay Bay Convention Center de Las Vegas, en la antesala del CES 2027. La presentación se transmitirá en directo en la web de LG, su canal de YouTube y su cuenta de X, y lo presentado estará en el stand de LG (#21108, Central Hall) durante la feria, del 6 al 9 de enero.",
+  "El cambio es importante porque la versión que LG enseñó en el CES 2026 era un torso con dos brazos sobre una base con ruedas, pensado para ayudar en tareas del hogar como doblar ropa. Ahora la empresa habla de un diseño más parecido al humano, con su «presencia cálida y expresiva», dentro de su visión de «IA física»: inteligencia artificial que percibe, piensa y actúa en el mundo real para mejorar la vida cotidiana, bajo el lema «Life's Good. Donde la IA física impulsa la vida».",
+  "Lo que todavía NO está confirmado es igual de importante: LG no ha publicado precio, fecha de venta, altura, peso ni la lista final de tareas que la versión con piernas podrá hacer en casa. Tampoco ha aclarado si el modelo bípedo conserva todas las habilidades domésticas del de ruedas. Es decir, lo del 5 de enero es una presentación y demostración en una feria, no el lanzamiento de un producto que puedas reservar o comprar.",
+  "¿Por qué importan las piernas? Un robot con ruedas se mueve bien en pisos planos, pero una casa real tiene escalones, umbrales, alfombras y pasillos estrechos. Caminar sobre dos piernas es el intento de LG de que CLOiD se adapte mejor a esos espacios. La gran pregunta que habrá que mirar en la demostración es si realiza tareas completas sin cortes y sin que una persona lo maneje a distancia, y si LG da por fin una fecha y un país de venta.",
+  "En resumen: CLOiD con dos piernas es real y tiene fecha de presentación, 5 de enero de 2027, pero sigue sin precio ni fecha para llegar a las casas. ¿Tendrías un robot así ayudando en tu casa o todavía te da cosa? Cuéntanos en los comentarios y síguenos para ver qué muestra LG en el CES. 🤖"
+ ],
+ "facts": [
+  "Confirmado por LG: CLOiD bípedo (dos piernas) se presenta por primera vez el 5 de enero de 2027, 8:00 a.m. Pacífico / 10:00 a.m. centro de México, en Las Vegas",
+  "La versión del CES 2026 era un torso con dos brazos sobre ruedas; la nueva tiene diseño más humano",
+  "Se podrá ver en directo en la web de LG, YouTube y X; estará en el stand #21108 del CES del 6 al 9 de enero",
+  "LG lo enmarca en su visión de «IA física» para la vida cotidiana en casa",
+  "Sin confirmar: precio, fecha de venta, medidas y lista final de tareas en el hogar",
+  "Es una demostración en feria, no un producto a la venta ni en reserva"
+ ],
+ "image": "assets/noticias/lg-cloid-robot-dos-piernas-ces-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.lg.com/co/acerca-de-lg/prensa/lg-electronics-ia-fisica-ces-2027/",
+ "sourceName": "LG Electronics — anuncio oficial LG World Premiere CES 2027 (1 de diciembre de 2026), verificado el 1 de enero de 2027"
+},
+{
  "id": "ofertas-compras-tech-1-enero-2027-turtle-beach-stealth-600-xbox-robot-white",
  "title": "🛒 Ofertas tech del 1 de enero: audífonos Turtle Beach Stealth 600 a $109.00 y control Xbox Robot White a $42.00",
  "category": "Compras",
