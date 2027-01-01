@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-windows-26-win-alt-b-hdr-windows-11",
+ "title": "💡 Consejo Windows #26: Win + Alt + B enciende o apaga el HDR en Windows 11 sin entrar a Configuración",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "monitor",
+ "date": "2027-01-01T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "¿Vas a jugar o ver una película y quieres el HDR encendido, pero en el escritorio se ve lavado? Con Win + Alt + B lo enciendes o apagas al instante, sin abrir Configuración.",
+ "lead": "🎮🖥️ Un atajo de tres teclas para cambiar el HDR cuando lo necesitas y apagarlo cuando no.",
+ "body": [
+  "El HDR (alto rango dinámico) hace que una pantalla compatible muestre imágenes más brillantes, intensas y detalladas que el rango estándar SDR, como explica Microsoft Support. El problema es que no siempre conviene tenerlo encendido: en el escritorio o en aplicaciones normales, algunos monitores se ven lavados o con el brillo raro. Por eso mucha gente lo enciende solo para jugar o ver películas… y entrar a Configuración cada vez es tedioso.",
+  "La solución es un atajo oficial de Windows: presiona la tecla Windows + Alt + B y el HDR se activa o desactiva al instante, sin abrir ningún menú. Microsoft lo lista en sus métodos abreviados de teclado como «Activar o desactivar HDR», con una nota importante: se aplica a la versión 5.721.7292.0 o posterior de la aplicación Xbox Game Bar. Si no te funciona, actualiza Xbox Game Bar desde la Microsoft Store buscando actualizaciones.",
+  "Requisitos para que funcione: tu equipo y tu pantalla deben admitir HDR. Según Microsoft Support, al conectar una televisión o pantalla compatible con HDR10 a un PC Windows que admite HDR y gama de color amplia obtienes la mejor imagen; si tu pantalla no es HDR, el atajo no tendrá efecto. También conviene que el HDR esté habilitado para esa pantalla: ve a Configuración > Sistema > Pantalla, elige la pantalla compatible con HDR en la parte superior si tienes varias, y activa HDR. De ahí en adelante, Win + Alt + B hace el cambio rápido.",
+  "Dos detalles prácticos que marca Microsoft: la pantalla puede aparecer negra temporalmente al activar o desactivar el HDR, es normal; y en portátiles compatibles, el HDR puede desactivarse al usar batería para ahorrar energía, así que si juegas en laptop, mejor conectado a la corriente.",
+  "Recuerda: Win + Alt + B antes de abrir tu juego o película, y otra vez al terminar si el escritorio se ve mejor sin HDR. ¿Tu pantalla es compatible con HDR o todavía estás en SDR? Cuéntanos en los comentarios y síguenos para el consejo de mañana. 💡"
+ ],
+ "facts": [
+  "Win + Alt + B activa o desactiva el HDR al instante, sin entrar a Configuración",
+  "Microsoft indica que el atajo se aplica a Xbox Game Bar 5.721.7292.0 o posterior; actualízala en Microsoft Store si no funciona",
+  "Requisito: equipo y pantalla compatibles con HDR (pantalla HDR10 y gama de color amplia, según Microsoft Support)",
+  "Primero habilita el HDR en Configuración > Sistema > Pantalla, eligiendo la pantalla HDR si tienes varias",
+  "La pantalla puede ponerse negra un momento al cambiar: es normal",
+  "En portátiles, el HDR puede apagarse con batería para ahorrar energía"
+ ],
+ "image": "assets/noticias/consejo-windows-26-win-alt-b-hdr-windows-11.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/hdr-settings-in-windows",
+ "sourceName": "Microsoft Support — Configuración HDR en Windows (Windows 11 y Windows 10), verificado el 1 de enero de 2027; atajo Win + Alt + B en la lista oficial de métodos abreviados de teclado de Microsoft"
+},
+{
  "id": "unix-epoch-1970-problema-ano-2038",
  "title": "🕰️💻 ¿Por qué tu computadora cuenta el tiempo desde el 1 de enero de 1970? El reloj secreto y el problema del año 2038",
  "category": "Historia Tech",
