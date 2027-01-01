@@ -1042,7 +1042,23 @@ SR.ITEMS = {
   // hoy para estos listados. Imágenes locales: fotos oficiales de
   // Amazon (m.media-amazon.com).
     { id: 'echo-dot-max-grafito', name: 'Amazon Echo Dot Max (grafito)', tagline: 'Alexa con casi el doble de graves', desc: 'Bocina inteligente con Alexa y sonido envolvente, casi el doble de graves que el Echo Dot, hub de hogar inteligente integrado y diseño para Alexa+, ideal para sala o cuarto mediano.', price: 49.99, currency: 'USD', category: 'Hogar inteligente', store: 'amazon', url: 'https://www.amazon.com/dp/B0D6SX8VLQ?tag=socialred01-20', image: 'assets/compras/echo-dot-max-grafito.jpg', hue: 210, icon: 'home', tags: ['amazon', 'echo', 'alexa', 'bocina', 'hogar'] },
-    { id: 'logitech-g-pro-x-2-lightspeed-negro', name: 'Audífonos Logitech G PRO X 2 Lightspeed (negro)', tagline: 'Audio pro con drivers de grafeno', desc: 'Audífonos gamer inalámbricos con drivers de grafeno de 50 mm, micrófono desmontable, conexión Lightspeed, Bluetooth y 3.5 mm, y hasta 50 horas de batería para PC, PS5, PS4 y Switch.', price: 187.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B3F8V4JG?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-2-lightspeed-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico', 'lightspeed'] }
+    { id: 'logitech-g-pro-x-2-lightspeed-negro', name: 'Audífonos Logitech G PRO X 2 Lightspeed (negro)', tagline: 'Audio pro con drivers de grafeno', desc: 'Audífonos gamer inalámbricos con drivers de grafeno de 50 mm, micrófono desmontable, conexión Lightspeed, Bluetooth y 3.5 mm, y hasta 50 horas de batería para PC, PS5, PS4 y Switch.', price: 187.99, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0B3F8V4JG?tag=socialred01-20', image: 'assets/compras/logitech-g-pro-x-2-lightspeed-negro.jpg', hue: 200, icon: 'game', tags: ['logitech', 'audifonos', 'gaming', 'inalambrico', 'lightspeed'] },
+  // 1 ene 2027: +2 productos verificados HOY en Amazon.com:
+  // Turtle Beach Stealth 600 negro $109.00, ASIN B0CYWFH5Y9
+  // (SpecPicks lectura 1 ene 05:45 UTC y bazar.earth «Price
+  // recorded Jan 1, 2027», InStock; rating 4.3 de reseñas Amazon
+  // recogidas 29-30 dic). Control inalámbrico Xbox Robot White
+  // $42.00, ASIN B0F1HTGDTL (CheckedDeals USA lectura 1 ene
+  // 4:16 AM EST, InStock, vendido y enviado por Amazon.com,
+  // lista $64.99; corroborado por Deku Deals 1 ene 13:01 UTC).
+  // Sin rating en el control: no hay estrellas Amazon verificadas
+  // hoy para ese ASIN. Imágenes locales: foto oficial Amazon
+  // (Stealth 600) y foto de producto Overclockers UK (Xbox).
+  // Mantenimiento: DualSense blanco sigue a $74.00 hoy
+  // (bazar.earth, Checked Jan 1, 2027), sin cambio; sin otros
+  // precios >7 días con lectura distinta verificada hoy.
+    { id: 'turtle-beach-stealth-600-negro', name: 'Audífonos Turtle Beach Stealth 600 (negro)', tagline: 'Inalámbrico multiplataforma con 80 horas', desc: 'Audífonos gamer inalámbricos para Xbox, PS5, PC y celular, con Bluetooth, drivers de 50 mm, micrófono flip-to-mute y hasta 80 horas de batería.', price: 109.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CYWFH5Y9?tag=socialred01-20', image: 'assets/compras/turtle-beach-stealth-600-negro.jpg', hue: 140, icon: 'game', tags: ['turtle-beach', 'audifonos', 'gaming', 'xbox', 'inalambrico'], rating: 4.3 },
+    { id: 'xbox-wireless-controller-robot-white', name: 'Control inalámbrico Xbox (Robot White)', tagline: 'El control oficial de Xbox en oferta', desc: 'Control oficial de Xbox en blanco Robot White, con D-pad híbrido, gatillos texturizados, Bluetooth y USB-C para consola, PC y juego en la nube.', price: 42.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F1HTGDTL?tag=socialred01-20', image: 'assets/compras/xbox-wireless-controller-robot-white.jpg', hue: 120, icon: 'game', tags: ['xbox', 'control', 'gaming', 'inalambrico', 'bluetooth'] }
   ]
 };
 
