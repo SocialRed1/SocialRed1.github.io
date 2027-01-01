@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "mexico-lineas-prepago-sin-curp-suspension-72-horas-enero-2027",
+ "title": "📱🇲🇽 ¿Tu línea de prepago no está vinculada a tu CURP? Pueden suspenderla entre hoy y el 3 de enero",
+ "category": "Tecnología",
+ "hue": 190,
+ "icon": "phone",
+ "date": "2027-01-01T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El plazo del registro de líneas en México cerró el 31 de diciembre con los números terminados en 9. Las líneas de prepago sin vincular a una CURP pueden suspenderse dentro de las 72 horas siguientes, entre el 1 y el 3 de enero de 2027. La suspensión es temporal y la reactivación es gratis al completar el registro con tu compañía.",
+ "lead": "⚠️ Año Nuevo, pero ojo con tu celular: si tu línea de recarga sigue sin registrar, el corte puede llegar en estos días.",
+ "body": [
+  "El calendario del registro obligatorio de líneas telefónicas móviles en México llegó a su fin: el jueves 31 de diciembre de 2026 venció el plazo de la última etapa, la de los números de prepago terminados en 9. Desde hoy, viernes 1 de enero de 2027, las compañías cuentan con hasta 72 horas para suspender temporalmente las líneas que no estén vinculadas a una CURP, es decir, el corte puede ocurrir entre el 1 y el 3 de enero. No hay una hora única anunciada para todas: cada operadora aplica la suspensión dentro de ese margen.",
+  "¿Qué se corta si suspenden tu línea? Los servicios habituales de comunicación: llamadas telefónicas, envío de mensajes SMS, datos móviles y también las recargas. Lo que sí permanece disponible es lo esencial para emergencias y atención: podrás comunicarte a los números 911, 079 y 089, contactar a la atención de tu propia operadora y seguir recibiendo la alerta sísmica. En la práctica, tu celular quedaría casi incomunicado para el uso diario hasta que completes el registro.",
+  "La buena noticia es que la suspensión es temporal y no pierdes tu número por ese corte: el servicio se reactiva gratis al completar la vinculación con tu compañía telefónica. El trámite se hace directamente con la operadora, por internet o en un centro de atención, con una identificación oficial vigente que incluya tu CURP y una prueba de vida, que es la validación de identidad con foto o video de tu rostro. El directorio oficial para llegar a la plataforma de cada compañía es registratulinea.crt.gob.mx: escríbelo tú mismo en el navegador, letra por letra.",
+  "Y aquí va la advertencia más importante de Social Red: cuidado con los enlaces de fraude. No entres a registros que te lleguen por mensajes, redes sociales o llamadas, y no entregues códigos, datos ni pagos a nadie que prometa reactivarte la línea. La Comisión Reguladora de Telecomunicaciones (CRT) ha advertido que las compañías no llaman para confirmar el registro. Si una página no es el portal oficial o el de tu operadora al que llegaste desde ahí, ciérrala.",
+  "Si tu línea ya amaneció suspendida o termina en 9 y no recuerdas haberla registrado, haz el trámite hoy mismo desde el propio celular o acude a un centro de atención de tu compañía con tu identificación oficial con CURP. Y comparte esta nota con tu familia: mucha gente usa líneas de recarga para recibir códigos del banco y avisos importantes, y quedarse sin SMS ni datos en pleno inicio de año puede complicar más de un trámite. ¿Ya verificaste que tu línea quedó registrada? Cuéntanos en los comentarios. 📱"
+ ],
+ "facts": [
+  "El plazo cerró el 31 de diciembre de 2026 con los números terminados en 9, última etapa del calendario",
+  "Las líneas de prepago sin vincular a una CURP pueden suspenderse dentro de 72 horas: entre el 1 y el 3 de enero de 2027",
+  "Se cortan llamadas, SMS, datos móviles y recargas; quedan 911, 079, 089, atención de la operadora y alerta sísmica",
+  "La suspensión es temporal: se reactiva gratis completando el registro con tu compañía, sin perder tu número por el corte",
+  "Portal oficial: registratulinea.crt.gob.mx, escrito a mano; se requiere identificación oficial vigente con CURP y prueba de vida",
+  "Cuidado con enlaces de fraude: las compañías no llaman para confirmar el registro ni piden pagos o códigos a terceros"
+ ],
+ "image": "assets/noticias/mexico-lineas-prepago-sin-curp-suspension-72-horas-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.tvazteca.com/aztecanoticias/termina-el-registro-obligatorio-de-celulares-en-mexico-a-que-hora-podrian-suspender-tu-linea/",
+ "sourceName": "TV Azteca Noticias — cierre del registro obligatorio de celulares y suspensión en 72 horas, publicado el 31 de diciembre de 2026, verificado el 1 de enero de 2027; portal oficial registratulinea.crt.gob.mx"
+},
+{
  "id": "fortnite-tienda-1-enero-regreso-al-futuro-maquina-tiempo-soldado-fiestero-solo-hoy",
  "title": "🚗⚡ ¡La máquina del tiempo volvió a Fortnite! Y Soldado fiestero solo está HOY en la tienda",
  "category": "Videojuegos",
