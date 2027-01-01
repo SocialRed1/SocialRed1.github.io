@@ -1126,6 +1126,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "unix-epoch-1970-problema-ano-2038",
+ "title": "🕰️💻 ¿Por qué tu computadora cuenta el tiempo desde el 1 de enero de 1970? El reloj secreto y el problema del año 2038",
+ "category": "Historia Tech",
+ "hue": 35,
+ "icon": "clock",
+ "date": "2027-01-01T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Detrás de la fecha de tus fotos, mensajes y archivos hay un solo número: los segundos que han pasado desde el 1 de enero de 1970 a las 00:00 UTC. Es el «Unix epoch», y en los sistemas viejos de 32 bits ese contador se llena el 19 de enero de 2038.",
+ "lead": "⏱️ Hoy empieza 2027, pero para millones de sistemas el tiempo no se cuenta en años: se cuenta en segundos desde 1970. Te explicamos por qué.",
+ "body": [
+  "¿Alguna vez te has preguntado cómo sabe tu celular o tu computadora qué fecha es? En gran parte de los sistemas, la respuesta no es un calendario, sino un contador. Se llama «Unix epoch» o época Unix: el número de segundos transcurridos desde el 1 de enero de 1970 a las 00:00:00 en tiempo universal coordinado (UTC), ignorando los segundos intercalares. Ese instante es el punto cero; las fechas anteriores a 1970 se representan con números negativos.",
+  "¿Por qué 1970? Porque fue la época en la que nació Unix, el sistema operativo del que descienden Linux, macOS y Android, entre muchos otros. Sus creadores necesitaban una forma simple de guardar la fecha y la hora, y contar segundos desde un punto fijo era mucho más fácil para una computadora que manejar meses de distinta duración, años bisiestos y zonas horarias. Con un solo número, comparar dos momentos es una resta, y ordenar archivos o mensajes por fecha es ordenar números.",
+  "Ese reloj secreto está en tu vida diaria aunque no lo veas: la fecha en que tomaste una foto, cuándo llegó un mensaje, cuándo vence un certificado de seguridad de una página web, cuándo se modificó un archivo o cuándo debe ejecutarse una tarea programada. Por ejemplo, hoy 1 de enero de 2027 a las 13:30, hora del centro de México, el contador Unix marca 1.798.831.800 segundos. Cada segundo que pasa, suma uno.",
+  "Y aquí viene el problema: durante décadas ese contador se guardó en muchos sistemas como un entero de 32 bits con signo, cuyo valor máximo es 2.147.483.647. Esa cantidad de segundos se alcanza el 19 de enero de 2038 a las 03:14:07 UTC. Un segundo después, en un sistema de 32 bits sin actualizar, el contador se desbordaría y saltaría a su valor negativo más bajo, como si de pronto estuviéramos en diciembre de 1901. Es el llamado problema del año 2038 o Y2K38, primo del famoso efecto 2000.",
+  "La buena noticia es que la solución ya existe y está aplicada en casi todo lo moderno: guardar el tiempo en 64 bits, con lo que el contador no se llenaría hasta dentro de miles de millones de años. Tu celular y tu computadora actuales ya usan ese formato. El riesgo queda en equipos viejos o muy longevos que casi nunca se actualizan: routers, cámaras, terminales de cobro, equipos industriales y sistemas embebidos de 32 bits que podrían seguir funcionando en 2038.",
+  "Así que la próxima vez que veas una fecha imposible como 1970 o 1901 en un aparato, ya sabes la historia: no es un viaje en el tiempo, es el contador volviendo a su punto de partida. ¿Conocías el Unix epoch o es la primera vez que escuchas de él? Cuéntanos en los comentarios. 🕰️"
+ ],
+ "facts": [
+  "El Unix epoch cuenta los segundos desde el 1 de enero de 1970 a las 00:00:00 UTC, ignorando segundos intercalares",
+  "Las fechas anteriores a 1970 se representan con valores negativos",
+  "Hoy 1 de enero de 2027 a las 13:30 (centro de México) el contador marca 1.798.831.800 segundos",
+  "En sistemas de 32 bits con signo, el máximo es 2.147.483.647: se alcanza el 19 de enero de 2038 a las 03:14:07 UTC",
+  "Un segundo después, un sistema de 32 bits sin actualizar se desbordaría a diciembre de 1901: es el problema Y2K38",
+  "Los sistemas modernos usan 64 bits y están a salvo; el riesgo queda en equipos viejos y embebidos de 32 bits"
+ ],
+ "image": "assets/noticias/unix-epoch-1970-problema-ano-2038.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://latam.kaspersky.com/blog/mitigating-y2k38-vulnerability-in-organization/28914/",
+ "sourceName": "Kaspersky Latam — ¿Qué es el «problema del año 2038» y cómo pueden solucionarlo las empresas? (30 de enero de 2026), verificado el 1 de enero de 2027"
+},
+{
  "id": "fortnite-sauron-ahora-en-todas-las-partidas-1-enero-2027",
  "title": "🚨URGENTE: ¡Sauron ya sale en TODAS las partidas de Fortnite! Ya no hay que esperar la hora en punto por el Anillo Único",
  "category": "Videojuegos",
