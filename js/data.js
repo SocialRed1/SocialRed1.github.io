@@ -1126,6 +1126,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "ofertas-compras-tech-1-enero-2027-turtle-beach-stealth-600-xbox-robot-white",
+ "title": "🛒 Ofertas tech del 1 de enero: audífonos Turtle Beach Stealth 600 a $109.00 y control Xbox Robot White a $42.00",
+ "category": "Compras",
+ "hue": 120,
+ "icon": "cart",
+ "date": "2027-01-01T17:27:46-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Empezamos 2027 con dos productos gamer verificados hoy en Amazon Estados Unidos: los audífonos Turtle Beach Stealth 600 (negro) a $109.00 USD, inalámbricos multiplataforma con hasta 80 horas de batería, y el control inalámbrico Xbox (Robot White) a $42.00 USD, frente a su precio de lista de $64.99. Precios en USD leídos hoy 1 de enero de 2027; pueden cambiar en Amazon.",
+ "lead": "🎧🎮 Audio para todas tus plataformas y el control oficial de Xbox en blanco, para arrancar el año jugando.",
+ "body": [
+  "Hoy, 1 de enero de 2027, verificamos dos productos gamer en Amazon Estados Unidos. Los precios están en dólares (USD), fueron leídos hoy 1 de enero de 2027 y pueden cambiar o agotarse en Amazon en cualquier momento, así que confirma el precio final antes de pagar.",
+  "🎧 Audífonos Turtle Beach Stealth 600 (negro) — $109.00 USD. Son inalámbricos multiplataforma: funcionan con Xbox, PS5, PC y celular, con Bluetooth, drivers de 50 mm y micrófono flip-to-mute que se silencia al levantarlo. Su punto fuerte es la batería: hasta 80 horas por carga, para olvidarte del cable por días. En Amazon registran una calificación de 4.3. Cómpralos aquí: https://www.amazon.com/dp/B0CYWFH5Y9?tag=socialred01-20",
+  "🎮 Control inalámbrico Xbox (Robot White) — $42.00 USD, frente a un precio de lista de $64.99 USD. Es el control oficial de Xbox en blanco Robot White, con D-pad híbrido, gatillos texturizados para mejor agarre, Bluetooth y USB-C. Sirve para consola, PC y juego en la nube, y es vendido y enviado por Amazon.com según la lectura de hoy. Cómpralo aquí: https://www.amazon.com/dp/B0F1HTGDTL?tag=socialred01-20",
+  "⚠️ Aviso de afiliado: los enlaces de este artículo son enlaces de afiliado de Amazon con la etiqueta socialred01-20. Social Red puede ganar una comisión por las compras que hagas con estos enlaces, sin costo extra para ti: el precio que pagas es el mismo. Recuerda: precios en USD leídos hoy 1 de enero de 2027 en Amazon Estados Unidos; pueden cambiar, y el envío e impuestos a tu país se calculan al pagar. ¿Con cuál arrancas el año, los Stealth 600 o el control Robot White? Cuéntanos en los comentarios."
+ ],
+ "facts": [
+  "Audífonos Turtle Beach Stealth 600 (negro): $109.00 USD, precio leído hoy 1 de enero de 2027 en Amazon Estados Unidos, calificación 4.3",
+  "Turtle Beach Stealth 600: inalámbrico multiplataforma para Xbox, PS5, PC y celular, Bluetooth, drivers de 50 mm, micrófono flip-to-mute, hasta 80 horas de batería",
+  "Control inalámbrico Xbox (Robot White): $42.00 USD, precio de lista $64.99 USD, leído hoy 1 de enero de 2027, vendido y enviado por Amazon.com",
+  "Control Xbox Robot White: D-pad híbrido, gatillos texturizados, Bluetooth y USB-C para consola, PC y juego en la nube",
+  "Precios en USD leídos hoy 1 de enero de 2027; pueden cambiar o agotarse en Amazon",
+  "Aviso de afiliado: enlaces de Amazon con tag socialred01-20; Social Red puede ganar una comisión sin costo extra para quien compra"
+ ],
+ "image": "assets/noticias/ofertas-compras-tech-1-enero-2027-turtle-beach-xbox.jpg",
+ "imageCredit": "Imágenes de producto: Turtle Beach / Xbox vía Amazon · Composición: Social Red",
+ "sourceUrl": "https://www.amazon.com/dp/B0CYWFH5Y9?tag=socialred01-20",
+ "sourceName": "Amazon Estados Unidos (precios leídos el 1 de enero de 2027)"
+},
+{
  "id": "whatsapp-centro-multimedia-fotos-videos-enlaces-recientes-beta",
  "title": "📸 WhatsApp prueba un centro multimedia: todas tus fotos, videos y enlaces recientes en un solo lugar",
  "category": "Apps",
