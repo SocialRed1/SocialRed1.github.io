@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-horas-infinitas-2-enero-2027-espiritus-congelados",
+ "title": "❄️ ¡Mañana hay Horas infinitas en Fortnite! Espíritus congelados en todos los cofres",
+ "category": "Videojuegos",
+ "hue": 200,
+ "icon": "game",
+ "date": "2027-01-01T15:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic lo anunció hoy 1 de enero en las noticias del juego: este sábado 2 de enero vuelven las Horas infinitas en dos tandas, de 1:00 a 3:00 p.m. y de 8:00 a 10:00 p.m. hora centro de México, en Battle Royale y Battle Royale en primera persona. Empiezas con tres granadas de choque y habrá más variantes de espíritu congelado en todos los cofres. Ojo: esta vez el aviso NO menciona XP doble.",
+ "lead": "🧊🎮 ¡A cazar congelados! Mañana sábado Fortnite repite las Horas infinitas, ahora con los espíritus congelados como protagonistas.",
+ "body": [
+  "¡Confirmado en el juego! Epic anunció hoy viernes 1 de enero, en las noticias dentro de Fortnite, que este sábado 2 de enero de 2027 vuelven las Horas infinitas (Infinite Hours). Serán dos tandas de dos horas: de 1:00 a 3:00 p.m. y de 8:00 a 10:00 p.m., hora centro de México. El aviso cita Battle Royale y Battle Royale en primera persona; Recarga no aparece en el anuncio, así que no cuentes con el beneficio en ese modo.",
+  "Durante las dos tandas, según el aviso de Epic, todos empiezan la partida con tres granadas de choque desde que se lanzan del autobús, y aumentan las probabilidades de encontrar variantes de espíritu congelado en todos los cofres. Epic no dice cuánto sube esa probabilidad. Es un cambio respecto a los sábados anteriores: el 19 y el 26 de diciembre el impulso era para los espíritus infinitos, y esta vez, por primera vez, es para los congelados, que llegaron el 24 de diciembre con el Festival de invierno.",
+  "Ojo con lo que NO viene: esta vez el anuncio de Epic no menciona XP doble. Los dos sábados anteriores sí la incluían durante 24 horas seguidas, pero para este 2 de enero no está anunciada, así que no guardes misiones esperando ese extra. Si Epic la añade, saldrá en las noticias del juego; mientras tanto, lo confirmado es solo granadas de choque y más espíritus congelados.",
+  "¿Cómo aprovecharlo? Cae donde haya muchos cofres, porque el impulso cuenta en todos y abrir más es tener más oportunidades de encontrar un congelado. Guarda una de las tres granadas de choque para escapar de una pelea fea, y entra unos minutos antes de cada tanda para que una cola o una descarga no te coma la primera partida. Y recuerda que el Festival de invierno sigue hasta el 8 de enero: abriendo cuatro regalos en la cabaña desbloqueas el traje de Zampabotín.",
+  "En resumen: mañana sábado 2 de enero, Horas infinitas de 1:00 a 3:00 p.m. y de 8:00 a 10:00 p.m. centro de México, tres granadas de choque al caer y más espíritus congelados en los cofres, sin XP doble anunciada. ¿En cuál tanda vas a jugar? Cuéntanos en los comentarios. ❄️🎮"
+ ],
+ "facts": [
+  "Horas infinitas este sábado 2 de enero de 2027, anunciado por Epic hoy 1 de enero en las noticias del juego",
+  "Dos tandas centro de México: 1:00–3:00 p.m. y 8:00–10:00 p.m., en Battle Royale y Battle Royale en primera persona (Recarga no aparece)",
+  "Empiezas con tres granadas de choque y hay más variantes de espíritu congelado en todos los cofres",
+  "Esta vez el aviso NO menciona XP doble, a diferencia de los sábados 19 y 26 de diciembre",
+  "Es el primer sábado con impulso para los espíritus congelados; antes era para los infinitos",
+  "El Festival de invierno sigue hasta el 8 de enero: cuatro regalos en la cabaña desbloquean a Zampabotín"
+ ],
+ "image": "assets/noticias/fortnite-horas-infinitas-2-enero-2027-espiritus-congelados.jpg",
+ "imageCredit": "Epic Games (arte oficial del aviso en el juego)",
+ "sourceUrl": "https://cuentazone.com/blog/horas-infinitas-fortnite-2-enero-2027/",
+ "sourceName": "Cuentazone, «Horas infinitas en Fortnite el 2 de enero: horario por países» (1 de enero de 2027, a partir del aviso oficial de Epic en el juego)"
+},
+{
  "id": "fortnite-ben-10-regresa-tienda-3-enero-2027-ben-gwen",
  "title": "💚 ¡Ben 10 REGRESA a Fortnite! Ben y Gwen vuelven a la tienda el 3 de enero",
  "category": "Videojuegos",
