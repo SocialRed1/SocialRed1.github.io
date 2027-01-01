@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-sauron-ahora-en-todas-las-partidas-1-enero-2027",
+ "title": "🚨URGENTE: ¡Sauron ya sale en TODAS las partidas de Fortnite! Ya no hay que esperar la hora en punto por el Anillo Único",
+ "category": "Videojuegos",
+ "hue": 20,
+ "icon": "game",
+ "date": "2027-01-01T12:32:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Cambio importante hoy 1 de enero: según reportes de FireMonkey, FN Assist y Fortnite Underground, un hotfix hizo que el jefe Sauron aparezca ahora en todas las partidas de Battle Royale, ya sin esperar el minievento de Año Nuevo de cada hora. Epic todavía no lo confirma oficialmente ni da fecha de fin.",
+ "lead": "👁️💍 Se acabó la espera de la hora en punto: si quieres el Anillo Único, entra a una partida y busca el casco de Sauron en el mapa.",
+ "body": [
+  "¡Atención, jugadores de Fortnite! Hoy viernes 1 de enero de 2027 cambió la forma de enfrentar a Sauron. Según reportaron esta mañana FireMonkey (14:03 UTC, 8:03 a. m. centro de México), FN Assist —que lo marcó como hotfix de Battle Royale— y Fortnite Underground, el jefe Sauron ahora aparece en todas las partidas de Battle Royale. The Fortnite Post y Timesaver recogieron el mismo cambio hoy, y Timesaver dice haberlo comprobado en partidas grabadas. Ojo con lo importante: Epic Games todavía no publica una confirmación oficial de este cambio ni una fecha de fin, así que trátalo como reportado por la comunidad que sigue el juego, no como anuncio oficial.",
+  "Hasta ayer, 31 de diciembre, Sauron solo salía después del minievento de Año Nuevo que se repetía cada hora en punto dentro de las partidas: cuenta atrás, fuegos artificiales, el Ojo de Sauron en el cielo y un rayo que marcaba dónde aparecía el jefe. Ese espectáculo horario ya terminó —los rastreadores sitúan la última función en la madrugada de hoy, 1 de enero— y, con el cambio reportado, ya no necesitas entrar antes de la hora en punto ni esperar la cuenta atrás para cazarlo.",
+  "¿Cómo encontrarlo ahora? Entra a Battle Royale o Cero construcción, consigue un arma, munición y escudos, y abre el mapa completo: busca el icono de un casco con puntas, que es Sauron (en inglés figura como Dark Lord Sauron) y se mueve con él. Su ubicación cambia de una partida a otra; Timesaver observó apariciones en varias zonas de la isla, con frecuencia al suroeste de Rifted Relics, pero no hay un punto fijo garantizado. Como todos ven el icono, espera competencia: otros escuadrones también irán por él.",
+  "Al derrotarlo suelta el Anillo Único, un objeto legendario solo para esa partida: al ponértelo te vuelves invisible y puedes ver enemigos a través de las paredes, pero te mueves más lento y el Ojo de Sauron puede detectarte, marcarte y quitarte vida poco a poco, así que úsalo con cuidado y quítatelo si el Ojo te encuentra. No necesitas comprar ningún traje de El Señor de los Anillos para conseguirlo: el Anillo se gana en combate. Timesaver estima su salud en unos 1.800 puntos en solitario, pero es una estimación propia, no un dato oficial de Epic.",
+  "¿Hasta cuándo estará así? Nadie lo sabe todavía: Epic no ha anunciado fecha de fin para Sauron en todas las partidas, y la próxima actualización que se espera, la v44.20 del 8 de enero, tampoco es una fecha confirmada de cierre. Nuestro consejo: si quieres el Anillo Único, inténtalo hoy mismo y no lo dejes para después. ¿Ya lo derrotaste en alguna partida? Cuéntanos en los comentarios cómo te fue. 👁️"
+ ],
+ "facts": [
+  "Hoy 1 de enero de 2027, FireMonkey, FN Assist y Fortnite Underground reportaron que Sauron ahora aparece en todas las partidas de Battle Royale",
+  "Epic Games aún no confirma oficialmente el cambio ni da fecha de fin: es un reporte de la comunidad que sigue el juego",
+  "Antes solo salía tras el minievento de Año Nuevo de cada hora en punto, que ya terminó en la madrugada de hoy",
+  "Se encuentra con el icono de casco con puntas en el mapa; su ubicación cambia en cada partida",
+  "Al derrotarlo suelta el Anillo Único: invisibilidad y ver enemigos tras paredes, con el riesgo del Ojo de Sauron",
+  "No hace falta comprar trajes de El Señor de los Anillos: el Anillo se gana en combate y solo dura esa partida"
+ ],
+ "image": "assets/noticias/fortnite-sauron-ahora-en-todas-las-partidas-1-enero-2027.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://fortnitepost.com/article/432635347",
+ "sourceName": "The Fortnite Post — Sauron boss now spawns in every Fortnite match (1 de enero de 2027), con reportes de FireMonkey, FN Assist y Fortnite Underground; verificado también en Timesaver el 1 de enero de 2027"
+},
+{
  "id": "mustafa-suleyman-15-predicciones-ia-2027-microsoft",
  "title": "🤖🔮 El jefe de IA de Microsoft y sus 15 predicciones para 2027: laboratorios de 3–4 GW y ciberataques con IA más intensos",
  "category": "Inteligencia Artificial",
