@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-ben-10-regresa-tienda-3-enero-2027-ben-gwen",
+ "title": "💚 ¡Ben 10 REGRESA a Fortnite! Ben y Gwen vuelven a la tienda el 3 de enero",
+ "category": "Videojuegos",
+ "hue": 130,
+ "icon": "game",
+ "date": "2027-01-01T15:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Epic lo confirmó en su video oficial de la tienda: Ben Tennyson y Gwen Tennyson regresan a Fortnite el domingo 3 de enero de 2027, con el cambio de tienda de las 6:00 p.m. hora centro de México. La vez pasada Ben costó 2,000 pavos, Gwen 1,800 y el lote completo 4,000; Epic aún no confirma los precios nuevos ni cuánto se quedarán.",
+ "lead": "⌚💚 ¡Es hora de ser héroe otra vez! Los primos Tennyson vuelven a la isla este fin de semana.",
+ "body": [
+  "¡Confirmado por Epic! Ben 10 regresa a la tienda de objetos de Fortnite el domingo 3 de enero de 2027. La fecha viene del video semanal oficial de la tienda que Epic publicó el 30 de diciembre, donde Ben Tennyson, con su chaqueta verde, aparece junto a su prima Gwen marcados con el 3 de enero. Epic solo dio la fecha, sin hora: lo esperado es que lleguen con el cambio diario de tienda, a las 6:00 p.m. hora centro de México de ese domingo.",
+  "Será su cuarta visita desde su estreno en abril de 2026, y ojo si los quieres: cada visita ha durado menos que la anterior. La primera fue de unos 10 días, la segunda de 5 y la tercera, en noviembre, de apenas 4 días. Epic todavía no dice cuánto se quedarán esta vez, así que si te interesan, no lo dejes para el final y revisa el temporizador en la tienda en cuanto lleguen.",
+  "¿Y los precios? Epic aún no publica los de esta visita, pero en noviembre fueron estos: Ben Tennyson costó 2,000 pavos e incluía el pico Omnitrix y su gesto de transformación; Gwen Tennyson costó 1,800 pavos con su accesorio mochilero Grimorio de Gwen; y el lote completo de Ben 10, con los diez objetos del set, costó 4,000 pavos. La cuenta es clara: Ben y Gwen por separado sumaban 3,800, así que por solo 200 pavos más el lote agregaba a Azmuth, el calzado de Bestia, el papel y las Orbes de maná. Verifica el precio final en tu tienda antes de comprar, porque Epic puede cambiarlo.",
+  "Lo mejor del traje de Ben sigue siendo que trae tres estilos en uno: Ben, Fuego (Heatblast) y Alien X, sin pagarlos aparte, con su gesto integrado para transformarte. Gwen, por su parte, tiene su estilo Anodita morado y brillante. Eso sí, son solo cambios de apariencia: transformarte en Alien X no te da poderes en la partida. El video de Epic muestra a los mismos Ben y Gwen de antes, sin nombres nuevos, así que no hay señales oficiales de una segunda oleada de alienígenas.",
+  "Recuerda: son cosméticos de pago en pavos, no hay forma gratuita de conseguirlos, y la fecha del 3 de enero es la que anunció Epic en su video oficial de tienda. ¿Vas por Ben, por Gwen o por el lote completo? Cuéntanos en los comentarios. 💚⌚"
+ ],
+ "facts": [
+  "Ben y Gwen Tennyson regresan a la tienda de Fortnite el domingo 3 de enero de 2027, según el video oficial de tienda de Epic del 30 de diciembre",
+  "Hora esperada: cambio diario de tienda, 6:00 p.m. centro de México (Epic solo confirmó la fecha)",
+  "Precios de la visita anterior (noviembre 2026): Ben 2,000 pavos, Gwen 1,800, lote completo 4,000; los nuevos aún no se confirman",
+  "Ben trae estilos de Fuego (Heatblast) y Alien X incluidos; Gwen, su estilo Anodita",
+  "Será su cuarta visita desde abril de 2026 y cada una ha durado menos: la última fue de unos 4 días",
+  "Epic no ha anunciado cuánto se quedarán esta vez ni una segunda oleada de alienígenas"
+ ],
+ "image": "assets/noticias/fortnite-ben-10-regresa-tienda-3-enero-2027-ben-gwen.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "http://islanddispatch.co.uk/articles/fortnite-ben-10-skins-return-january-3/",
+ "sourceName": "Island Dispatch — regreso de Ben 10 confirmado en el video oficial de tienda de Epic (30 de diciembre de 2026), precios de la visita anterior verificados el 1 de enero de 2027"
+},
+{
  "id": "consejo-windows-26-win-alt-b-hdr-windows-11",
  "title": "💡 Consejo Windows #26: Win + Alt + B enciende o apaga el HDR en Windows 11 sin entrar a Configuración",
  "category": "Windows",
