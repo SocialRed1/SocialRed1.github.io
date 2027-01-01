@@ -1110,6 +1110,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "que-viene-tecnologia-2027-ces-6-9-enero-las-vegas-agentes-ia",
+ "title": "🚀 ¿Qué viene en tecnología en 2027? El CES abre el año del 6 al 9 de enero en Las Vegas",
+ "category": "Tecnología",
+ "hue": 25,
+ "icon": "chip",
+ "date": "2026-12-31T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "El calendario tecnológico de 2027 arranca con el CES en Las Vegas, del miércoles 6 al sábado 9 de enero, con presentaciones previas el 4 y 5. Lo confirmado: Samsung, LG, AMD, Intel, ASUS, Qualcomm y Lenovo ya tienen eventos. Lo esperado: agentes de IA, nuevos procesadores, plegables y wearables con IA.",
+ "lead": "🎆 Cerramos 2026 mirando lo que viene: la primera gran cita tech de 2027 ya tiene fecha, sede y protagonistas confirmados.",
+ "body": [
+  "¿Qué viene en tecnología en 2027? La primera respuesta llega muy pronto: el CES 2027, el congreso de tecnología de consumo más importante del mundo, se celebrará en Las Vegas, Estados Unidos, del miércoles 6 al sábado 9 de enero de 2027. Lo organiza la Consumer Technology Association (CTA), que representa a más de 1.100 empresas tecnológicas, y la sede principal será el Centro de Convenciones de Las Vegas, entre otros puntos de la ciudad. Se esperan visitantes de más de 140 países y territorios, con una asistencia similar a la del año pasado, cuando hubo más de 148.000 asistentes. Ojo: como cada año, las presentaciones fuertes empiezan antes de la apertura, en los días de prensa del 4 y 5 de enero.",
+  "Lo confirmado hasta hoy, 31 de diciembre de 2026, ya da una agenda cargada. Samsung mostrará sus novedades en su evento The First Look antes de la apertura, con electrodomésticos Bespoke AI, paneles y televisores —incluida una pantalla QD-OLED de 5.200 nits— y una nueva familia de barras de sonido. LG hará su World Premiere con un televisor RGB de ultra alta densidad con Quad Color Enhancer, el monitor gaming UltraGear evo GX9 y su ecosistema de audio Sound Suite. TCL confirmó que mostrará su «visión de la IA para la vida real», con pantallas, un televisor SQD-Mini LED de 115 pulgadas y móviles con tecnología NXTPAPER. También confirmaron presencia empresas como Acer, HP, Dell, Razer, Anker, Roborock y Reolink.",
+  "En procesadores y computación, el plato fuerte también está confirmado en agenda, aunque los productos exactos se revelarán ahí mismo. AMD presentará novedades de Ryzen, Radeon y computación con IA, incluyendo tecnología automotriz e IA física. Intel anunció que mostrará cómo la IA está evolucionando «de las preguntas a la acción» en centros de datos, computación perimetral y PC, y su infraestructura para la era de la IA con agentes. ASUS presentará novedades gaming bajo su marca Republic of Gamers (ROG). Qualcomm tendrá una conferencia magistral de su director ejecutivo, Cristiano Amon, sobre qué sucede cuando todo se vuelve inteligente. Y Lenovo celebrará su Lenovo Tech World en el centro Sphere, con su estrategia de IA híbrida. Es decir: los eventos son un hecho; los modelos concretos de chips y equipos se conocerán en cada presentación, no antes.",
+  "¿Y lo que se espera, sin que sea todavía un hecho? Los panoramas publicados en estos días coinciden en las tendencias que marcarán la feria: agentes de IA que no solo responden, sino que ejecutan tareas; nuevos procesadores para PC con más IA integrada; teléfonos plegables que seguirán compitiendo en tamaño y formato; y una oleada de wearables con IA —gafas, anillos, audífonos y relojes inteligentes—. La propia CTA adelantó que el foco será «una tecnología que resuelve problemas reales» y mejora la vida diaria, con IA aplicada al trabajo, el hogar, la salud y la robótica. Además, esta edición tendrá un espacio dedicado a la innovación de la movilidad de más de 32.500 metros cuadrados en el West Hall, y Eureka Park volverá a ser el centro de las startups, con más de 1.200 empresas y más de 2.000 inversores esperados.",
+  "En Social Red estaremos siguiendo el CES desde las presentaciones previas del 4 y 5 de enero y durante la feria, del 6 al 9, contándote solo lo que cada marca anuncie oficialmente y distinguiendo siempre lo confirmado de lo esperado. Cuéntanos en los comentarios: ¿qué esperas ver en 2027, agentes de IA que hagan cosas por ti, un plegable más barato, gafas inteligentes o procesadores más potentes? 🚀 ¡Feliz Año Nuevo!"
+ ],
+ "facts": [
+  "CES 2027 confirmado: del miércoles 6 al sábado 9 de enero de 2027 en Las Vegas, organizado por la CTA; presentaciones previas el 4 y 5 de enero",
+  "Se esperan visitantes de más de 140 países, con asistencia similar a los más de 148.000 del año pasado",
+  "Confirmados con evento: Samsung (The First Look), LG (World Premiere), AMD (Ryzen, Radeon e IA), Intel (IA con agentes), ASUS ROG, Qualcomm (Cristiano Amon), Lenovo (Tech World en Sphere) y TCL",
+  "Lo esperado, aún no hecho: agentes de IA que ejecutan tareas, nuevos procesadores, plegables y wearables con IA (gafas, anillos, audífonos, relojes)",
+  "La CTA pone el foco en «tecnología que resuelve problemas reales»: IA para trabajo, hogar, salud y robótica",
+  "Novedad de la edición: espacio de movilidad de más de 32.500 m² en West Hall; Eureka Park reunirá a más de 1.200 startups y más de 2.000 inversores"
+ ],
+ "image": "assets/noticias/que-viene-tecnologia-2027-ces-6-9-enero-las-vegas-agentes-ia.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/31/ces-2027-abre-el-calendario-tecnologico-de-2027-que-esperar-de-tecnologicas-como-samsung-lg-amd-e-intel/",
+ "sourceName": "Infobae (agencias) — panorama del CES 2027 publicado el 31 de diciembre de 2026, verificado el 31 de diciembre de 2026"
+},
+{
  "id": "steam-lo-mejor-2026-juegos-mas-exitosos-gratuitos-platino",
  "title": "🎮🏆 Steam revela lo mejor de 2026: los gratuitos vuelven a imponerse entre los juegos que más dinero generaron",
  "category": "Videojuegos",
