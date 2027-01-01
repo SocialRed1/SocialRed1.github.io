@@ -1110,6 +1110,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-fnaf-regresa-tienda-31-diciembre-freddy-bonnie-chica-foxy",
+ "title": "🐻 ¡FNAF REGRESÓ a Fortnite! Freddy, Bonnie, Chica y Foxy ya están en la tienda hasta el 7 de enero",
+ "category": "Videojuegos",
+ "hue": 350,
+ "icon": "game",
+ "date": "2026-12-31T18:29:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Five Nights at Freddy's volvió hoy 31 de diciembre a la tienda de Fortnite con sus cuatro animatrónicos: Freddy, Bonnie y Chica a 1,500 pavos, Foxy a 1,600 y el lote completo a 4,500. Estarán hasta el 7 de enero a las 6:00 p.m. hora centro de México.",
+ "lead": "🎉🐻 Los animatrónicos despiden el año en Fortnite: regresaron esta tarde y se quedan una semana.",
+ "body": [
+  "¡Ya están de vuelta! Hoy jueves 31 de diciembre de 2026, con el cambio de tienda de las 6:00 p.m. hora centro de México, Five Nights at Freddy's regresó a la tienda de objetos de Fortnite. Epic lo había anticipado en su video semanal de la tienda del 30 de diciembre, donde los cuatro animatrónicos aparecían marcados con la fecha 31 de diciembre, y ya están a la venta.",
+  "Los precios son los mismos de su estreno en octubre: Freddy Fazbear, Bonnie the Rabbit y Chica the Chicken cuestan 1,500 pavos cada uno, con su accesorio mochilero incluido, y Foxy The Pirate cuesta 1,600 pavos porque además trae su pico Garfio de Foxy. El lote completo de Five Nights at Freddy's cuesta 4,500 pavos e incluye los cuatro trajes y todos los accesorios, que por separado suman 11,000 pavos.",
+  "Ojo con la cuenta si pensabas comprar tres: Freddy, Bonnie y Chica por separado ya suman 4,500 pavos, exactamente lo mismo que el lote completo, que además te da a Foxy, los gestos, los picos, el calzado Freddy Slippers y el papel. Si quieres tres o los cuatro, el lote es la compra inteligente; si solo te gusta uno, cómpralo suelto.",
+  "Los cuatro trajes son reactivos: tienen un estilo donde el traje se va desgastando durante la partida y se ve el esqueleto metálico de debajo, y puedes desactivarlo si prefieres verlos enteros. Es el mismo detalle que los hizo especiales en Pesadillas de Fortnite, cuando debutaron el 1 de octubre y se fueron el 31 de octubre, hace apenas dos meses.",
+  "Según los datos de la tienda, se quedan hasta el jueves 7 de enero de 2027 a las 6:00 p.m. hora centro de México, una semana completa. Epic puede cambiar esa fecha, así que no lo dejes para el último minuto. Y recuerda: son cosméticos de pago en pavos, no hay forma gratuita de conseguirlos. ¿Cuál animatrónico vas a usar para recibir el año? 🐻🎆"
+ ],
+ "facts": [
+  "Five Nights at Freddy's regresó hoy 31 de diciembre de 2026 a las 6:00 p.m. centro de México, como anticipó el video oficial de la tienda de Epic",
+  "Freddy, Bonnie y Chica: 1,500 pavos cada uno; Foxy: 1,600 pavos con su pico incluido",
+  "Lote completo: 4,500 pavos con los 4 trajes y accesorios (11,000 pavos por separado)",
+  "Trajes reactivos: se desgastan en partida y muestran el esqueleto metálico; se puede desactivar",
+  "Se quedan hasta el 7 de enero de 2027 a las 6:00 p.m. centro de México según datos de la tienda"
+ ],
+ "image": "assets/noticias/fortnite-fnaf-regresa-tienda-31-diciembre-freddy-bonnie-chica-foxy.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://islanddispatch.co.uk/articles/fortnite-fnaf-skins-return/",
+ "sourceName": "Island Dispatch — precios y fecha de salida verificados en datos de la tienda, 31 de diciembre de 2026"
+},
+{
  "id": "epic-payday-3-gratis-juego-misterioso-16-navidad",
  "title": "🎮 ¡PAYDAY 3 GRATIS en Epic! Es el juego misterioso 16 y tienes UNA SEMANA para reclamarlo",
  "category": "Videojuegos",
