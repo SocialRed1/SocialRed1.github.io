@@ -1139,6 +1139,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "celulares-gama-alta-2027-chips-2-nanometros-baterias-silicio-carbono",
+ "title": "📱 Celulares de gama alta 2027: chips de 2 nanómetros, baterías de silicio-carbono hasta 5.700 mAh e IA en el teléfono",
+ "category": "Celulares",
+ "hue": 265,
+ "icon": "phone",
+ "date": "2027-01-02T12:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "2027 apunta a ser el año del salto a los 2 nanómetros en la gama alta: Apple A21 Pro, Snapdragon 8 Elite Extreme Gen 6, Exynos 2700 y Tensor G6 compiten en los reportes, junto con baterías de silicio-carbono de hasta 5.700 mAh e IA que corre en el propio teléfono. Ojo: parte está confirmado y parte sigue siendo filtración o esperado; sin precios ni fechas prometidas para México.",
+ "lead": "📱⚡ Más potencia, menos consumo y baterías más grandes sin engordar el teléfono: esto es lo que se sabe y lo que aún es rumor.",
+ "body": [
+  "Si estás pensando en cambiar de celular en 2027, hay una cifra que vas a escuchar todo el año: 2 nanómetros (2 nm). Es el nuevo proceso de fabricación de los chips de gama alta y, según los datos de TSMC citados en los reportes de inicio de año, puede dar entre 10% y 15% más velocidad con el mismo consumo, o bajar el gasto energético entre 25% y 30% manteniendo el rendimiento. En el uso diario no lo notarás abriendo redes sociales, pero sí grabando video en alta resolución, jugando títulos exigentes o corriendo inteligencia artificial directamente en el equipo, sin depender tanto de la nube.",
+  "🔬 Los cuatro nombres en la carrera son el Apple A21 Pro (reportado para los iPhone Pro del 20.º aniversario, fabricado por TSMC), el Snapdragon 8 Elite Extreme Gen 6 de Qualcomm, el Exynos 2700 de Samsung y el Google Tensor G6 de los Pixel. Aquí conviene separar: el Exynos 2700 ya fue presentado oficialmente por Samsung en diciembre de 2026 como su chip de 2 nm de segunda generación para la familia Galaxy S27, con mejoras anunciadas de CPU, GPU y eficiencia. En cambio, el A21 Pro, las variantes Extreme de Snapdragon en cada modelo concreto y el reparto exacto de chips por región siguen en terreno de filtraciones y reportes de la cadena de suministro, no de anuncios oficiales de cada teléfono.",
+  "🔋 La otra gran novedad es la batería de silicio-carbono: reemplaza el grafito tradicional del ánodo por silicio y almacena más energía en el mismo volumen. Los reportes sobre el Galaxy S27 Ultra hablan de hasta 5.700 mAh, un 14% más que el techo de 5.000 mAh que Samsung mantenía en sus Ultra desde 2020, en un cuerpo delgado cercano a 8 milímetros y con carga rápida de 60 W. Pero cuidado: otros reportes de diciembre citan cifras menores, como 5.500 mAh, y Samsung aún no ha presentado oficialmente el S27 Ultra, así que la capacidad final puede cambiar. Lo que sí es tendencia confirmada en la industria es la química: varias marcas ya venden teléfonos con silicio-carbono y capacidades mucho mayores.",
+  "🤖 ¿Para qué tanta potencia? Para la IA en el propio teléfono: agentes que completan tareas de varios pasos entre apps con una sola orden, funciones de Gemini Intelligence en Android y un Neural Engine reforzado para Apple Intelligence en los reportes de Apple. Correr los modelos localmente promete respuestas más rápidas y que tus datos no salgan del equipo para cada tarea, aunque los reportes advierten requisitos exigentes, como mínimos de memoria RAM en Android, y que la precisión en tareas complejas todavía está en etapa inicial. Es decir: la IA local será el argumento de venta de 2027, pero habrá que verla en pruebas reales, no solo en presentaciones.",
+  "📌 ¿Y México? Por ahora no hay precios ni fechas oficiales de llegada para estos modelos en México, y no te vamos a inventar ninguna. Los reportes internacionales hablan de calendarios tentativos (Galaxy S27 a inicios de año, iPhone Pro de aniversario en el segundo semestre) y de presión al alza en precios por el costo de las memorias, pero todo eso puede moverse. Nuestro consejo: si tu teléfono actual funciona bien, espera a los anuncios oficiales y a las primeras pruebas de batería y temperatura antes de decidir. ¿Qué te importa más en tu próximo celular: batería, cámara o IA? Cuéntanos en los comentarios y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Los chips de 2 nm prometen 10-15% más velocidad a igual consumo o 25-30% menos gasto energético (datos de TSMC citados en reportes)",
+  "En la carrera 2027: Apple A21 Pro, Snapdragon 8 Elite Extreme Gen 6, Exynos 2700 y Google Tensor G6",
+  "Confirmado: Samsung presentó oficialmente el Exynos 2700 de 2 nm en diciembre de 2026 para la familia Galaxy S27",
+  "Filtrado/esperado: Galaxy S27 Ultra con batería de silicio-carbono de hasta 5.700 mAh; otros reportes citan 5.500 mAh y no hay anuncio oficial del teléfono",
+  "La IA en el propio teléfono (agentes, Gemini Intelligence, Apple Intelligence) es el gran argumento de 2027, con requisitos de RAM y precisión aún por probar",
+  "Sin precios ni fechas oficiales para México: no compres con base en rumores"
+ ],
+ "image": "assets/noticias/celulares-gama-alta-2027-chips-2-nanometros-baterias-silicio-carbono.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://negociosar.com/apple-y-samsung-lanzaran-en-2027-celulares-con-ia-y-chips-ultra-rapidos/",
+ "sourceName": "Negocios AR (1-2 ene 2027) y Business Today (30 dic 2026), verificados el 2 de enero de 2027; Exynos 2700 presentado oficialmente por Samsung en diciembre de 2026"
+},
+{
  "id": "consejo-programacion-33-javascript-array-fromasync",
  "title": "💡 Consejo de programación #33: en JavaScript, Array.fromAsync() convierte un iterable asíncrono en arreglo con una línea",
  "category": "Programación",
