@@ -1139,6 +1139,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-windows-27-win-tab-vista-tareas-escritorios-virtuales-windows-11",
+ "title": "💡 Consejo Windows #27: Win + Tab abre la Vista de tareas y te deja cambiar de escritorio virtual en Windows 11",
+ "category": "Windows",
+ "hue": 210,
+ "icon": "monitor",
+ "date": "2027-01-02T14:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "¿Tienes mil ventanas abiertas y pierdes tu lugar? Con Win + Tab ves todo de un vistazo y puedes separar tu trabajo, tu estudio y tu ocio en escritorios virtuales distintos.",
+ "lead": "🪟🖥️ Dos teclas para ver todas tus ventanas abiertas y saltar entre espacios de trabajo sin cerrar nada.",
+ "body": [
+  "Si tu pantalla es un caos de ventanas —el navegador, documentos, chats y música todo mezclado—, Windows 11 tiene la solución integrada y casi nadie la usa: los escritorios virtuales. Como explica Microsoft Support, un escritorio es un área de trabajo con su propio grupo de aplicaciones abiertas: puedes tener uno para trabajar, otro para estudiar y otro para tu ocio, y cambiar entre ellos sin cerrar nada ni perder tu lugar.",
+  "El atajo clave es Win + Tab: presiona la tecla Windows junto con Tab y se abre la Vista de tareas, donde ves en miniatura todas las ventanas abiertas del escritorio actual y, abajo, la fila de tus escritorios virtuales. Haz clic en una ventana para ir a ella, o en otro escritorio para cambiar de espacio al instante. También puedes abrirla pasando el cursor sobre el icono de Vista de tareas en la barra de tareas.",
+  "Para crear un escritorio nuevo: abre la Vista de tareas con Win + Tab y selecciona «Nuevo escritorio». Una vez creado, puedes hacer clic en su nombre para renombrarlo como quieras —«Trabajo», «Clases», «Juegos»— y así saber de un vistazo qué hay en cada uno. Para moverte rápido entre escritorios sin abrir la vista, usa Win + Ctrl + flecha izquierda o derecha.",
+  "Un truco extra de Microsoft: cada escritorio puede tener su propio fondo para distinguirlo visualmente. En la Vista de tareas, haz clic derecho sobre el escritorio, elige «Elegir fondo» y selecciona una imagen (solo funciona con imagen, no con presentación ni color sólido distinto por escritorio). Y si quieres ajustar qué ventanas se ven en la barra de tareas o al presionar Alt + Tab —solo las del escritorio actual o las de todos—, ve a Configuración > Sistema > Multitarea y despliega «Escritorios».",
+  "Recuerda: Win + Tab para ver todo, «Nuevo escritorio» para separar tus espacios y Win + Ctrl + flechas para saltar entre ellos. ¿Ya usabas los escritorios virtuales o todo vive en una sola pantalla? Cuéntanos en los comentarios y síguenos para el consejo de mañana. 💡"
+ ],
+ "facts": [
+  "Win + Tab abre la Vista de tareas: ves todas las ventanas abiertas y tus escritorios virtuales",
+  "Crear un escritorio: Win + Tab > «Nuevo escritorio»; puedes renombrarlo haciendo clic en su nombre",
+  "Cambiar de escritorio rápido: Win + Ctrl + flecha izquierda o derecha, sin cerrar ninguna ventana",
+  "Cada escritorio puede tener su propio fondo con imagen: clic derecho en la Vista de tareas > «Elegir fondo»",
+  "En Configuración > Sistema > Multitarea > Escritorios eliges qué ventanas muestran la barra de tareas y Alt + Tab"
+ ],
+ "image": "assets/noticias/consejo-windows-27-win-tab-vista-tareas-escritorios-virtuales-windows-11.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.microsoft.com/en-us/windows/experience/configure-multiple-desktops-in-windows",
+ "sourceName": "Microsoft Support — Configure Multiple Desktops in Windows (Windows 11), verificado el 2 de enero de 2027"
+},
+{
  "id": "por-que-ano-empieza-1-enero-calendario-romano-julio-cesar",
  "title": "📅 ¿Por qué el año empieza el 1 de enero? La pista está en Roma… y en diciembre",
  "category": "Cultura Digital",
