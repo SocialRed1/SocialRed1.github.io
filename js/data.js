@@ -1139,6 +1139,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "reglas-ia-estados-unidos-2027-chatbots-california-washington-colorado",
+ "title": "🤖 Nuevas reglas de IA en EE. UU. desde el 1 de enero de 2027: los chatbots deben decir que no son humanos",
+ "category": "Inteligencia Artificial",
+ "hue": 260,
+ "icon": "ai",
+ "date": "2027-01-02T09:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Desde el 1 de enero de 2027 entraron en vigor nuevas reglas estatales de inteligencia artificial en Estados Unidos: en Washington los chatbots de compañía deben avisar que son IA y no humanos al inicio y cada tres horas (cada hora si el usuario es menor), California pide la edad al configurar un teléfono o computadora y pausa la venta de juguetes con chatbot de compañía para menores de 16 años hasta 2031, y Colorado exige avisar y explicar las decisiones automatizadas importantes. Son leyes estatales, no nacionales, y no aplican en México.",
+ "lead": "🤖⚖️ No es una sola ley nacional: cada estado puso sus reglas, y varias ya están vigentes desde Año Nuevo.",
+ "body": [
+  "El 2027 empezó con un cambio importante para la inteligencia artificial en Estados Unidos: desde el 1 de enero entraron en vigor nuevas reglas en varios estados. Ojo con el matiz clave: no existe una ley nacional única de IA; son leyes estatales, cada una con su alcance, y ninguna aplica en México. Aun así, afectan a empresas y productos que muchos usamos a diario, así que vale la pena entender qué cambió.",
+  "🗣️ Washington: el chatbot debe decir que no es humano. La ley ESHB 2225, vigente desde el 1 de enero de 2027, obliga a los operadores de chatbots de compañía —esos que conversan de forma humana y mantienen una relación a lo largo de varias sesiones— a avisar de forma clara que el bot es generado artificialmente y no es una persona: al inicio de la interacción y al menos cada tres horas de conversación continua. Si el operador sabe que el usuario es menor de 18 años, o el bot está dirigido a menores, el aviso debe repetirse al menos cada hora. Además, las empresas deben tomar medidas razonables para que el bot nunca afirme ser humano, ni siquiera si se le pregunta directamente, y deben tener y publicar un protocolo de crisis para casos de ideación suicida o autolesión, con derivación a recursos de ayuda.",
+  "📱 California: edad al configurar el equipo y pausa a los juguetes con chatbot. Con la ley AB 1856, que modifica la Digital Age Assurance Act y opera desde el 1 de enero de 2027, al configurar una cuenta en un teléfono o computadora el sistema debe pedir la fecha de nacimiento o la edad del usuario principal. Las apps no reciben tu cumpleaños: reciben solo un rango de edad (menor de 13; 13 a menos de 16; 16 a menos de 18; o 18 o más), con el mínimo de datos necesario. Los equipos ya configurados antes deberán ofrecer esa interfaz antes del 1 de julio de 2027. Por otro lado, la ley SB 867 impone una pausa de cuatro años: hasta el 1 de enero de 2031 no se pueden fabricar, vender ni ofrecer juguetes —productos físicos de juego para menores de 16 años— que incluyan un chatbot de compañía capaz de sostener una relación social con el niño. No es una prohibición de todos los juguetes que hablan, sino de los que llevan ese tipo de chatbot.",
+  "⚖️ Colorado: explicar las decisiones automatizadas. La ley SB 26-189, vigente desde el 1 de enero de 2027, cubre la tecnología de decisiones automatizadas que influye de forma importante en decisiones trascendentales: empleo, educación, vivienda, préstamos, seguros, salud y servicios gubernamentales esenciales. Quien usa esa tecnología debe avisar con claridad que se está usando y, si el resultado es adverso —por ejemplo, un rechazo de empleo o de crédito—, entregar en un plazo de 30 días una explicación en lenguaje sencillo del papel que jugó la herramienta. La persona también puede pedir y corregir los datos personales usados y solicitar una revisión humana significativa. Las reglas detalladas del fiscal general entran en vigor el 14 de enero de 2027, y la fiscalía anunció un periodo inicial sin acciones de cumplimiento.",
+  "¿Y en México? Ninguna de estas reglas aplica aquí: son obligaciones para empresas que operan en esos estados de EE. UU. y para usuarios ubicados ahí. Lo que sí puede pasar es que, como las grandes plataformas suelen unificar funciones, algunos avisos de «estás hablando con una IA» o preguntas de edad al configurar equipos empiecen a verse también en otros países. ¿Te gustaría que en México existiera una regla así, que obligue a los chatbots a identificarse? Cuéntanos en los comentarios y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Son reglas estatales de EE. UU. vigentes desde el 1 de enero de 2027, no una ley nacional, y no aplican en México",
+  "Washington (ESHB 2225): los chatbots de compañía deben avisar que son IA y no humanos al inicio y cada 3 horas; cada hora si el usuario es menor de 18",
+  "Washington también exige medidas para que el bot nunca afirme ser humano y un protocolo público de crisis ante autolesión",
+  "California (AB 1856): al configurar teléfono o computadora se pide la edad o fecha de nacimiento; las apps reciben solo un rango de edad",
+  "California (SB 867): pausa hasta el 1 de enero de 2031 a fabricar y vender juguetes para menores de 16 con chatbot de compañía",
+  "Colorado (SB 26-189): aviso y explicación en lenguaje sencillo en 30 días ante una decisión automatizada adversa (empleo, crédito, vivienda, seguros, salud, educación)",
+  "En Colorado también se puede corregir los datos usados y pedir revisión humana; las reglas detalladas inician el 14 de enero de 2027"
+ ],
+ "image": "assets/noticias/reglas-ia-estados-unidos-2027-chatbots-california-washington-colorado.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.jdsupra.com/post/contentViewerEmbed.aspx?fid=d19d24c2-d86b-4b7b-b206-4d3eae779320&header=0&cg=GCNComputersandTechnology&jds_top=https%3A%2F%2Fgeneralcounselnews.com%2Fcategory%2Fcomputers-technology%2F",
+ "sourceName": "JD Supra (California AB 1856 y SB 867), legislatura de Washington ESHB 2225 y Colorado SB 26-189 — verificados el 2 de enero de 2027"
+},
+{
  "id": "fortnite-hotel-hazbin-star-wars-regresan-tienda-2-enero-2027",
  "title": "🚨URGENTE: ¡Hotel Hazbin y Star Wars REGRESAN a Fortnite! Lote de 4.000 paVos y skins desde 1.500",
  "category": "Videojuegos",
