@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:34:19.395307Z",
+  "generated_at": "2027-01-02T10:58:52.990235Z",
   "channel": {
     "id": "UC16anRJNg27tmKEIRGiyMEw",
     "handle": "@SocialRed-1",
@@ -7,6 +7,13 @@
     "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16anRJNg27tmKEIRGiyMEw"
   },
   "videos": [
+    {
+      "id": "R9H1vSKddP0",
+      "title": "Hedy Lamarr: la estrella de Hollywood detrás del salto de frecuencia",
+      "date": "2027-01-02T01:15:48Z",
+      "url": "https://www.youtube.com/shorts/R9H1vSKddP0",
+      "thumbnail": "https://i3.ytimg.com/vi/R9H1vSKddP0/hqdefault.jpg"
+    },
     {
       "id": "xkD6fDES4L4",
       "title": "JavaScript en 1 minuto: toReversed() invierte sin tocar el original",
@@ -699,20 +706,13 @@
       "date": "2026-12-07T21:46:54Z",
       "url": "https://www.youtube.com/watch?v=v41E_Cl6P0E",
       "thumbnail": "https://i3.ytimg.com/vi/v41E_Cl6P0E/hqdefault.jpg"
-    },
-    {
-      "id": "6HwAr5_Zna4",
-      "title": "🔥 Aprende JavaScript desde CERO | Cap. 8: Condicionales y Bucles ¡Domina la Lógica de Programación!",
-      "date": "2026-12-07T21:39:28Z",
-      "url": "https://www.youtube.com/watch?v=6HwAr5_Zna4",
-      "thumbnail": "https://i3.ytimg.com/vi/6HwAr5_Zna4/hqdefault.jpg"
     }
   ],
   "stats": {
     "subscribers": 624,
-    "views": 119058,
+    "views": 119321,
     "videos": 258,
-    "fetched_at": "2027-01-02T03:34:20.041952Z",
+    "fetched_at": "2027-01-02T10:58:53.926478Z",
     "live": true,
     "approximate": false,
     "note": "Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
@@ -724,7 +724,7 @@
     "note": "Cifras FIJAS que muestra hoy el sitio (js/channel-catalog.js: 480 suscriptores, 80,157 vistas; 75 vídeos en su lista fija). Solo referencia mientras no haya stats en vivo; NO usarlas como si estuvieran actualizadas."
   },
   "notes": [
-    "Vídeos: el RSS falló en esta ejecución (HTTP Error 503: Service Unavailable); se conservan los vídeos del JSON previo.",
+    "Vídeos: EN VIVO desde el RSS oficial del canal (últimos 15 del feed + historial conservado de ejecuciones previas, hasta 100).",
     "Cifras del canal: Cifras leídas en vivo de la página 'Acerca de' del canal. Cifras exactas, sin abreviaturas."
   ]
 }
