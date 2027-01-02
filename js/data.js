@@ -1139,6 +1139,36 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "consejo-programacion-33-javascript-array-fromasync",
+ "title": "💡 Consejo de programación #33: en JavaScript, Array.fromAsync() convierte un iterable asíncrono en arreglo con una línea",
+ "category": "Programación",
+ "hue": 45,
+ "icon": "code",
+ "date": "2027-01-02T11:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "¿Tu API entrega los datos por páginas y terminas escribiendo un ciclo for await solo para juntarlos? Array.fromAsync() recoge todo un iterable asíncrono y te devuelve un arreglo normal con una sola línea.",
+ "lead": "⚡ Es el hermano asíncrono de Array.from(): espera cada valor que llega y al final te entrega el arreglo completo.",
+ "body": [
+  "Según MDN, Array.fromAsync() es un método estático que crea un arreglo nuevo a partir de un iterable asíncrono, un iterable normal o un objeto parecido a un arreglo, y devuelve una promesa que se cumple con ese arreglo cuando la fuente termina. En la práctica: en lugar de declarar un arreglo vacío, recorrer con for await...of e ir haciendo push() valor por valor, lo resuelves con una línea y un await.",
+  "Ejemplo: async function* paginas() { yield \"página 1\"; yield \"página 2\"; yield \"página 3\"; } const todo = await Array.fromAsync(paginas()); console.log(todo); La salida es: [ \"página 1\", \"página 2\", \"página 3\" ]. Piensa en paginas() como una API paginada que va entregando resultados poco a poco: Array.fromAsync() los espera uno por uno, en orden, y te da todo junto al final. También acepta una segunda función para transformar cada valor mientras lo recoge, igual que Array.from().",
+  "Ojo con dos detalles: primero, no olvides el await, porque sin él obtienes la promesa, no el arreglo. Segundo, recoge los valores en orden y de forma secuencial, así que es ideal para fuentes paginadas u ordenadas; si necesitas lanzar muchas peticiones al mismo tiempo, para eso sigue siendo mejor Promise.all(). Y si la fuente es infinita o enorme, juntarla toda en memoria puede salir caro: ahí conviene procesar valor por valor con for await.",
+  "Compatibilidad: está disponible en Chrome y Edge 121, Firefox 115, Safari 16.4 y Node.js 22 en adelante, así que en navegadores y servidores actuales ya lo puedes usar sin librerías. En entornos más viejos (por ejemplo Node 20) no existe y tocaría el ciclo for await de siempre o un polyfill.",
+  "Recuerda: iterable asíncrono + await Array.fromAsync() = arreglo listo en una línea. ¿Ya lo probaste con alguna API paginada o seguías con el ciclo manual? Cuéntanos en los comentarios y síguenos para el consejo de mañana."
+ ],
+ "facts": [
+  "Array.fromAsync() crea un arreglo desde un iterable asíncrono y devuelve una promesa con el resultado (MDN)",
+  "Ejemplo: const todo = await Array.fromAsync(paginas()); → [ \"página 1\", \"página 2\", \"página 3\" ]",
+  "Ideal para APIs paginadas: espera los valores en orden, sin ciclo for await ni push() manual",
+  "No olvides el await: sin él tienes la promesa, no el arreglo",
+  "Disponible en Chrome/Edge 121, Firefox 115, Safari 16.4 y Node.js 22+; en entornos viejos usa for await o un polyfill"
+ ],
+ "image": "assets/noticias/consejo-programacion-33-javascript-array-fromasync.jpg",
+ "imageCredit": "Ejemplo Social Red",
+ "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fromAsync",
+ "sourceName": "MDN Web Docs: Array.fromAsync() (JavaScript)"
+},
+{
  "id": "fraudes-enero-enlaces-qr-falsos-bancos-tiendas-rebajas",
  "title": "🛡️ Fraudes de enero: enlaces y QR falsos que imitan a tu banco y a tiendas en rebajas",
  "category": "Ciberseguridad",
