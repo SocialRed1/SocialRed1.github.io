@@ -1058,7 +1058,20 @@ SR.ITEMS = {
   // (bazar.earth, Checked Jan 1, 2027), sin cambio; sin otros
   // precios >7 días con lectura distinta verificada hoy.
     { id: 'turtle-beach-stealth-600-negro', name: 'Audífonos Turtle Beach Stealth 600 (negro)', tagline: 'Inalámbrico multiplataforma con 80 horas', desc: 'Audífonos gamer inalámbricos para Xbox, PS5, PC y celular, con Bluetooth, drivers de 50 mm, micrófono flip-to-mute y hasta 80 horas de batería.', price: 109.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0CYWFH5Y9?tag=socialred01-20', image: 'assets/compras/turtle-beach-stealth-600-negro.jpg', hue: 140, icon: 'game', tags: ['turtle-beach', 'audifonos', 'gaming', 'xbox', 'inalambrico'], rating: 4.3 },
-    { id: 'xbox-wireless-controller-robot-white', name: 'Control inalámbrico Xbox (Robot White)', tagline: 'El control oficial de Xbox en oferta', desc: 'Control oficial de Xbox en blanco Robot White, con D-pad híbrido, gatillos texturizados, Bluetooth y USB-C para consola, PC y juego en la nube.', price: 42.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F1HTGDTL?tag=socialred01-20', image: 'assets/compras/xbox-wireless-controller-robot-white.jpg', hue: 120, icon: 'game', tags: ['xbox', 'control', 'gaming', 'inalambrico', 'bluetooth'] }
+    { id: 'xbox-wireless-controller-robot-white', name: 'Control inalámbrico Xbox (Robot White)', tagline: 'El control oficial de Xbox en oferta', desc: 'Control oficial de Xbox en blanco Robot White, con D-pad híbrido, gatillos texturizados, Bluetooth y USB-C para consola, PC y juego en la nube.', price: 42.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0F1HTGDTL?tag=socialred01-20', image: 'assets/compras/xbox-wireless-controller-robot-white.jpg', hue: 120, icon: 'game', tags: ['xbox', 'control', 'gaming', 'inalambrico', 'bluetooth'] },
+  // 2 ene 2027: +2 productos (Razer BlackShark V3 Wireless blanco
+  // $119.00, ASIN B0FH5T1RD1, verificado HOY con Eye on the Price:
+  // lectura 2 ene 6:29 AM ET, vendido por Amazon.com, lista $149.99.
+  // DJI Osmo Pocket 3 $439.00, ASIN B0CG19QXWD, verificado HOY con
+  // Eye on the Price: lectura 2 ene 6:07 AM ET). Sin rating: no hay
+  // estrellas Amazon verificadas hoy para estos ASIN. Imágenes
+  // locales: foto de producto Overclockers UK (Razer) y foto de
+  // producto Visuals France (DJI). Mantenimiento: precios de hoy
+  // revisados sin cambio para Arctis Nova 5, Cloud III S Wireless,
+  // Kraken V4 X y ROG Pelta; sin otros precios >7 días con lectura
+  // distinta verificada hoy.
+    { id: 'razer-blackshark-v3-wireless-blanco', name: 'Audífonos Razer BlackShark V3 Wireless (blanco)', tagline: 'Latencia ultrabaja para competir', desc: 'Audífonos gamer inalámbricos con drivers de 50 mm, 2.4 GHz y Bluetooth, micrófono desmontable y hasta 70 horas de batería.', price: 119.00, currency: 'USD', category: 'Gaming', store: 'amazon', url: 'https://www.amazon.com/dp/B0FH5T1RD1?tag=socialred01-20', image: 'assets/compras/razer-blackshark-v3-wireless-blanco.jpg', hue: 140, icon: 'game', tags: ['razer', 'audifonos', 'gaming', 'inalambrico', 'esports'] },
+    { id: 'dji-osmo-pocket-3', name: 'Cámara DJI Osmo Pocket 3', tagline: 'Video 4K estable en tu bolsillo', desc: 'Cámara de bolsillo con sensor CMOS de 1 pulgada, video 4K a 120 fps, estabilización en 3 ejes y pantalla giratoria de 2 pulgadas.', price: 439.00, currency: 'USD', category: 'Cámaras', store: 'amazon', url: 'https://www.amazon.com/dp/B0CG19QXWD?tag=socialred01-20', image: 'assets/compras/dji-osmo-pocket-3.jpg', hue: 200, icon: 'play', tags: ['dji', 'camara', 'vlog', '4k', 'creadores'] }
   ]
 };
 
