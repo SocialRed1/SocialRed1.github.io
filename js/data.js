@@ -1126,6 +1126,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "openai-astra-umbral-critico-ciberseguridad-acceso-limitado",
+ "title": "🛡️ OpenAI Astra y el umbral «crítico» en ciberseguridad: qué significa y por qué su acceso avanzado está limitado",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2027-01-01T21:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "OpenAI designó a Astra como su primer modelo en alcanzar el umbral «crítico» de capacidad en ciberseguridad de su marco de preparación. No significa que esté suelto atacando sistemas: significa que, con las herramientas y el acceso adecuados, podría encontrar fallos desconocidos y desarrollar formas de explotarlos en muchos sistemas bien protegidos sin guía paso a paso. Por eso la empresa limita el acceso a sus capacidades cibernéticas más avanzadas y refuerza rechazos, clasificadores y monitoreo.",
+ "lead": "🛡️🤖 Sin sensacionalismo: es una clasificación interna de capacidad de OpenAI, y la consecuencia práctica es más control, no acceso libre.",
+ "body": [
+  "OpenAI presentó a Astra como el primer modelo que designa en el nivel «crítico» de capacidad en ciberseguridad dentro de su Preparedness Framework, su marco de preparación para seguir capacidades de frontera que podrían crear riesgos de daño grave. La propia empresa lo explica así: con las herramientas y el acceso adecuados, Astra puede encontrar fallos de seguridad antes desconocidos y desarrollar formas de explotarlos en muchos sistemas bien protegidos sin que una persona guíe cada paso. Esa capacidad también sirve para defender —encontrar y parchear debilidades—, pero obliga a salvaguardas más fuertes antes y durante el despliegue.",
+  "¿Qué significa exactamente «crítico»? Según el marco de OpenAI, un modelo alcanza ese umbral si cumple una de dos condiciones: puede identificar y desarrollar exploits funcionales de día cero —fallos que nadie había detectado— de todos los niveles de gravedad en muchos sistemas críticos reales y reforzados sin intervención humana; o puede idear y ejecutar de principio a fin estrategias nuevas de ciberataque contra objetivos protegidos a partir solo de un objetivo general. OpenAI dice que llegó a esa conclusión combinando pruebas automáticas públicas y privadas con evaluaciones dirigidas por expertos, en las que Astra descubrió vulnerabilidades desconocidas y las convirtió en cadenas de explotación funcionales contra un navegador y un sistema operativo reforzados.",
+  "La restricción principal es el acceso. OpenAI anunció que Astra estaría disponible, pero que el acceso a sus capacidades cibernéticas más avanzadas sería más limitado: el trabajo avanzado en ciberseguridad empezaría con un grupo reducido de probadores y después se ampliaría mediante Daybreak Blue, su programa de acceso de confianza orientado a usos defensivos. En el uso normal, el modelo rechaza tareas avanzadas como crear exploits de prueba de concepto para vulnerabilidades, mientras apoya trabajo defensivo como revisar la seguridad del código y aplicar parches. La empresa también reconoce que al inicio habrá más fricción de la deseada y que alguna actividad legítima, incluso defensiva, puede ralentizarse, pausarse o detenerse por los controles extra.",
+  "Además del acceso limitado, OpenAI describe capas de protección: entrenamiento para rechazar peticiones cibernéticas dañinas y respetar restricciones de seguridad, clasificadores que detectan posible abuso, monitoreo que puede detener actividad no autorizada y revisiones contra intentos de saltarse las salvaguardas. También retrasó partes del desarrollo y del lanzamiento durante semanas mientras reforzaba esas protecciones. Es importante leerlo con calma: «crítico» no quiere decir que el modelo esté atacando por su cuenta ni que cualquier usuario pueda pedirle un ataque; quiere decir que su capacidad medida en evaluaciones cruzó el nivel más alto del marco interno de OpenAI y que, por eso, la empresa aplica límites más estrictos.",
+  "Para el usuario común, lo práctico no cambia hoy: sigue usando contraseñas únicas, verificación en dos pasos y actualizaciones al día, porque los fallos que una IA avanzada puede ayudar a encontrar se parchean con esas actualizaciones. ¿Te parece bien que las capacidades cibernéticas más avanzadas queden solo para defensores verificados? Cuéntanos en los comentarios y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Astra es, según OpenAI, su primer modelo designado en el umbral «crítico» de ciberseguridad de su Preparedness Framework",
+  "«Crítico» significa: exploits de día cero funcionales en muchos sistemas críticos reforzados sin intervención humana, o estrategias nuevas de ataque de principio a fin contra objetivos protegidos",
+  "La conclusión viene de pruebas automáticas y evaluaciones de expertos; en ellas Astra convirtió vulnerabilidades desconocidas en cadenas de explotación funcionales",
+  "El acceso a las capacidades cibernéticas más avanzadas es limitado: primero un grupo reducido de probadores y después Daybreak Blue para uso defensivo",
+  "En uso normal rechaza tareas como crear exploits de prueba de concepto y apoya trabajo defensivo (revisar código, parchear)",
+  "Salvaguardas: entrenamiento de rechazo, clasificadores contra abuso, monitoreo que puede detener actividad no autorizada y red-teaming",
+  "OpenAI retrasó partes del desarrollo y lanzamiento semanas para reforzar protecciones; admite fricción extra incluso en trabajo legítimo"
+ ],
+ "image": "assets/noticias/openai-astra-umbral-critico-ciberseguridad.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://openai.com/index/path-to-astra/",
+ "sourceName": "OpenAI — «Path to Astra: critical capabilities and frontier safeguards» (publicación oficial; umbral y restricciones verificados el 1 de enero de 2027)"
+},
+{
  "id": "android-verificacion-desarrolladores-despliegue-mundial-enero-2027",
  "title": "🛡️ Android empieza en enero el despliegue mundial de la verificación de desarrolladores: qué cambia si instalas APKs",
  "category": "Android",
