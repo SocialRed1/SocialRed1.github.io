@@ -1126,6 +1126,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "android-verificacion-desarrolladores-despliegue-mundial-enero-2027",
+ "title": "🛡️ Android empieza en enero el despliegue mundial de la verificación de desarrolladores: qué cambia si instalas APKs",
+ "category": "Android",
+ "hue": 150,
+ "icon": "phone",
+ "date": "2027-01-01T20:00:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Google empieza en enero de 2027 a expandir a todo el mundo la verificación de desarrolladores de Android: en teléfonos certificados, las apps deberán venir de desarrolladores con identidad verificada, también fuera de Google Play. Empieza con 7 tiendas y se extenderá a todos los países y fuentes de instalación en varios meses. Instalar APKs no desaparece, pero hacerlo de un desarrollador no registrado exigirá un proceso avanzado único con espera de 24 horas.",
+ "lead": "🛡️📱 Sin alarmar: no es el fin de los APKs, pero Android sí cambia la regla por defecto a partir de este mes.",
+ "body": [
+  "Android empieza este enero de 2027 el despliegue mundial de su verificación de desarrolladores. La idea de Google es sencilla de explicar: en un teléfono Android certificado (los que se venden normalmente con los servicios de Google y Play Protect, con Android 8 o superior), una app solo se instalará y actualizará de forma normal si viene de un desarrollador que verificó su identidad y registró su app. Y ojo: esto aplica también fuera de Google Play, no solo dentro de la tienda de Google.",
+  "El despliegue no llega a todos el mismo día. Empieza en enero con siete tiendas participantes: Google Play, Galaxy Store de Samsung, Honor App Market, Oppo App Market, Xiaomi GetApps, Transsion Palm Store y vivo V-Appstore. Después, durante varios meses, las protecciones se irán expandiendo país por país hasta cubrir todos los países y todas las fuentes de instalación, incluidos los APK directos que descargas de una página web. Google no ha publicado el día exacto de enero ni un calendario por país, así que para México todavía no hay una fecha anunciada: cuando llegue, será gradual, no de golpe.",
+  "Esto no es completamente nuevo: las protecciones ya están activas desde el 30 de septiembre de 2026 en tiendas participantes de Brasil, Indonesia, Singapur y Tailandia. Enero marca el inicio de la expansión al resto del mundo, y la guía de Google para distribuidores pone el 1 de marzo de 2027 como fecha objetivo para que las demás tiendas estén listas. Según Google, las apps de desarrolladores ya registrados representan más del 99 % de las instalaciones de Android en el mundo, así que para la mayoría de la gente que descarga de tiendas conocidas no cambiará nada en el día a día.",
+  "¿Y si instalas APKs por tu cuenta? La instalación manual (sideloading) no desaparece: un desarrollador verificado puede seguir distribuyendo su app desde su propia web o cualquier tienda, y se instalará normal. Lo que cambia es el trato a las apps de desarrolladores no registrados: ya no se podrán instalar por el flujo normal, y habrá que completar una sola vez el llamado «flujo avanzado»: activar el modo de desarrollador, confirmar que nadie te está presionando para hacerlo, reiniciar el teléfono, esperar 24 horas de seguridad y confirmar con huella, rostro o PIN, eligiendo si el permiso dura 7 días o queda permanente. La espera busca frenar estafas en las que un falso empleado del banco o de soporte te apura a instalar una app maliciosa. Instalar por ADB desde una computadora, como hacen los desarrolladores, sigue sin verificación ni espera, y los equipos no certificados o con AOSP sin servicios de Google quedan fuera de la regla.",
+  "En resumen: a partir de este mes, la identidad verificada se vuelve el camino normal en Android y lo anónimo pasa a ser la excepción con pasos extra. Si dependes de alguna app instalada por APK, vale la pena revisar si su desarrollador ya se verificó o si hay una versión registrada disponible. ¿Te parece una buena medida contra estafas o un candado de más? Cuéntanos en los comentarios y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "El despliegue mundial empieza en enero de 2027 con 7 tiendas: Google Play, Galaxy Store, Honor, Oppo, Xiaomi, Transsion y vivo",
+  "Se expandirá en varios meses a todos los países y todas las fuentes de instalación, incluidos APK directos; sin fecha exacta por país (México aún sin fecha)",
+  "Aplica a teléfonos Android certificados con Android 8 o superior; equipos no certificados/AOSP quedan fuera",
+  "Ya está activo desde el 30 de septiembre de 2026 en Brasil, Indonesia, Singapur y Tailandia (tiendas participantes)",
+  "Instalar APKs no desaparece: apps de desarrolladores verificados se instalan normal desde cualquier canal",
+  "Apps de desarrolladores no registrados exigirán el flujo avanzado único: modo desarrollador, reinicio, espera de 24 horas y confirmación con huella/PIN (7 días o permanente)",
+  "Instalar por ADB desde computadora sigue sin verificación ni espera"
+ ],
+ "image": "assets/noticias/android-verificacion-desarrolladores-despliegue-mundial-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.ghacks.net/2027/01/01/android-developer-verification-global-2027/",
+ "sourceName": "gHacks (1 ene 2027) y Android Developers Blog de Google — alcance y calendario verificados el 1 de enero de 2027"
+},
+{
  "id": "revisa-suscripciones-enero-2027-android-iphone-cancela",
  "title": "📱 Primer día del año: revisa tus suscripciones de enero y cancela las que ya no usas",
  "category": "Tech y Vida Diaria",
