@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "revisa-suscripciones-enero-2027-android-iphone-cancela",
+ "title": "📱 Primer día del año: revisa tus suscripciones de enero y cancela las que ya no usas",
+ "category": "Tech y Vida Diaria",
+ "hue": 160,
+ "icon": "phone",
+ "date": "2027-01-01T19:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Empieza 2027 sin cargos sorpresa: revisa hoy en tu celular qué suscripciones se renuevan en enero y cancela las que ya no usas antes de que cobren. Te damos los pasos oficiales para Android (Google Play) y iPhone (App Store).",
+ "lead": "🧹📱 Año nuevo, celular limpio: cinco minutos hoy te pueden ahorrar varios cobros en enero.",
+ "body": [
+  "El 1 de enero es el mejor momento para revisar las suscripciones de tu celular: muchas pruebas gratis de diciembre, apps que instalaste por una oferta y servicios que ya no abres se renuevan solos en estos días. Si no los cancelas antes de la fecha de renovación, el cobro se hace automáticamente a tu tarjeta o método de pago, aunque ya ni uses la app. La buena noticia es que revisarlas toma menos de cinco minutos, tanto en Android como en iPhone.",
+  "📗 En Android (Google Play): abre la app Google Play, toca tu foto de perfil arriba a la derecha y entra en «Pagos y suscripciones» y luego «Suscripciones». Ahí verás la lista completa con la fecha de renovación de cada una. Toca la que ya no quieras, pulsa «Cancelar suscripción» y sigue las instrucciones hasta confirmar. Ojo con dos cosas que aclara Google: desinstalar la app NO cancela la suscripción, y debes estar en la cuenta de Google correcta, porque si la compraste con otra cuenta no aparecerá en la lista. Al cancelar conservas el acceso hasta que termine el periodo que ya pagaste.",
+  "🍎 En iPhone (App Store): abre «Configuración», toca tu nombre arriba de todo y entra en «Suscripciones». Verás las activas con su fecha de vencimiento. Toca la que quieras dar de baja y pulsa «Cancelar suscripción» (a veces hay que bajar un poco para ver el botón). Si no aparece el botón de cancelar o ves un mensaje de vencimiento en rojo, esa suscripción ya está cancelada y no te cobrará de nuevo. Apple recuerda además que las pruebas gratis deben cancelarse al menos 24 horas antes de que terminen para que no se conviertan en cobro.",
+  "⚠️ Un detalle que confunde a muchos: una suscripción solo se cancela donde se compró. Si te suscribiste directo en la página web del servicio (por ejemplo, en el sitio de una plataforma de streaming), no aparecerá ni en Google Play ni en la App Store, y tendrás que cancelarla en esa web. Si no encuentras un cargo, revisa tu correo buscando el recibo y tu estado de cuenta para ver quién te está cobrando.",
+  "Haz la revisión completa hoy: quédate solo con lo que de verdad usas, cancela el resto y empieza 2027 sin cargos olvidados. ¿Cuántas suscripciones encontraste que ni recordabas? Cuéntanos en los comentarios y síguenos para más consejos de tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Android: Google Play > foto de perfil > Pagos y suscripciones > Suscripciones > elige y toca «Cancelar suscripción»",
+  "Desinstalar la app NO cancela la suscripción en Google Play; hay que cancelarla en la lista de suscripciones",
+  "iPhone: Configuración > tu nombre > Suscripciones > elige y toca «Cancelar suscripción»",
+  "Si en iPhone no hay botón de cancelar o el vencimiento sale en rojo, ya está cancelada",
+  "Las pruebas gratis en Apple deben cancelarse al menos 24 horas antes de que terminen",
+  "Una suscripción solo se cancela donde se compró: si fue en la web del servicio, no sale en las tiendas de apps"
+ ],
+ "image": "assets/noticias/revisa-suscripciones-enero-2027-android-iphone-cancela.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://support.google.com/googleplay/answer/7018481?hl=es&co=GENIE.Platform=Android",
+ "sourceName": "Ayuda de Google Play (cancelar suscripciones) y Soporte de Apple https://support.apple.com/es-mx/118428 — pasos verificados el 1 de enero de 2027"
+},
+{
  "id": "fortnite-shakira-segunda-skin-tienda-2-enero-2027",
  "title": "🐺🎤 Shakira tendría una SEGUNDA skin en Fortnite: llegaría mañana 2 de enero a la tienda",
  "category": "Videojuegos",
