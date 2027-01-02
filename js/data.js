@@ -1139,6 +1139,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "por-que-ano-empieza-1-enero-calendario-romano-julio-cesar",
+ "title": "📅 ¿Por qué el año empieza el 1 de enero? La pista está en Roma… y en diciembre",
+ "category": "Cultura Digital",
+ "hue": 35,
+ "icon": "calendar",
+ "date": "2027-01-02T13:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Cada enero tu celular cambia de año como si fuera lo más natural, pero el 1 de enero no lo marca el cielo: es una decisión romana. El año primitivo empezaba en marzo, en el 153 a. C. los cónsules empezaron a tomar posesión el 1 de enero, Julio César mantuvo esa fecha en su calendario del 45 a. C. y el gregoriano de 1582 la heredó.",
+ "lead": "📅🏛️ Diciembre significa «décimo»… y ahí está la pista de que el año no siempre empezó en enero.",
+ "body": [
+  "Ayer brindaste, hoy tu celular ya dice 2027 y todas tus apps cuentan los días desde el 1 de enero. Pero esa fecha no viene de un fenómeno astronómico: no es el solsticio ni un equinoccio. Es una herencia administrativa de la antigua Roma que sobrevivió más de dos mil años y que hoy ordena vencimientos, cumpleaños, nóminas, suscripciones y hasta el contador de rachas de tus aplicaciones.",
+  "🏛️ La pista está en los nombres de los meses. Septiembre, octubre, noviembre y diciembre vienen de las palabras latinas para séptimo, octavo, noveno y décimo. ¿Décimo diciembre? Sí: según la tradición romana, el calendario primitivo tenía diez meses, empezaba en marzo (Martius, mes de Marte) y terminaba en diciembre, dejando el invierno fuera de la cuenta. Después se añadieron enero y febrero; enero, Ianuarius, toma su nombre de Jano, el dios de dos caras de las puertas y los comienzos, que mira al pasado y al futuro a la vez. Muy apropiado para abrir el año, ¿no?",
+  "⚖️ El giro clave llegó en el 153 a. C.: los cónsules, los dos magistrados que gobernaban la República romana y daban nombre al año, empezaron a tomar posesión el 1 de enero en lugar de hacerlo en marzo. Como el año se contaba por los cónsules, el inicio oficial del año se movió con ellos. Es decir, no fue una decisión de astrónomos, sino de gobierno: el calendario se alineó con el cambio de autoridades.",
+  "🌞 ¿Y Julio César? Aquí viene el matiz que casi nadie cuenta: César no inventó el 1 de enero, lo heredó y lo mantuvo. Su gran reforma, asesorado por el astrónomo Sosígenes de Alejandría, fue otra: en el 45 a. C. entró en vigor el calendario juliano, basado en el Sol, con años de 365 días y un día extra cada cuatro años (el bisiesto). Antes, el calendario romano dependía de ajustes irregulares y se había desfasado de las estaciones. César ordenó la duración del año; el arranque en enero ya venía de antes.",
+  "⛪ Ni así quedó todo cerrado: durante siglos, en muchos lugares de la Europa cristiana el año nuevo se celebró en otras fechas, como el 25 de marzo o Navidad. El empujón definitivo llegó en 1582, cuando el papa Gregorio XIII introdujo el calendario gregoriano para corregir el pequeño error acumulado del juliano (unos 11 minutos de más por año) y mantuvo el 1 de enero como inicio. Ese es el calendario que hoy usa casi todo el mundo, incluido el de tu teléfono.",
+  "📌 Así que la próxima vez que una app te pida renovar en enero o que cuentes los días para un vencimiento, recuerda: estás usando una decisión política romana de hace más de 2.100 años, pulida por César y por Gregorio XIII. ¿Te imaginas celebrar Año Nuevo en marzo, como en la Roma primitiva? Cuéntanos en los comentarios y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "El calendario romano primitivo, según la tradición, tenía diez meses y empezaba en marzo; por eso diciembre significa «décimo»",
+  "Enero (Ianuarius) lleva el nombre de Jano, dios de dos caras de los comienzos y las transiciones",
+  "En el 153 a. C. los cónsules romanos empezaron a tomar posesión el 1 de enero y el inicio oficial del año se movió a esa fecha",
+  "Julio César no inventó el 1 de enero: lo mantuvo en el calendario juliano que entró en vigor en el 45 a. C., con 365 días y bisiesto cada cuatro años",
+  "Durante siglos muchos lugares celebraron el año nuevo en otras fechas, como el 25 de marzo",
+  "El calendario gregoriano de 1582 corrigió el desfase del juliano y conservó el 1 de enero; es el que hoy usa tu celular"
+ ],
+ "image": "assets/noticias/por-que-ano-empieza-1-enero-calendario-romano-julio-cesar.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+ "sourceName": "National Geographic, «The new year once started in March—here's why», y El Observador (2 ene 2027), verificados el 2 de enero de 2027"
+},
+{
  "id": "celulares-gama-alta-2027-chips-2-nanometros-baterias-silicio-carbono",
  "title": "📱 Celulares de gama alta 2027: chips de 2 nanómetros, baterías de silicio-carbono hasta 5.700 mAh e IA en el teléfono",
  "category": "Celulares",
