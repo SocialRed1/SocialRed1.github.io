@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-hotel-hazbin-star-wars-regresan-tienda-2-enero-2027",
+ "title": "🚨URGENTE: ¡Hotel Hazbin y Star Wars REGRESAN a Fortnite! Lote de 4.000 paVos y skins desde 1.500",
+ "category": "Videojuegos",
+ "hue": 350,
+ "icon": "game",
+ "date": "2027-01-02T06:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "La tienda de Fortnite de hoy, 2 de enero de 2027, trae de vuelta Hotel Hazbin por primera vez desde su estreno —Alastor, Charlie y Vagatha, con lote completo de 4.000 paVos— y también a Anakin, Padmé y Darth Maul de Star Wars por 1.500 paVos cada uno. Todo se va el 6 de enero.",
+ "lead": "🏨⚔️ Doble regreso en la tienda: el hotel más infernal y una galaxia muy, muy lejana, hasta el 6 de enero.",
+ "body": [
+  "La tienda de objetos de Fortnite amaneció hoy, sábado 2 de enero de 2027, con un doble regreso de los que se celebran: Hotel Hazbin (Hazbin Hotel) y Star Wars están de vuelta. No es una filtración: son las ofertas ya visibles en la rotación de hoy, con precios y fecha de salida publicados en los datos de la tienda. Si te perdiste alguna de las dos colecciones en su momento, esta es tu segunda oportunidad, pero con fecha límite: ambas se van el 6 de enero.",
+  "🏨 Hotel Hazbin regresa por primera vez desde su estreno. Alastor, Charlie Morningstar y Vagatha solo habían estado a la venta del 17 al 26 de octubre de 2026, durante su debut, y llevaban 68 días sin salir. Hoy Alastor cuesta 1.800 paVos (incluye su Radio y su Bastón, además de su estilo Forma demoníaca), mientras que la princesa Charlie Morningstar (con KeeKee) y Vagatha (con sus Alas) cuestan 1.500 paVos cada una. La jugada inteligente, si quieres a los tres, es el lote completo: 4.000 paVos por los tres trajes y el resto de la colección —gestos, teclado y micrófono de Festival y las dos canciones de la serie—, cuando por separado todo sumaría 10.900. Solo los tres trajes sueltos ya costarían 4.800, así que el lote sale más barato que comprarlos uno por uno.",
+  "⚔️ De Star Wars vuelven Anakin Skywalker, Padmé Amidala y Darth Maul, que no salían desde principios de mayo de 2026: más de 230 días de espera, un regreso sorpresa en enero cuando muchos esperaban mayo. Cada traje cuesta 1.500 paVos e incluye su accesorio mochilero (el Holocrón Jedi de Anakin, el Trozo de japor de Padmé y el Droide sonda Sith de Maul). Si quieres el conjunto completo de cada personaje, hay lotes: Anakin por 2.300 paVos (en lugar de 3.600), Darth Maul por 2.200 (en lugar de 3.100) y Padmé por 2.100 (en lugar de 2.800), con pico y ala delta incluidos. No hay un lote que junte a los tres: los tres trajes sueltos suman 4.500 paVos.",
+  "⏰ ¿Hasta cuándo tienes? Según los datos de la tienda, las ofertas de Hotel Hazbin y Star Wars están publicadas hasta el 6 de enero de 2027 a las 23:59 UTC, es decir, hasta las 17:59 de ese día en el centro de México. Después de esa hora saldrán de la rotación y no se podrán comprar ni regalar hasta que Epic las vuelva a poner, sin fecha garantizada. Recuerda que la tienda cambia todos los días a las 00:00 UTC (18:00 del día anterior en Ciudad de México), así que revisa el contador en tu propio juego antes de decidir.",
+  "En resumen: si eres fan de Hotel Hazbin, el lote de 4.000 paVos es la compra que más ahorra hoy; si lo tuyo es Star Wars, Anakin, Padmé y Maul están a 1.500 paVos cada uno tras más de siete meses fuera. ¿Cuál vas a llevarte a tu taquilla? Cuéntanos en los comentarios y síguenos para más Fortnite y tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Hotel Hazbin regresa hoy 2 de enero de 2027 por primera vez desde su estreno (17–26 de octubre de 2026; 68 días sin salir)",
+  "Alastor cuesta 1.800 paVos; Charlie Morningstar y Vagatha, 1.500 paVos cada una",
+  "El lote completo de Hotel Hazbin cuesta 4.000 paVos en lugar de 10.900: más barato que los tres trajes sueltos (4.800)",
+  "Anakin Skywalker, Padmé Amidala y Darth Maul vuelven por 1.500 paVos cada uno, tras no salir desde principios de mayo de 2026",
+  "Lotes Star Wars: Anakin 2.300, Darth Maul 2.200 y Padmé 2.100 paVos, con pico y ala delta",
+  "Ambas colecciones se van el 6 de enero de 2027 a las 23:59 UTC (17:59 en el centro de México)"
+ ],
+ "image": "assets/noticias/fortnite-hotel-hazbin-star-wars-regresan-tienda-2-enero-2027.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://cuentazone.com/blog/tienda-fortnite-hoy-2-enero-2027/",
+ "sourceName": "CuentaZone — tienda de Fortnite del 2 de enero de 2027 (precios y fechas verificados también en ClanCamp y TeachMeToGame el 2 de enero de 2027)"
+},
+{
  "id": "openai-astra-umbral-critico-ciberseguridad-acceso-limitado",
  "title": "🛡️ OpenAI Astra y el umbral «crítico» en ciberseguridad: qué significa y por qué su acceso avanzado está limitado",
  "category": "Ciberseguridad",
