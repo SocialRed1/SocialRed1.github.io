@@ -1126,6 +1126,37 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fortnite-shakira-segunda-skin-tienda-2-enero-2027",
+ "title": "🐺🎤 Shakira tendría una SEGUNDA skin en Fortnite: llegaría mañana 2 de enero a la tienda",
+ "category": "Videojuegos",
+ "hue": 320,
+ "icon": "game",
+ "date": "2027-01-01T18:29:19-06:00",
+ "author": "Redacción Social Red",
+ "read": 2,
+ "excerpt": "Shakira confirmó que mañana 2 de enero de 2027 llega una sorpresa suya a Fortnite. Hoy, filtradores conocidos reportaron el detalle: sería una segunda skin distinta a la del pase de batalla, con mochila, pico y tres pistas musicales, a la venta en la tienda desde las 18:00 centro de México. Epic aún no lo confirma oficialmente: es filtración, no anuncio.",
+ "lead": "🐺 La Loba no se va: mañana habría nuevo look de Shakira en la tienda, pero ojo, todavía es filtración sin confirmar por Epic.",
+ "body": [
+  "Shakira ya está en Fortnite desde el 5 de diciembre de 2026 como parte del pase de batalla de Fortnite Infinite (se desbloquea en el nivel 60 y el pase cierra el 3 de marzo de 2027), pero todo apunta a que su colaboración tendrá una segunda parte. La propia artista confirmó el 30 de diciembre en su Instagram que el 2 de enero de 2027 llega una sorpresa suya al juego, aunque sin dar detalles del contenido ni la hora.",
+  "Hoy 1 de enero, los filtradores Shiina y FireMonkey publicaron el detalle de esa sorpresa, y hay que decirlo claro: es una filtración, Epic Games todavía no lo confirma oficialmente. Según esos reportes, sería una segunda skin de Shakira, con un look distinto al del pase de batalla, acompañada de una mochila decorativa, un pico y tres pistas musicales (Jam Tracks), posiblemente vendidos como lote. No se ha filtrado el diseño del traje, los títulos de las canciones ni ningún precio en pavos.",
+  "Los horarios reportados para mañana sábado 2 de enero, en hora centro de México, serían estos: a las 12:00 del mediodía los cosméticos se revelarían dentro del juego (los datos se descifrarían y se podría ver el nuevo look) y a las 18:00, con el cambio diario de tienda, saldrían a la venta. Esa hora de tienda coincide con la rotación normal de Epic, pero sigue siendo horario filtrado, no oficial: si vas a comprar, revisa la tienda oficial a esa hora y confirma contenido y precio antes de gastar tus pavos.",
+  "Ojo con no confundirla con la Shakira del pase: esa sigue siendo recompensa del pase de batalla y, por las reglas de Epic, los objetos de un pase pueden llegar a la tienda recién 18 meses después de que el pase cierra, así que el traje del pase no es el que saldría mañana. La de mañana sería un atuendo nuevo y separado, pensado para venderse en la tienda. Tampoco está confirmado que haya concierto o evento en vivo: lo reportado es revelación de cosméticos y venta en tienda, nada más.",
+  "En resumen: la fecha, 2 de enero, la confirmó la propia Shakira; el contenido y las horas son filtración de hoy sin confirmar por Epic. Mañana al mediodía centro de México deberíamos ver el nuevo look y a las 18:00 saber el precio real en la tienda. ¿La vas a comprar o te quedas con la Shakira Loba del pase? Cuéntanos en los comentarios. 🐺🎤"
+ ],
+ "facts": [
+  "Confirmado por la propia Shakira el 30 de diciembre: una sorpresa suya llega a Fortnite el 2 de enero de 2027",
+  "Filtración de hoy 1 de enero (Shiina y FireMonkey): segunda skin distinta a la del pase, con mochila, pico y tres pistas musicales, posible lote",
+  "Horarios reportados, sin confirmar por Epic: revelación en el juego mañana 2 de enero 12:00 centro de México y venta en tienda 18:00 centro",
+  "Sin confirmar: diseño del traje, títulos de las canciones y precio en pavos; Epic no ha anunciado el lote",
+  "La Shakira del pase de batalla (nivel 60, pase hasta el 3 de marzo de 2027) es otra: no es la que saldría mañana",
+  "No hay concierto confirmado: lo reportado es revelación de cosméticos y venta en tienda"
+ ],
+ "image": "assets/noticias/fortnite-shakira-segunda-skin-tienda-2-enero-2027.jpg",
+ "imageCredit": "Epic Games",
+ "sourceUrl": "https://clancamp.gg/news/fortnite-shakira-new-skin-leak",
+ "sourceName": "Clan Camp Gaming — reportes de Shiina y FireMonkey del 1 de enero de 2027 y confirmación de Shakira del 30 de diciembre (contenido y horarios filtrados, sin confirmar por Epic)"
+},
+{
  "id": "lg-cloid-robot-dos-piernas-ces-2027",
  "title": "🤖 LG mostrará su robot doméstico CLOiD ahora con dos piernas en el CES 2027",
  "category": "Robótica",
