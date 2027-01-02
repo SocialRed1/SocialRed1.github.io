@@ -1139,6 +1139,38 @@ SR.COURSES = [
 /* ---------- Noticias ---------- */
 SR.NEWS = [
 {
+ "id": "fraudes-enero-enlaces-qr-falsos-bancos-tiendas-rebajas",
+ "title": "🛡️ Fraudes de enero: enlaces y QR falsos que imitan a tu banco y a tiendas en rebajas",
+ "category": "Ciberseguridad",
+ "hue": 210,
+ "icon": "shield",
+ "date": "2027-01-02T10:30:00-06:00",
+ "author": "Redacción Social Red",
+ "read": 3,
+ "excerpt": "Enero junta todo lo que le gusta a un estafador: registros y pagos de inicio de año, mensajes de tu banco y rebajas de Año Nuevo. Los enlaces y códigos QR falsos imitan páginas oficiales, bancos y tiendas para robar tus datos. La defensa es simple: escribe tú mismo la dirección oficial, desconfía de la urgencia y los premios, y activa la verificación en dos pasos. Esto recomiendan la CONDUSEF y la Profeco.",
+ "lead": "🛡️🔗 Si te llegó un enlace o un QR «urgente» en enero, detente: así se verifica en menos de un minuto.",
+ "body": [
+  "Enero es temporada alta para el fraude digital. Entre registros y trámites de inicio de año, avisos de bancos y las rebajas de Año Nuevo, llegan mensajes por SMS, correo, WhatsApp y redes sociales con enlaces y códigos QR que imitan a instituciones oficiales, bancos y tiendas conocidas. La página falsa copia logo, colores y textos; lo que busca es que escribas tu contraseña, los datos de tu tarjeta o el código que te llega al celular. La CONDUSEF lo resume sin rodeos: los bancos no solicitan información personal ni financiera por correo, SMS o WhatsApp, y hay que desconfiar de los mensajes alarmantes de «urgencia».",
+  "🔍 Primera regla: el enlace no manda, mandas tú. No entres desde el enlace o el QR que te enviaron. Escribe tú mismo la dirección oficial en el navegador o abre la app oficial de tu banco o tienda. Si decides revisar una dirección, léela completa y con calma: los sitios falsos cambian una letra, agregan guiones o palabras como «seguro», «promo» o «mx» en lugares raros, o usan terminaciones poco comunes. La CONDUSEF recomienda verificar que la página empiece con https://, que el dominio sea el correcto y que el candado esté cerrado; ojo, el candado solo indica conexión cifrada, no que el sitio sea legítimo, así que el dominio sigue siendo lo decisivo. Con un QR pasa igual: antes de aceptar, mira la dirección que muestra tu cámara y, si no es el dominio oficial escrito tal cual, no sigas.",
+  "⏰ Segunda regla: urgencia y premios = alarma. «Tu cuenta será bloqueada hoy», «ganaste un premio», «últimas piezas, paga ya»: la presión para actuar sin pensar es la señal clásica. La CONDUSEF advierte no confiar en ofertas demasiado buenas para ser verdad ni en premios de concursos en los que no recuerdas haber participado, y no hacer clic en enlaces inesperados que prometen recompensas o advierten de problemas con tu cuenta. En tiendas, la Profeco suma otras señales: descuentos exagerados, falta de domicilio y teléfono verificables, y que solo acepten depósito o transferencia a una cuenta de terceros. Antes de comprar en un sitio que no conoces, puedes consultarlo en el Monitoreo de Tiendas Virtuales de la Profeco, que revisa si los comercios cumplen la Ley Federal de Protección al Consumidor.",
+  "🔐 Tercera regla: blinda tus cuentas antes de que lo necesites. Activa la verificación en dos pasos en tu correo, redes sociales y banca: aunque alguien consiga tu contraseña, necesitará el segundo código, que solo tienes tú. Ese código nunca se comparte: la CONDUSEF insiste en no dar números de cuenta, contraseñas, códigos de seguridad ni claves dinámicas por llamadas, mensajes o correos, aunque quien llame diga ser tu banco. Suma las alertas de movimientos de tu banco para detectar cargos al instante, usa contraseñas distintas y seguras, mantén actualizado tu celular y prefiere tu red móvil o tu Wi-Fi privado para operaciones bancarias, no redes públicas. Si un mensaje te genera duda, confirma llamando al número oficial que viene en tu tarjeta o en la app, nunca al número que trae el mensaje sospechoso.",
+  "Consejo práctico de cierre, para pegarlo en el refrigerador: ningún trámite, banco o tienda legítima se pierde por esperar cinco minutos. Si un enlace o QR te mete prisa, ciérralo, entra tú mismo por la dirección oficial escrita a mano y verifica ahí. Esa pausa de un minuto es la diferencia entre una rebaja y un fraude. ¿Te ha llegado algún mensaje sospechoso este enero? Cuéntanos en los comentarios (sin compartir datos personales) y síguenos para más tecnología sin rollo. 🚀"
+ ],
+ "facts": [
+  "Los bancos no piden información personal ni financiera por correo, SMS o WhatsApp (CONDUSEF); desconfía de mensajes de urgencia",
+  "No entres desde el enlace o QR recibido: escribe tú mismo la dirección oficial o abre la app oficial",
+  "Revisa el dominio letra por letra; el candado https cifra la conexión, pero no garantiza que el sitio sea legítimo",
+  "Premios no solicitados, descuentos exagerados y presión para pagar ya son señales de fraude (CONDUSEF y Profeco)",
+  "Consulta tiendas desconocidas en el Monitoreo de Tiendas Virtuales de la Profeco antes de comprar",
+  "Activa la verificación en dos pasos y nunca compartas códigos de seguridad ni claves dinámicas",
+  "Confirma cualquier duda llamando al número oficial de tu tarjeta o app, no al que trae el mensaje"
+ ],
+ "image": "assets/noticias/fraudes-enero-enlaces-qr-falsos-bancos-tiendas-rebajas.jpg",
+ "imageCredit": "Ilustración Social Red",
+ "sourceUrl": "https://revista.condusef.gob.mx/usuario-inteligente/tu-bolsillo/2025/03/pendiente-2/",
+ "sourceName": "CONDUSEF, Revista Proteja su Dinero — «¡Hablemos de fraudes!»; y Profeco, Monitoreo de Tiendas Virtuales (verificados el 2 de enero de 2027)"
+},
+{
  "id": "reglas-ia-estados-unidos-2027-chatbots-california-washington-colorado",
  "title": "🤖 Nuevas reglas de IA en EE. UU. desde el 1 de enero de 2027: los chatbots deben decir que no son humanos",
  "category": "Inteligencia Artificial",
